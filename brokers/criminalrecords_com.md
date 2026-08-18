@@ -13,18 +13,42 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+Do not write to this site directly. It publishes **`support@mailer.intelius.com`** as its privacy
+contact — an address on another broker's domain — so a letter addressed to this
+brand alone lands on somebody else's desk with no indication of what it covers.
+
+1. Write **once**, to `support@mailer.intelius.com`, naming every site that shares it:
+   criminalrecords.com, peoplefinder.com, publicrecords.com, reversephonelookup.com and snoopstation.com.
+2. Ask which of the named properties actually held a record. A completion
+   covering all of them with no detail does not say how many were searched.
+3. Ask whether they operate the site at all. If they do not — if it merely
+   references their address — ask **who does**. Either answer moves you forward.
+
+See `_BROKER_FAMILIES.md` for how the grouping was found, and
+`scripts/family_scan.py` to reproduce it.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+**A shared privacy address is the cheapest family signal there is.** It requires
+no guesswork about corporate ownership, no WHOIS, no reading of terms: the site
+has published, in its own privacy policy, the mailbox that handles it.
+
+The practical consequence cuts both ways, and the second half is the one that
+gets missed:
+
+- **It saves letters.** One message naming every sibling is a single ticket with
+  an unambiguous scope, instead of one ticket per brand, each re-verifying
+  identity and each an opportunity to be refused.
+- **It creates silent gaps.** A sibling your letter did not name is a sibling
+  nobody removed — and in the tracker it looks exactly like one that was, because
+  the request "went to the right address". Sharing a contact is evidence of a
+  shared desk; it is not proof of a shared database, and no broker will volunteer
+  that your request was narrower than you thought.
+
+So name the brands. Do not rely on the address doing it for you.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Verify per property, not per family. Re-run the public search on each named site
+individually: a family index can be cleared centrally and still serve a cached
+profile on one sibling, and that sibling is the one nobody will check.
