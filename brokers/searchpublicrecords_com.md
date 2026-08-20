@@ -9,7 +9,8 @@
 ## Status
 
 - Current: `submitted` (updated 2026-08-20)
-- Note: FAMILY LETTER citing a confirmed sibling. This site is in the chloe+ed Cloudflare family: kidslivesafe, publicdatacheck, publicrecordreports, publicinfoservices, quickpublicrecords, searchpublicrecords, spyfly. QuickPublicRecords CONFIRMED removal on 2026-08-19 -- 'the public data provided in your request has been removed from www.QuickPublicRecords.com under all your aliases', plus the honest suppression caveat about commercially reasonable efforts with no 100% guarantee. Letter quotes both, asks whether this site was already actioned at the same time, and does NOT ask them to confirm corporate structure. Also presses the criminal-entry SOURCE question and noindex.
+- Reference: `202MEG-KZVV4`
+- Note: Zendesk acknowledgement, ref 202MEG-KZVV4. Same Zendesk tenant pattern as the rest of the chloe+ed family. Awaiting a substantive reply to the letter that cited QuickPublicRecords' confirmed removal as precedent.
 
 ## Steps
 
