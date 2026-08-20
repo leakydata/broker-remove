@@ -8,7 +8,8 @@
 ## Status
 
 - Current: `submitted` (updated 2026-08-20)
-- Note: Court-records publisher. Same lead as staterecords -- provenance of any attributed entry matters more than the removal, and a refusal that comes WITH the source is more useful than a silent removal. Listed the specific jurisdictions the prior addresses span (three state court systems plus Cumberland, Franklin, Centre and Clearfield counties in PA) so a search can actually be scoped. Confirmed NOT related to staterecords.org: different nameservers, different A record, no shared path.
+- Reference: `540288`
+- Note: Zendesk receipt 540288 issued 2026-08-20 04:44 UTC. Same Zendesk instance branded 'Privacy' that issues staterecords.org's tickets - 540287 vs 540288, one minute and one integer apart on the same queue. That adjacency is the strongest family evidence I have between the two, and it is worth more than the surface-name similarity, which I had already tested and rejected (different NS, different A record, no shared URL path). Sequential ticket IDs on a shared queue mean one support desk, whatever the corporate structure.
 
 ## Steps
 

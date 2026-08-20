@@ -9,7 +9,8 @@
 ## Status
 
 - Current: `submitted` (updated 2026-08-20)
-- Note: Multi-jurisdiction public-records aggregator. Tailored letter leading with the criminal-entry SOURCE question -- tell me what is attributed and which court/county it came from whether or not you remove it, because a hidden-not-corrected entry returns at the next ingest and cannot be fixed upstream without knowing the source. Also: suppression-vs-one-time (their index is rebuilt from government feeds), the FCRA-vs-not-a-CRA contradiction, related-person entries, and noindex since the search snippet is often the whole harm. Pre-empts the 'it is public record' deflection fairly: conceded that the documents are public and they did not create them, but the AGGREGATION into a single name-keyed profile on the open web is theirs and is what is being asked about. NOTE: staterecords.org returns 308 for every path tested, so path-probing is useless for family detection there.
+- Reference: `540287`
+- Note: Zendesk receipt 540287 issued 2026-08-20 04:44 UTC via the same 'Privacy' Zendesk instance as statecourts.org (540288, 29 seconds later). Sequential ticket numbers on one queue; see statecourts note. Site returns 308 on every path probed, which makes the URL-path family test useless here - the ticket sequence is the substitute signal.
 
 ## Steps
 
