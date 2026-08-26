@@ -7,8 +7,12 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Statutory delete + opt-out + suppression letter, including hashed-email matching.
+- Current: `not_found` (updated 2026-08-26)
+- Note: Statutory delete + opt-out + suppression letter, including hashed-email matching, sent 2026-08-18.
+- Note: 2026-08-26: replied within a week - reviewed records against the identifiers
+  supplied and found no personal information about the subject in any database.
+  Retaining a record of the request and reply as required under the CPRA. A clean,
+  unprompted negative; no further action needed.
 
 ## Steps
 
