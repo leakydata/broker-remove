@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted`
+- Current: `unreachable` (updated 2026-08-31)
+- Note: 2026-08-31 CORRECTION — this was previously recorded as `submitted`, written right after the send and before the bounce arrived. contact@findwhocallsyou.com hard-bounced (550, address not found) the same day. No alternate address found on the site or in any registry (directory-sourced entry, not a state filing).
 
 ## Steps
 
