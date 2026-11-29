@@ -7,15 +7,35 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-11-28)
-- Note: 2026-11-28 Abigail (Sprout Support manager, ticket 1520400) offered to
+- Current: `replied` (updated 2026-11-29)
+- Note: 2026-11-29: the reply to the 11-28 message above was an AI-GENERATED
+  AUTO-RESPONSE (ticket shows as #1527281 this time, not the earlier 1520400 —
+  Zendesk appears to be spinning up a new ticket number per reply rather than
+  keeping one thread ID), built entirely from public help-center articles
+  (listed as footnoted sources in the email itself) rather than a Privacy Team
+  lookup. It describes what a logged-in Sprout CUSTOMER can search for inside
+  their own connected account (Smart Inbox, People View, Listening) — not
+  whether Sprout's own systems hold anything tied to the name/email across ANY
+  customer's data, which is the actual question. Its own "Bottom line" section
+  is honest about the gap: "no source here confirms a general email-based
+  search across Listening, Inbox, or archives." Replied explaining the AI
+  summary answers a different question (how a customer searches their account)
+  from the one asked (what Sprout itself holds, full-stop), and that no
+  further AI-assisted summarization of public docs can resolve it — it needs a
+  person with query access. Asked for either (a) what was searched and found,
+  or (b) a written statement that Sprout has no name/email lookup mechanism
+  over Listening/Inbox/archive data at all (still offered as a complete,
+  acceptable answer). Noted the original request is from 31 August, past
+  CCPA's 45-day response window, and that continued silence on the substantive
+  question will be recorded as the answer if no further reply comes.
+- Earlier: 2026-11-28 Abigail (Sprout Support manager, ticket 1520400) offered to
   escalate to the Privacy Team but asked for "one or two social media handles"
   first. Replied declining to supply a handle and explaining why one isn't the
   right key: a listening/monitoring tool is built to surface mentions *of* a
   person by *other* accounts, not just content from the subject's own handle
   — so scoping the search to "which handles are his" would miss exactly the
   category of record this request is about. Asked instead for a search on the
-  name "Nathan Jones" and the four email addresses across Listening/archive/
+  name [FIRST LAST] and the four email addresses across Listening/archive/
   inbox systems, regardless of whose handle posted the content. Also offered
   the honest alternative answer in advance: if Sprout's Listening product only
   ever searches by client-configured keyword/boolean query and has no

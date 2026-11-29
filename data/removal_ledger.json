@@ -2879,8 +2879,8 @@
     "via": "email"
   },
   "hunter": {
-    "status": "replied",
-    "changed": "2026-11-15",
+    "status": "confirmed",
+    "changed": "2026-11-29",
     "via": "reply"
   },
   "hunter_web_services": {
