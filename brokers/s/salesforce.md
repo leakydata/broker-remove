@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-17 00:08 UTC Salesforce DSR verification email arrived; confirmation link opened: 'Thank you for verifying your email... Our team will now review and process your request.'
+- Current: `confirmed` (updated 2026-11-30)
+- Note: 2026-11-30: `noreply-dsr@salesforce.com` sent a one-line confirmation on a separate "Deletion Request" thread (not threaded to the original `privacy@salesforce.com` message): "We can confirm that we have now actioned your request in accordance with applicable laws." Pure boilerplate — it does **not** say which identifiers matched, whether anything was found, or which of the original two questions (Salesforce-as-controller vs. a customer's own CRM instance, which Salesforce cannot unilaterally touch) it is answering. Recorded as `confirmed` because the broker affirmatively states the request was actioned, but the scope is unverified — treat this as a weak confirmation, not a clean "nothing was held."
+- Earlier: 2026-11-17 00:08 UTC Salesforce DSR verification email arrived; confirmation link opened: 'Thank you for verifying your email... Our team will now review and process your request.'
 - Earlier: Recovered from the committed playbook brokers/s/salesforce.md, because the ledger carries no notes and this row's status had no evidence behind it: Salesforce is registered as a California data broker but I have no account or customer relationship with them. Sent a scoped letter distinguishing Salesforce-as-controller (any Salesforce-branded data product, contact database, or append/enrichment service) from Salesforce-as-processor (a customer's own CRM instance, which Salesforce cannot unilaterally act on and which I explicitly said I was not asking them to touch). Asked which of the two applies before anything else.
 
 ## Steps
@@ -21,13 +22,16 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The DSR confirmation lands in a fresh thread, not a reply.** It comes from
+  `noreply-dsr@salesforce.com` with subject just "Deletion Request" — no
+  reference to the original message or subject line. Don't search only the
+  original thread for a resolution; search the mailbox for "Deletion Request"
+  too, or you'll conclude there was no reply when there was one.
+- **The confirmation is a one-line template with no specifics.** It does not
+  distinguish "we searched and found nothing" from "we deleted a record," and
+  does not say whether it covers only Salesforce-as-controller or also touches
+  the scoped question about customer-CRM data. If you need the distinction,
+  you have to ask again — the DSR system does not volunteer it.
 
 ## Verification
 
