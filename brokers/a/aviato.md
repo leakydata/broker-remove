@@ -1,6 +1,6 @@
 # Aviato
 
-- **Email:** contact@aviato.co (bounced 2026-08-24 and again 2026-08-25 as privacy@ — no working email found)
+- **Email:** contact@aviato.co (working — replied 2026-12-01; the registered privacy@aviato.co bounces 550)
 - **Method:** email — Statutory request by email. No web form found.
 - **Domain:** aviato.co — company site is live and active (SaaS product with
   login/demo CTAs), not defunct.
@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-24)
-- Note: 2026-08-24: registered contact privacy@aviato.co hard-bounces 550 despite live Google MX. Privacy policy displays contact@aviato.co but its mailto href points to contact@joinaviato.com - a SourceIT-style text/href mismatch (SILENT_FAILURES 66). Both domains accept mail and joinaviato.com redirects to aviato.co, so wrote to both, reporting both faults.
+- Current: `confirmed` (updated 2026-12-01)
+- Note: 2026-12-01: `contact@aviato.co` replied — "The data we held that matched the details you provided has been deleted, and those details have been added to our suppression list so that they are not collected again." Reference: DR-20260824-N5292. Confirms both deletion and a forward-looking suppression entry, which is the two-part outcome this playbook's letter specifically asked for; no breakdown of which identifiers matched. The resend to `contact@joinaviato.com` (sent alongside this one after the registered `privacy@aviato.co` bounced) did not get an independent reply — this one answered for both.
+- Earlier: 2026-08-24: registered contact privacy@aviato.co hard-bounces 550 despite live Google MX. Privacy policy displays contact@aviato.co but its mailto href points to contact@joinaviato.com - a SourceIT-style text/href mismatch (SILENT_FAILURES 66). Both domains accept mail and joinaviato.com redirects to aviato.co, so wrote to both, reporting both faults.
 
 ## Steps
 
