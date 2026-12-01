@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `not_found` (updated 2026-11-30)
+- Note: 2026-11-30: [named individual] replied directly: "We found no matching contact record in Enlyft's business contact database using the information you provided. There was therefore no contact record to remove." and explicitly stated "Enlyft's business contact database does not store personal email addresses from services such as Gmail, Yahoo or Hotmail." This is the B2B-letter-with-only-consumer-emails failure mode CONTRIBUTING.md warns about (Hunter said the same thing) — the four Gmail addresses sent were never going to match a work-contact index. No further search key to offer (no current employer/work email to give them), so recording as a genuine not_found rather than chasing further.
 - Earlier: Opt-out letter sent by email to [named individual]@enlyft.com (delete + opt out of sale/sharing + direct downstream recipients + suppress against future ingestion). All twelve email addresses, sixteen prior addresses and eleven prior phone numbers listed for search. Sent as HTML per letter_html.
 
 ## Steps
