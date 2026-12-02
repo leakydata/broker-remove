@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 AppLovin answered the chase (could not find the earlier email; its data is mostly keyed to device ad IDs). Device route (Privacy Management app/ad ID) not used per standing rule. Used its email/phone-keyed Privacy Rights Request Portal applovin.com/en/privacy-data-request: Delete my data, email = contact email, US/PA, emailed 6-digit code entered -> 'Request successfully received', ticket DSR-261116-D8CNT8, ~1 month; outcome will be emailed. Phone-number route needs an SMS code, not done.
+- Current: `confirmed` (updated 2026-12-02)
+- Note: 2026-12-02: `applovin-datarequests-noreply@applovin.com` confirmed completion of ticket DSR-261116-D8CNT8: "Your data deletion request... has been processed. All personal data associated with your email address has been permanently deleted from our systems." Templated and scoped only to "your email address" — it does not say whether the geographic-query substitution for the MAID actually matched a device record, or address the in-app spend history / "likelihood to spend" score asked about in the original letter. Recording as `confirmed` on the explicit deletion statement, but the device-ID and inference-score questions remain unanswered.
+- Earlier: 2026-11-16 AppLovin answered the chase (could not find the earlier email; its data is mostly keyed to device ad IDs). Device route (Privacy Management app/ad ID) not used per standing rule. Used its email/phone-keyed Privacy Rights Request Portal applovin.com/en/privacy-data-request: Delete my data, email = contact email, US/PA, emailed 6-digit code entered -> 'Request successfully received', ticket DSR-261116-D8CNT8, ~1 month; outcome will be emailed. Phone-number route needs an SMS code, not done.
 - Earlier: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.
 - Earlier: 2026-08-24: multi-entity letter - ad platform, MAX, Adjust, AppDiscovery, Axon and any published apps, asking which entities hold a record and treating the request as covering all. Geographic query substituted for the MAID. Also asked for in-app spend history and any 'likelihood to spend' score, which is an inference with consequences and invisible to the subject.
 
@@ -22,13 +23,13 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The completion email confirms deletion scoped to "your email address" only.**
+  It does not confirm whether anything was actually matched via the geographic
+  query substituted for the MAID, and it does not address a separate ask about
+  in-app spend history or a "likelihood to spend" inference score. A templated
+  "permanently deleted" line can cover a record that was found, or quietly say
+  nothing about a record that was never located to begin with — ask again if
+  you need to know which.
 
 ## Verification
 
