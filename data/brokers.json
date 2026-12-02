@@ -25479,7 +25479,9 @@
    "source": "optery_directory 2026-09-12",
    "optery_slug": "callercenter-com-2",
    "optery_url": "https://www.optery.com/data-brokers/callercenter-com-2/",
-   "route_evidence": "none"
+   "route_evidence": "none",
+   "email_verified": false,
+   "email_verified_by": "no_address_published"
   },
   {
    "id": "calleridtest",
@@ -25751,7 +25753,9 @@
    "source": "optery_directory 2026-09-12",
    "optery_slug": "completed-com",
    "optery_url": "https://www.optery.com/data-brokers/completed-com/",
-   "route_evidence": "none"
+   "route_evidence": "none",
+   "email_verified": false,
+   "email_verified_by": "no_address_published"
   },
   {
    "id": "comscore",
@@ -25861,7 +25865,9 @@
    "source": "optery_directory 2026-09-12",
    "optery_slug": "cpadirectory-com-inc",
    "optery_url": "https://www.optery.com/data-brokers/cpadirectory-com-inc/",
-   "route_evidence": "none"
+   "route_evidence": "none",
+   "email_verified": false,
+   "email_verified_by": "no_address_published"
   },
   {
    "id": "crime_informer",
