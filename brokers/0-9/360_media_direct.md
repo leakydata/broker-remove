@@ -7,9 +7,11 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-26)
+- Current: `not_found` (updated 2026-12-01)
+- Note: 2026-12-01: `privacyteam@360mediadirect.com` replied to the 16 November chase: "Based on the information provided, we were unable to locate or verify any records associated with your request. We have added your information to our suppression list." The reply also says they sent a reply on 9/16/2026 that was never received in this mailbox — no trace of it in Sent or Inbox, so either it bounced silently or went astray; not worth chasing since the substantive answer (not found + suppressed) has now arrived anyway. Records a genuine `not_found` plus a forward-looking suppression entry, which is the strongest outcome available when nothing was held.
+- Earlier: 2026-11-16 chased in-thread: over 90 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Earlier: 2026-08-26: supplementary letter sent with the four late email addresses, six prior postal addresses and three prior phone numbers, framed as completing the request already on file. Asked whether the other brands on their California filing draw on the same file.
 - Reference: `gmail:1a03dfc79c40a017`
-- Note: 2026-08-26: supplementary letter sent with the four late email addresses, six prior postal addresses and three prior phone numbers, framed as completing the request already on file. Asked whether the other brands on their California filing draw on the same file.
 
 ## Steps
 
@@ -21,13 +23,11 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They claim to have replied once already (9/16/2026) that never arrived.**
+  Checked Sent and Inbox; no trace of it either direction. Possible silent
+  bounce or a reply sent to a stale address on their side. Not worth chasing
+  once the substantive answer has come through another way — but a reminder
+  that "they said they replied" and "a reply exists" are different claims.
 
 ## Verification
 
