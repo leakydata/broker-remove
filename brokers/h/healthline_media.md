@@ -28,6 +28,13 @@
   OneTrust form is the only route. Not submitted this pass: a web form
   needs a browser, which this project does not have for this broker.
   **Handed off.**
+- Update (2026-12-03): `verify_emails.py --no-email` re-discovered the same
+  `contact@fullspanhealth.com` address when re-scraping healthlinemedia.com
+  (it's still on the page as a partner-brand logo link) and wrote it back
+  into the registry with `email_verified_by: offdomain_needs_confirmation`,
+  undoing the 2026-11-10 correction. Reverted before it could reach a send
+  queue. **If this address resurfaces again, it is the known false positive
+  above, not a new finding — do not re-verify it as correct.**
 
 ## Steps
 
