@@ -631,9 +631,9 @@
     "via": "form"
   },
   "aviato": {
-    "status": "submitted",
-    "changed": "2026-08-24",
-    "via": null
+    "status": "confirmed",
+    "changed": "2026-12-03",
+    "via": "email"
   },
   "awl": {
     "status": "submitted",
@@ -1853,9 +1853,9 @@
     "via": "reply"
   },
   "diligent": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "confirmed",
+    "changed": "2026-12-03",
+    "via": "email"
   },
   "direct_marketing_solutions": {
     "status": "submitted",
@@ -1923,9 +1923,9 @@
     "via": "reply"
   },
   "donorbureau": {
-    "status": "submitted",
-    "changed": "2026-11-23",
-    "via": "reply"
+    "status": "replied",
+    "changed": "2026-12-03",
+    "via": "email"
   },
   "downing_lahey_mortuaries_crematory": {
     "status": "submitted",
@@ -2078,9 +2078,9 @@
     "via": "reply"
   },
   "enlyft": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-03",
+    "via": "email"
   },
   "enrich_layer": {
     "status": "replied",
@@ -5981,8 +5981,8 @@
     "via": "email"
   },
   "sprout_social": {
-    "status": "replied",
-    "changed": "2026-11-28",
+    "status": "not_found",
+    "changed": "2026-12-03",
     "via": "reply"
   },
   "sprouts_ai": {
@@ -6983,9 +6983,9 @@
     "via": "email"
   },
   "wodwo": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "reply"
+    "status": "confirmed",
+    "changed": "2026-12-03",
+    "via": "email"
   },
   "wunderkind": {
     "status": "submitted",
