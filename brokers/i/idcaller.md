@@ -1,14 +1,24 @@
 # IDCaller
 
+- **Email:** support@idcaller.com (verified via privacy_policy, 2026-12-03)
 - **Opt-out:** https://idcaller.com
-- **Method:** web_form — Web form.
+- **Method:** email — Statutory request by email.
 - **Domain:** idcaller.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `unreachable` (updated 2026-11-16)
-- Note: CHECKED 2026-11-16 in a real browser: idcaller.com returns HTTP 503 (server unable to handle the request), the same as a plain fetch. No page or route to use. Recheck later.
+- Current: `submitted` (updated 2026-12-03)
+- Note: 2026-12-03: emailed support@idcaller.com (gmail:1a23b78cfd8f6514) with
+  the standard CCPA/CPRA deletion + opt-out + suppression letter and the
+  full identifier set. The address was discovered in their privacy policy —
+  a route the 2026-11-01 sweep below had missed entirely. Awaiting reply.
+- Earlier: `unreachable` (2026-11-16): CHECKED in a real browser: idcaller.com
+  returns HTTP 503 (server unable to handle the request), the same as a
+  plain fetch. No page or route to use at the time. Worth noting: an
+  `unreachable` verdict can be transient (a site outage, not a dead
+  company) rather than final — this one flipped to a working email route
+  on a later sweep with no other change.
 
 ## Steps
 

@@ -11044,15 +11044,16 @@
       "name": "IDCaller",
       "domain": "idcaller.com",
       "priority": 2,
-      "method": "web_form",
+      "method": "email",
       "optout_url": "https://idcaller.com",
       "needs_email_confirm": null,
       "category": "people_search",
       "source": "privacyinsightsolutions",
-      "email_verified": false,
-      "email_verified_by": "no_address_published",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
       "category_source": " | normalised from 'phone' 2026-09-01",
-      "listing_basis": "third_party_directory"
+      "listing_basis": "third_party_directory",
+      "email_to": "support@idcaller.com"
     },
     {
       "id": "idcrawl",
@@ -18223,11 +18224,12 @@
       "needs_email_confirm": null,
       "source": "optery_scrape",
       "optery_slug": "peoplewin",
-      "email_verified": false,
-      "email_verified_by": "no_address_published",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
       "category": "people_search",
       "category_source": "site_classifier 2026-08-31",
-      "listing_basis": "third_party_directory"
+      "listing_basis": "third_party_directory",
+      "email_to": "help@peoplewin.com"
     },
     {
       "id": "perf_labs_inc_d_b_a_interseller",
