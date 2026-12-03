@@ -7,8 +7,24 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-11-29)
-- Note: 2026-11-29: the reply to the 11-28 message above was an AI-GENERATED
+- Current: `not_found` (updated 2026-12-02)
+- Note: 2026-12-02: Abigail (Support manager, ticket 1520400), with Sprout's
+  Privacy Counsel copied, gave the final written answer: no account or
+  email-keyed data held (reconfirmed), and on the Listening/archive/inbox
+  question — Sprout acts only as a service provider/processor for that
+  content; each customer decides whether to keep or delete it; under their
+  customer agreements and their processor role, Sprout "cannot search,
+  delete, or disclose that content at the request of someone other than the
+  customer," and recommends contacting the specific monitoring business
+  directly. This is a genuine processor/controller-exemption answer (CCPA
+  §1798.140's service-provider carve-out; the equivalent GDPR processor
+  obligation), not a dodge — a processor that acted on a non-customer's
+  instruction would itself be breaching its contract with the customer.
+  Accepted as complete and closed out: there is no named customer to direct
+  a further request to, and three months of escalation (handle request,
+  AI-doc summary, "contact the social network") had already been pushed
+  past before this answer arrived.
+- Earlier: 2026-11-29: the reply to the 11-28 message above was an AI-GENERATED
   AUTO-RESPONSE (ticket shows as #1527281 this time, not the earlier 1520400 —
   Zendesk appears to be spinning up a new ticket number per reply rather than
   keeping one thread ID), built entirely from public help-center articles
