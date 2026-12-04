@@ -7,8 +7,20 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `manual_required` (updated 2026-11-24)
+- Note: 2026-11-24: same company, same underlying thread as `brokers/a/alphonso.md`
+  (Alphonso Inc. trades as LG Ads Solutions and registers under two domains,
+  alphonso.tv and lgads.tv, each with its own registry filing). The reply to the
+  16 November chase on *this* thread (`privacy@alphonso.tv`) arrived from a named
+  staffer's personal @lgads.tv address and said their ACR collection holds no
+  name/phone/address/email at all -- only an IP address and device identifiers --
+  so the only working verification route is their consumer form at
+  https://alphonso.tv/privacy/consumer/, which works by capturing the submitter's
+  live IP at the moment of submission. That can't be done from email or by an
+  agent without creating a fresh IP-to-identity link, so it's queued for a human.
+  Full detail and status live on `alphonso.md` -- **don't chase this thread
+  again**; it's the same open question as that file, not a second one.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Emailed privacy@alphonso.tv 2026-08-28. Recorded by RECONCILIATION, not by the sending session: this letter was sent from [EMAIL] at ~10:19-10:36 UTC on 2026-08-28 by an agent running outside this session, and was never written to the tracker. Reconstructed from the Sent folder by matching the recipient against the registry's email_to. The letter body was not read, so its contents are unverified here -- treat the thread in Gmail as the authoritative copy. Recorded so queue_batch stops re-serving this broker and a duplicate letter is not sent.
 
 ## Steps
