@@ -7,8 +7,18 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-02)
-- Note: 2026-12-02 18:32 UTC: DonorBureau (bungar@, cc dataengineering@)
+- Current: `confirmed` (updated 2026-12-03)
+- Note: 2026-12-03 19:32 UTC: DonorBureau followed up and closed the request —
+  "completed the deletion of the matching records... and recorded the
+  applicable suppression information." Confirms the matched data was
+  voter-file only (personal identifiers, contact info, demographic/geographic
+  attributes); reiterates no donation history was found. States they
+  "consider your request fully addressed and closed." Broker-issued closure
+  with specifics on which categories matched — this is the artifact the
+  `confirmed` status requires. No further action; a later re-check could
+  re-search to see whether the voter-file row reappears after a future
+  import.
+- Earlier: 2026-12-02 18:32 UTC: DonorBureau (bungar@, cc dataengineering@)
   completed its review: no donation history (no contributions, amounts,
   donor classification or donation-scoring records), but it DID identify
   "voter-file data" — demographic, contact, geographic and other

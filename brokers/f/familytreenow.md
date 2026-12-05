@@ -8,9 +8,22 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Reference: `gmail:1a03bebec6d54a2e`
-- Note: 2026-11-16 CHASED: 82 days since the 26 August circularity/relative-link letter, with no further reply recorded in the thread. Sent a one-line chase asking whether the search and relative-link check were actually done.
+- Current: `confirmed` (updated 2026-12-01)
+- Reference: ticket #17689885
+- Note: 2026-12-01: Customer Support replied to the 82-day chase: "we have
+  found that your record has already been removed from the site. We checked
+  against all the identifiers you provided." On the relative-link question:
+  they clarified that names in the 'Relatives'/'Associates' sections are
+  coincidental matches on shared details (address, surname) rather than
+  verified family links, and are not claimed to be accurate — "simply
+  possibilities and suggestions." That's a reasonable answer to the question
+  asked (whether removal reaches linked-relative appearances): if the listing
+  is driven by shared-detail matching rather than a persisted link to this
+  specific record, there's no separate relative-link row to remove once the
+  underlying record is gone. Treating this as resolved; the earlier circular
+  "send us the profile URL" loop was successfully avoided by pointing out the
+  removal that would produce that URL had already happened.
+- Earlier: 2026-11-16 CHASED: 82 days since the 26 August circularity/relative-link letter, with no further reply recorded in the thread. Sent a one-line chase asking whether the search and relative-link check were actually done.
 - Earlier: 2026-08-26: replied to the supplementary letter asking for 'the URL/web address of your profile details page so we can identify your profile' - which is circular, because they removed the profile on 2026-08-18 and confirmed it on screen. The only way to produce that URL would be for the removal to have FAILED. Answered by naming the circularity plainly, pointing out that a page URL is a front-end artifact while the request is about the index behind it, and asking them to search the supplied identifiers instead - which is what a back-end search takes anyway. Also asked the family question directly. Added the FamilyTreeNow-specific argument: it is a RELATIONSHIP index inferring family links from co-residence over time, so the six prior addresses are each a point where a link may have been recorded, and asked to be removed as a LINKED RELATIVE on other people's records, not only as the subject of his own.
 
 ## Same platform as TruePeopleSearch

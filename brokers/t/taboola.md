@@ -7,7 +7,18 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-28)
+- Current: `not_found` (updated 2026-12-04)
+- Note: 2026-12-04: `dsr@taboola.com` replied. They cannot search by name (don't
+  keep it), but did run the four email addresses in HASHED form against their
+  advertising systems (plaintext isn't stored) and found no corresponding
+  records. They reiterated the self-serve ad-ID portal is for recognising an
+  *existing* advertising identifier already tied to a browser, not for
+  generating a new one — consistent with why we declined to supply one. Treated
+  as a complete, honest negative on the only keys we could lawfully offer
+  (name/email); closing without visiting the portal, since doing so would mean
+  handing them a live browser/device identifier they do not otherwise have —
+  exactly the new-disclosure problem this project avoids. No further action.
+- Earlier: 2026-11-28
 - Note: 2026-11-28 reply: Taboola says new DSRs now go to `dsr@taboola.com` (not `privacy@`), and states plainly that their platform "primarily operates using pseudonymous online identifiers" — cookies, MAIDs, device-level IDs — so they are "generally unable to locate or process advertising-related requests using only a name, phone number, or email address." They point to a self-serve DSAR portal (`https://accessrequest.taboola.com/access`) that works from the device/browser carrying the advertising identifier, and say they'll act "where appropriate" if a MAID has already been provided. Replied to `dsr@taboola.com`: explained we deliberately have no MAID to hand over (supplying a freshly-generated one would be new data, not a search key), reiterated the four email addresses for a plaintext+hashed search, and asked them to say in writing if their architecture truly can't match without an ad ID — that would be a complete, useful answer. Awaiting that.
 - Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: 2026-08-30 sent under the email-only key policy (SILENT_FAILURES 195/196a). Category adtech from the site classifier, so date of birth, postal addresses and phone numbers were WITHHELD with a paragraph explaining why: for a cookie/device/CTV/bid-stream-keyed platform those cannot match anything and would only be new personal data arriving at a company that did not hold it. Sent name + twelve emails, asked for plaintext AND MD5/SHA-1/SHA-256 search with the hashes deliberately not computed. Kept the derived-address ask (a first.last@employer pattern constructed from name and employment history is a record about me even though I have never owned it, and they can generate it from the same public profile it was built from), the forward-looking vs exclude-only distinction on the LinkedIn URL, and the two confirmation asks. Cap reworded for this mode: IF they hold an address or number, suppress the association not the bare value, and if they can only exclude bare values, leave the former ones alone.
