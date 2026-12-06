@@ -1778,9 +1778,9 @@
     "via": "reply"
   },
   "delivr_ai": {
-    "status": "acknowledged",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "confirmed",
+    "changed": "2026-12-06",
+    "via": "email"
   },
   "deloitte_consulting": {
     "status": "manual_required",
