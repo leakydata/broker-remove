@@ -8,7 +8,18 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-07) — awaiting their answer, see below.
+- Current: `manual_required` (updated 2026-12-08) — awaiting their answer, see below.
+- 2026-12-08: Cognism replied confirming a profile WAS located matched to the LinkedIn
+  URL, but declined to delete or disclose it pending further identity verification,
+  framed as the same Art 12(6) concern as before. Worth naming the distinction
+  explicitly, because it's a reusable argument: access/disclosure and deletion are not
+  the same action. Disclosing data to the wrong person is a real harm, which is a
+  legitimate reason to want more certainty before an access request is honored; but a
+  deletion/suppression action that returns no information to the requester carries no
+  equivalent risk, so the same verification bar doesn't obviously transfer. Replied
+  making that argument, asked them to proceed on the match already found (delete +
+  suppress the LinkedIn-matched record), and asked them to name the specific legal
+  basis if they maintain the same threshold applies to an action-only request.
 - 2026-11-06/11-07: After the 2026-10-16 supplement offered a LinkedIn profile
   URL as both a search key and a standing suppression entry, Cognism did not
   answer either part. Instead it came back invoking **UK GDPR Article 12(6)**

@@ -1688,9 +1688,9 @@
     "via": "email"
   },
   "date_detective": {
-    "status": "unreachable",
-    "changed": "2026-09-03",
-    "via": null
+    "status": "submitted",
+    "changed": "2026-12-08",
+    "via": "email"
   },
   "dateas": {
     "status": "submitted",
@@ -1923,9 +1923,9 @@
     "via": "reply"
   },
   "donorbureau": {
-    "status": "replied",
-    "changed": "2026-12-03",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-08",
+    "via": "reply"
   },
   "downing_lahey_mortuaries_crematory": {
     "status": "submitted",
