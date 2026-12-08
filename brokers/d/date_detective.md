@@ -1,13 +1,24 @@
 # Date Detective Inc
 
-- **Email:** privacy@date-detective.app — **confirmed dead, do not resend.**
+- **Email:** info@date-detective.app (registry-filed contact; verified reachable 2026-12-08) — **do not use privacy@ or hello@, both dead.**
 - **Method:** email — Statutory request by email. No web form needed, though none is currently reachable either (see below).
 - **Domain:** date-detective.app
 - **Priority: 2.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-10-11)
+- Current: `submitted` (updated 2026-12-08)
+- Note: 2026-12-08: THREE DEAD/UNANSWERED ADDRESSES BEFORE FINDING THE WORKING ONE. `privacy@` (the
+  address on the CA registry's rights-request field) is an M365 group rejecting outside senders.
+  `hello@` hard-bounced (550 5.4.1, access denied — this address plain doesn't exist or doesn't accept
+  mail, a different failure mode from the group-rejection). `support@` accepted the mail (no bounce)
+  on 2026-10-11 but never replied in the eight weeks since — past the CCPA's 45-day window, and
+  indistinguishable from a bounce until someone checks. The registry record has TWO separate email
+  fields: a "rights request" address (`privacy@`, dead) and a "filed contact email" (`info@`, never
+  tried until now) — worth checking both fields on any registry entry, not just the one surfaced as
+  the rights-request address. Sent the full statutory request to `info@date-detective.app`, cc
+  `support@`. Awaiting reply.
+- Earlier: `manual_required` (2026-10-11)
 - Note: THE FILED PRIVACY ADDRESS REJECTS THE PUBLIC, AND THIS IS THE PUREST DESIGNATED-METHOD TRAP YET. Bounce, three seconds after sending: 'Your email could not be forwarded from privacy@date-detective.app to another email address. THE GROUP PRIVACY ISN'T SET UP TO RECEIVE MESSAGES FROM [EMAIL].' So privacy@ is a Microsoft 365 distribution group configured to accept internal senders only. THE ADDRESS ON THEIR LEGAL FILING CANNOT RECEIVE MAIL FROM CONSUMERS -- the only people it exists to serve. This is the second instance of exactly this: 486 found privacy@citydata.ai was a Google Group rejecting outside mail. Two for two on the cases tested, which suggests it is not rare. AND IT IS ALMOST CERTAINLY NOT DELIBERATE: 'allow external senders' is OFF by default on a new Microsoft 365 group. Someone created the mailbox, filed the address with the state, and never flipped the checkbox. That is worth saying to them plainly rather than treating as obstruction, so the follow-up does. SECOND ATTEMPT SENT with no personal data: to support@ copying hello@, quoting the bounce, explaining the one-checkbox fix, asking where to write, and asking the one substantive question that needs no identifiers -- DOES DATE DETECTIVE HOLD DATA ON NON-USERS? If they are registration-only and he never signed up, that single sentence settles the row permanently and no identifier set ever needs to be sent, which is the 499 XING shape and the best available outcome.
 
 ## Steps
