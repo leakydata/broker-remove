@@ -7245,17 +7245,17 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "info@date-detective.app",
-   "email_verified": true,
-   "email_verified_by": "state_registry",
+   "email_to": "support@date-detective.app",
+   "email_verified": false,
+   "email_verified_by": "bounced",
    "registry_years": [
     "2025"
    ],
    "legal_name": null,
-   "email_note": "privacy@date-detective.app is a RESTRICTED GOOGLE WORKSPACE GROUP: the postmaster replies 'The group privacy isn't set up to receive messages from [the requester's address]'. It accepts internal mail and rejects every consumer, so it looks alive from outside and is not. Same shape as graph8 (149). This is the address on the CA register. No alternative found yet -- the product runs background and identity checks on people for dating-safety purposes, so the file is worth reaching; needs a second route. || 2026-09-03: privacy@date-detective.app is a Microsoft 365 group configured to reject all outside senders (550 5.7.193) -- confirmed a working mail domain, just not this alias. The site itself now returns HTTP 503 on every path (bot-blocking), so no alternate address (dpo@/legal@/privacyrequests@) could be confirmed anywhere. No alternate route found. || 2026-12-08: privacy@ (M365 group, rejects external senders) and hello@ (550 5.4.1 hard bounce) both dead. support@ accepted mail on 2026-10-11 but never replied (past the 45-day CCPA window). Switched filed contact to info@date-detective.app -- the address actually listed as the registry FILED CONTACT EMAIL (distinct from the privacy@ rights-request address) -- and sent the full statutory request there, cc support@. Untried until now.",
+   "email_note": "privacy@date-detective.app is a RESTRICTED GOOGLE WORKSPACE GROUP: the postmaster replies 'The group privacy isn't set up to receive messages from [the requester's address]'. It accepts internal mail and rejects every consumer, so it looks alive from outside and is not. Same shape as graph8 (149). This is the address on the CA register. No alternative found yet -- the product runs background and identity checks on people for dating-safety purposes, so the file is worth reaching; needs a second route. || 2026-09-03: privacy@date-detective.app is a Microsoft 365 group configured to reject all outside senders (550 5.7.193) -- confirmed a working mail domain, just not this alias. The site itself now returns HTTP 503 on every path (bot-blocking), so no alternate address (dpo@/legal@/privacyrequests@) could be confirmed anywhere. No alternate route found. || 2026-12-08: privacy@ (M365 group, rejects external senders) and hello@ (550 5.4.1 hard bounce) both dead. support@ accepted mail on 2026-10-11 but never replied (past the 45-day CCPA window). Switched filed contact to info@date-detective.app -- the address actually listed as the registry FILED CONTACT EMAIL (distinct from the privacy@ rights-request address) -- and sent the full statutory request there, cc support@. Untried until now. || 2026-12-08 (same day, follow-up): info@ ALSO bounced -- it auto-forwards internally to privacy-team@date-detective.app, the same restricted M365 group, so the group-rejection shape (550 5.7.193) recurs under a new alias rather than being a distinct address. FOUR distinct addresses now exhausted (privacy@, hello@, info@->privacy-team@) with only support@ ever actually accepting mail, and that one unanswered 8+ weeks past the CCPA deadline. Do not resend by email again this cycle; escalate per the playbook's ladder (registered postal address, then CA AG complaint) instead.",
    "email_verified_was": "ca_data_broker_registry",
    "listing_basis": "state_register",
-   "route_evidence": "published"
+   "route_evidence": "none"
   },
   {
    "id": "datonics",
@@ -13552,7 +13552,7 @@
    "optery_slug": null,
    "email_to": "compliance@logiq.com",
    "email_verified": false,
-   "email_verified_by": "no_address_published",
+   "email_verified_by": "bounced",
    "registry_years": [
     "2020-2023"
    ],
@@ -17881,7 +17881,8 @@
    "optery_slug": null,
    "email_to": "privacy@placeiq.com",
    "email_verified": false,
-   "email_verified_by": "no_address_published",
+   "email_verified_by": "bounced",
+   "email_verified_was": "no_address_published",
    "registry_years": [
     "2020-2023"
    ],
@@ -19394,10 +19395,11 @@
    "source": "optery_scrape",
    "optery_slug": "rev",
    "email_to": "privacy@getrev.ai",
-   "email_verified": false,
-   "email_verified_by": "no_address_published",
+   "email_verified": true,
+   "email_verified_by": "broker_reply",
+   "notes": "privacy@getrev.ai is live and answers: offline sale/sharing opt-out and marketing opt-out recorded on contact, full delete/access requests routed to a web form (getrev.ai/privacy-request-form). See brokers/r/rev.md.",
    "listing_basis": "third_party_directory",
-   "route_evidence": "none"
+   "route_evidence": "replied"
   },
   {
    "id": "revcontent",
