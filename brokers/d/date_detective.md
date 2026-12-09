@@ -1,14 +1,25 @@
 # Date Detective Inc
 
-- **Email:** info@date-detective.app (registry-filed contact; verified reachable 2026-12-08) — **do not use privacy@ or hello@, both dead.**
-- **Method:** email — Statutory request by email. No web form needed, though none is currently reachable either (see below).
+- **Email:** NONE confirmed reachable. `support@date-detective.app` is the only address that has ever accepted mail (2026-10-11), but it has never replied. `privacy@`, `hello@`, and `info@` (which forwards into the same restricted group as `privacy@`) are all dead or rejecting.
+- **Method:** email — exhausted for now; see "If they ignore you" below for the next rung (postal address, then CA AG complaint).
 - **Domain:** date-detective.app
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-08)
-- Note: 2026-12-08: THREE DEAD/UNANSWERED ADDRESSES BEFORE FINDING THE WORKING ONE. `privacy@` (the
+- Current: `manual_required` (updated 2026-12-08)
+- Note: 2026-12-08 (follow-up, same day): `info@date-detective.app` ALSO bounced — it auto-forwards
+  internally to `privacy-team@date-detective.app`, which is the same restricted M365 group as
+  `privacy@` (550 5.7.193, "isn't set up to receive messages from" an outside sender). So the
+  group-rejection shape recurs under a new alias rather than being a distinct, fixable address.
+  **Four addresses now exhausted**: `privacy@` (group, rejects outside senders), `hello@` (hard
+  bounce, doesn't exist), `info@` (forwards into the same rejecting group), and `support@` (the only
+  one that ever actually accepted mail, on 2026-10-11, and has never replied — now 8+ weeks past the
+  CCPA's 45-day window). Do not send another email this cycle; there is no fifth address to try and
+  repeated sends to a company that has shown no working inbound channel read as harassment, not
+  persistence. Next step is the postal/regulatory ladder below, not another email.
+- Earlier: `submitted` (2026-12-08, same day, superseded within hours)
+- Note: THREE DEAD/UNANSWERED ADDRESSES BEFORE FINDING THE WORKING ONE. `privacy@` (the
   address on the CA registry's rights-request field) is an M365 group rejecting outside senders.
   `hello@` hard-bounced (550 5.4.1, access denied — this address plain doesn't exist or doesn't accept
   mail, a different failure mode from the group-rejection). `support@` accepted the mail (no bounce)
@@ -17,7 +28,8 @@
   fields: a "rights request" address (`privacy@`, dead) and a "filed contact email" (`info@`, never
   tried until now) — worth checking both fields on any registry entry, not just the one surfaced as
   the rights-request address. Sent the full statutory request to `info@date-detective.app`, cc
-  `support@`. Awaiting reply.
+  `support@`. This also bounced (see above) — the "filed contact email" field is not a safe alternate
+  either when it forwards into the same broken group.
 - Earlier: `manual_required` (2026-10-11)
 - Note: THE FILED PRIVACY ADDRESS REJECTS THE PUBLIC, AND THIS IS THE PUREST DESIGNATED-METHOD TRAP YET. Bounce, three seconds after sending: 'Your email could not be forwarded from privacy@date-detective.app to another email address. THE GROUP PRIVACY ISN'T SET UP TO RECEIVE MESSAGES FROM [EMAIL].' So privacy@ is a Microsoft 365 distribution group configured to accept internal senders only. THE ADDRESS ON THEIR LEGAL FILING CANNOT RECEIVE MAIL FROM CONSUMERS -- the only people it exists to serve. This is the second instance of exactly this: 486 found privacy@citydata.ai was a Google Group rejecting outside mail. Two for two on the cases tested, which suggests it is not rare. AND IT IS ALMOST CERTAINLY NOT DELIBERATE: 'allow external senders' is OFF by default on a new Microsoft 365 group. Someone created the mailbox, filed the address with the state, and never flipped the checkbox. That is worth saying to them plainly rather than treating as obstruction, so the follow-up does. SECOND ATTEMPT SENT with no personal data: to support@ copying hello@, quoting the bounce, explaining the one-checkbox fix, asking where to write, and asking the one substantive question that needs no identifiers -- DOES DATE DETECTIVE HOLD DATA ON NON-USERS? If they are registration-only and he never signed up, that single sentence settles the row permanently and no identifier set ever needs to be sent, which is the 499 XING shape and the best available outcome.
 

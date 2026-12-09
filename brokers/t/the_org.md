@@ -7,7 +7,22 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-30)
+- Current: `submitted` (updated 2026-12-08)
+- Note: 2026-12-08 reply: after the identifiers were supplied a second time (name forms,
+  closed institutional email, LinkedIn URL), the support rep pivoted to a FOURTH deflection —
+  citing **GDPR Article 12(6)** as grounds to require LinkedIn-based identity verification.
+  **This is the wrong statute for this request**: GDPR Art. 12(6) governs verification for EU/UK
+  data subjects; this is a US request under California's data broker law (The Org is CA-registered,
+  which is how the address was found). Replied correcting the citation, pointing to CCPA's actual
+  verification standard (11 CCR § 7060 — proportionate to data sensitivity/risk, no account or fee
+  required), and noting the identifiers already supplied (three consistent name forms, a closed
+  work email as search key, a public LinkedIn URL) are a reasonable match for low-sensitivity
+  org-chart data. Asked again for a simple match/no-match on those identifiers, and asked them to
+  point to their own documented verification policy if "message us on LinkedIn" isn't just an ad hoc
+  suggestion. **Gotcha for other B2B/org-chart playbooks: a support desk can cite the wrong privacy
+  statute's verification bar as a stalling tactic — check which law actually applies to the
+  requester before accepting a verification demand at face value.**
+- Earlier: `submitted` (2026-11-30)
 - Note: 2026-11-30 reply: an AI-flavored support reply (from "Taylor") deflected on three fronts at once — asked ME for the URL I had asked THEM to find, said work email is their "primary identifier," and said the request should come from "an identifiable personal or work email," suggesting LinkedIn instead. Replied pointing out the original letter already supplied exactly what they asked for: the closed institutional address [EMAIL] (a work-identifier search key) and the public LinkedIn profile URL as a second identifier — and that the URL request was circular, since whether a page exists was the question I'd asked them. Declined to create a LinkedIn account solely to message them. Asked them to search the identifiers already given and report back. Lesson for other B2B/org-chart playbooks: when a company's deflection asks for an identifier the letter already included, say so explicitly and point back to it rather than resupplying more data.
 - Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: SF 212 residue, register-sourced. The Org publishes ORG CHARTS -- who works where and who reports to whom -- so unlike almost everything else I write to, the record may be on a page anyone can read. LED WITH THE LISTING-URL ASK (SF 185: 58 confirmations, 0 listing URLs): is there a public page on theorg.com naming me, and if so send the URL. Said why -- a URL is the one piece of evidence that lets a person verify a removal instead of taking it on trust, before and after. Pre-empted the publicly-available defence honestly rather than waiting for it: 1798.140(v)(2) covers government records and what a consumer made public, it is not a general exemption for anything findable, and it does not reach COMPILATION -- a reporting line inferred by joining sources is not itself a public record. Asked them to name which FIELDS any exclusion covers so I can tell an exemption from a decision. Email-only identifiers with the standing offer to send more if they resolve differently.
