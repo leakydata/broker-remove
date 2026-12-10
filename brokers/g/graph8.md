@@ -7,7 +7,23 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
+- Current: `confirmed` (partial — updated 2026-12-10)
+- Note: 2026-12-10: graph8 runs one ticket per email identifier rather than one per
+  letter — two separate reference numbers arrived for the same underlying request.
+  Request **11871991** came back already marked complete: "the email address on the
+  request (l\*\*\*@g\*\*\*.com) is on graph8's suppression list, and the records linked to
+  it were removed from the graph8 data-broker datasets that our customers can
+  access" — no confirm step needed for that identifier. Request **11871990**, logged
+  against a different identifier from the original multi-address letter, instead
+  came back as a confirm-by-reply gate: "reply to this email with the word YES." The
+  skew is almost 3.5 months — their email says the request was *received* 27 August
+  2026, which is within a day of this project's original outreach, so the gate is
+  the only reason it sat unconfirmed this long; nothing was actually pending on
+  graph8's side. Replied YES the same day. **Gotcha for other brokers that batch
+  several asserted identifiers into one letter: don't assume a single reply covers
+  every identifier — check whether the broker is running independent, separately
+  gated tickets per address and confirm each one.**
+- Earlier: `submitted` (2026-08-29)
 - Note: 2026-08-29 sent a SEPARATE configuration note to support@graph8.com (SILENT_FAILURES 182), distinct from the pending consumer request and explicitly needing no action on the file. Told them privacy@graph8.com is a Google Workspace group whose posting permission is set to organisation members -- the default -- so it works for every internal tester and rejects every consumer. Used their own behaviour as the evidence that it is invisible rather than deliberate: their support desk gave me that address the same day the group refused my mail. Gave the one-setting fix (allow Anyone on the internet to post, pair with spam filtering) and noted I have now catalogued the same misconfiguration at six companies. Asked for no reply.
 
 ## Steps
@@ -30,7 +46,10 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+One identifier (ticket 11871991) is confirmed removed from the datasets
+graph8's customers can access, per their own completion email. The second
+(ticket 11871990) is confirmed by reply as of 2026-12-10; no completion email
+for it yet — check back for a matching "complete" notice.
 
 ## Who they are, and how to reach them
 

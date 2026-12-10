@@ -7,7 +7,18 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
+- Current: `confirmed` (updated 2026-12-09)
+- Note: 2026-12-09: 3.5 months after the original letter and one chase, AlikeAudience
+  replied "We have deleted information associated with the applicable identifiers you
+  have provided." Terse and generic — it does not say which of the identifiers (the
+  device-dwell query, the hashed emails/phones, the edges, the segment/inference ask)
+  actually matched anything, so treat this as a deletion confirmation on identity, not
+  a confirmation that every specific ask in the original letter was honored. They also
+  pointed to a self-service portal (`https://privacy-optout.alikeaudience.com/`) as
+  their preferred channel going forward — untested, not needed now since the written
+  request was itself honored, but worth noting for the next person: email evidently
+  still works here even though a portal exists.
+- Earlier: `submitted` (2026-11-16)
 - Note: 2026-11-16 CCPA-period chase in the original thread: no reply or acknowledgement since the 23 August request. Asked one question, whether it arrived, and for the correct address or form if this mailbox does not handle privacy requests.
 - Earlier: 2026-08-24: audience-data letter. Substituted the geographic query for the MAID the consumer cannot supply, asked for the graph edges not just identifier rows, named the sensitive inference categories explicitly, and asked which app SDK any segment originates from.
 
@@ -31,8 +42,11 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
-
+Confirmation email received 2026-12-09 ("we have deleted information
+associated with the applicable identifiers you have provided"). No itemised
+breakdown of which specific identifiers or queries matched — a name-keyed
+relisting check would not mean much for an audience-segment business anyway,
+since there is no public listing page to re-search.
 
 ## The consumer cannot supply the key, so give them a query they can run
 
