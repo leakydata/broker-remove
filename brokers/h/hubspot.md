@@ -8,6 +8,12 @@
 ## Status
 
 - Current: `confirmed` (updated 2026-10-10)
+- Note: 2026-12-07: a second pair of identical "we have taken action per your
+  request" emails (Object to Processing, then Deletion) arrived, word-for-word
+  the same template as the 2026-09-23 pair below. No new request was sent in
+  between, so treat this as a duplicate resend of the original confirmation
+  rather than a second completed action — HubSpot's privacy-results mailer
+  appears to re-fire on its own schedule rather than only once per request.
 - Note: VERIFIED (468 audit) -- EARNED, TWO SEPARATE ACTIONS CONFIRMED. HubSpot's privacy system sent two results emails on 2026-09-23, four minutes apart: an OBJECT TO PROCESSING request ('We have taken action per your request') and a DELETION request ('We have taken action per your request'). Separating the two is the practice 443 asks for. THE ROUTE WAS NOT CLEAN AND THE DETOUR IS WORTH RECORDING. The request concerned CLEARBIT, which HubSpot acquired, and went to privacy@hubspot.com. On 2026-08-25 they refused it as an agent request: 'To proceed with this request, it must be submitted directly by the data subject.' It had been submitted directly by the data subject -- the misreading appears to come from the letter naming Clearbit in the subject line, which their triage read as acting on behalf of a third party. One correction on 2026-08-26 fixed it, and the results followed four weeks later. SAME FAMILY OF ERROR AS ALLANT GROUP AT 473, whose completions described the request as submitted 'on behalf of' the subject. A letter that names a company other than the recipient invites an agent-request misclassification; worth a line in the opening paragraph saying plainly that the sender IS the data subject and the named brand is the recipient's subsidiary.
 
 ## Steps
