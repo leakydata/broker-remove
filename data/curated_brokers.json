@@ -9712,8 +9712,8 @@
       "source": "optery_scrape",
       "optery_slug": "gale",
       "email_to": "privacy@cengage.com",
-      "email_verified": false,
-      "email_verified_by": "no_address_published",
+      "email_verified": true,
+      "email_verified_by": "broker_reply",
       "listing_basis": "third_party_directory"
     },
     {
@@ -21454,8 +21454,8 @@
       "source": "optery_scrape",
       "optery_slug": "seamless-ai",
       "email_to": "privacy@seamlessleads.com",
-      "email_verified": false,
-      "email_verified_by": "no_address_published",
+      "email_verified": true,
+      "email_verified_by": "broker_reply",
       "listing_basis": "third_party_directory"
     },
     {

@@ -8,7 +8,25 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-10-10)
+- Current: `confirmed` (updated 2026-12-10)
+- Note: 2026-12-10, privacy@seamlessleads.com answered the two open items from
+  the 10-10 reply below (apologising for the delay): "To help make sure your
+  information is not collected again, we keep a limited set of identifiers on
+  our suppression list. We are reviewing the scope of that list so it
+  appropriately reflects identifiers associated with you. Please note that the
+  suppression works on specific identifiers and may not cover every way in
+  which records could later be put together. We have shared the matters raised
+  in your email with our engineering team, which is reviewing the matching and
+  suppression logic." This answers both questions asked: the suppression-key
+  question (confirmed scoped to specific identifiers, not the whole deleted
+  record — so narrowing is already how it works, not something that needed
+  requesting) and the third-party-disclosure/composite-record incident (routed
+  to engineering, scope of fix not stated). No ticket number attached to this
+  reply; nothing further to chase unless a future search shows the composite
+  problem recurring. **Still confirmed**, not escalated to anything stronger —
+  the deletion itself was never in question, only the two process questions
+  this closes out.
+- Earlier: `confirmed` (2026-10-10)
 - Note: AUTO-REPLY DEFLECTED AN INCIDENT REPORT TO A REQUEST FORM, 2026-10-10. Seamless answered the 464 follow-up with an automated message -- it says so itself, 'This email was sent by an automated service' -- directing all access, correction, deletion and opt-out requests to preferences.seamless.ai and stating 'Seamless does not respond to initial access, correction, deletion, or opt-out at this email address.' THE LETTER WAS NOT A REQUEST AND THE FORM CANNOT CARRY IT. His own request is FINISHED: they completed it on 17 September with erasure confirmed, the pre-erasure data supplied and the retention basis explained. There is nothing outstanding about his data. The follow-up raised two things a rights-request form has no field for. (1) THEIR ACCESS RESPONSE DISCLOSED THIRD PARTIES' PERSONAL DATA to an unrelated requester -- at least two addresses in the file belong to identifiable other people, present because the matching logic built a composite of several people sharing the name. That is an incident arising from the access PROCESS, not a consumer rights request. (2) A REQUEST TO NARROW THEIR SUPPRESSION, which cuts against his own interest: if the suppression is keyed to everything in the deleted record rather than to his name and email, it would block strangers from a database on a decision that was never his. REPLIED, FIRMLY AND WITHOUT ESCALATING. Pointed out the channel objection does not apply -- this was not an initial anything, it was a reply on the thread where their team sent a detailed substantive answer from this same address three weeks ago, so the address demonstrably reaches people who engage when a human reads it. Asked for a better route if one exists -- DPO, legal, incident address -- and for two concrete things: whether access responses are reviewed for identifiers that do not match the requester before they go out, and whether the suppression is keyed to his two identifiers or the whole record. STATUS LEFT AT confirmed because the deletion genuinely is complete; the open items are about other people and about their process, not about his data.
 
 ## Steps

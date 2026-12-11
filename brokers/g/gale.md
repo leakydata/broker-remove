@@ -7,7 +7,23 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-16)
+- Current: `confirmed` (partial — updated 2026-12-10)
+- Note: 2026-12-10: despite the 11-16 channel deflection below (form or phone
+  only, email "may require resubmission"), a reply landed in the *same* email
+  thread: "Your do not sell request is now complete." No ticket number, no
+  statement of which identifiers matched, no mention of the form at all — so
+  the deflection was not actually a hard gate; the email thread was answered
+  on its own. **Scope is narrow and this reply does not say so**: "do not
+  sell" is one request type. The original letter asked about three separate
+  estates (learning-platform/account records, marketing/prospect data, and
+  Gale's published/archival products) and about derived/inferred data — none
+  of that is addressed by a do-not-sell confirmation. Record this as resolved
+  for the sale/sharing opt-out only; the broader deletion-and-suppression ask
+  across the three estates is still open. If pursuing further, the 11-16 path
+  (the reCAPTCHA-gated form, submitted a second time for "delete") is the next
+  rung, not another email — this thread has now given its answer for the
+  request type it recognised.
+- Earlier: `manual_required` (2026-11-16)
 - Note: 2026-11-16: Cengage Privacy answered the chase: requests must come through the Privacy Rights form (cengage.my.site.com/s/rtbf) or phone 800-354-9706; email requests may need resubmission. Form is not state-gated (PA listed) and allows one right per submission, but has a reCAPTCHA under Submit, so handed to the user: submit twice (delete, then opt out of sale - Gale directories) or call.
 - Earlier: Cengage/Gale. Named three distinct estates: learning-platform/account records held as processor for an institution (asked them to name it and pass the request on), marketing and prospect data acquired from compilers or student-search programmes, and Gale's published/archival products. Flagged the .edu address as often the only key in the education sector. Also asked whether deletion covers derived and inferred data.
 
