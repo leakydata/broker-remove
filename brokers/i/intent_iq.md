@@ -7,7 +7,30 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-09-25)
+- Current: `confirmed` (updated 2026-12-10)
+- Note: 2026-12-10, a second and more complete reply landed on the same thread,
+  answering the original "you can hash these yourselves" letter that asked them
+  to hash twelve supplied email addresses (not just the one address covered by
+  the 2026-09-25 reply below) and search the hashes. Full text: "While you are
+  not a resident of a state with an applicable privacy law that requires we
+  process these requests, we are taking steps to meet your requests. Therefore,
+  we have used the email addresses you provided below to hash them and delete
+  them from our systems. Anyone to whom we have previously sold data will have
+  that data replaced automatically in short order." Two things worth recording.
+  **First, the deflection-then-comply pattern**: they state plainly that PA has
+  no applicable law and the request is not legally required, then do it anyway
+  "to meet your request" — i.e. as a matter of policy. This is close to the
+  ideal version of the fallback clause working: a company can assert the
+  jurisdictional objection for the record and still honor the request, and does
+  not need to be argued out of the objection first. **Second, a contradiction
+  not followed up on**: "will have that data replaced automatically in short
+  order" repeats the same disappears-via-refresh claim challenged in the
+  original letter (a refresh updates a live field; it does not reach a
+  downstream merge or historical copy) — not re-litigated this round since the
+  substantive ask (hash and delete the twelve addresses) was granted, but worth
+  knowing the "it'll refresh away downstream" line is their standard answer, not
+  evidence of anything.
+- Earlier: `confirmed` (2026-09-25)
 - Note: 2026-09-25, privacy@intentiq.com replied to the same thread: "The
   processing of your email address for opt out purposes has been completed."
   No mention of the broken button from the September reply, and no way to
