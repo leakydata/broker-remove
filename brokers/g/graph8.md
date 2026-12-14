@@ -7,7 +7,13 @@
 
 ## Status
 
-- Current: `confirmed` (partial — updated 2026-12-10)
+- Current: `confirmed` (both tickets — updated 2026-12-13)
+- Note: 2026-12-13: the second ticket (11871990, the one that needed a "reply YES" confirm)
+  is now also complete: "On 13 December 2026 we deleted the data we held about you. Your
+  email address stays on our suppression list, so your data does not come back." Both
+  tickets opened against this multi-identifier letter (11871991 and 11871990) are now
+  confirmed removed/suppressed. Nothing outstanding at graph8.
+- Earlier: `confirmed` (partial — 2026-12-10)
 - Note: 2026-12-10: graph8 runs one ticket per email identifier rather than one per
   letter — two separate reference numbers arrived for the same underlying request.
   Request **11871991** came back already marked complete: "the email address on the
@@ -46,10 +52,10 @@
 
 ## Verification
 
-One identifier (ticket 11871991) is confirmed removed from the datasets
-graph8's customers can access, per their own completion email. The second
-(ticket 11871990) is confirmed by reply as of 2026-12-10; no completion email
-for it yet — check back for a matching "complete" notice.
+Both identifiers are confirmed removed: ticket 11871991 per the 2026-12-10
+completion email, and ticket 11871990 per the 2026-12-13 completion email.
+Both say the address stays on graph8's suppression list, so a re-check should
+continue to come back empty.
 
 ## Who they are, and how to reach them
 
