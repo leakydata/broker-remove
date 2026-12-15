@@ -1,14 +1,15 @@
 # Exact Match Marketing Inc
 
-- **Email:** datarequest@exactmatch.io (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Email:** datarequest@exactmatch.io (does not process privacy requests — see Method)
+- **Method:** web_form — `https://exactmatch.io/legal/opt-out`. Email is explicitly rejected by their own canned reply; this is not a case of a dead address, it's a company policy against email requests. Phone fallback 1-855-768-4668.
 - **Domain:** exactmatch.io
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16: chase drew canned reply 'privacy requests sent by email are not processed', pointing to exactmatch.io/legal/opt-out (not state-gated; PA shown as 'Federal/Voluntary, response deadline 2026-12-31'). Submitted twice: (1) Delete, reference PR-54CBDMDG, email verification link clicked same hour: 'Your identifiers have been added to our do-not-serve list', reply due within 45 days; (2) Opt-out of sale/sharing, applied on receipt with no confirmation step. Phone alternative 855-768-4668.
+- Current: `submitted` (updated 2026-12-15)
+- Note: 2026-12-15: extension notice on the deletion ticket (PR-54CBDMDG) from privacy@exactmatch.io: "We need more time to complete your request because the deletion covers several of our systems and we are confirming each one. We will send our response by February 13, 2027." No ticket number issue, no new action needed — this is the company invoking the CCPA's one-time 45-day extension, which is a legitimate use even though the e-mail text itself doesn't cite the statute. Nothing to do but wait and re-check after 2027-02-13; the separate opt-out-of-sale ticket (PR-MCD3Q7FK) remains auto-applied with no outstanding step.
+- Earlier: 2026-11-16: chase drew canned reply 'privacy requests sent by email are not processed', pointing to exactmatch.io/legal/opt-out (not state-gated; PA shown as 'Federal/Voluntary, response deadline 2026-12-31'). Submitted twice: (1) Delete, reference PR-54CBDMDG, email verification link clicked same hour: 'Your identifiers have been added to our do-not-serve list', reply due within 45 days; (2) Opt-out of sale/sharing, applied on receipt with no confirmation step. Phone alternative 855-768-4668.
 - Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Opt-out letter sent by email to datarequest@exactmatch.io (delete + opt out of sale/sharing + direct downstream recipients + suppress against future ingestion). All twelve email addresses, sixteen prior addresses and eleven prior phone numbers listed for search. Sent as HTML per letter_html.
 
@@ -22,17 +23,13 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Email is refused as a matter of policy, not a dead address.** `datarequest@exactmatch.io` accepts the mail (no bounce) and replies within seconds with a canned "privacy requests sent by email are not processed." The working route is the web form.
+- **The web form splits one letter's intent into two independently-tracked tickets.** A single submission asking for both deletion and opt-out-of-sale generated two separate reference codes (`PR-54CBDMDG` for delete, `PR-MCD3Q7FK` for opt-out). Opt-out-of-sale is applied immediately, no confirmation step. Deletion gates on a click-to-verify email and can be extended once under CCPA's 45-day rule — track each reference separately rather than assuming one confirmation closes both.
+- **The extension notice carries no new reference number and expects no reply.** It is a status update, not a request for more information.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Re-check after 2027-02-13 (the stated extension deadline for ticket PR-54CBDMDG). If no further word arrives by then, reply in-thread quoting the extension promise before escalating.
 
 ## Who they are, and how to reach them
 
