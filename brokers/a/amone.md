@@ -7,7 +7,19 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-21)
+- Current: `manual_required` (updated 2026-12-16)
+- Note: 2026-12-16: QuinStreet's `ConsumerCompliance@quinstreet.com` replied
+  "Confirmation of Delete Request" but did not actually confirm anything -
+  it declines to action the emailed request directly and instead hands back
+  four tokenized `privacy-central.securiti.ai` DSR portal links (Request to
+  Know / Delete / Opt-Out / Correct), "based on your state of residence."
+  This is the classic email-deflection shape, except they *did* supply a
+  genuine ungated route rather than stonewalling. No CAPTCHA reported on the
+  portal yet - unverified, since this project has no browser. Queued to
+  `scripts/handoff.py` for a human to open the Delete and Opt-Out links and
+  submit with the standard identifiers. Do not re-send the email; the portal
+  is their stated channel now.
+- Earlier: `submitted` (2026-11-21)
 - Note: Backfilled - this playbook was missing despite the request having
   gone out (`validate.py` caught it as acted-on with no playbook). AmOne
   traced to its parent, QuinStreet Inc: QuinStreet's own web opt-out forms
@@ -36,6 +48,12 @@
 - **The state-of-residence dropdown on AmOne's own opt-out form excludes
   Pennsylvania** (and likely other states) - check the form before relying
   on it; if your state isn't listed, go straight to the email route above.
+- **QuinStreet's compliance mailbox does not action email requests itself.**
+  It replies with a "Confirmation of Delete Request" that reads like an
+  acknowledgement but is actually a redirect to a `securiti.ai` DSR portal -
+  four separate tokenized links for Know/Delete/Opt-Out/Correct. Treat this
+  reply as a deflection, not a submission: nothing is deleted until the
+  portal form itself is completed.
 
 ## Verification
 

@@ -311,9 +311,10 @@
     "via": "reply"
   },
   "alikeaudience": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "confirmed",
+    "changed": "2026-12-16",
+    "via": "reply",
+    "supplemented": true
   },
   "all_biz": {
     "status": "submitted",
@@ -396,9 +397,9 @@
     "via": "email"
   },
   "amone": {
-    "status": "submitted",
-    "changed": "2026-11-17",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-16",
+    "via": null
   },
   "amplemarket": {
     "status": "confirmed",
@@ -2564,9 +2565,10 @@
     "via": "reply"
   },
   "gale": {
-    "status": "manual_required",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "confirmed",
+    "changed": "2026-12-16",
+    "via": "reply",
+    "supplemented": true
   },
   "genealogic_review": {
     "status": "submitted",
@@ -6151,8 +6153,8 @@
     "via": "email"
   },
   "taboola": {
-    "status": "submitted",
-    "changed": "2026-11-28",
+    "status": "not_found",
+    "changed": "2026-12-16",
     "via": "reply"
   },
   "tagx": {
