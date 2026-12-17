@@ -233,8 +233,11 @@ def main():
                 # exist -- the one thing this file must never do. Allowed only
                 # when the dead end is documented in a playbook, so the claim is
                 # always accompanied by the evidence for it.
+                # A dead email_to is kept as history, not as a route, so it does
+                # not count against this.
+                _to = (b.get("email_to") or "").lower()
                 if (f == "optout_url" and b.get("method") == "unknown"
-                        and not b.get("email_to")
+                        and (not _to or _to in DEAD_ADDRS)
                         and has_playbook(bid)):
                     continue
                 errors.append(f"{where}: missing required field '{f}'")
