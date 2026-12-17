@@ -2224,8 +2224,8 @@
     "via": "web"
   },
   "familytreenow": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "confirmed",
+    "changed": "2026-12-17",
     "via": "reply",
     "supplemented": true
   },
@@ -3146,8 +3146,8 @@
     "via": "email"
   },
   "intent_iq": {
-    "status": "captcha_blocked",
-    "changed": "2026-09-05",
+    "status": "confirmed",
+    "changed": "2026-12-17",
     "via": "reply"
   },
   "intentgine": {
@@ -4513,8 +4513,8 @@
     "via": "email"
   },
   "onetrust": {
-    "status": "replied",
-    "changed": "2026-11-28",
+    "status": "not_found",
+    "changed": "2026-12-17",
     "via": "reply"
   },
   "online_advertising_network_sp_z_o_o": {
@@ -6309,9 +6309,9 @@
     "via": "reply"
   },
   "the_org": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-17",
+    "via": "reply"
   },
   "the_people_searchers": {
     "status": "submitted",
