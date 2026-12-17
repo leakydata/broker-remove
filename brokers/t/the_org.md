@@ -7,8 +7,25 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-08)
-- Note: 2026-12-08 reply: after the identifiers were supplied a second time (name forms,
+- Current: `manual_required` (updated 2026-12-15) — queued for human handoff.
+- Note: 2026-12-15 reply, a fifth deflection cycle: after the GDPR-citation
+  correction (CCPA's actual proportionate-verification standard, 11 CCR §
+  7060, cited back with the specific identifiers already on file), the rep
+  dropped the statute argument entirely rather than engaging with it, and
+  just pointed to a self-service form instead: "We're unable to search
+  without the ability to determine that you are the data subject. Feel free
+  to self-service this request here" → `https://theorg.com/opt-out`. No
+  CAPTCHA assessment yet — queued in `handoff.py` for a human to complete,
+  since the email channel has now been exhausted (five rounds, three
+  distinct deflections: profile-URL circularity, "work email is our primary
+  identifier" circularity, then two rounds of the wrong verification
+  statute). **Gotcha:** a support desk citing a statute, having that
+  citation corrected, and then simply switching to a different stall (here,
+  "go use the web form") rather than acknowledging the correction, is a
+  pattern worth naming on its own — don't read "pointed to a form" as
+  progress on the email request; it's a deflection that happens to come
+  with a legitimate fallback route attached.
+- Earlier: 2026-12-08 reply: after the identifiers were supplied a second time (name forms,
   closed institutional email, LinkedIn URL), the support rep pivoted to a FOURTH deflection —
   citing **GDPR Article 12(6)** as grounds to require LinkedIn-based identity verification.
   **This is the wrong statute for this request**: GDPR Art. 12(6) governs verification for EU/UK
