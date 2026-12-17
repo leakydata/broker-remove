@@ -7,8 +7,20 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-11-28)
-- Note: 2026-11-28 reply: "We did not find any personal information
+- Current: `not_found` (updated 2026-12-16) — **closed**, both sub-questions answered.
+- Note: 2026-12-16 reply switched to plural — "we searched in our systems to
+  determine whether we hold personal information associated with each of the
+  email addresses you provided... we didn't find any match" — which answers
+  the earlier complaint that their prior reply used the singular against a
+  four-address request. Treating the controller-held side as genuinely
+  closed: not_found, not merely unanswered. On the processor/retention
+  question, they did not give a single retention figure (correctly — it
+  depends on which customer's portal the request passed through) but did
+  give a concrete next step: contact that customer directly. That is a
+  reasonable final position, not a deflection, so this is not being chased
+  further. Anyone who wants the retention period for *their own* portal
+  request should ask the OneTrust-hosted *customer*, not OneTrust itself.
+- Earlier: 2026-11-28 reply: "We did not find any personal information
   associated with the email address you provided. As no matching personal
   information was found, there was nothing to delete or suppress." Singular
   "the email address" against a request that listed four — replied asking
@@ -32,13 +44,19 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **OneTrust is a compliance vendor, not a people-search site.** It hosts the
+  privacy-request portals of many other companies. A request routed through
+  one of those portals is held by OneTrust *as processor*, with the
+  OneTrust-hosted company as controller — OneTrust cannot give you a single
+  retention period for that data because it depends on the controller's own
+  policy. Direct that question to the company whose portal you used, not to
+  OneTrust's own DPO address.
+- **Confirm the plural when a request lists several identifiers.** Their
+  first reply to a four-address request used "the email address" (singular)
+  — worth a direct follow-up asking them to confirm all were searched. Their
+  corrected reply used the plural and confirmed no match across all four.
+- Response time ran long: initial request 2026-08-31, final closing reply
+  2026-12-16 — over three months end to end, across three follow-ups.
 
 ## Verification
 
