@@ -263,6 +263,10 @@ def main():
     ap.add_argument("--fetch", action="store_true", help="download the CSVs first")
     ap.add_argument("--apply", action="store_true", help="write to curated_brokers.json")
     ap.add_argument("--limit", type=int, default=0, help="cap new additions (0 = no cap)")
+    ap.add_argument("--no-upgrade", action="store_true",
+                    help="add new registrants only; leave known brokers' email_to alone. "
+                         "A registry address is statutory, but an address that has already "
+                         "been delivered to or answered is better evidence than a filing.")
     ap.add_argument("--families", action="store_true",
                     help="write data/broker_families.json and stop")
     args = ap.parse_args()
@@ -288,10 +292,23 @@ def main():
     brokers = json.loads(REGISTRY.read_text())["brokers"]
     by_domain = {(b.get("domain") or "").lower(): b for b in brokers if b.get("domain")}
     by_name = {norm_name(b.get("name")): b for b in brokers if b.get("name")}
+    by_email = {(b.get("email_to") or "").lower(): b for b in brokers if b.get("email_to")}
+    for r in regs.values():
+        # Filers type "N/A" into the optional DBA field; it is not a brand.
+        if (r.get("dba") or "").strip().lower() in {"n/a", "na", "none", "-", "n.a."}:
+            r["dba"] = None
+        # No website filed: fall back to the contact address's domain, unless it
+        # is a free mailbox.
+        if not r.get("domain") and r.get("email"):
+            d = r["email"].split("@")[-1].lower()
+            if d not in {"gmail.com", "yahoo.com", "outlook.com", "hotmail.com", "aol.com", "icloud.com"}:
+                r["domain"] = d
 
     new, upgrade, matched = [], [], 0
     for key, r in sorted(regs.items()):
-        existing = by_domain.get(r["domain"]) or by_name.get(norm_name(r["dba"] or r["name"]))
+        existing = (by_domain.get(r["domain"]) or by_name.get(norm_name(r["dba"] or r["name"]))
+                    or by_name.get(norm_name(r["name"]))
+                    or by_email.get((r["email"] or "").lower()))
         if existing:
             matched += 1
             # A statutory contact address outranks a scraped one. Only propose
@@ -348,7 +365,7 @@ def main():
         have.add(sid)
         added += 1
 
-    for bid, old, r in upgrade:
+    for bid, old, r in ([] if args.no_upgrade else upgrade):
         b = by_id.get(bid)
         if not b:
             continue

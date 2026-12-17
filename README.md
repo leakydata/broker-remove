@@ -11,12 +11,13 @@ each broker works** plus a **status log** you can act on months from now.
 
 ## Status
 
-The registry tracks **1,248 curated brokers** (1,530 rows after merging the
-imported directories), of which **1,180 have a working contact route on file**.
-1,062 have been acted on: 851 requests submitted, 58 confirmed removed, 44
-searched-and-found-nothing, 47 needing a human step, 37 unreachable.
+As of December 2026 the registry holds **1,647 brokers** (1,505 curated, the rest
+from the Optery directory), and **1,463 of them have a contact route on file**:
+an email address, a web form, or both. Every registrant in the California
+(2020–2026) and Texas data-broker registries is included. Vermont and Oregon put
+their registries behind a CAPTCHA; see [`docs/STATE_REGISTRIES.md`](docs/STATE_REGISTRIES.md).
 
-Roughly a thousand per-broker playbooks have accumulated alongside those, and —
+About 1,470 per-broker playbooks have accumulated alongside those, and —
 more usefully — three files of accumulated findings about *how removal requests
 actually fail*. Those are the part worth reading if you are here for anything
 other than this particular person's data:
@@ -57,7 +58,21 @@ written confirmation that is entirely honest and accomplishes nothing.
 | `data/removal_status.json` | Per-broker status + attempt history. **Gitignored.** |
 | `brokers/<x>/<id>.md` | Per-broker playbook: steps, selectors, gotchas. |
 | `scripts/` | CLI tooling (below). |
-| `.claude/skills/data-broker-removal/` | Agent skill driving the workflow. |
+| `skills/`, `commands/` | Claude Code skills (`data-broker-removal`, `broker-discovery`) and slash commands (`/setup`, `/next`, `/inbox`, `/handoff`, `/status`). |
+
+### Keeping your data out of the repo
+
+Your profile and progress are personal, and this repository is public. There are
+two ways to keep them apart:
+
+- **Work in a clone** (the default). `data/profile.json`, `data/removal_status.json`,
+  `data/handoff_queue.json` and `outbox/` are all gitignored. Run
+  `bash scripts/gate.sh` before any commit: it refuses if your name, addresses,
+  phone numbers or email addresses would be published.
+- **Use a separate workspace.** Set `BROKER_REMOVE_WORKSPACE=~/.broker-remove`
+  and every script reads and writes your data there instead, leaving the clone
+  untouched. This is what the Claude Code plugin does, and it means `git pull`
+  can never conflict with your progress.
 
 ## Install
 
@@ -100,7 +115,25 @@ cd broker-remove
 cp data/profile.example.json data/profile.json   # then fill in your details
 uv run scripts/build_registry.py                 # generate data/brokers.json
 uv run scripts/tracker.py next 10                # what to work on
+uv run scripts/make_optout_email.py acxiom       # draft the request for one broker
+uv run scripts/queue_batch.py                    # today's batch of emails, under a daily cap
 ```
+
+### With Claude Code
+
+The repo is also a Claude Code plugin. From inside Claude Code:
+
+```
+/plugin marketplace add leakydata/broker-remove
+/plugin install broker-remove@broker-remove
+/setup
+```
+
+`/setup` creates a private workspace and fills in your profile with you. After
+that, `/next` picks the next brokers to work on, `/inbox` handles broker replies,
+`/handoff` lists the steps that need you (CAPTCHAs, ID checks, phone calls), and
+`/status` reports progress. You can also open Claude Code in a plain clone; the
+skills in `.claude/skills/` load from there.
 
 Every script runs the same way — `uv run scripts/<name>.py`. The first run may
 take a few seconds while uv fetches a Python interpreter; after that it is
@@ -135,6 +168,9 @@ removes the "which Python / which venv" problem entirely.
 | `fingerprint_scan.py` | Clusters brokers by shared LiveChat / analytics / GTM IDs to expose white-label families. |
 | `discover_contacts.py` | Finds contact addresses in policies, PDFs and JS bundles. |
 | `lapsed_scan.py` | Checks brokers whose registry filings have lapsed, before writing to a domain someone else may now own. |
+| `import_state_registries.py` | Pulls new registrants from the California data-broker registry CSVs. |
+| `import_registry_rows.py` | Adds registrants from registries with no download (Texas, or anything searched by hand). |
+| `find_optout_pages.py` | Looks for a removal link on brokers that publish no contact address. |
 
 Record every attempt as you go:
 
@@ -225,11 +261,12 @@ MIT
 Four US states require data brokers to register and publish contact details. These
 are authoritative — far better than guessing `privacy@<domain>`:
 
-| State | Registry | Automation notes |
+| State | Registry | Status |
 |---|---|---|
-| California | <https://oag.ca.gov/data-brokers> | Hard-blocks automated access (Akamai). Individual registrations readable at `/data-broker/registration/<id>`. |
-| Vermont | <https://bizfilings.vermont.gov/online/DatabrokerInquire/> | JS single-page app; needs a real browser. |
-| Oregon | <https://justice.oregon.gov/consumer/DataBroker/> | Returns 401 to plain requests. |
-| Texas | <https://www.sos.state.tx.us/> | Registry moved; path needs rediscovery. |
+| California | <https://cppa.ca.gov/data_broker_registry/> | Ingested, 2020–2026. CSV download; `import_state_registries.py --fetch`. |
+| Texas | <https://texas-sos.appianportalsgov.com/data-broker-registry> | Ingested, 449 registrants as of 2026-12-17. Search grid; a browser snippet pulls it. |
+| Vermont | <https://bizfilings.vermont.gov/databrokersearch/Search> | Not ingested. Every search is behind a reCAPTCHA. |
+| Oregon | <https://ordcbs.mylicense.com/Verification/Search.aspx?facility=Y> | Not ingested. Every search is behind a CAPTCHA. |
 
-Ingesting these is open work — see CONTRIBUTING.md.
+[`docs/STATE_REGISTRIES.md`](docs/STATE_REGISTRIES.md) has the refresh steps for
+each. Hand-searched Vermont or Oregon rows are welcome as pull requests.

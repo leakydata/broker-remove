@@ -266,6 +266,13 @@ def scan_tracked():
     skip = {"data/profile.example.json", "data/redaction_allowlist.json"}
     allowed = _allowlist()
     hits = []
+    # Compile once, and only run a term's regex on files and lines that contain
+    # the term at all. Building the pattern inside the line loop cost ~47M
+    # re.escape/compile-cache lookups per run (over four minutes). A
+    # case-insensitive match always contains the lowercased term as a substring,
+    # so the substring test can only skip lines the regex would also have skipped.
+    pats = [(t, t.lower(), re.compile(r"(?<![A-Za-z])" + re.escape(t), re.I))
+            for t in terms if len(t) > 4]
     for f in files if terms else []:
         if f in skip:
             continue
@@ -274,12 +281,19 @@ def scan_tracked():
             content = fp.read_text(errors="replace")
         except Exception:
             continue
+        low = content.lower()
+        cand = [x for x in pats if x[1] in low]
+        if not cand:
+            continue
         for i, line in enumerate(content.splitlines(), 1):
             # The repository's own URL necessarily contains the owner's handle.
             # That is public by construction and not a leak we can fix here.
             if "github.com/" in line:
                 continue
-            for t in terms:
+            line_l = line.lower()
+            for t, t_l, pat in cand:
+                if t_l not in line_l:
+                    continue
                 # (?<![A-Za-z]) -- the term must not be the tail of a longer word.
                 # Without it "NATHAN" matches inside "Jonathan", and the gate fired
                 # on a broker contact's own first name. A gate that cries wolf is a
@@ -289,7 +303,7 @@ def scan_tracked():
                 # Only the LEADING side is bounded, deliberately. A trailing bound
                 # would miss "[NAME]@..." and concatenated forms, and a miss
                 # here is far worse than a false positive.
-                if len(t) > 4 and re.search(r"(?<![A-Za-z])" + re.escape(t), line, re.I):
+                if pat.search(line):
                     if f in allowed.get(t.lower(), ()):
                         continue
                     hits.append((f, i, t))
