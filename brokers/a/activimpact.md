@@ -7,9 +7,22 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-02)
-- Reference: `gmail:1a0411b7a8000bc9`
-- Note: REVERTED 2026-09-02, SAME DAY (SILENT_FAILURES 287). I moved this row to email_pending an hour earlier on the strength of an unconfirmed-looking verification email sitting in the inbox. THE ROW'S OWN HISTORY ALREADY SAID THE VERIFICATION WAS COMPLETED -- variously 'email verification clicked', 'Your request is confirmed!', 'successfully verified', or a later substantive reply that could only have followed confirmation. A verification mail stays in the inbox forever because nobody archives it; ITS PRESENCE IS NOT EVIDENCE THAT IT WAS NEVER USED. Nine of the ten rows I downgraded were already verified. Restored to submitted, which is what the evidence supports.
+- Current: `confirmed` (updated 2026-12-17) — **3 of 4 addresses done; 4th stalled on a confirmation-link requirement.**
+- Reference: `gmail:1a0411b7a8000bc9`, ticket `XN8MXFR4P7`
+- Note: 2026-12-17 reply confirms deletion of the data tied to three of the four
+  email addresses supplied (received 2026-08-22, deleted 2026-08-26), plus a
+  forward-looking suppression so those three are not re-added. The fourth
+  address, [EMAIL], was NOT deleted: their
+  reply says that address "required a confirmation from that email address,
+  which we did not receive, so the request expired," and offers
+  `https://activimpact.ai/dsar` or a reply from that mailbox as the fix.
+  Replied the same day pushing back: all four addresses were attested in one
+  written request, a double opt-in confirmation link is a consent mechanism for
+  future marketing, not a precondition statutes impose on honoring a written
+  deletion request, and asked them to process the fourth on the same basis as
+  the other three — or state plainly that they still require the confirmation
+  to originate from that mailbox. Unresolved as of this writing.
+- Earlier: REVERTED 2026-09-02, SAME DAY (SILENT_FAILURES 287). I moved this row to email_pending an hour earlier on the strength of an unconfirmed-looking verification email sitting in the inbox. THE ROW'S OWN HISTORY ALREADY SAID THE VERIFICATION WAS COMPLETED -- variously 'email verification clicked', 'Your request is confirmed!', 'successfully verified', or a later substantive reply that could only have followed confirmation. A verification mail stays in the inbox forever because nobody archives it; ITS PRESENCE IS NOT EVIDENCE THAT IT WAS NEVER USED. Nine of the ten rows I downgraded were already verified. Restored to submitted, which is what the evidence supports.
 
 ## Steps
 
@@ -20,13 +33,22 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They enumerate what they processed, which is genuinely useful** — the first
+  reply listed exactly which request types ("do not sell," "do not target ads")
+  were applied, which let a follow-up ask precisely about the two that weren't
+  listed (deletion, forward suppression) instead of guessing.
+- **A multi-address request can be split per address, silently.** Three of four
+  addresses here were deleted outright from one written request; the fourth was
+  dropped because no confirmation click came from that specific mailbox, and the
+  first reply (listing only two request types) gave no hint any address had been
+  singled out this way — it only surfaced four months later on direct follow-up.
+  Don't assume "processed" covers every identifier you listed; ask per-address if
+  the count doesn't match.
+- **Per-address confirmation-link requirement for deletion.** They require a
+  click-through from the specific mailbox being deleted, not just a written
+  attestation of ownership in the original request — functionally the same dead-mailbox
+  trap as a marketing double opt-in, except applied to a deletion request. If you
+  don't control one of the listed mailboxes, this blocks that address only.
 
 ## Verification
 

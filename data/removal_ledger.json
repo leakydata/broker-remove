@@ -27,6 +27,11 @@
     "changed": "2026-11-15",
     "via": "email"
   },
+  "365datasolutions": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "411_com": {
     "status": "manual_required",
     "changed": "2026-10-16",
@@ -116,8 +121,8 @@
     "via": "reply"
   },
   "activimpact": {
-    "status": "submitted",
-    "changed": "2026-09-02",
+    "status": "confirmed",
+    "changed": "2026-12-18",
     "via": "reply"
   },
   "acuant": {
@@ -381,10 +386,20 @@
     "changed": "2026-11-27",
     "via": null
   },
+  "alpine_digital": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "altair_data_resources": {
     "status": "confirmed",
     "changed": "2026-08-24",
     "via": null
+  },
+  "always_on_data": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
   },
   "amedisys": {
     "status": "not_found",
@@ -396,11 +411,21 @@
     "changed": "2026-11-17",
     "via": "reply"
   },
+  "american_treasury_tax_solutions": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "americaphonebook": {
     "status": "captcha_blocked",
     "changed": "2026-11-17",
     "via": "web",
     "supplemented": true
+  },
+  "amerilist": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
   },
   "amf_internet_services": {
     "status": "submitted",
@@ -427,6 +452,11 @@
     "status": "acknowledged",
     "changed": "2026-11-24",
     "via": "reply"
+  },
+  "analyze": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
   },
   "ancestry_com_uk": {
     "status": "submitted",
@@ -576,6 +606,11 @@
   "atlas_influence_targeting": {
     "status": "manual_required",
     "changed": "2026-08-29",
+    "via": "email"
+  },
+  "atmospherik": {
+    "status": "submitted",
+    "changed": "2026-12-18",
     "via": "email"
   },
   "atozacademics": {
@@ -745,6 +780,11 @@
     "changed": "2026-08-17",
     "via": null
   },
+  "beacon_territory": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "becausal": {
     "status": "submitted",
     "changed": "2026-11-16",
@@ -847,6 +887,11 @@
     "changed": "2026-08-17",
     "via": "email"
   },
+  "blue_data": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "blue_fire_leads_home_upgrade_professionals_home_upgrade_pros": {
     "status": "submitted",
     "changed": "2026-11-16",
@@ -898,9 +943,19 @@
     "changed": "2026-11-16",
     "via": "reply"
   },
+  "bright_policy": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "brightcheck": {
     "status": "submitted",
     "changed": "2026-11-16",
+    "via": "email"
+  },
+  "brightquery": {
+    "status": "submitted",
+    "changed": "2026-12-18",
     "via": "email"
   },
   "brightswipe": {
@@ -928,6 +983,11 @@
     "changed": "2026-08-25",
     "via": null
   },
+  "bulldog_media": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "bumper": {
     "status": "replied",
     "changed": "2026-10-16",
@@ -947,6 +1007,11 @@
     "status": "submitted",
     "changed": "2026-08-17",
     "via": null
+  },
+  "businessentitysearch_com": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
   },
   "buxton": {
     "status": "captcha_blocked",
@@ -1090,6 +1155,11 @@
     "changed": "2026-08-17",
     "via": null
   },
+  "catchlight_insights": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "cause_iq": {
     "status": "not_found",
     "changed": "2026-10-22",
@@ -1181,6 +1251,11 @@
     "changed": "2026-10-16",
     "via": "email"
   },
+  "civic_element": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "civis": {
     "status": "failed",
     "changed": "2026-08-17",
@@ -1262,6 +1337,11 @@
     "changed": "2026-10-12",
     "via": "web"
   },
+  "cmi_media": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "cml_medical": {
     "status": "not_found",
     "changed": "2026-09-11",
@@ -1323,6 +1403,16 @@
     "status": "covered_by_sibling",
     "changed": "2026-09-03",
     "via": null
+  },
+  "common_room": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
+  "community_impact_printing": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
   },
   "compact_information_systems": {
     "status": "submitted",
@@ -1574,6 +1664,11 @@
     "changed": "2026-09-03",
     "via": "email"
   },
+  "customers_ai": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "cybba": {
     "status": "submitted",
     "changed": "2026-08-31",
@@ -1599,9 +1694,19 @@
     "changed": "2026-08-17",
     "via": "email"
   },
+  "dallas_computer_services": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
   "dark_reading": {
     "status": "submitted",
     "changed": "2026-09-18",
+    "via": "email"
+  },
+  "data247_ezcnam": {
+    "status": "submitted",
+    "changed": "2026-12-18",
     "via": "email"
   },
   "data_decisions": {
@@ -1628,6 +1733,11 @@
   "data_marketing_solutions": {
     "status": "submitted",
     "changed": "2026-11-16",
+    "via": "email"
+  },
+  "data_to_win": {
+    "status": "submitted",
+    "changed": "2026-12-18",
     "via": "email"
   },
   "data_trust": {
@@ -1712,6 +1822,16 @@
     "status": "not_found",
     "changed": "2026-11-17",
     "via": "web"
+  },
+  "datarate": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
+  },
+  "datashark": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
   },
   "dataskip": {
     "status": "submitted",
@@ -1803,6 +1923,11 @@
     "status": "manual_required",
     "changed": "2026-10-04",
     "via": "reply"
+  },
+  "deimos_signals_pte": {
+    "status": "submitted",
+    "changed": "2026-12-18",
+    "via": "email"
   },
   "delaware_arrests": {
     "status": "covered_by_sibling",
