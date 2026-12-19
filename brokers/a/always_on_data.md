@@ -8,8 +8,18 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to privacy@alwaysondata.com (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `confirmed` (updated 2026-12-19)
+- Note: Sent statutory deletion/opt-out letter to privacy@alwaysondata.com,
+  2026-12-18. Same day, two separate auto-confirmations arrived from
+  noreply@trustsuperset.com (a third-party privacy-request processor, not
+  their own domain): "we are writing to confirm that your right to erasure
+  request has been completed" and, separately, "...your right to opt-out of
+  data sales request has been completed." Both are template confirmations
+  with no detail — no categories of data held, no statement of which
+  identifiers matched. Recording as `confirmed` because they affirmatively
+  state completion rather than mere receipt, but the lack of any
+  identifier/category detail means this is thin evidence; treat a
+  resurfaced listing as grounds to reopen.
 
 ## Steps
 
@@ -17,13 +27,11 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Completion notices come from **trustsuperset.com**, a third-party privacy
+  platform, not alwaysondata.com — don't dismiss a reply from an unfamiliar
+  domain as spam without checking whether it quotes the original request.
+- The confirmation is two separate emails for the two separate asks
+  (erasure vs. opt-out-of-sale), both boilerplate with zero specifics.
 
 ## Verification
 
