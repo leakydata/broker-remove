@@ -8,8 +8,14 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to privacy@atmospherik.ai (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `not_found` (updated 2026-12-19)
+- Note: Sent statutory deletion/opt-out letter to privacy@atmospherik.ai,
+  2026-12-18. Replied same day: "We received your request and searched our
+  systems. We did not find any personal information about you or anyone
+  named in your request. So there is nothing for us to delete or opt out."
+  No statement of which identifiers were searched or whether a control
+  query was run — taken as a genuine not_found given the reply was quick
+  and specific, not boilerplate.
 
 ## Steps
 

@@ -1,28 +1,35 @@
 # Amerilist Inc
 
-- **Email:** info@amerilist.com (verified)
+- **Email:** privacy.compliance@amerilist.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** amerilist.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to info@amerilist.com (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `submitted` (updated 2026-12-19)
+- Note: 2026-12-19: info@amerilist.com (TX-registry-filed contact) auto-replied
+  same-minute: "you have reached the incorrect email address for
+  privacy-related removal requests... should be directed to our dedicated
+  Privacy Compliance Department at: privacy.compliance@amerilist.com." Resent
+  the full request there. No substantive reply yet.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Do not use the TX registry's filed contact (info@amerilist.com) — it
+   auto-replies that it is the wrong desk.
+2. Email privacy.compliance@amerilist.com directly.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The state-registry-filed contact is a general inbox, not the privacy desk;
+  it auto-responds with the real address rather than forwarding internally.
+  Worth trying before assuming a registry address is dead — some companies
+  answer with a redirect rather than a bounce.
+- The auto-reply explicitly disclaims itself: "This is an automated response
+  and does not constitute confirmation that your removal request has been
+  processed." Don't record this as `acknowledged` — it's a routing notice, not
+  receipt by the team that will act on it.
 
 ## Verification
 

@@ -8,8 +8,13 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to hello@catchlight.ai (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `submitted` (updated 2026-12-19)
+- Note: Sent statutory deletion/opt-out letter to hello@catchlight.ai,
+  2026-12-18. Separately, a OneTrust privacy-portal submission (likely filed
+  via https://catchlight.ai/privacy in an earlier pass) was logged
+  2026-12-18 20:42 UTC: Request ID H56CP4LREX, types "Do Not Sell or Share My
+  Personal Information/Opt-Out" and "Request to Delete Personal Information".
+  No reply to the email yet; portal request not yet resolved.
 
 ## Steps
 
@@ -17,13 +22,17 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Catchlight Insights runs its privacy portal on Fidelity Investments'
+  OneTrust tenant.** The confirmation email's visible branding says "Fidelity
+  Investments" and its footer reads "This email was sent from Fidelity
+  Investments," even though the request was filed against Catchlight. Treat
+  Catchlight as a Fidelity-family portal for OneTrust notification purposes —
+  see `_FAMILIES.md` — rather than assuming a Fidelity-branded email is
+  unrelated or spam.
+- Two parallel channels now exist for the same person (direct email to
+  hello@catchlight.ai, and the OneTrust portal ticket H56CP4LREX). Resolve
+  both before closing this out; don't let one confirmation stand in for the
+  other.
 
 ## Verification
 

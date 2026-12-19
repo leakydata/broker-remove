@@ -7,22 +7,26 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to compliance@commonroom.io (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `manual_required` (updated 2026-12-19)
+- Note: Sent statutory deletion/opt-out letter to compliance@commonroom.io,
+  2026-12-18. Zendesk auto-ack same day (ticket #23260), then a substantive
+  reply 2026-12-19 directing the request to a web form: "To request data
+  removal or opt out of the sale of your personal information, please
+  complete https://app.commonroom.io/remove-my-info. The form helps us
+  verify and process your request." QUEUED FOR HANDOFF — needs a human with
+  a browser; CAPTCHA presence on that form not yet checked.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Email compliance@commonroom.io gets a Zendesk auto-ack, then a reply
+   pointing to the form below — email alone does not complete the request.
+2. Complete https://app.commonroom.io/remove-my-info (needs a browser).
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Email is accepted and answered by a person, but it functions as a gate to
+  the form rather than an alternative to it — don't record this as
+  `submitted` on the email alone.
 
 ## Verification
 
