@@ -7,24 +7,36 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to ccpa@quorum.us (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
-
+- Current: `submitted` (updated 2026-12-19, ticket acknowledged)
+- Note: Automated acknowledgment same day from `privacy@quorumanalytics.atlassian.net`
+  (an Atlassian-ticketing address, not their own domain): "We received your
+  privacy request on December 19, 2026. Our reference number is SEC-531;
+  please include it in any follow-up... If we locate records matching the
+  details you provided, we may need to verify your identity before deleting
+  or disclosing information... Requests to opt out of the sale or sharing of
+  personal information, or of marketing communications, do not require
+  identity verification." Gives an alternate contact, `privacy@quorum.us`,
+  for questions in the meantime.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Email `ccpa@quorum.us` (the registry-filed contact) with a written
+   statutory request — routes into an Atlassian service-desk ticket
+   automatically, no web form needed.
+2. Quote reference **SEC-531** in any follow-up.
+3. If 45 days pass with no substantive reply, follow up at `privacy@quorum.us`
+   (named in the ack as the fallback) before escalating.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The acknowledgment sender is `@quorumanalytics.atlassian.net`**, not
+  `@quorum.us` — don't mistake this for a misdirected or spoofed reply; it is
+  their ticketing system's From address.
+- They state verification is required for deletion/disclosure but *not* for
+  an opt-out-of-sale/marketing request — worth asking for the opt-out
+  explicitly if verification becomes a sticking point on the deletion side.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+No public search page found. Re-check in ~45 days against reference SEC-531
+if no substantive reply arrives.

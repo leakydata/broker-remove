@@ -7,26 +7,36 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to ops@adswapper.co (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
-
+- Current: `not_found` (updated 2026-12-19)
+- Note: Tamara Halasun (Compliance) replied same day, cc compliance@toptopleads.com:
+  "We have reviewed our systems and can confirm that we do not hold any
+  personal information or records matching the individual and identifying
+  details provided in your request. As no matching records were found, there
+  is no personal information for us to delete or suppress." No ticket number
+  issued. Reply distinguishes "searched, nothing found" from "deleted a
+  record" — exactly the distinction the letter asked for, so this reads as a
+  real `not_found` rather than a brush-off.
+- Earlier: `submitted` (2026-12-19) — sent statutory deletion/opt-out letter to
+  ops@adswapper.co (ca_data_broker_registry-verified contact).
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Email `ops@adswapper.co` (the registry-filed contact) with a written
+   statutory request; a human (Compliance) replied the same day, so no web
+   form or escalation is needed for a first pass.
+2. List every email, phone and address, not just current ones, so a
+   not-found answer actually means not-found on all keys, not just the ones
+   tried.
 
 ## Gotchas
 
-Lead-gen/locator-style company. Letter asked them to identify any purchaser the record was sold/delivered to and pass the deletion request downstream, since removing their own copy does nothing about copies already delivered.
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+Lead-gen/locator-style company. Letter asked them to identify any purchaser
+the record was sold/delivered to and pass the deletion request downstream,
+since removing their own copy does nothing about copies already delivered —
+moot here since they found nothing to begin with.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+No public search page found. Re-send if a listing with this subject's name
+turns up at toptopleads/adswapper.co in the future — the `not_found` result
+only covers the keys sent in this letter.

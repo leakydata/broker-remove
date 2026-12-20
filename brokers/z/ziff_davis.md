@@ -8,6 +8,13 @@
 ## Status
 
 - Current: `captcha_blocked` (updated 2026-12-19)
+- 2026-12-19 (later same day): emailed `privacy@ziffdavis.com` asking them to
+  send the YSCA53HYFX comment's text by email and keep the request open past
+  the 7-day window rather than requiring the CAPTCHA-gated portal. Got only a
+  boilerplate ack back: "Thank you for your email. We will review your
+  message and reply as appropriate." No substantive answer yet — still
+  genuinely needs a human to open the portal before the ~2026-12-25 deadline;
+  this email attempt did not avoid that.
 - 2026-12-19: ANOTHER "comment added" notice, Request ID YSCA53HYFX, same
   shape as the two below (generic noreply@m.onetrust.com sender, brand
   identifiable only from the footer — this one also says "This email was
