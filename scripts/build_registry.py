@@ -10,9 +10,12 @@ Curated entries win on every field. Optery-only entries land as priority-1
 stubs with no opt-out URL yet, ready for enrichment.
 """
 
+import csv
 import json
 import re
 from pathlib import Path
+
+from paths import playbook  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "data" / "curated_brokers.json"
@@ -35,6 +38,34 @@ def canonical_id(slug: str) -> str:
     s = re.sub(r"-\d+$", "", slug)
     s = SUFFIXES.sub("", s)
     return s.replace("-", "_")
+
+
+def write_csv(brokers):
+    """data/brokers.csv: the registry as one small table.
+
+    For anyone -- or any model -- that wants the list without parsing a megabyte
+    of JSON: GitHub renders it as a searchable table, and one line is one broker.
+    Addresses known to be dead are left out so nobody writes to them.
+    """
+    dead_file = OUT.parent / "dead_addresses.json"
+    dead = (json.loads(dead_file.read_text()).get("addresses", {})
+            if dead_file.exists() else {})
+    cols = ("id", "name", "domain", "priority", "method", "optout_url",
+            "email", "route_evidence", "playbook")
+    with (OUT.parent / "brokers.csv").open("w", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(cols)
+        for b in brokers:
+            email = b.get("email_to") or ""
+            gone = email.lower() in dead
+            pb = playbook(b["id"])
+            w.writerow([
+                b["id"], b.get("name", ""), b.get("domain", ""),
+                b.get("priority", ""), b.get("method", ""),
+                b.get("optout_url", ""), "" if gone else email,
+                "none" if gone else b.get("route_evidence", ""),
+                pb.relative_to(OUT.parent.parent).as_posix() if pb.exists() else "",
+            ])
 
 
 def main():
@@ -144,6 +175,7 @@ def main():
                      "edit data/curated_brokers.json instead.",
          "count": len(brokers),
          "brokers": brokers}, indent=1) + "\n")
+    write_csv(brokers)
     import collections
     tiers = collections.Counter(b.get("route_evidence") for b in brokers)
     print(f"wrote {OUT} : {len(brokers)} brokers "

@@ -34,5 +34,8 @@ Set up a broker-removal workspace for this user.
    never be committed. Confirm the workspace is outside any git repository, or
    that it is gitignored.
 
+   Ask also for `sensitive_terms`: employer, school, job title, anything that
+   must never reach a public file. Leave `shared_ledger` as `false`.
+
 5. Show them what happens next: `/broker-remove:status` for the picture,
    `/broker-remove:next` to start work.

@@ -11,23 +11,27 @@ each broker works** plus a **status log** you can act on months from now.
 
 ## Status
 
-As of December 2026 the registry holds **1,647 brokers** (1,505 curated, the rest
-from the Optery directory), and **1,463 of them have a contact route on file**:
+**Looking something up?** The whole list is in
+[`data/brokers.csv`](data/brokers.csv), one broker per line, with its playbook.
+**Using an AI assistant?** Point it at [`AGENTS.md`](AGENTS.md).
+
+As of December 2026 the registry holds **1,659 brokers** (1,517 curated, the rest
+from the Optery directory), and **1,445 of them have a contact route on file**:
 an email address, a web form, or both. Every registrant in the California
 (2020–2026) and Texas data-broker registries is included. Vermont and Oregon put
 their registries behind a CAPTCHA; see [`docs/STATE_REGISTRIES.md`](docs/STATE_REGISTRIES.md).
 
-About 1,470 per-broker playbooks have accumulated alongside those, and —
+About 1,566 per-broker playbooks have accumulated alongside those, and —
 more usefully — three files of accumulated findings about *how removal requests
 actually fail*. Those are the part worth reading if you are here for anything
 other than this particular person's data:
 
 | File | What is in it |
 |---|---|
-| `brokers/_SILENT_FAILURES.md` | ~200 numbered findings on requests that appear to succeed and do not. The core artifact. |
+| [`brokers/_SILENT_FAILURES_INDEX.md`](brokers/_SILENT_FAILURES_INDEX.md) | Index by theme to more than 600 findings on requests that appear to succeed and do not (`_SILENT_FAILURES.md`). The core artifact. |
 | `brokers/_CATEGORY_VARIANTS.md` | How the letter has to change by broker type — adtech, credit triggers, voter files, skip-trace, list managers, content licensing. |
 | `brokers/_FAMILIES.md` | Multi-brand operators, and the fingerprints that expose the ones that do not declare themselves. |
-| `data/dead_addresses.json` | 65 contact addresses that are dead, and *how* each is dead — the failure mode determines what to do next. |
+| `data/dead_addresses.json` | 100 contact addresses that are dead, and *how* each is dead — the failure mode determines what to do next. |
 
 ### The recurring finding
 
@@ -53,12 +57,15 @@ written confirmation that is entirely honest and accomplishes nothing.
 | Path | Purpose |
 |---|---|
 | `data/curated_brokers.json` | Hand-verified opt-out endpoints. **Edit this one.** |
+| `data/brokers.csv` | Generated one-line-per-broker table. |
+| `data/README.md` | What every other data file is. |
+| `AGENTS.md` | Instructions for AI coding agents. |
 | `data/brokers.json` | Generated registry. Do not hand-edit. |
 | `data/profile.json` | Your identity. **Gitignored.** Copy from `profile.example.json`. |
 | `data/removal_status.json` | Per-broker status + attempt history. **Gitignored.** |
-| `brokers/<x>/<id>.md` | Per-broker playbook: steps, selectors, gotchas. |
+| `brokers/<x>/<id>.md` | Per-broker playbook: steps, selectors, gotchas. `<x>` is the first character of the id; digits are in `0-9/`. |
 | `scripts/` | CLI tooling (below). |
-| `skills/`, `commands/` | Claude Code skills (`data-broker-removal`, `broker-discovery`) and slash commands (`/setup`, `/next`, `/inbox`, `/handoff`, `/status`). |
+| `skills/`, `commands/` | Claude Code skills (`data-broker-removal`, `broker-discovery`) and slash commands (`/broker-remove:setup`, `next`, `inbox`, `handoff`, `status`). |
 
 ### Keeping your data out of the repo
 
@@ -113,11 +120,16 @@ git clone https://github.com/leakydata/broker-remove.git
 cd broker-remove
 
 cp data/profile.example.json data/profile.json   # then fill in your details
+uv run scripts/lookup.py spokeo                  # what is known about one broker
 uv run scripts/build_registry.py                 # generate data/brokers.json
 uv run scripts/tracker.py next 10                # what to work on
 uv run scripts/make_optout_email.py acxiom       # draft the request for one broker
 uv run scripts/queue_batch.py                    # today's batch of emails, under a daily cap
 ```
+
+Nothing is sent for you: letters are written to `outbox/` and you (or your agent,
+with your permission) send them. The statuses you see in shipped playbooks and in
+`data/removal_ledger.json` are the maintainer's, not yours; yours start empty.
 
 ### With Claude Code
 
@@ -126,13 +138,14 @@ The repo is also a Claude Code plugin. From inside Claude Code:
 ```
 /plugin marketplace add leakydata/broker-remove
 /plugin install broker-remove@broker-remove
-/setup
+/broker-remove:setup
 ```
 
-`/setup` creates a private workspace and fills in your profile with you. After
-that, `/next` picks the next brokers to work on, `/inbox` handles broker replies,
-`/handoff` lists the steps that need you (CAPTCHAs, ID checks, phone calls), and
-`/status` reports progress. You can also open Claude Code in a plain clone; the
+`/broker-remove:setup` creates a private workspace and fills in your profile with
+you. After that, `/broker-remove:next` picks the next brokers to work on,
+`/broker-remove:inbox` handles broker replies, `/broker-remove:handoff` lists the
+steps that need you (CAPTCHAs, ID checks, phone calls), and
+`/broker-remove:status` reports progress. You can also open Claude Code in a plain clone; the
 skills in `.claude/skills/` load from there.
 
 Every script runs the same way — `uv run scripts/<name>.py`. The first run may
@@ -153,7 +166,8 @@ removes the "which Python / which venv" problem entirely.
 
 | Script | Does |
 |---|---|
-| `build_registry.py` | Merges curated entries + Optery directory into `brokers.json`. |
+| `build_registry.py` | Merges curated entries + Optery directory into `brokers.json` and `brokers.csv`. |
+| `lookup.py` | One broker by id, name or domain. |
 | `tracker.py` | `list` / `show` / `set` / `next` / `stats` / `report`. |
 | `generate_checklist.py` | Emits `docs/MANUAL_CHECKLIST.md` — everything needing a human. |
 | `make_optout_email.py` | Renders statutory deletion-request emails per broker. |
@@ -181,8 +195,9 @@ uv run scripts/tracker.py report
 
 ### Status vocabulary
 
-`pending` `not_found` `submitted` `email_pending` `captcha_blocked`
-`manual_required` `confirmed` `failed` `unreachable`
+`pending` `not_found` `submitted` `email_pending` `acknowledged` `replied`
+`captcha_blocked` `manual_required` `confirmed` `suppressed`
+`covered_by_sibling` `failed` `unreachable`
 
 `not_found` is a real result, not a failure — it means a search genuinely returned
 no record. `confirmed` means the broker affirmatively confirmed removal; a

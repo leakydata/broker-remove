@@ -20,7 +20,12 @@ records what a broker actually did helps everyone who installs this next.
 | **Plugin** | `${CLAUDE_PLUGIN_ROOT}` | The registry, the playbooks, the knowledge files, the scripts. Shared, read-only, safe to publish. |
 | **Workspace** | `$BROKER_REMOVE_WORKSPACE` | This person's profile, statuses, handoff queue, drafted letters. Private. Never commit it. |
 
-Set the environment variable before running anything:
+**In a plain clone** (no plugin, or an agent other than Claude Code),
+`${CLAUDE_PLUGIN_ROOT}` is unset: use the repository root, and read
+`AGENTS.md`. If `data/profile.json` already exists there, that is the workspace;
+leave `BROKER_REMOVE_WORKSPACE` unset.
+
+**As an installed plugin**, set the environment variable before running anything:
 
 ```bash
 export BROKER_REMOVE_WORKSPACE="$HOME/.broker-remove"
@@ -63,6 +68,7 @@ on a machine with no Python set up.
 | `make_optout_email.py` | Render one letter |
 | `handoff.py` | Queue the steps that need a human |
 | `verify_removals.py` | Re-check submissions after 7 days |
+| `lookup.py` | One broker by id, name or domain: route, dead-address warning, playbook |
 | `validate.py` | Registry integrity **and a privacy-leak check** |
 | `redact.py` | Standalone privacy-leak check |
 | `playbook_audit.py` | Find missing, stale or scaffold-only playbooks |
@@ -80,7 +86,8 @@ Work in passes. One pass is:
    `${CLAUDE_PLUGIN_ROOT}/brokers/_CATEGORY_VARIANTS.md` — a people-search letter
    and a B2B prospecting letter should not be the same letter.
 4. **Work browser forms.** Never solve a CAPTCHA (see below).
-5. **Write `brokers/<id>.md`**, quoting the broker rather than paraphrasing.
+5. **Write the playbook**, `brokers/<first character of id>/<id>.md` (digits go
+   in `0-9/`), quoting the broker rather than paraphrasing.
    Then `playbook_audit.py`.
 6. **`validate.py`, then commit.** Run the privacy check *before* the commit, not
    chained beside it — a guard whose failure does not block is not a guard.
@@ -102,8 +109,12 @@ These are not preferences. Do not negotiate them away because a broker insists.
 
 ## Status vocabulary
 
-`pending` `not_found` `submitted` `email_pending` `captcha_blocked`
-`manual_required` `confirmed` `failed` `unreachable`
+`pending` `not_found` `submitted` `email_pending` `acknowledged` `replied`
+`captcha_blocked` `manual_required` `confirmed` `suppressed`
+`covered_by_sibling` `failed` `unreachable`
+
+Status lines inside the shipped playbooks and `data/removal_ledger.json` are the
+maintainer's history, never this user's.
 
 - `not_found` is a real result, not a failure — but only when the search was run
   on keys the broker actually indexes.
@@ -114,9 +125,11 @@ These are not preferences. Do not negotiate them away because a broker insists.
 
 ## The failures that look like success
 
-Read `${CLAUDE_PLUGIN_ROOT}/brokers/_SILENT_FAILURES.md`. It is long because the
-ways a removal request quietly dies are many and none of them are visible from
-the sender's side. The recurring ones:
+The ways a removal request quietly dies are many and none are visible from the
+sender's side. Look them up in
+`${CLAUDE_PLUGIN_ROOT}/brokers/_SILENT_FAILURES_INDEX.md`, then open only the
+line it points to in `_SILENT_FAILURES.md` (over 2 MB: never read it whole). The
+recurring ones:
 
 - **The unconfirmed request.** A form said something reassuring; a verification
   email was never clicked; the request does not exist. Indistinguishable from
@@ -138,7 +151,8 @@ the sender's side. The recurring ones:
 
 ## When a broker pushes back
 
-`${CLAUDE_PLUGIN_ROOT}/brokers/_DEFLECTIONS.md` has the answer to most of them.
+Search `${CLAUDE_PLUGIN_ROOT}/brokers/_DEFLECTIONS.md` (large; grep it) for the
+broker or the phrase they used; it has the answer to most of them.
 The general technique that works:
 
 **Pre-accept the unflattering answer.** Offer "we hold nothing", "that is the

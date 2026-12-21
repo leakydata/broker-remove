@@ -202,7 +202,8 @@ uv run scripts/build_registry.py    # regenerate data/brokers.json
 
 `validate.py` exits non-zero on errors, so it works as a pre-commit check.
 
-Never commit `data/profile.json`, `data/removal_status.json`, or `outbox/` —
+Run `bash scripts/gate.sh` before every commit. Never commit `data/profile.json`,
+`data/removal_status.json`, or `outbox/` —
 they hold personal data and are gitignored. Check with `git status` before pushing.
 
 ## This repository is public — never commit personal data

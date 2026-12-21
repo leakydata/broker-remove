@@ -1,0 +1,29 @@
+# Catches a broken registry in a pull request. It does NOT check for personal
+# data: there is no profile here to compare against, so run scripts/gate.sh
+# locally before committing.
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scripts compile
+        run: python -m compileall -q scripts
+      - name: Generated registry matches its source
+        run: |
+          python scripts/build_registry.py
+          git diff --exit-code data/brokers.json data/brokers.csv
+      - name: Registry is valid
+        run: python scripts/validate.py
