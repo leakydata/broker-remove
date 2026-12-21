@@ -47,6 +47,13 @@
   there's no need to also go through Swoop's own opt-out form for the same
   underlying data.
 
+- **Ask who received your data.** A written follow-up asking for recipients was
+  answered (December 2026) with an attachment, `ThirdPartyAccessList.csv`, of
+  about 110 company names, mostly advertisers, retailers, publishers and
+  platforms, with a handful of data and ad-tech firms. Check those names against
+  the registry. The same reply did not say whether a do-not-onboard entry exists,
+  so ask for that separately.
+
 ## Verification
 
 <!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
