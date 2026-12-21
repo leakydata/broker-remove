@@ -18,7 +18,7 @@
 
 ## Gotchas
 
-B2B/contact-enrichment company. Letter noted Nathan has no current employer address or public professional profile URL to supply, and asked them to search whatever employment/business-affiliation history they hold, including any constructed (guessed) address patterns, per `_CATEGORY_VARIANTS.md`'s B2B guidance.
+B2B/contact-enrichment company. Letter noted the subject has no current employer address or public professional profile URL to supply, and asked them to search whatever employment/business-affiliation history they hold, including any constructed (guessed) address patterns, per `_CATEGORY_VARIANTS.md`'s B2B guidance.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

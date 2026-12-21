@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
-- Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
+- Current: `acknowledged` (updated 2026-12-21)
+- Note: 2026-12-21: Andy Boudreau replied confirming receipt of the delete/opt-out request and pledged a response "no later than 45 calendar days from receipt," with notice if more time is needed. No specifics yet; pure acknowledgement. Awaiting substantive reply around 2027-02-03.
+- Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md.
 
 ## Steps
 

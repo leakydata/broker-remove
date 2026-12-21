@@ -8,24 +8,17 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
-- Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
+- Current: `confirmed` (updated 2026-12-21)
+- Note: 2026-12-21: Brooke Pfautz replied within hours (same day): "We've received and processed your request. The contact information and other identifiers provided with your request have been added to our suppression process, and any records we can reasonably identify as associated with you have been removed or suppressed from future processing in our database. We retain limited information related to your request solely to ensure that your information is not re-added to our active database. Your request is complete." One of the fastest and most complete replies seen in this project -- answered the suppression-retention-scope point from the letter without being asked a second time.
+- Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Email `brooke@vintory.com` (or the published vintory.com contact) with the standard real-estate/lead-gen variant letter. Reply arrived same-day, fully resolved, no CAPTCHA, no form, no follow-up needed.
 
 ## Gotchas
 
-- lead-generation/real-estate-marketing variant sent (asked them to name any agent/brokerage client who already received a lead and direct deletion downstream).
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- lead-generation/real-estate-marketing variant sent (asked them to name any agent/brokerage client who already received a lead and direct deletion downstream) -- they did not individually confirm that downstream-notification point, but the overall reply was specific enough (named the suppression-retention limit unprompted) that this reads as a genuinely attentive reply rather than a boilerplate one.
 
 ## Verification
 

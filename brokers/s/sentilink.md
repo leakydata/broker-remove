@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-11-15)
-- Note: Found 2026-11-15: a reply from 2026-08-27 had never been recorded. It was boilerplate: they will 'implement this request in the timeframe required by applicable law' to the extent they hold data, and they may keep a record of the request. They answered none of the questions on score disclosure, the FCRA framework, sources or recipients. On 11-15 I asked for a completion or nothing-found statement, and for either the score's content or the FCRA file-disclosure route.
+- Current: `acknowledged` (updated 2026-12-21)
+- Note: 2026-12-21: A THIRD identical copy of the same boilerplate ("implement this request in the timeframe required by applicable law... may collect some personal information, and/or retain a record of the request") arrived, triggered by the 2026-11-15 chase -- word-for-word the same text as the 2026-08-27 reply, right down to not answering a single one of the specific questions (score/flag disclosure, FCRA applicability, data sources, recipients) asked in both the original letter and the chase. This is now a confirmed pattern, not a one-off: the mailbox appears to be a template auto-responder that fires on any inbound activity in the thread rather than a reviewed reply. Not chasing a 4th time for now -- diminishing returns against an automated system that has shown no sign of a human reading the thread.
+- Earlier: Found 2026-11-15: a reply from 2026-08-27 had never been recorded. It was boilerplate: they will 'implement this request in the timeframe required by applicable law' to the extent they hold data, and they may keep a record of the request. They answered none of the questions on score disclosure, the FCRA framework, sources or recipients. On 11-15 I asked for a completion or nothing-found statement, and for either the score's content or the FCRA file-disclosure route.
 - Earlier: Identity-verification / synthetic-identity fraud detection for lenders. Deliberately careful letter: explicitly does NOT ask them to weaken fraud controls or delete anything they must retain, and invites them to name a retention obligation. Leads with DISCLOSURE rather than deletion -- if a fraud or synthetic-identity score or flag exists about me it can affect credit and account decisions invisibly, so asked for the attribute and its reason codes, because deleting it unseen removes the only chance to check it is correct. Asked plainly which products are FCRA-regulated, offering that 'this is FCRA-regulated, here is the file-disclosure and dispute process' is a good answer I will follow. Also asked whether any identifier of mine is linked to an identity they consider synthetic -- a mistaken linkage is invisible to the person it harms.
 
 ## Steps
@@ -21,13 +22,8 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The auto-reply fires more than once, on the same unchanged text, whenever the thread gets new activity** -- confirmed now on three separate occasions (original request, our chase, and a later chase), all three replies byte-for-byte identical. Do not read a second or third copy of this reply as evidence the request was reconsidered; it almost certainly means the template fired again, not that a person looked at it.
+- A specific, carefully-scoped letter (asking about FCRA applicability, score disclosure, data sources) gets exactly the same generic non-answer as a one-line request would. Tailoring the ask did not change the outcome here.
 
 ## Verification
 

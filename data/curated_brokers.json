@@ -28092,18 +28092,20 @@
       "name": "ZeetoGroup, LLC",
       "domain": "zeeto.io",
       "priority": 2,
-      "method": "email",
-      "optout_url": "https://www.zeeto.io/consumer-privacy-policy",
+      "method": "web_form",
+      "optout_url": "https://privacyportal.onetrust.com/webform/06e3ef68-7a5d-49e9-8d24-7d52841ec504/6ba3bd2d-d4eb-41d5-b97e-554ff093fe0d",
       "needs_email_confirm": null,
       "source": "tx_data_broker_registry",
       "optery_slug": null,
       "email_to": "support@zeetogroup.com",
-      "email_verified": true,
-      "email_verified_by": "tx_data_broker_registry",
+      "email_verified": false,
+      "email_verified_by": "bounced",
+      "email_verified_was": "tx_data_broker_registry",
       "registry_states": [
         "TX"
       ],
-      "legal_name": null
+      "legal_name": null,
+      "notes": "support@zeetogroup.com hard-bounced 2026-12-20 (5.1.3, no such user); zeetogroup.com has no DNS A record at all. Same dead address is the only one published on ZeetoGroup's live privacy policy at zeeto.io. Verified live alternatives from that same policy: OneTrust webform (above, described as fastest) and postal mail to ZeetoGroup, LLC, Attn: Privacy, 3131 West Bolt Street, Unit A19, Fort Worth, TX 76110."
     },
     {
       "id": "pebblepost",

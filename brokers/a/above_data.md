@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-15)
-- Note: 2026-11-15 CHASE: past the 45-day period with no reply of any kind. Asked in the original thread whether the request arrived and, if this is the wrong mailbox, where to send it.
+- Current: `confirmed` (updated 2026-12-21)
+- Note: 2026-12-21: A generic completion notice arrived from noreply@trustsuperset.com ("Privacy Team at abovedata.io"), a third-party DSR vendor, roughly 5 weeks after our 2026-11-15 chase and 4 months after the original 2026-08-22 request: "We are writing to confirm that your request to exercise your right has been completed." No categories, no statement of what (if anything) was found, no distinction between deletion and suppression. This is the weakest form of "confirmed" this project records -- a template completion notice with zero specifics -- but it is a broker-issued statement that the request was actioned, which is what the status requires.
+- Earlier: 2026-11-15 CHASE: past the 45-day period with no reply of any kind. Asked in the original thread whether the request arrived and, if this is the wrong mailbox, where to send it.
 - Earlier: Recovered from the committed playbook brokers/a/above_data.md, because the ledger carries no notes and this row's status had no evidence behind it: Statutory opt-out/deletion email sent 2026-08-22.  [minimal: this is the whole of what the playbook records]
 
 ## Steps
@@ -20,13 +21,9 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Silent for 4 months unless chased.** The original request got no reply at all for ~3 months; only the 2026-11-15 "did this arrive?" chase produced any response, and even that took another 5 weeks to land. If you write to privacy@abovedata.io and hear nothing, assume the mailbox is not actively monitored and plan on a follow-up, not a resend.
+- **DSR vendor is trustsuperset.com, not abovedata.io.** The eventual completion email came from `noreply@trustsuperset.com`, signed "Privacy Team at abovedata.io" -- a third-party data-subject-request processor, not their own domain. Worth knowing if a future reply looks like spam at first glance.
+- The completion notice is pure template: no categories held, no deletion-vs-suppression distinction, no identifier match detail. Treat the `confirmed` status here as the weakest version of that label -- a broker-issued "done" with nothing to verify it against.
 
 ## Verification
 

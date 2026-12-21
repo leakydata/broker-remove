@@ -8,16 +8,17 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
-- Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
+- Current: `suppressed` (updated 2026-12-21)
+- Note: 2026-12-21: compliance@scoutdata.com replied within hours: "Your privacy request is complete. We did not find your information in our records. We added the contact details you provided to our suppression list, so we will not use them in the future." A clean not_found-plus-forward-suppression -- the best-shaped outcome this vocabulary has a word for.
+- Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Email `compliance@scoutdata.com` with the standard letter including the "which of these 7 categories do you hold" question (unknown-broker-type variant). Reply same day, no CAPTCHA, no form.
 
 ## Gotchas
 
-- categorization-question letter sent (unknown broker type; TX registry row).
+- categorization-question letter sent (unknown broker type; TX registry row) -- they never actually answered which of the 7 data categories they deal in, just said nothing was found. Still unknown what kind of business this is.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

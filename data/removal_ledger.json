@@ -69,8 +69,8 @@
     "via": "reply"
   },
   "above_data": {
-    "status": "submitted",
-    "changed": "2026-11-15",
+    "status": "confirmed",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "absolute_people_search": {
@@ -2338,6 +2338,11 @@
     "changed": "2026-09-01",
     "via": "email"
   },
+  "evolve_commercial_development": {
+    "status": "submitted",
+    "changed": "2026-12-21",
+    "via": "email"
+  },
   "evorra": {
     "status": "confirmed",
     "changed": "2026-08-24",
@@ -2538,8 +2543,8 @@
     "via": "email"
   },
   "firmable": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "acknowledged",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "firmfuel": {
@@ -2845,6 +2850,11 @@
     "changed": "2026-08-18",
     "via": "email"
   },
+  "glasshouse": {
+    "status": "submitted",
+    "changed": "2026-12-21",
+    "via": "email"
+  },
   "global_source_data_solutions": {
     "status": "confirmed",
     "changed": "2026-08-27",
@@ -2927,8 +2937,8 @@
     "supplemented": true
   },
   "greenstein_property_tax": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "email_pending",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "grin_technologies": {
@@ -2996,6 +3006,11 @@
     "status": "submitted",
     "changed": "2026-08-27",
     "via": null
+  },
+  "hd_signals": {
+    "status": "submitted",
+    "changed": "2026-12-21",
+    "via": "email"
   },
   "hdml": {
     "status": "failed",
@@ -4027,6 +4042,11 @@
     "changed": "2026-08-19",
     "via": "reply"
   },
+  "market_approach_consulting": {
+    "status": "submitted",
+    "changed": "2026-12-21",
+    "via": "email"
+  },
   "marketforce": {
     "status": "submitted",
     "changed": "2026-08-19",
@@ -4193,6 +4213,11 @@
   "mightyrep": {
     "status": "not_found",
     "changed": "2026-08-19",
+    "via": "email"
+  },
+  "migrate_mate": {
+    "status": "submitted",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "milestone_marketing_solutions": {
@@ -4386,6 +4411,11 @@
   "muraena": {
     "status": "suppressed",
     "changed": "2026-09-16",
+    "via": "email"
+  },
+  "my_lead_hawk": {
+    "status": "submitted",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "my_renter_checker": {
@@ -4751,8 +4781,8 @@
     "via": "email"
   },
   "nyne_ai": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "email_pending",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "oan_online_advertising_network": {
@@ -5219,6 +5249,11 @@
     "changed": "2026-11-16",
     "via": "reply"
   },
+  "phantom_data": {
+    "status": "submitted",
+    "changed": "2026-12-21",
+    "via": "email"
+  },
   "pharosiq": {
     "status": "not_found",
     "changed": "2026-08-23",
@@ -5321,8 +5356,8 @@
     "via": "email"
   },
   "postalytics": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "acknowledged",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "postie": {
@@ -5899,6 +5934,11 @@
     "changed": "2026-11-21",
     "via": "reply"
   },
+  "rmt_labs": {
+    "status": "submitted",
+    "changed": "2026-12-21",
+    "via": "email"
+  },
   "roc_advertising": {
     "status": "submitted",
     "changed": "2026-08-20",
@@ -6045,8 +6085,8 @@
     "via": "reply"
   },
   "scout_data": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "suppressed",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "scraping_robot": {
@@ -6166,8 +6206,8 @@
   },
   "sentilink": {
     "status": "acknowledged",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "changed": "2026-12-21",
+    "via": "email"
   },
   "sentinex": {
     "status": "submitted",
@@ -6563,8 +6603,8 @@
     "via": "reply"
   },
   "susea": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "acknowledged",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "swipejobs": {
@@ -6660,6 +6700,11 @@
   "telesign": {
     "status": "submitted",
     "changed": "2026-11-16",
+    "via": "email"
+  },
+  "telgrow": {
+    "status": "submitted",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "telguarder_as": {
@@ -6842,6 +6887,11 @@
     "via": "email",
     "supplemented": true
   },
+  "torus_voter_systems": {
+    "status": "submitted",
+    "changed": "2026-12-21",
+    "via": "email"
+  },
   "touchsuite": {
     "status": "submitted",
     "changed": "2026-10-05",
@@ -6863,9 +6913,9 @@
     "via": "reply"
   },
   "tracerfy": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": null
+    "status": "confirmed",
+    "changed": "2026-12-21",
+    "via": "email"
   },
   "tracers_com_enformiongo": {
     "status": "failed",
@@ -7289,9 +7339,14 @@
     "changed": "2026-08-20",
     "via": "reply"
   },
-  "vintory": {
+  "vintel_ai": {
     "status": "submitted",
-    "changed": "2026-12-20",
+    "changed": "2026-12-21",
+    "via": "email"
+  },
+  "vintory": {
+    "status": "confirmed",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "virginia_arrests": {
@@ -7592,8 +7647,8 @@
     "via": "email"
   },
   "zeetogroup": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "manual_required",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "zeil": {
@@ -7637,8 +7692,8 @@
     "via": "reply"
   },
   "zoom_communications": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "manual_required",
+    "changed": "2026-12-21",
     "via": "email"
   },
   "zoominfo": {

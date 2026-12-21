@@ -7,25 +7,19 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to compliance@tracerfy.com (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
-
+- Current: `confirmed` (updated 2026-12-21)
+- Note: 2026-12-21: Tracerfy Compliance replied same thread, two days after the letter: "We've received your request to remove and suppress your personal information, and it has been added to our suppression list. The information you provided will no longer appear in our search results or data products going forward." No ticket/reference number given. Did not state which identifiers matched, nor whether this was "found and suppressed" vs "nothing found, suppressed anyway" -- the reply does not distinguish those outcomes despite the letter explicitly asking it to.
+- Earlier: Sent statutory deletion/opt-out letter to compliance@tracerfy.com (ca_data_broker_registry-verified contact), 2026-12-19.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Email `compliance@tracerfy.com` with the standard statutory letter. Reply came within 2 days, no CAPTCHA or form involved anywhere in the exchange.
 
 ## Gotchas
 
-Lead-gen/locator-style company. Letter asked them to identify any purchaser the record was sold/delivered to and pass the deletion request downstream, since removing their own copy does nothing about copies already delivered.
+Lead-gen/locator-style company. Letter asked them to identify any purchaser the record was sold/delivered to and pass the deletion request downstream, since removing their own copy does nothing about copies already delivered -- their reply didn't answer that part either, so it's unconfirmed whether any downstream recipient was notified.
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+Replied quickly and plainly ("added to our suppression list... will no longer appear in search results") but the reply is generic enough to send to anyone who wrote in, found or not -- it never said what, if anything, was in their file before the suppression was applied.
 
 ## Verification
 
