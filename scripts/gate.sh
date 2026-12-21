@@ -28,8 +28,11 @@ cd "$(dirname "$0")/.."
 # publish is deterministic and strips notes, quotes and identifiers, and redact.py
 # runs immediately after on the result -- so if it ever emitted personal data the
 # very next line would block the commit.
-python3 scripts/sync_status.py >/dev/null 2>&1 || {
+L=$(python3 scripts/sync_status.py 2>&1) || {
     echo "GATE FAILED: could not publish the shared ledger" >&2; exit 1; }
+# Say so when nothing was published: two agents that rely on the ledger must not
+# find out weeks later that a profile had quietly switched it off.
+case "$L" in "shared ledger is off"*) echo "$L";; esac
 
 R=$(python3 scripts/redact.py 2>&1 | grep 'personal-data occurrence')
 V=$(python3 scripts/validate.py 2>&1 | grep 'curated brokers')

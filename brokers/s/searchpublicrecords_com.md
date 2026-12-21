@@ -10,7 +10,7 @@
 
 - Current: `submitted` (updated 2026-08-20)
 - Reference: `202MEG-KZVV4`
-- Note: WRONG-RECORD CONFIRMATION 2026-08-20 12:57Z: 'we have removed the public record information for [PERSONAL] of BRADFORD, ME, [AGE]'. Age matches; Bradford ME matches no address in the request. Almost certainly a stranger's listing suppressed instead of ours. Replied asking them to re-run against the actual addresses and to restore the ME record if it is not ours. Do NOT mark confirmed on this artifact.
+- Note: WRONG-RECORD CONFIRMATION 2026-08-20 12:57Z: 'we have removed the public record information for [PERSONAL] of BRADFORD, ME, [same age]'. Age matches; Bradford ME matches no address in the request. Almost certainly a stranger's listing suppressed instead of ours. Replied asking them to re-run against the actual addresses and to restore the ME record if it is not ours. Do NOT mark confirmed on this artifact.
 
 ## Steps
 
@@ -44,7 +44,7 @@ record: a full name, a town, a state and an age.)
 
 The age was correct. **Bradford, Maine is not an address the subject has ever
 had** — not among sixteen prior addresses across PA, MD and AL. Either they
-matched on name-plus-age and suppressed a different 47-year-old with the same
+matched on name-plus-age and suppressed a different person of the same age with the same
 name, or their source data carries a wrong locality for the subject.
 
 Most brokers write "we have removed your information from our database", which

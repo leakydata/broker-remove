@@ -92,6 +92,23 @@ NOT_ACTED_RE = re.compile(
     re.M | re.I)
 
 
+def ledger_enabled():
+    """False when this person's profile says their progress must not be shared.
+
+    data/removal_ledger.json is committed to a public repository and describes
+    one person's campaign. It exists so that two agents working for that same
+    person do not write to a broker twice. Anyone else running this project
+    should neither publish into it nor adopt from it, so a new profile says
+    "shared_ledger": false. A profile without the key keeps the old behaviour.
+    """
+    try:
+        return json.loads(state("profile.json").read_text()).get(
+            "shared_ledger", True) is not False
+    except (OSError, ValueError):
+        # No readable profile means there is nobody whose progress this is.
+        return False
+
+
 def rank(s):
     return RANK.index(s) if s in RANK else 0
 
@@ -138,6 +155,11 @@ def main():
     ap.add_argument("--merge", action="store_true",
                     help="adopt the committed ledger into the private tracker")
     a = ap.parse_args()
+
+    if not ledger_enabled():
+        print('shared ledger is off ("shared_ledger": false, or no profile): '
+              "nothing published, nothing adopted")
+        return 0
 
     private = json.loads(PRIVATE.read_text()) if PRIVATE.exists() else {}
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}

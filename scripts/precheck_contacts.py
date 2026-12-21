@@ -36,8 +36,8 @@ import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from paths import ROOT, state  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent.parent
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126 Safari/537.36")
 
@@ -93,7 +93,7 @@ def classify(row):
 
 
 def main():
-    st = json.loads((ROOT / "data" / "removal_status.json").read_text())
+    st = json.loads(state("removal_status.json").read_text())
     reg = json.loads((ROOT / "data" / "brokers.json").read_text())["brokers"]
     rows = [(b["id"], (b.get("domain") or "").lower(), b.get("email_to"))
             for b in reg

@@ -22,6 +22,7 @@ import json
 import re
 import sys
 from datetime import date
+from paths import ROOT, state  # noqa: E402
 
 OPEN = {"submitted", "manual_required", "captcha_blocked", "failed",
         "replied", "acknowledged", "email_pending"}
@@ -44,7 +45,7 @@ WAITING = re.compile(r"watch for|when (?:they|it) (?:answer|repl)|"
 
 
 def main():
-    data = json.load(open("data/removal_status.json"))
+    data = json.load(open(state("removal_status.json")))
     recs = data.get("records", data)
     today = date.today()
 

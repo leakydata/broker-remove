@@ -50,7 +50,7 @@ Usage:
 import json,sys,re,html,subprocess,urllib.request,ssl
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0,"scripts")
-from paths import state
+from paths import ROOT, state  
 UA=("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36")
 HDR={"User-Agent":UA,"Accept":"text/html,application/xhtml+xml,*/*;q=0.8","Accept-Language":"en-US,en;q=0.9"}
 ctx=ssl.create_default_context(); ctx.check_hostname=False; ctx.verify_mode=ssl.CERT_NONE
@@ -98,7 +98,7 @@ def classify(b):
     return (b["id"], v, final, txt[:90])
 
 st=json.loads(state("removal_status.json").read_text())
-reg=json.load(open("data/brokers.json"))["brokers"]
+reg=json.load(open(ROOT / "data" / "brokers.json"))["brokers"]
 pend=[b for b in reg if b["id"] not in st and (b.get("email_to") or "").strip()]
 lap=[b for b in pend if (b.get("registry_years") or []) and not ({"2025","2026"} & set(b.get("registry_years")))]
 print(f"scanning {len(lap)} lapsed pending brokers\n")

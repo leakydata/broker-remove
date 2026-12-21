@@ -11,7 +11,7 @@
 - Current: `submitted` (updated 2026-09-17)
 - Note: Emailed privacy@mississippi.org 2026-09-17. Standard people-search
   letter — full record set (not only directory listing), suppression scoped
-  to the person rather than the bare identifier, former-[ROLE] context
+  to the person rather than the bare identifier, former-[PUBLIC-ROLE] context
   offered without claiming it compels a private company. No reply yet.
 
 ## Steps

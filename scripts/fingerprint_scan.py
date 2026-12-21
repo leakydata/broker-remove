@@ -30,7 +30,8 @@ of three sites already written to separately under unrelated addresses.
 Read-only. Prints clusters and changes nothing.
 """
 import json,subprocess,re,concurrent.futures as cf
-d=json.load(open("data/brokers.json"))
+from paths import ROOT, state  # noqa: E402
+d=json.load(open(ROOT / "data" / "brokers.json"))
 doms=[]
 for b in d["brokers"]:
     dm=b.get("domain")

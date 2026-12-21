@@ -770,7 +770,7 @@ def main():
     ap.add_argument("--no-public-profile", action="store_true",
                     help="hold back the public profile URL(s) from profile.json for "
                          "this broker. They are included by default in a full-key "
-                         "letter, by the subject's express decision of 2026-09-13, "
+                         "letter whenever your profile lists them, "
                          "because for a sourcing or people-search broker the profile "
                          "is the collection input and therefore both the likeliest "
                          "match key and the only suppression key that survives a "
@@ -782,12 +782,12 @@ def main():
     reg = {b["id"]: b for b in
            json.loads((ROOT / "data" / "brokers.json").read_text())["brokers"]}
     prof = load_profile(not args.no_public_profile)
-    OUTDIR.mkdir(exist_ok=True)
+    OUTDIR.mkdir(parents=True, exist_ok=True)
 
     if args.all_blocked:
         sp = state("removal_status.json")
-        state = json.loads(sp.read_text()) if sp.exists() else {}
-        targets = [bid for bid, r in state.items()
+        statuses = json.loads(sp.read_text()) if sp.exists() else {}
+        targets = [bid for bid, r in statuses.items()
                    if r.get("status") in {"captcha_blocked", "manual_required"}]
     elif args.broker_id:
         targets = [args.broker_id]

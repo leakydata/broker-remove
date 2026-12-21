@@ -35,6 +35,7 @@ import datetime
 import importlib.util
 import json
 import sys
+from paths import ROOT, state  # noqa: E402
 
 
 def corroboration_classifier():
@@ -64,10 +65,10 @@ def main():
              else datetime.date.today())
 
     classify = corroboration_classifier()
-    recs = json.load(open("data/removal_status.json"))
+    recs = json.load(open(state("removal_status.json")))
     recs = recs.get("records", recs)
 
-    brokers = json.load(open("data/brokers.json"))
+    brokers = json.load(open(ROOT / "data" / "brokers.json"))
     if isinstance(brokers, dict):
         brokers = brokers.get("brokers") or list(brokers.values())
     if isinstance(brokers, dict):
@@ -77,7 +78,7 @@ def main():
     # a route is "alternative" only if it is a DIFFERENT usable channel
     usable_form = set()
     try:
-        for r in json.load(open("data/route_has_form.json")):
+        for r in json.load(open(ROOT / "data" / "route_has_form.json")):
             if r["verdict"] in ("FORM", "DELEGATED", "MAILTO"):
                 usable_form.add(r["id"])
     except FileNotFoundError:

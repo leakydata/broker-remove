@@ -9,11 +9,11 @@ not a schedule.
 TWO CAUTIONS BUILT INTO THE OUTPUT, because getting this wrong would mean
 accusing companies of breaches they have not committed:
 
-  1. The subject is a PENNSYLVANIA resident and Pennsylvania has no comprehensive
-     consumer privacy statute. So the 45-day CCPA period is not automatically a
-     legal deadline for this requester -- it is the period the company would apply
-     to a Californian, and which many have said in writing they apply to everyone.
-     This tool says "past the period" and never "in breach".
+  1. Many states have no consumer privacy statute. Where yours has none, the
+     45-day CCPA period is not automatically a legal deadline for you -- it is
+     the period the company would apply to a Californian, and which many have
+     said in writing they apply to everyone. This tool says "past the period"
+     and never "in breach".
 
   2. The clock runs from RECEIPT, not from sending. A letter that bounced, sat in
      a spam folder (SILENT_FAILURES 281) or was never delivered has no clock at
@@ -109,11 +109,10 @@ def main():
     if len(actionable) > a.limit:
         print(f"  ... and {len(actionable) - a.limit} more")
 
-    print("\n  note: the subject is a Pennsylvania resident and PA has no "
-          "comprehensive statute.\n  These are the periods a company would apply "
-          "to a Californian or an EU resident,\n  not deadlines this requester can "
-          "enforce -- and the clock runs from RECEIPT,\n  which a bounce or a spam "
-          "folder (SF 281) means may never have started.")
+    print("\n  note: unless your own state has a consumer privacy statute, these are"
+          "\n  the periods a company would apply to a Californian or an EU resident,"
+          "\n  not deadlines you can enforce -- and the clock runs from RECEIPT,"
+          "\n  which a bounce or a spam folder (SF 281) means may never have started.")
     return 0
 
 

@@ -17,8 +17,8 @@ any status. It reports what the statuses are standing on.
 import json, re, sys
 from collections import Counter
 from pathlib import Path
+from paths import ROOT, state  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent.parent
 
 # things that only exist if the company produced them
 TICKET = re.compile(
@@ -142,7 +142,7 @@ def classify(rec, bid=None):
 
 
 def main():
-    data = json.load(open("data/removal_status.json"))
+    data = json.load(open(state("removal_status.json")))
     recs = data.get("records", data)
 
     want = sys.argv[1] if len(sys.argv) > 1 else "submitted"
@@ -186,7 +186,7 @@ def main():
   See _SILENT_FAILURES 304, 138, 393.""")
 
     json.dump({b: [k for k, _ in v] for b, v in detail.items()},
-              open("data/corroboration.json", "w"), indent=1)
+              open(state("corroboration.json"), "w"), indent=1)
     print("\nwrote data/corroboration.json")
 
 

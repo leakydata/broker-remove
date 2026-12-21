@@ -136,7 +136,7 @@ to work identity and we cannot search those fields"* — because that answer tel
 me the negative I already hold means less than it appears to, and converts the
 ask into a suppression request instead.
 
-**Handoff item cleared.** It asked the user to decide whether a [SCHOOL DOMAIN] round
+**Handoff item cleared.** It asked the user to decide whether a [UNIVERSITY].edu round
 trip was worth it. It isn't available, so the decision no longer exists.
 
 ## Who they are, and how to reach them

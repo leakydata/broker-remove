@@ -12,7 +12,7 @@
   current + 16 prior addresses, 11 prior phones), asked to cover the full
   record set (not only a directory-style hint) and to suppress by person rather
   than by bare identifier, since several prior addresses/numbers have since
-  been reassigned. Included the former-[ROLE] context (ended 2022, not a
+  been reassigned. Included the former-[PUBLIC-ROLE] context (ended 2022, not a
   claim the statute compels a private company). No reply yet.
 
 ## Steps

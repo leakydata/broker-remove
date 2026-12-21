@@ -2811,7 +2811,7 @@ statement that a specific record is gone. It is the strongest class of evidence
 a people-search site produces, and the temptation is to mark it `confirmed` and
 move on.
 
-**The age matched. The location did not.** The subject is 47. No address in the
+**The age matched. The location did not.** The subject is [AGE]. No address in the
 request — sixteen of them, across three states and twenty-five years — is in
 Maine, and the subject has never lived there.
 
@@ -9013,9 +9013,9 @@ have manufactured a false accusation out of its own tooling.
 
 | # | Age / born | Home | Address history | Verdict |
 |---|---|---|---|---|
-| 1 | 47 / 1978 | Bradford, ME | Bradford ME, Charleston ME, **[subject's current city]**, Shermans Dale PA, Fort Lauderdale FL, Lehi UT | **not him** — different middle initial, born a year earlier, none of the sixteen prior addresses match |
+| 1 | 47 / 1978 | Bradford, ME | Bradford ME, Charleston ME, **[subject's current city]**, [TOWN], Fort Lauderdale FL, Lehi UT | **not him** — different middle initial, born a year earlier, none of the sixteen prior addresses match |
 | 2 | 36 / 1990 | Albion, IN | Albion IN, Patrick AFB FL, Pittsfield MA… | not him |
-| 3 | deceased | Shermans Dale, PA | Shermans Dale PA, Bradford ME, Bangor ME… | not him |
+| 3 | deceased | [TOWN] | [TOWN], Bradford ME, Bangor ME… | not him |
 
 Three other men share the name and the region. The removal held.
 
@@ -16959,7 +16959,7 @@ when they made it, not the one they use now. Scribd's search result is the proof
 Set against the week's other replies, the contrast is exact. HealthLink Dimensions will act on an
 address only if a message arrives from it — four of the eleven supplied cannot send mail and never
 will again. Hunter's Claim mechanism is tied to a specific email address, usable only by someone
-who still receives mail there. Under either rule, **the [SCHOOL DOMAIN] record would have stayed exactly
+who still receives mail there. Under either rule, **the [UNIVERSITY].edu record would have stayed exactly
 where it was, permanently, with no route by which anyone could ever reach it.**
 
 Scribd searched it because it was on a list, and reported the match. There is no sign the
@@ -23304,7 +23304,7 @@ The page it produced for AddressSearch contained this, in a file git was about t
 publish:
 
 > Addresses submitted: [PERSONAL] [PERSONAL] PA; <seven street addresses>
-> [TOWN] PA; <one> [TOWN] MD; <two> [TOWN] PA; …
+> [TOWN]; <one> [TOWN]; <two> [TOWN]; …
 
 The current address was redacted. **Thirteen prior street addresses were not.**
 And `redact.py` reported *0 personal-data occurrence(s) in files git would
@@ -28291,11 +28291,11 @@ whose locations include the subject's own city.
 to decide it.** The captured excerpt reads:
 
 > *"[name] — Bradford, ME — [AGE] — Locations Include: Bradford, ME ·
-> Shermans Dale, PA · [subject's own city], PA · Lehi, U…"*
+> [TOWN] · [subject's own city], PA · Lehi, U…"*
 
 The third town is the subject's own city, which is what tripped the locality
 test. Bradford Maine is not, and earlier analysis of the same-named cluster on
-Radaris identified a Bradford ME man of the same name [AGE] and a Shermans
+Radaris identified a Bradford ME man of the same name [same age] and a Shermans
 Dale PA one (deceased) as **not** the subject. Age separates nothing — the subject [AGE]. §409 exists precisely because a name and a town were once enough to record a
 listing that was not there, and the same restraint applies in the other
 direction.
@@ -28305,7 +28305,7 @@ moment"* 403 to a scripted fetch. So it is queued with a test that actually
 decides it. **The subject's address history is the discriminator** — sixteen
 addresses, nearly all in one narrow band of Pennsylvania. Several of [TOWN],
 [TOWN], [TOWN], [TOWN], [TOWN], [TOWN],
-[TOWN] MD or Mobile AL means it is him. His own city plus Shermans Dale
+[TOWN] or [TOWN] means it is him. His own city plus [TOWN]
 amid Maine, Utah and Indiana means it is not.
 
 **If it is him, the finding is much larger than one row**, and PeopleConnect's
@@ -28359,7 +28359,7 @@ the limitation travels with the output instead of living in my prose.
 same `/results/?firstName=…` shape as TruthFinder — and that path answers:
 
 > *"Verified Name Match — [AGE] years old — Locations: Bradford, ME ·
-> Shermans Dale, PA · [subject's own city], PA · Lehi, U…"*
+> [TOWN] · [subject's own city], PA · Lehi, U…"*
 
 The same cluster TruthFinder publishes. **A 404 reads as "no such page", so this
 row sat unverifiable while appearing merely absent** — the most comfortable of
@@ -31245,7 +31245,7 @@ removed, which is the same harm in a different direction.
 
 **It disclaimed Daniel's Law explicitly.** BeenVerified offers a covered-person
 route for judges, prosecutors and law enforcement. The subject is a *former*
-Pennsylvania State [ROLE], and the letter says so rather than leaving the
+[PUBLIC ROLE], and the letter says so rather than leaving the
 category ambiguous. The route would likely have worked faster. Using it would
 also have borrowed protection built for people in physical danger, and that is
 not a trade worth making for speed.
@@ -32660,7 +32660,7 @@ from future sharing"*. My handoff implied the whole thing was undone.
 
 What is actually outstanding is narrow and optional: the address modal locks
 its state selector to the state chosen on the first screen, so two
-out-of-state addresses were never included — [TOWN] MD and Mobile AL. Each
+out-of-state addresses were never included — [TOWN] and [TOWN]. Each
 needs a fresh session. Everything keyed to name, phone or email is covered.
 
 **Third instance today of the same failure**: §486 (composed the CityData
@@ -33478,10 +33478,10 @@ for all three, so one letter covers them, asking EAB to say if any is a
 separate controller rather than answering for a business that is not theirs.
 Tailored on two points: the **student-recruitment provenance** (these are
 college-search products fed by test registrations, scholarship searches and
-high-school lists — so the closed `[SCHOOL DOMAIN]` mailbox is by far the likeliest
+high-school lists — so the closed `[UNIVERSITY].edu` mailbox is by far the likeliest
 match key, and the letter asks specifically whether the match came from it),
 and whether **any part of the record was created while he was a minor** —
-anything originating before January 1997 was — put as a question about their
+anything originating before [the month the subject turned 18] was — put as a question about their
 own policy categories rather than as a legal claim.
 
 **Brandwatch / Cision — `DPO@cision.com`.** Three asks, because a generic
@@ -34328,7 +34328,7 @@ duplicate. If Teads replies claiming a separate estate, it gets its own.
 The EAB supplement makes the strongest version of §514b's argument, and it is
 worth isolating because it generalises into a technique.
 
-**The subject was born in [BIRTH DATE].** His college-search and application
+**The subject was born in [BIRTH MONTH AND YEAR].** His college-search and application
 years were therefore roughly **1996–2001**. The dormant addresses in the
 identifier set sit on consumer services of exactly that window — WebTV, a
 portal mail service, a 1990s dial-up ISP, two early Hotmail accounts. All long
@@ -34353,7 +34353,7 @@ origin date?**
 ### §516a — Which merges with the minority question
 
 §504's EAB letter asked whether any part of the record was created **while he
-was a minor** — anything originating before January 1997 was.
+was a minor** — anything originating before [the month the subject turned 18] was.
 
 **The dating argument makes that answerable rather than rhetorical.** A record
 keyed to a 1996-era consumer address sits squarely in that period. So the two
@@ -34597,11 +34597,11 @@ judges, prosecutors, law enforcement, and immediate family in the same
 household.
 
 **One of the subject's twelve email addresses is built around the words
-"PA [ROLE]".** A Pennsylvania [ROLE] may fall inside that definition — and if so it is a stronger and
+"[PUBLIC ROLE]".** A [PUBLIC ROLE] may fall inside that definition — and if so it is a stronger and
 broader route than the consumer opt-out, it bypasses the one-record cap, and
 it would apply at every people-search site rather than this one.
 
-**I have asserted nothing.** Whether he is or was a [ROLE] is a fact about
+**I have asserted nothing.** Whether he is or was a [PUBLIC ROLE] is a fact about
 him, not about the data, and it is not mine to claim on his behalf — stating it
 wrongly to a company would be worse than not asking. It is flagged as a
 decision with the definition quoted, so he can answer it in a word.

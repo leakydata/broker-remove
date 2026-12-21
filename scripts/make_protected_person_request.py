@@ -16,8 +16,14 @@ dates, and whether it has ended. Do not describe a former role in the present
 tense, and do not cite a statute as compelling removal when it does not.
 A request that overstates gets declined, and the broker keeps the record.
 
+Only use this if the role is real. There are deliberately no defaults for the
+role or its dates: a default would put somebody else's claim in your letter.
+
 Usage:
-    ./make_protected_person_request.py --to privacy@peopleconnect.us
+    ./make_protected_person_request.py --to privacy@peopleconnect.us \\
+        --role "police officer" --end-year 2020       # a role that has ended
+    ./make_protected_person_request.py --to privacy@peopleconnect.us \\
+        --role "municipal court judge" --current      # a role you hold now
 """
 
 import argparse
@@ -35,14 +41,13 @@ OUTDIR = outbox()
 STATE_AUTHORITY = {
     "PA": (
         "Pennsylvania's Right-to-Know Law exempts the home address of a law\n"
-        "enforcement officer from public disclosure (65 P.S. 67.708(b)(6)).\n"
-        "Pennsylvania [ROLE] fall within that protection, and the exemption\n"
-        "is not conditioned on the officer's retirement status."
+        "enforcement officer or judge from public disclosure\n"
+        "(65 P.S. 67.708(b)(6))."
     ),
 }
 
 TEMPLATE = """To: {to}
-Subject: Protected Person Removal Request — {name}, former {role}, {state}
+Subject: Protected Person Removal Request — {name}, {status_word}{role}, {state}
 
 To the Privacy / Legal Team at {broker},
 
@@ -52,21 +57,12 @@ policy for judges, law enforcement officers, and public officials.
 PROTECTED STATUS
   Role:            {role}
   Jurisdiction:    {state}
-  Status:          Former — service ended {end_year}
+  Status:          {status_line}
   Basis:           {basis_label}
 
-I want to be precise that this role has ended; I am not claiming to be a serving
-officer. I am submitting under your published policy, which covers retired as
-well as active personnel.
+{tense_note}
 
-SUPPORTING AUTHORITY
-{authority}
-
-I am not asserting that this statute compels you to act. I offer it as evidence
-that my jurisdiction treats the home address of a person in my former role as
-protected information, including after service ends.
-
-IDENTIFYING INFORMATION
+{authority_block}IDENTIFYING INFORMATION
   Full name:       {name}
   Date of birth:   {dob}
   City / State:    {city}, {state}
@@ -115,27 +111,53 @@ def main():
     ap.add_argument("--to", required=True)
     ap.add_argument("--broker", default="your organization")
     ap.add_argument("--slug", default="protected_person")
-    ap.add_argument("--role", default="Pennsylvania State [ROLE]")
-    ap.add_argument("--end-year", default="2022")
-    ap.add_argument("--dob", default="<REQUIRED — fill in before sending>")
+    ap.add_argument("--role", required=True,
+                    help='the protected role, e.g. "police officer"')
+    when = ap.add_mutually_exclusive_group(required=True)
+    when.add_argument("--end-year", help="year your service in the role ended")
+    when.add_argument("--current", action="store_true",
+                      help="you hold the role now")
+    ap.add_argument("--dob", help="defaults to date_of_birth in your profile")
     args = ap.parse_args()
 
-    p = json.loads((state("profile.json")).read_text())
-    state = p["state"].upper()
+    p = json.loads(state("profile.json").read_text())
+    us_state = p["state"].upper()
+    dob = args.dob or p.get("dob_display") or p.get("date_of_birth") \
+        or "<REQUIRED — fill in before sending>"
     emails = [e.lower() for e in p.get("all_emails") or [p["email"]]]
-    authority = STATE_AUTHORITY.get(
-        state, "  (No state-specific authority recorded for this state.)")
+    # No recorded authority means no section at all: the letter must never say a
+    # jurisdiction protects something without naming what says so.
+    authority = STATE_AUTHORITY.get(us_state)
+    authority_block = "" if not authority else (
+        "SUPPORTING AUTHORITY\n"
+        + "\n".join("  " + ln for ln in authority.splitlines())
+        + "\n\nI am not asserting that this statute compels you to act. I offer it "
+          "as evidence\nthat my jurisdiction treats the home address of a person in "
+          "this role as\nprotected information.\n\n")
+    if args.current:
+        status_word, status_line = "", "Current — I hold this role now"
+        tense_note = ("I am submitting under your published policy for people "
+                      "currently serving in this role.")
+    else:
+        status_word = "former "
+        status_line = f"Former — service ended {args.end_year}"
+        tense_note = ("I want to be precise that this role has ended; I am not "
+                      "claiming to be serving\nnow. I am submitting under your "
+                      "published policy, on the basis that it covers\nformer as "
+                      "well as active personnel.")
 
     body = TEMPLATE.format(
         to=args.to,
         broker=args.broker,
         name=f"{p['first_name'].title()} {p['last_name'].title()}",
         role=args.role,
-        state=state,
-        end_year=args.end_year,
-        basis_label=f"Former elected/appointed {args.role}",
-        authority="\n".join("  " + ln for ln in authority.splitlines()),
-        dob=args.dob,
+        state=us_state,
+        status_word=status_word,
+        status_line=status_line,
+        tense_note=tense_note,
+        basis_label=f"{'Current' if args.current else 'Former'} {args.role}",
+        authority_block=authority_block,
+        dob=dob,
         city=p["city"].title(),
         phone=p["phone_number"],
         street=p["address"],
@@ -145,11 +167,11 @@ def main():
         contact=(p.get("confirmation_email") or p["email"]).lower(),
     )
 
-    OUTDIR.mkdir(exist_ok=True)
+    OUTDIR.mkdir(parents=True, exist_ok=True)
     path = OUTDIR / f"{args.slug}.eml.txt"
     path.write_text(body)
     print(f"wrote {path}")
-    if "REQUIRED" in args.dob:
+    if "REQUIRED" in dob:
         print("\n  NOTE: date of birth is still a placeholder. Most protected-person\n"
               "  programs require it to locate records. Fill it in before sending.")
 

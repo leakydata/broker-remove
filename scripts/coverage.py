@@ -32,8 +32,8 @@ import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+from paths import ROOT, state  # noqa: E402
 
-ROOT = Path(__file__).resolve().parent.parent
 
 # Statuses that mean a person still owes an action.
 NEEDS_HUMAN = {"manual_required", "captcha_blocked", "email_pending"}
@@ -46,13 +46,19 @@ POINTER = re.compile(
     re.I)
 
 
-def load(name):
-    return json.loads((ROOT / "data" / name).read_text())
+MINE = {"removal_status.json", "handoff_queue.json"}
+
+
+def load(name, default=None):
+    f = state(name) if name in MINE else ROOT / "data" / name
+    if default is not None and not f.exists():
+        return default
+    return json.loads(f.read_text())
 
 
 def main():
     st = load("removal_status.json")
-    q = load("handoff_queue.json")
+    q = load("handoff_queue.json", {})
     openq = {e["broker"]: e.get("action")
              for e in q.get("open", []) if isinstance(e, dict) and e.get("broker")}
 
@@ -123,12 +129,12 @@ def main():
         first = re.sub(r"\s+", " ", note).strip()[:96]
         print(f"  {bid:44s} {cur:16s} {first}")
 
-    out = ROOT / "data" / "coverage.json"
+    out = state("coverage.json")
     out.write_text(json.dumps(
         {"covered": [{"id": b, "status": s, "why": w} for b, s, w in covered],
          "no_coverage_found": [{"id": b, "status": s} for b, s, _ in uncovered]},
         indent=1) + "\n")
-    print(f"\nwrote {out.relative_to(ROOT)}")
+    print(f"\nwrote {out}")
 
 
 if __name__ == "__main__":

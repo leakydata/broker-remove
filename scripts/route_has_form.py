@@ -31,6 +31,7 @@ import gzip, io, json, re, sys, time, zlib
 import urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
+from paths import ROOT, state  # noqa: E402
 
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
@@ -230,7 +231,7 @@ def classify(bid, url):
 
 
 def main():
-    brokers = json.load(open("data/brokers.json"))
+    brokers = json.load(open(ROOT / "data" / "brokers.json"))
     if isinstance(brokers, dict):
         brokers = brokers.get("brokers") or list(brokers.values())
     if isinstance(brokers, dict):
@@ -317,7 +318,7 @@ def main():
 
     json.dump([{"id": b, "url": u, "verdict": v, "detail": d, "final": f}
                for b, u, v, d, f in out],
-              open("data/route_has_form.json", "w"), indent=1)
+              open(ROOT / "data" / "route_has_form.json", "w"), indent=1)
     print("\nwrote data/route_has_form.json")
 
 

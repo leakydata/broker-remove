@@ -262,8 +262,10 @@ def scan_tracked():
     # entries scoped to it, so a NEW value appearing here is caught.
     #
     # redaction_allowlist.json stays skipped because it lists exempted values by
-    # definition, and profile.example.json because it is a template of field names.
-    skip = {"data/profile.example.json", "data/redaction_allowlist.json"}
+    # definition. profile.example.json used to be skipped too, as "a template of
+    # field names" -- and one of its notes carried the maintainer's full name in a
+    # public commit for months. A template is a file like any other.
+    skip = {"data/redaction_allowlist.json"}
     allowed = _allowlist()
     hits = []
     # Compile once, and only run a term's regex on files and lines that contain

@@ -38,8 +38,9 @@ alternate rather than discarding it -- vendor links do expire.
 Read-only. Prints; changes nothing.
 """
 import json,re,subprocess,concurrent.futures as cf
-d=json.load(open("data/brokers.json"))["brokers"]; by={b["id"]:b for b in d}
-st=json.load(open("data/removal_status.json")); st=st.get("brokers",st)
+from paths import ROOT, state  # noqa: E402
+d=json.load(open(ROOT / "data" / "brokers.json"))["brokers"]; by={b["id"]:b for b in d}
+st=json.load(open(state("removal_status.json"))); st=st.get("brokers",st)
 s={k:(v.get("status") if isinstance(v,dict) else v) for k,v in st.items()}
 tgt=[(k,by[k]["domain"]) for k,v in s.items()
      if v in ("manual_required","captcha_blocked") and by.get(k,{}).get("domain")]

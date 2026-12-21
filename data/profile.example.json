@@ -23,5 +23,9 @@
   "dob_display": "",
   "prior_addresses": [],
   "prior_phones": [],
-  "_matching_note": "Prior addresses and old phone numbers are how brokers INDEX records. Including them raises match rates sharply and is not extra exposure - the broker already holds them; you are helping them find what they have. Aliases matter too: '[NAME]' appears on Spokeo and Radaris."
+  "_matching_note": "Prior addresses and old phone numbers are how brokers INDEX records. Including them raises match rates sharply and is not extra exposure - the broker already holds them; you are helping them find what they have. Name variants matter too: a broker may hold your full middle name, an initial, or a nickname as a separate record.",
+  "sensitive_terms": [],
+  "_sensitive_terms_note": "Anything else that would identify you and must never reach a public file: employer, school, job title, licence or role. The privacy check treats each entry like a name or address. Terms of 4 characters or fewer are ignored.",
+  "shared_ledger": false,
+  "_shared_ledger_note": "false = your progress stays private. Set true only if you run two or more agents for yourself against your OWN fork and want them to see which brokers are already done."
 }

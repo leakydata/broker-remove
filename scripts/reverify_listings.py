@@ -32,6 +32,7 @@ most, and it is checkable, which the other is not.
 """
 import gzip, json, re, sys, time, zlib, urllib.parse, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
+from paths import ROOT, state  # noqa: E402
 
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
@@ -164,7 +165,7 @@ def check(item, subject):
 
 
 def main():
-    prof = json.load(open("data/profile.json"))
+    prof = json.load(open(state("profile.json")))
     subject = {
         "first": prof["first_name"].title(),
         "last":  prof["last_name"].title(),
@@ -205,8 +206,8 @@ def main():
   BLOCKED and JS-SHELL are not verdicts -- the check could not see the page.
   NOT-LISTED means not published; it does NOT mean deleted (SF 388).""")
     json.dump([{"id": b, "verdict": v, "url": u} for b, v, u, _ in out],
-              open("data/reverify.json", "w"), indent=1)
-    print("\nwrote data/reverify.json")
+              open(state("reverify.json"), "w"), indent=1)
+    print(f"\nwrote {state('reverify.json')}")
 
 
 if __name__ == "__main__":
