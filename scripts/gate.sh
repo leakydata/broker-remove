@@ -34,6 +34,12 @@ L=$(python3 scripts/sync_status.py 2>&1) || {
 # find out weeks later that a profile had quietly switched it off.
 case "$L" in "shared ledger is off"*) echo "$L";; esac
 
+# Rebuild the generated registry first: brokers.csv depends on which playbooks
+# exist and which addresses are dead, both of which change in ordinary work, and
+# CI fails if the committed copy is stale.
+python3 scripts/build_registry.py >/dev/null || {
+    echo "GATE FAILED: could not rebuild the registry" >&2; exit 1; }
+
 R=$(python3 scripts/redact.py 2>&1 | grep 'personal-data occurrence')
 V=$(python3 scripts/validate.py 2>&1 | grep 'curated brokers')
 echo "$R"

@@ -18,6 +18,7 @@ Used by scaffold_playbook.py (to redact before writing) and validate.py (to
 fail a commit that would leak).
 """
 
+import datetime
 import json
 import re
 import subprocess
@@ -64,7 +65,7 @@ def _terms():
         if len(d) == 10:
             out += [d, f"({d[:3]}) {d[3:6]}-{d[6:]}", f"{d[:3]}.{d[3:6]}.{d[6:]}"]
 
-    # Local-parts of emails leak on their own ("[HANDLE]", "[HANDLE]").
+    # Local-parts of emails leak on their own ("jsmith42", "abc123").
     for e in list(out):
         if "@" in e:
             out.append(e.split("@")[0])
@@ -87,7 +88,35 @@ def _terms():
         if head != t and re.match(r"^\d+[A-Za-z]?\s+\S", head) and len(head) > 6:
             out.append(head)
 
+    out += _derived_terms(p)
     return sorted({t for t in out if len(t) > 3}, key=len, reverse=True)
+
+
+def _derived_terms(p):
+    """Identifying strings implied by the profile but never written in it.
+
+    A playbook names the town without the street, the school by its mail domain,
+    or a birth month and year. A second agent working for the same person has
+    these profile fields even when it lacks the hand-written sensitive_terms.
+    """
+    out = []
+    for addr in p.get("prior_addresses") or []:
+        parts = [x.strip() for x in str(addr).split(",")]
+        m = re.match(r"^([A-Z]{2})\b", parts[-1]) if len(parts) > 2 else None
+        if not m:
+            continue
+        town, st = parts[-2], m.group(1)
+        # A short name is often an ordinary word ("Mobile"): only with its state.
+        out += [town] if len(town) > 6 else [f"{town}, {st}", f"{town} {st}"]
+    for e in p.get("all_emails") or []:
+        if str(e).lower().endswith(".edu"):
+            out.append(str(e).split("@")[1])
+    try:
+        born = datetime.date.fromisoformat(str(p.get("date_of_birth"))[:10])
+        out.append(born.strftime("%B %Y"))
+    except ValueError:
+        pass
+    return out
 
 
 def redact(text: str) -> str:
@@ -228,6 +257,46 @@ def scan_people(files, skip):
     return hits
 
 
+def _own_lines():
+    """{path: {line numbers}} this clone added since it left its upstream.
+
+    None means "check everything". The shipped repository is full of company
+    addresses and contact names, so for anyone but the maintainer a whole-tree
+    scan flags their own surname or city in files they never touched, and a gate
+    that always fails gets skipped. Only for a profile with shared_ledger false;
+    the maintainer's history is in those files, so theirs are all scanned.
+    Untracked files are absent here and are always scanned whole.
+    """
+    try:
+        if json.loads(PROFILE.read_text()).get("shared_ledger", True) is not False:
+            return None
+    except (OSError, ValueError):
+        return None
+
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=ROOT, capture_output=True,
+                              text=True, errors="replace", check=True).stdout
+
+    for upstream in ("@{upstream}", "origin/HEAD"):
+        try:
+            base = git("merge-base", "HEAD", upstream).strip()
+            diff = git("-c", "core.quotepath=off", "diff", "-U0",
+                       "--no-renames", "--no-ext-diff", "--src-prefix=a/",
+                       "--dst-prefix=b/", base)
+        except Exception:
+            continue
+        added, path = {}, None
+        for line in diff.splitlines():
+            if line.startswith("+++ "):
+                path = line[6:].rstrip("\t") if line.startswith("+++ b/") else None
+            elif line.startswith("@@") and path:
+                m = re.search(r"\+(\d+)(?:,(\d+))?", line)
+                start, n = int(m.group(1)), int(m.group(2) or 1)
+                added.setdefault(path, set()).update(range(start, start + n))
+        return added
+    return None
+
+
 def scan_tracked():
     """Return [(path, lineno, term)] for personal data in files git will publish.
 
@@ -275,8 +344,13 @@ def scan_tracked():
     # so the substring test can only skip lines the regex would also have skipped.
     pats = [(t, t.lower(), re.compile(r"(?<![A-Za-z])" + re.escape(t), re.I))
             for t in terms if len(t) > 4]
+    own = _own_lines() if terms else None
+    new_files = set(untracked)
     for f in files if terms else []:
         if f in skip:
+            continue
+        mine = None if own is None or f in new_files else own.get(f, set())
+        if mine is not None and not mine:
             continue
         fp = ROOT / f
         try:
@@ -288,6 +362,8 @@ def scan_tracked():
         if not cand:
             continue
         for i, line in enumerate(content.splitlines(), 1):
+            if mine is not None and i not in mine:
+                continue
             # The repository's own URL necessarily contains the owner's handle.
             # That is public by construction and not a leak we can fix here.
             if "github.com/" in line:
@@ -297,13 +373,13 @@ def scan_tracked():
                 if t_l not in line_l:
                     continue
                 # (?<![A-Za-z]) -- the term must not be the tail of a longer word.
-                # Without it "NATHAN" matches inside "Jonathan", and the gate fired
+                # Without it "DANIEL" matches inside "McDaniel", and the gate fired
                 # on a broker contact's own first name. A gate that cries wolf is a
                 # gate that eventually gets overridden, which is the failure mode
                 # 179 exists to prevent.
                 #
                 # Only the LEADING side is bounded, deliberately. A trailing bound
-                # would miss "[NAME]@..." and concatenated forms, and a miss
+                # would miss "danielsmith@..." and concatenated forms, and a miss
                 # here is far worse than a false positive.
                 if pat.search(line):
                     if f in allowed.get(t.lower(), ()):

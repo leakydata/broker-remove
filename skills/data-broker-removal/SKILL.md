@@ -113,8 +113,10 @@ These are not preferences. Do not negotiate them away because a broker insists.
 `captcha_blocked` `manual_required` `confirmed` `suppressed`
 `covered_by_sibling` `failed` `unreachable`
 
-Status lines inside the shipped playbooks and `data/removal_ledger.json` are the
-maintainer's history, never this user's.
+For a profile with `"shared_ledger": false`, the status lines inside the shipped
+playbooks and `data/removal_ledger.json` are the maintainer's history, never this
+user's. For the maintainer's own agents the ledger is live: run
+`sync_status.py --merge --apply` before choosing brokers.
 
 - `not_found` is a real result, not a failure — but only when the search was run
   on keys the broker actually indexes.

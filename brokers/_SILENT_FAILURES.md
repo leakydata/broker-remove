@@ -14237,10 +14237,10 @@ Pulling the other agent's commits, the redaction gate reported two errors:
 *(The real message names the value. It is redacted here for the obvious reason, which
 is itself the third finding in this entry — see below.)*
 
-Line 21 names **Jonathan**, the ListMatch contact who has been more helpful than almost
+Line 21 names the ListMatch contact who has been more helpful than almost
 anyone else in this project (§211).
 
-**His first name contains the subject's forename as a substring.** The scanner matched
+**Their first name contained one of the scanner's terms as a substring.** The scanner matched
 on that. No leak. Two false positives.
 
 ### Why this is worth fixing rather than shrugging at
@@ -14260,7 +14260,7 @@ annoyance.
 
     re.search(r"(?<![A-Za-z])" + re.escape(t), line, re.I)
 
-The term must not be the tail of a longer word. `Jonathan` no longer matches; a name at
+The term must not be the tail of a longer word. A longer name that merely contains it no longer matches; a name at
 the start of a token still does.
 
 **Only the leading side is bounded, and that is deliberate.** A trailing boundary would
@@ -23853,7 +23853,7 @@ is no protection at all.
 ### Fixed
 
 `scripts/redact.py` is no longer skipped. The four fragments it genuinely needs to
-quote — a forename that fired inside "Jonathan", two email local-parts, one
+quote — a forename that fired inside a longer one, two email local-parts, one
 concatenated form — are now **allowlist entries scoped to that single file**, each
 with the reason it is permitted. Any *new* value appearing in the scanner is caught
 like anywhere else. Two files remain skipped and both are defensible by
