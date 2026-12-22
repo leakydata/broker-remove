@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-22)
+- Current: `failed` (updated 2026-12-22)
+- 2026-12-22: Form submitted with the true state. An automatic refusal came within a minute: no applicable consumer privacy law in that state, request closed, and they keep a record of the request. The form offers every state but the answer depends on it. It also offers an appeal option.
 - 2026-12-22: OneTrust form, open to every state. It takes ONE request type per submission although the label says "type(s)". Filled as Patient and Data Deletion; the reCAPTCHA and Submit are left for the person. For do-not-sell, submit it a second time.
 
 ## Steps

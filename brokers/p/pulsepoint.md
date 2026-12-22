@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `acknowledged` (updated 2026-12-22)
+- 2026-12-22: Confirmed receipt and says it will finish within 30 days. For opt-outs it points to a separate web tool, which works per browser.
 - Note: 2026-12-22: First request sent to the address in its own privacy policy. The policy hides the address from scripts, so an ordinary page scan finds nothing.
 
 ## Steps

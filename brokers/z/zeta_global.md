@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-05)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Form submitted and the emailed confirmation link opened; the page says the request is confirmed. The form now accepts several request types at once: copy, email opt-out, deletion, do not sell or share, and sensitive data opt-out were all selected. The free-text box asks people not to put personal data in it.
 - Reference: `gmail:1a03f935fd6b9669`
 - Note: 2026-09-05 (§336): A MACRO THAT CONTRADICTS ITSELF IN THE SAME EMAIL. Zeta replied within twenty minutes: 'To request that we do not send you emails, get a copy of data linked to your email, or ask that data be deleted, please click here to fill out a request form... THESE REQUESTS CANNOT BE MADE THROUGH privacy@zetaglobal.com.' Then four lines later: 'If you can't find what you need using the links above, PLEASE CONTACT privacy@zetaglobal.com.' The same message says the address cannot process requests and that you should write to it when the route fails. A consumer blocked by the form is sent to the address that just told them it cannot help. TWO THINGS OF REAL VALUE IN IT ANYWAY: (1) they confirm TWO SEPARATE STORES -- 'some of the data we maintain is linked to your email address, and some is linked to cookies that may be present on your browser' -- which means the form request reaches only half, and the cookie half has its own route at zetaglobal.com/rights-request/; (2) A PHONE ROUTE EXISTS: 1.866.709.0840, offered to California residents, and a call is not gated by a CAPTCHA. NOT REPLYING: the macro explicitly rejects email as a channel, so a second letter would be volume rather than communication (§304). The form remains queued for handoff -- it is the only route their own message accepts, and the reCAPTCHA is the whole of what stands between the staged request and a filed one.
 

@@ -727,7 +727,7 @@
   "audiense": {
     "status": "submitted",
     "changed": "2026-10-10",
-    "via": "email"
+    "via": "web"
   },
   "audigent": {
     "status": "submitted",
@@ -1105,8 +1105,8 @@
     "via": "email"
   },
   "buxton": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-10",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "buyerlink": {
@@ -1995,7 +1995,7 @@
     "via": "email"
   },
   "datavant": {
-    "status": "captcha_blocked",
+    "status": "failed",
     "changed": "2026-12-22",
     "via": "web"
   },
@@ -2754,7 +2754,7 @@
     "via": "reply"
   },
   "first_beat_media": {
-    "status": "captcha_blocked",
+    "status": "submitted",
     "changed": "2026-12-22",
     "via": "web"
   },
@@ -3453,7 +3453,7 @@
   "identiq": {
     "status": "submitted",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "web"
   },
   "idi": {
     "status": "submitted",
@@ -4196,8 +4196,8 @@
     "via": "reply"
   },
   "liveintent": {
-    "status": "replied",
-    "changed": "2026-09-07",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "liveramp": {
@@ -6092,7 +6092,7 @@
     "via": "web"
   },
   "pulsepoint": {
-    "status": "submitted",
+    "status": "acknowledged",
     "changed": "2026-12-22",
     "via": "email"
   },
@@ -7259,7 +7259,7 @@
     "via": "email"
   },
   "t_mobile": {
-    "status": "captcha_blocked",
+    "status": "submitted",
     "changed": "2026-12-22",
     "via": "web"
   },
@@ -8383,9 +8383,9 @@
     "via": "reply"
   },
   "zeta_global": {
-    "status": "replied",
-    "changed": "2026-09-05",
-    "via": "email"
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "ziff_davis": {
     "status": "replied",

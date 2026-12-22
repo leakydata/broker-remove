@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-22)
-- 2026-12-22: Runs PhoneLookup.com, a reverse phone directory. Removal without an account goes through its contact form, topic Remove Listing. The form is filled; only the hCaptcha box and Submit are left for the person. No lookup was run, because the site publishes live searches.
+- Current: `submitted` (updated 2026-12-22)
+- Note: 2026-12-22: Contact form (Remove Listing) sent after the person ticked the hCaptcha; the page confirmed the message was sent and says it answers within 24 hours.
 
 ## Steps
 
