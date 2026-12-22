@@ -8,14 +8,15 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-22)
-- Note: 2026-12-22: standard answer telling the person to log in and delete the account. Replied that no account is known, and asked them to check the listed addresses, delete non-account data and opt out of sale.
+- Current: `manual_required` (updated 2026-12-22)
+- Note: 2026-12-22: they searched the addresses and found one account under an older email address. Only the account holder can delete it, after signing in and entering an emailed code. Personal data goes with it, apart from purchase records and proof of the request.
 
 ## Steps
 
 1. **Email privacy@poshmark.com.** A person answered the same day and gave a case number.
 2. **If you have an account,** delete it yourself at https://poshmark.com/account/delete . They send a code to the email address on file. Pending sales or a balance block the deletion.
-3. **If you have no account,** say so again in the same thread and ask them to search your email addresses.
+3. **If you know of no account,** say so again in the same thread and list all your email addresses. They search them and tell you which one has an account.
+4. **Then delete that account yourself.** They will not do it for you.
 
 ## Gotchas
 

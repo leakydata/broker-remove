@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-12-22)
+- Current: `submitted` (updated 2026-12-22)
 - Reference: `8TC7CF67H3`
-- Note: 2026-12-22 CORRECTION: the email link is not confirmed yet. The request was submitted, but the OneTrust confirmation page showed an error (Portal is temporarily unavailable) and a retry timed out on their server. Open the link again until a confirmation text appears.
+- Note: 2026-12-22: email link confirmed after the OneTrust outage ended. The page says: Your request is confirmed. Deletion request is now with Viant.
 
 ## Steps
 

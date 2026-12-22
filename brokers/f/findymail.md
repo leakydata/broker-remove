@@ -1,31 +1,27 @@
 # Findymail
 
-- **Email:** [named individual]@findymail.com (verified)
+- **Email:** privacy@findymail.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** findymail.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to valentin@findymail.com (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
-
+- Current: `replied` (updated 2026-12-22)
+- Note: 2026-12-22: personal addresses are never stored, because work addresses are generated on request. Offered a permanent suppression list for work addresses, and needs a LinkedIn URL to find a phone record. Sent the URL and a closed institutional address the same day.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Email privacy@findymail.com.** The first request went to a named contact, and the person who answered three days later copied this address.
+2. **Send work email addresses, past and present.** They go on a permanent suppression list. Personal addresses such as Gmail are never stored.
+3. **Send your LinkedIn profile URL** if you want a phone number removed. It is the only way they can find a phone record.
 
 ## Gotchas
 
 B2B/contact-enrichment company. Letter noted the subject has no current employer address or public professional profile URL to supply, and asked them to search whatever employment/business-affiliation history they hold, including any constructed (guessed) address patterns, per `_CATEGORY_VARIANTS.md`'s B2B guidance.
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Work addresses are generated on request, not stored,** so there is usually nothing to delete. The suppression list is what helps.
+- **Copies already sold are not followed up.** They keep no record of which customer received an address.
 
 ## Verification
 

@@ -29789,6 +29789,11 @@ right — the other agent may have a confirmation this session has never seen. T
 guard does not decide that. It surfaces it, and says what would settle it: if
 the ledger is right, the other agent should re-publish with today's date.
 
+**Same-day corrections still lost until 2026-12-22.** Dates carry no time, so a row
+moved `submitted` -> `email_pending` within minutes tied with the ledger and was
+reverted. The merge now also holds back when the row's own history already passed
+through the ledger's status on or after the ledger's date.
+
 **All three of 451, 451a and 451b were one migration's blast radius**, and all
 three presented as silence: a checker producing 1,492 findings, a merge producing
 0, and an adoption producing two confident falsehoods. None of them raised an

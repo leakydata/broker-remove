@@ -1045,9 +1045,9 @@
     "via": "email"
   },
   "brightquery": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "brightswipe": {
     "status": "submitted",
@@ -2045,9 +2045,9 @@
     "via": "email"
   },
   "dealmachine": {
-    "status": "submitted",
+    "status": "suppressed",
     "changed": "2026-12-22",
-    "via": "web"
+    "via": "reply"
   },
   "decide": {
     "status": "not_found",
@@ -2714,9 +2714,9 @@
     "via": "email"
   },
   "findymail": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "finfind_ltd_t_a_pomanda": {
     "status": "not_found",

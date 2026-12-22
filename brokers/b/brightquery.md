@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to [named individual]@brightquery.com (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `acknowledged` (updated 2026-12-22)
+- Note: 2026-12-22: confirmed receipt. Will review and write again, and asks people not to send ID or SSN by email.
 
 ## Steps
 

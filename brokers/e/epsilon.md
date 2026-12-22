@@ -156,7 +156,7 @@ missing, that is why.
 
 - Current: `submitted` (updated 2026-12-22)
 - Reference: `ZDA5PYJ9QH`
-- Note: 2026-12-22 CORRECTION: the repeat deletion request sent today still needs its email link. The OneTrust confirmation page showed an error twice (Portal is temporarily unavailable), so open the link again until a confirmation text appears. The status stays submitted because the summer request was confirmed.
+- Note: 2026-12-22: email link confirmed after the OneTrust outage ended. The page says: Your request is confirmed. This repeat deletion request is meant to reach the Lotame data too.
 
 ## Who they are, and how to reach them
 

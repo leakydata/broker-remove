@@ -260,7 +260,16 @@ def main():
             # downgrades.
             ours_at = last_change(rec)
             theirs_at = (entry.get("changed") or "")[:10]
-            if ours_at and theirs_at and ours_at > theirs_at:
+            # Dates carry no time, so a correction made on the SAME day ties and
+            # used to lose: on 2026-12-22 `viant` went submitted ->
+            # email_pending within minutes, and the next merge put `submitted`
+            # back. If our own history already passed through the ledger's
+            # status on or after its date, the ledger is telling us something we
+            # knew before we changed it.
+            knew_it = any(h.get("status") == entry["status"]
+                          and theirs_at and (h.get("at") or "")[:10] >= theirs_at
+                          for h in rec.get("history", []))
+            if ours_at and theirs_at and (ours_at > theirs_at or knew_it):
                 skipped_newer.append(
                     f"{bid} ({rec.get('status')} here {ours_at}, "
                     f"{entry['status']} in the ledger {theirs_at})")

@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `suppressed` (updated 2026-12-22)
 - Reference: `ab45c1f5-fd7e-4813-930b-d5a73bc75f3e`
-- Note: 2026-12-22: Deletion request for the whole profile submitted on its removal page and verified by email and text code. A person will process it within 45 days.
+- Note: 2026-12-22: answered within three hours. Main email address and phone number removed and suppressed. No contact profile was found for them, so no property links were changed. Other email addresses each need their own request and emailed code.
 
 ## Steps
 
@@ -19,10 +19,13 @@
 3. **Enter name, email and phone.** Phone is required for "My profile" and optional for "My email".
 4. **Agree to the one-time code** by text or automated call. It is only used to check the request.
 5. **List former addresses and other emails** in Additional Information, and ask to be unlinked from every property.
-6. **Submit, then complete the email and text checks.** No account is needed.
+6. **Submit, then complete the email and text checks.** No account is needed. The emailed code expires in 10 minutes.
+7. **Repeat for every other email address,** choosing "My email". Phone can stay empty.
 
 ## Gotchas
 
+- **Extra addresses in Additional Information are not processed.** On 2026-12-22 they acted only on the verified email and phone, and asked for a separate request for each other address.
+- **The answer can be quick.** It came in under three hours.
 - **No CAPTCHA was visible** when the page was filled in on 2026-12-22. The text code is the step that needs the person.
 - **The support address answers with an AI assistant first.** It passed the request to a person, who pointed to the page above.
 

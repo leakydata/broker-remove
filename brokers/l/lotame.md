@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-12-22)
+- Current: `submitted` (updated 2026-12-22)
 - Reference: `ZDA5PYJ9QH`
-- Note: 2026-12-22 CORRECTION: covered by the Epsilon portal request, whose email link is not confirmed yet because of a OneTrust error. Open the link again.
+- Note: 2026-12-22: covered by the deletion request sent through the Epsilon portal, whose email link is now confirmed.
 
 ## Steps
 
