@@ -872,6 +872,11 @@
     "changed": "2026-09-01",
     "via": "email"
   },
+  "big_bend_transit": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "big_village": {
     "status": "submitted",
     "changed": "2026-08-17",
@@ -1954,6 +1959,11 @@
     "changed": "2026-08-28",
     "via": null
   },
+  "dealersocket": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "dealerx": {
     "status": "submitted",
     "changed": "2026-08-17",
@@ -2981,15 +2991,20 @@
     "changed": "2026-08-20",
     "via": "email"
   },
+  "govqa": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "govwarrantsearch_org": {
     "status": "covered_by_sibling",
     "changed": "2026-09-07",
     "via": "web"
   },
   "granicus": {
-    "status": "unreachable",
-    "changed": "2026-10-17",
-    "via": "web"
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "graph8": {
     "status": "confirmed",
@@ -3350,9 +3365,19 @@
     "changed": "2026-11-17",
     "via": null
   },
+  "iheartmedia": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "illinois_arrests": {
     "status": "covered_by_sibling",
     "changed": "2026-09-07",
+    "via": "web"
+  },
+  "illinois_prison_talk": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "illinoiscourtrecords_us": {
@@ -3755,6 +3780,11 @@
     "changed": "2026-09-30",
     "via": "email"
   },
+  "knsee_com": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "kochava": {
     "status": "submitted",
     "changed": "2026-11-16",
@@ -3890,9 +3920,9 @@
     "via": "email"
   },
   "lemlist": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": null
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "lender_feed_lc": {
     "status": "submitted",
@@ -4863,11 +4893,6 @@
     "via": "web",
     "supplemented": true
   },
-  "north_data": {
-    "status": "submitted",
-    "changed": "2026-12-22",
-    "via": "email"
-  },
   "north_dakota_arrests": {
     "status": "covered_by_sibling",
     "changed": "2026-09-07",
@@ -4877,6 +4902,11 @@
     "status": "unreachable",
     "changed": "2026-12-22",
     "via": "web"
+  },
+  "north_data": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "northcarolinaarrests_org": {
     "status": "submitted",
@@ -5098,9 +5128,9 @@
     "via": "web"
   },
   "opencorporates": {
-    "status": "submitted",
+    "status": "replied",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "reply"
   },
   "opendatausa": {
     "status": "unreachable",
@@ -5560,6 +5590,11 @@
     "changed": "2026-08-19",
     "via": "email"
   },
+  "poshmark": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "possiblenow": {
     "status": "submitted",
     "changed": "2026-08-19",
@@ -5780,6 +5815,11 @@
     "status": "submitted",
     "changed": "2026-09-18",
     "via": null
+  },
+  "publicrecordsreviews": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "publicrecordssearcher_com": {
     "status": "submitted",
@@ -6129,6 +6169,11 @@
     "changed": "2026-09-17",
     "via": "email"
   },
+  "reverselookups_org": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "reversephone": {
     "status": "not_found",
     "changed": "2026-10-21",
@@ -6187,6 +6232,11 @@
   "rmt_labs": {
     "status": "submitted",
     "changed": "2026-12-21",
+    "via": "email"
+  },
+  "robokiller": {
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "roc_advertising": {
@@ -6260,9 +6310,9 @@
     "via": "email"
   },
   "salesblink": {
-    "status": "submitted",
+    "status": "replied",
     "changed": "2026-12-22",
-    "via": "web"
+    "via": "reply"
   },
   "saleseer": {
     "status": "submitted",
@@ -6504,6 +6554,11 @@
     "changed": "2026-08-20",
     "via": "web"
   },
+  "shortlyst": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "signalhire": {
     "status": "confirmed",
     "changed": "2026-09-24",
@@ -6609,6 +6664,11 @@
     "status": "submitted",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "solar_investments": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "soundcloud_global_limited_co_kg": {
     "status": "replied",
@@ -7078,6 +7138,11 @@
     "status": "confirmed",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "the_verge": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "thepublicindex": {
     "status": "submitted",
@@ -7925,6 +7990,11 @@
     "status": "replied",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "yesleads": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "yieldmo": {
     "status": "not_found",

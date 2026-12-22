@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `replied` (updated 2026-12-22)
+- 2026-12-22: A named agent declined the request: SalesBlink has no B2B database, and it asked for proof that it sells the data. The answer looks right for SalesBlink's own sending tool. The same company, FutureBlink Inc., runs YesLeads, which advertises a large B2B contact database, and SalesBlink's policy names marketing lists and databases as sources. The reply pointed to both pages, claimed no sighting of a record, and asked only for a check of SalesBlink's own marketing lists.
 - 2026-12-22: B2B lead database. The privacy policy sends data requests to its contact page, which is a live chat with no published email address. The chat asks for an email address and a message, with no CAPTCHA. The deletion and do-not-sell request went in there. The automatic reply said it is a data-protection matter, had been passed to a teammate, and would be answered by email the same business day.
 
 ## Steps

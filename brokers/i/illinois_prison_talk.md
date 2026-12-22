@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `covered_by_sibling` (updated 2026-12-22)
+- 2026-12-22: A BeenVerified advert. The name search opens beenverified.com with an affiliate code and shows no record of its own. BeenVerified was handled separately. The site's own removal page takes a name and page address by email, but there is no page here to name.
 
 ## Steps
 

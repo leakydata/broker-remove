@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19)
+- Current: `suppressed` (updated 2026-12-22)
+- 2026-12-22: The privacy team answered that the email addresses and the phone number supplied are now on its privacy list, which stops customers from reaching them through its tools. It says it keeps no contact database of its own, and searches partner tools when a customer asks. It offered to add more details, so the older addresses, older numbers and the public profile link were sent the same day, with a question on whether a search by name or profile link is stopped too.
 - Note: Sent statutory deletion/opt-out letter to privacy@lempire.co (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
 
 
