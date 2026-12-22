@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `failed` (updated 2026-12-22)
+- 2026-12-22: All three addresses in its policy bounced: privacy@ and support@ on its own domain, and a Gmail account that does not exist. Nothing was delivered. No other contact route found yet.
 - 2026-12-22: The privacy address in its own policy bounced (550 5.4.1, recipient rejected). Sent again to the support address listed beside it.
 
 ## Steps

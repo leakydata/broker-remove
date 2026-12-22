@@ -30609,7 +30609,7 @@
    "name": "Publicrecordscenter",
    "domain": "publicrecordscenter.org",
    "priority": 1,
-   "method": "email",
+   "method": "unknown",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery_directory 2026-09-12",
@@ -30619,9 +30619,9 @@
    "country": "United States",
    "category_hint": "People Search",
    "email_verified": false,
-   "email_verified_by": "published_general_mailbox",
-   "email_to": "publicrecordscenter1@gmail.com",
-   "notes": "The privacy@ and support@ addresses in its own policy are both rejected by its mail server (550 5.4.1). The policy also lists this Gmail address."
+   "email_verified_by": "hard_bounce",
+   "email_to": null,
+   "notes": "No working contact found. Its policy lists three addresses (privacy@ and support@ on its own domain, and publicrecordscenter1@gmail.com) and all three bounced on 2026-12-22. It looks like an ad page that sends visitors to paid reports."
   },
   {
    "id": "publicrecordsreviews",

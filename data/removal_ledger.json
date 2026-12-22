@@ -5671,7 +5671,7 @@
     "via": "reply"
   },
   "publicrecordscenter": {
-    "status": "submitted",
+    "status": "failed",
     "changed": "2026-12-22",
     "via": "email"
   },
