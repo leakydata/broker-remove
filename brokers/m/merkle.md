@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-16)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: A comment was added to the Dentsu portal request on 2026-09-16 and never recorded here. The time to respond was extended on 2026-08-26. Now past the period and past a 45-day extension, so wrote to the Dentsu Americas data protection mailbox, which answered as a person in August, asking what the comment says and whether the deletion is done.
 - Reference: `8N6KVXVA3C`
 - Note: assessments@dentsu.com, 2026-09-16 18:06 UTC: "A comment has been added
   to your request. Please click the button below to access your request in the

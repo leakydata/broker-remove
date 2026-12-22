@@ -1,14 +1,15 @@
 # PeekYou
 
-- **Opt-out:** https://www.peekyou.com/about/contact/optout/
-- **Email:** info@peekyou.com (verified)
-- **Method:** web_form — Web form.
+- **Opt-out:** none. The site is gone
+- **Email:** none. The domain was transferred by court order; see Status
+- **Method:** none
 - **Domain:** peekyou.com
 - **Priority: 4.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: THE SITE IS GONE. The domain was handed to Atlas Data Privacy Corporation after a New Jersey lawsuit and shows only a notice. No listings are served. The two letters to the old address got no answer, and mail there no longer reaches the operator. Atlas says it received no broker data and cannot delete anything.
 - Note: 2026-11-16 CHASED: 85 days of total silence since the 23 August letter. Sent a one-line chase in-thread asking whether a record was found and, if so, that it was deleted and suppressed, with the fallback clause for state-coverage pushback.
 - Earlier: Recovered from the committed playbook brokers/p/peekyou.md, because the ledger carries no notes and this row's status had no evidence behind it: Statutory opt-out/deletion email sent 2026-08-23, category-tailored.
 

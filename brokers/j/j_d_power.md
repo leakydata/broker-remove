@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: OneTrust sent "Your Privacy Request Needs Attention" for four requests on 2026-09-17 and for four more on 2026-12-22. The September notices were missed until today. The notices do not say what the comment is; reading it needs the portal, which has an image CAPTCHA and an emailed code. Wrote again to the privacy mailbox, past the 45-day period, asking for the comment text and a decision by email.
 - Note: Recovered from the committed playbook brokers/j/j_d_power.md, because the ledger carries no notes and this row's status had no evidence behind it: No note in the playbook; its status line records `submitted` as of 2026-08-18. That is the whole of the evidence for this row.
 
 ## Steps

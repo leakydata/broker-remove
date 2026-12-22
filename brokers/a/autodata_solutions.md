@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Same mailbox as J.D. Power, which now has eight portal requests with unread comments. Asked there for the text and a decision.
 - Note: 2026-08-29 COVERED BY CANONICAL (SILENT_FAILURES 177). duplicate_of=j_d_power, and both rows carry the identical address jdpowerprivacy@jdpa.com -- so a letter was sent to this exact address for the canonical row 'j_d_power' (submitted). Not a separate send: the mailbox has the request, and whether the company files it under one brand name or the other is internal to them. Status set here so the queue stops offering a second letter to an address that already has one. NOT marked confirmed -- no confirmation was received for this row.
 
 ## Steps

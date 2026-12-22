@@ -1,14 +1,15 @@
 # ReHold
 
-- **Opt-out:** https://rehold.com/optout
-- **Email:** support@rehold.com (verified)
-- **Method:** web_form — Web form.
+- **Opt-out:** none. The site is gone
+- **Email:** none. The domain was transferred by court order; see Status
+- **Method:** none
 - **Domain:** rehold.com
 - **Priority: 3.**
 
 ## Status
 
-- Current: `unreachable` (updated 2026-08-17)
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: The domain resolves again, but only to a court-transfer notice from Atlas Data Privacy Corporation. No listings are served and there is nothing to opt out of. It was part of the Radaris group.
 - Reference: `gmail:1a006814404c044f`
 - Note: HARD BOUNCE - DNS failure: 'the domain rehold.com couldn't be found'. Not a bad mailbox; the domain itself does not resolve. Site appears defunct. Distinct from a 550 (address not found) which means the domain lives but the mailbox does not.
 

@@ -48,6 +48,7 @@ import subprocess
 import sys
 import urllib.error
 import urllib.request
+from html import unescape
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -226,6 +227,23 @@ def fetch(url, timeout=12):
         return None, False
 
 
+# A people-search domain can be handed to somebody else by a court. The new owner
+# puts up a notice, and the notice carries the new owner's address -- which this
+# script once recorded as the broker's own verified opt-out contact. A letter
+# sent there gives a full identifier set to a company that holds no record.
+SEIZED = re.compile(r"domain has been transferred by court order|"
+                    r"transferred to Atlas Data Privacy|"
+                    r"is now controlled by Atlas Data Privacy", re.I)
+
+
+def page_text(html):
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", html)))
+
+
+class DomainSeized(Exception):
+    """The domain now shows a court-transfer notice, not the broker's site."""
+
+
 def emails_on_site(domain):
     """Every plausible address published across the broker's privacy/contact pages.
 
@@ -240,6 +258,8 @@ def emails_on_site(domain):
             if html is None:
                 continue
             served = True
+            if SEIZED.search(page_text(html)):
+                raise DomainSeized(domain)
             for m in EMAIL_RE.findall(html):
                 if not NOISE.search(m) and len(m) < 80:
                     found.add(m.lower().rstrip("."))
@@ -371,7 +391,12 @@ def check(b):
                           "the expensive error")
         return out
 
-    found, answered, served = emails_on_site(domain)
+    try:
+        found, answered, served = emails_on_site(domain)
+    except DomainSeized:
+        out["verdict"] = "SEIZED"
+        out["why"] = "the domain shows a court-transfer notice; there is no operator here"
+        return out
     out["found"] = sorted(found)[:8]
     if not answered:
         # DNS resolved, so the domain exists and somebody registered it -- but
@@ -426,7 +451,11 @@ def check(b):
         # refusing; nobody had looked up where to send the letter. The email
         # queue reported "0 brokers still to contact", which was true of the
         # queue and false of the world.
-        if current:
+        if current and not same:
+            # Never swap a recorded address for one at another company. If that
+            # is an acquisition, a person can confirm it and change the row.
+            out["verdict"] = "OFFDOMAIN_LEAD"
+        elif current:
             out["verdict"] = "REPLACE"
         elif not same:
             # Nothing on the broker's own domain -- the only addresses published
@@ -630,6 +659,16 @@ def main():
             b["email_alt"] = r["proposed"]
             b["email_verified"] = False
             b["email_verified_by"] = None
+        elif r["verdict"] == "SEIZED":
+            if b.get("email_verified_by") not in (None, "domain_seized"):
+                b["email_verified_was"] = b["email_verified_by"]
+            b["email_to"] = ""
+            b["email_verified"] = False
+            b["email_verified_by"] = "domain_seized"
+            b["method"] = "unknown"
+            b["optout_url"] = ""
+        elif r["verdict"] == "OFFDOMAIN_LEAD":
+            continue              # printed above for a person to check
         elif r["verdict"] == "BLOCKED":
             # The site is alive and simply refuses us. That says nothing about
             # whether the address works, so leave the existing flag untouched.

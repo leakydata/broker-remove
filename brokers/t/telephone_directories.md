@@ -1,14 +1,15 @@
 # Telephone Directories
 
-- **Opt-out:** https://www.telephonedirectories.us/Edit_Records
-- **Email:** support@telephonedirectories.us (verified)
-- **Method:** web_form — Web form.
+- **Opt-out:** none. The site is gone
+- **Email:** none. The domain was transferred by court order; see Status
+- **Method:** none
 - **Domain:** telephonedirectories.us
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: THE SITE IS GONE. The domain now shows a notice that a New Jersey court transferred it to Atlas Data Privacy Corporation, after a default judgment on 2025-11-14 under Daniel's Law. No listings are served. Do not write to the old support address: mail to this domain no longer reaches the old operator. The database itself may still exist elsewhere.
 - Note: Sent 2026-08-20 06:45 UTC to support@telephonedirectories.us (confirmed on site). People-search index; their own meta description claims 'more than 500 million records in the US' searchable by name, phone, address or email, 'updated to 2026'. Used that self-description as the argument: 'updated to 2026' is an admission of periodic re-ingest, which is exactly why a point-in-time deletion is undone by the next cycle while the confirmation email reads the same either way. Three asks - search all identifiers not just current; confirm removal reaches my name on OTHER people's listings as a related person (indexed independently of my own profile); suppression rather than one-time removal. Also asked for noindex on any page carrying the name.
 
 ## Steps

@@ -9,6 +9,20 @@
   search (results went 4 → 3; the subject's record is gone).
 - **Priority: 5.**
 
+## Update 2026-12-22: radaris.com no longer reaches the operator
+
+- A New Jersey court transferred the domain. The new holder, Atlas Data Privacy
+  Corporation, wrote on 2026-10-07 that it controls only the domain name, received
+  no personal information from any broker, and cannot delete anything.
+- **Do not use the wizard, the phone-in steps or any `@radaris.com` address
+  below.** They are kept as history of how removal worked before the transfer.
+- Fourteen related domains show the same court notice today, including
+  `rehold.com`, `trustoria.com`, `centeda.com`, `dataveria.com` and `clubset.com`.
+- Still running: `radaris.de`, with its own form at `radaris.de/ng/page/contact`.
+  `radaris.net` was reported still serving profiles in September; it returns a
+  Cloudflare "you have been blocked" page here, so that is unchecked.
+- `veripages.com` was reported to belong to the same group and was not transferred.
+
 ## The flow does work — but the timing misleads
 
 **Correction to an earlier version of this file.** It previously stated that

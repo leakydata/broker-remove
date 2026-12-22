@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-26)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: The site returns a Cloudflare "you have been blocked" page to a normal browser here, yet support will only act on a profile URL. Wrote back past the 45-day period, said so, and asked them to search on the identifiers already supplied. Reported to belong to the Radaris group, but its domain was not transferred.
 - Reference: `gmail:1a03d9ebd6db6258`
 - Note: 2026-08-26: supplementary letter sent with the four late email addresses, six prior postal addresses and three prior phone numbers. Framed as completing the request already on file, not a new one. Asked them to enumerate the identifiers searched.
 

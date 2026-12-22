@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `unreachable` (updated 2026-08-20)
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: The domain resolves again, but only to a court-transfer notice from Atlas Data Privacy Corporation. No listings are served and there is nothing to opt out of. It was part of the Radaris group.
 - Note: Domain resolves to nothing: NS delegated to nsone.net but NO A record and NO MX (2026-08-20). Site does not load and the domain accepts no mail. Not a bot block - there is no host to block.
 
 ## Steps

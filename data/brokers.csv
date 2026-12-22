@@ -13,7 +13,7 @@ liveramp,LiveRamp,liveramp.com,5,web_form,https://liveramp.com/privacy/my-privac
 mylife,MyLife,mylife.com,5,email,https://www.mylife.com/ccpa/index.pubview,membersupport@mylife.com,filed,brokers/m/mylife.md
 people_data_labs,People Data Labs,peopledatalabs.com,5,web_form,https://www.peopledatalabs.com/do-not-sell-or-share,,none,brokers/p/people_data_labs.md
 peoplefinders,PeopleFinders,peoplefinders.com,5,web_form,https://www.peoplefinders.com/opt-out,customercare@peoplefinders.com,none,brokers/p/peoplefinders.md
-radaris,Radaris,radaris.com,5,account_required,https://radaris.com/data_privacy_center,removals@radaris.com,delivered,brokers/r/radaris.md
+radaris,Radaris,radaris.com,5,unknown,,,none,brokers/r/radaris.md
 spokeo,Spokeo,spokeo.com,5,web_form,https://www.spokeo.com/optout,legal@spokeo.com,filed,brokers/s/spokeo.md
 transunion,TransUnion,transunion.com,5,web_form,https://www.transunion.com/consumer-privacy,privacy@transunion.com,filed,brokers/t/transunion.md
 truepeoplesearch,TruePeopleSearch,truepeoplesearch.com,5,web_form_captcha,https://www.truepeoplesearch.com/removal,privacy@truepeoplesearch.com,filed,brokers/t/truepeoplesearch.md
@@ -39,7 +39,7 @@ lusha,Lusha,lusha.com,4,web_form,https://lusha.com/privacy,legal@lusha.com,filed
 melissa,Melissa Data,melissa.com,4,web_form,https://www.melissa.com/privacy,compliance@melissa.com,filed,brokers/m/melissa.md
 nuwber,Nuwber,nuwber.com,4,web_form,https://nuwber.com/removal/link,support@nuwber.com,delivered,brokers/n/nuwber.md
 optoutprescreen,OptOutPrescreen (credit offers),optoutprescreen.com,4,web_form,https://www.optoutprescreen.com/,,none,brokers/o/optoutprescreen.md
-peekyou,PeekYou,peekyou.com,4,web_form,https://www.peekyou.com/about/contact/optout/,info@peekyou.com,filed,brokers/p/peekyou.md
+peekyou,PeekYou,peekyou.com,4,unknown,,,none,brokers/p/peekyou.md
 pipl,Pipl,pipl.com,4,web_form,https://pipl.com/personal-information-removal-request,privacy@pipl.com,published,brokers/p/pipl.md
 plaid,Plaid,my.plaid.com,4,web_form,https://my.plaid.com/data-subject-request-form,,none,brokers/p/plaid.md
 rocketreach,RocketReach,rocketreach.co,4,web_form,https://rocketreach.co/privacy,privacy@rocketreach.co,published,brokers/r/rocketreach.md
@@ -69,7 +69,7 @@ equimine_propstream,Equimine (PropStream),propstream.com,3,web_form,https://www.
 exact_data,Exact Data,data-axle.com,3,email,,privacy@exactdata.com,filed,brokers/e/exact_data.md
 eyeota,Eyeota,eyeota.com,3,web_form,https://www.eyeota.com/how-to-opt-out,privacy@eyeota.com,filed,brokers/e/eyeota.md
 firecrawl,Firecrawl,firecrawl.dev,3,email,,support@firecrawl.dev,replied,brokers/f/firecrawl.md
-golookup,GoLookUp,golookup.com,3,web_form,https://golookup.com/optout,support@atlas.net,published,brokers/g/golookup.md
+golookup,GoLookUp,golookup.com,3,unknown,,,none,brokers/g/golookup.md
 healthverity,HealthVerity (includes Symphony Health),healthverity.com,3,email,,privacy@healthverity.com,published,brokers/h/healthverity.md
 homemetry,Homemetry,homemetry.com,3,web_form,https://homemetry.com/optout,,none,brokers/h/homemetry.md
 idtrue,IDTrue,idtrue.com,3,web_form,https://www.idtrue.com/optout,,none,brokers/i/idtrue.md
@@ -85,7 +85,7 @@ ownerly,Ownerly,ownerly.com,3,web_form,https://www.ownerly.com/optout,privacy@ow
 peoplesearchnow,PeopleSearchNow,peoplesearchnow.com,3,web_form,https://www.peoplesearchnow.com/opt-out,support@peoplesearchnow.zendesk.com,delivered,brokers/p/peoplesearchnow.md
 publicrecordsnow,PublicRecordsNow,publicrecordsnow.com,3,web_form,https://www.publicrecordsnow.com/optout/,,none,brokers/p/publicrecordsnow.md
 quantcast,Quantcast,quantcast.com,3,web_form,https://www.quantcast.com/privacy-choices/,dpo@quantcast.com,published,brokers/q/quantcast.md
-rehold,ReHold,rehold.com,3,web_form,https://rehold.com/optout,support@atlas.net,published,brokers/r/rehold.md
+rehold,ReHold,rehold.com,3,unknown,,,none,brokers/r/rehold.md
 snov_io,Snov.io,snov.io,3,web_form,https://snov.io/do-not-sell-my-personal-information,v.budkevych@snov.io,filed,brokers/s/snov_io.md
 spydialer,SpyDialer,spydialer.com,3,web_form,https://www.spydialer.com/optout.aspx,info@spydialer.com,filed,brokers/s/spydialer.md
 teads,Teads,privacy-policy.teads.com,3,web_form,https://privacy-policy.teads.com,dpo@teads.com,filed,brokers/t/teads.md
@@ -340,7 +340,7 @@ contentgine,Contentgine Inc.,contentgine.com,2,email,,paul@contentgine.com,filed
 contractorscalifornia_org,Contractorscalifornia Org,contractorscalifornia.org,2,web_form,http://www.contractorscalifornia.org/about#contact,contact@licensedata.org,delivered,brokers/c/contractorscalifornia_org.md
 converge,Converge,convergemarketing.com,2,email,,privacy@convergemarketing.com,filed,brokers/c/converge.md
 convex,Convex,convexlabs.io,2,email,,support@convexlabs.io,delivered,brokers/c/convex.md
-corporationwiki,Corporationwiki,corporationwiki.com,2,web_form,https://www.corporationwiki.com/profiles/public,support@atlas.net,published,brokers/c/corporationwiki.md
+corporationwiki,Corporationwiki,corporationwiki.com,2,unknown,,,none,brokers/c/corporationwiki.md
 costar_realty_information,"CoStar Realty Information, Inc.",costar.com,2,email,,globalprivacyinbox@costar.com,filed,brokers/c/costar_realty_information.md
 courtcasefinder,Courtcasefinder,courtcasefinder.com,2,web_form,https://courtcasefinder.com/optout,privacy@courtcasefinder.com,delivered,brokers/c/courtcasefinder.md
 courtrecords_us,Courtrecords Us,courtrecords.us,2,web_form,https://courtrecords.us/optout/,privacy@courtrecords.us,delivered,brokers/c/courtrecords_us.md
@@ -360,7 +360,7 @@ customers_ai,Customers.ai,customers.ai,2,email,,invoices@customers.ai,filed,brok
 cyberbackgroundchecks_com_advancedbackgroundchecks_com_fastb,CyberBackgroundChecks.com; AdvancedBackgroundChecks.com; FastBackgroundCheck.com; PeopleSearchNow.com; Phonebooks.com; SearchPeopleFree.com; SmartBackgroundChecks.com; USA-People-Search.com; USPhoneBook.com; FastPeopleSearch.com,mtalley.zendesk.com,2,email,,privacy@mtalley.zendesk.com,filed,brokers/c/cyberbackgroundchecks_com_advancedbackgroundchecks_com_fastb.md
 cyndx,Cyndx,cyndx.com,2,email,,privacy@cyndx.com,none,brokers/c/cyndx.md
 d_dots,D Dots,ddotslab.com,2,email,,support@ddotslab.com,published,brokers/d/d_dots.md
-dallas_computer_services,"Dallas Computer Services, Inc",dcsinfosys.com,2,email,,kgraves@dcsinfosys.com,published,brokers/d/dallas_computer_services.md
+dallas_computer_services,"Dallas Computer Services, Inc",dcsinfosys.com,2,email,,privacy@dcsinfosys.com,replied,brokers/d/dallas_computer_services.md
 data247_ezcnam,"Data247,  EZCNAM",logictree.com,2,email,,marc@logictree.com,filed,brokers/d/data247_ezcnam.md
 data_decisions,Data Decisions Group,datadecisionsgroup.com,2,email,,privacy@datadecisionsgroup.com,filed,brokers/d/data_decisions.md
 data_delivers,Data Delivers,datadelivers.com,2,web_form,https://datadelivers.com/do-not-sell-or-share-personal-information,privacy@datadelivers.com,delivered,brokers/d/data_delivers.md
@@ -1146,7 +1146,7 @@ targetsmart_communications,TargetSmart Communications LLC,privacy.targetsmart.co
 tauxbe_data,Tauxbe Data Inc.,tauxbe.com,2,email,,solutions@tauxbe.com,published,brokers/t/tauxbe_data.md
 td_cowen,Td Cowen,cowen.com,2,email,,kyberccpa@cowen.com,none,brokers/t/td_cowen.md
 telefi,Telefi,telefi.app,2,email,,ccpa@telefi.app,none,brokers/t/telefi.md
-telephone_directories,Telephone Directories,telephonedirectories.us,2,web_form,https://www.telephonedirectories.us/Edit_Records,support@telephonedirectories.us,published,brokers/t/telephone_directories.md
+telephone_directories,Telephone Directories,telephonedirectories.us,2,unknown,,,none,brokers/t/telephone_directories.md
 telesign,Telesign Corporation,telesign.com,2,email,,california-opt-out@telesign.com,filed,brokers/t/telesign.md
 telgrow,Telgrow LLC,telgrow.ai,2,email,,jb@telgrow.ai,published,brokers/t/telgrow.md
 tennessee_arrests,Tennessee Arrests,tennesseearrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/t/tennessee_arrests.md
@@ -1182,7 +1182,7 @@ true_opulence,True Opulence Corporation,trueopulence.com,2,email,,info@trueopule
 truedata,TrueData,truedata.co,2,email,,privacy@truedata.co,filed,brokers/t/truedata.md
 truepeoplesearch_net,Truepeoplesearch Net,truepeoplesearch.net,2,web_form,https://truepeoplesearch.net/remove-my-info,support@truepeoplesearch.net,published,brokers/t/truepeoplesearch_net.md
 trust_will,Trust & Will,trustandwill.com,2,email,,privacy@hugelegaltech.com,filed,brokers/t/trust_will.md
-trustoria,Trustoria,trustoria.com,2,web_form,https://trustoria.com/control/privacy,support@atlas.net,published,brokers/t/trustoria.md
+trustoria,Trustoria,trustoria.com,2,unknown,,,none,brokers/t/trustoria.md
 truth_now,Truth Now LLC,checksecrets.com,2,email,,support@checksecrets.com,filed,brokers/t/truth_now.md
 truthed,"Truthed, Inc",truthed.com,2,email,,anita@truthed.com,filed,brokers/t/truthed.md
 truthrecord,Truthrecord,truthrecord.org,2,web_form,https://www.truthrecord.org/api/helper/optOutLight/search,support@truthrecord.org,none,brokers/t/truthrecord.md
@@ -1553,7 +1553,7 @@ publicrecordsreviews,Publicrecordsreviews,publicrecordsreviews.com,1,unknown,,,n
 publicrecordssearcher_com,Publicrecordssearcher Com,publicrecordssearcher.com,1,unknown,,,none,brokers/p/publicrecordssearcher_com.md
 publicsrecords,Publicsrecords,publicsrecords.com,1,unknown,,,none,brokers/p/publicsrecords.md
 pulsepoint,Pulsepoint,pulsepoint.com,1,unknown,,,none,
-radaris_germany,Radaris Germany,radaris.de,1,email,,customer-service@radaris.com,published,brokers/r/radaris_germany.md
+radaris_germany,Radaris Germany,radaris.de,1,web_form,https://radaris.de/ng/page/contact,,none,brokers/r/radaris_germany.md
 realsatisfied,Realsatisfied,realsatisfied.com,1,email,,support@realsatisfied.com,published,brokers/r/realsatisfied.md
 realtyverify,Realtyverify,realtyverify.com,1,email,,legal@privacybee.com,none,brokers/r/realtyverify.md
 redfin,Redfin Corporation,redfin.com,1,unknown,,,none,

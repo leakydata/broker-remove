@@ -671,7 +671,7 @@
   "autodata_solutions": {
     "status": "submitted",
     "changed": "2026-08-29",
-    "via": "email"
+    "via": "reply"
   },
   "automotive_mastermind": {
     "status": "submitted",
@@ -869,7 +869,7 @@
   "blackbaud": {
     "status": "submitted",
     "changed": "2026-10-12",
-    "via": "web",
+    "via": "email",
     "supplemented": true
   },
   "blis_global": {
@@ -1695,9 +1695,9 @@
     "via": "email"
   },
   "dallas_computer_services": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "dark_reading": {
     "status": "submitted",
@@ -2449,7 +2449,7 @@
   "fastpeoplesearch_io": {
     "status": "submitted",
     "changed": "2026-08-18",
-    "via": "email"
+    "via": "web"
   },
   "feedzai": {
     "status": "submitted",
@@ -4456,8 +4456,8 @@
     "via": "reply"
   },
   "native_american_netroots": {
-    "status": "submitted",
-    "changed": "2026-11-17",
+    "status": "confirmed",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "nativo": {
@@ -5083,9 +5083,9 @@
     "via": "email"
   },
   "peekyou": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": null
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "peeplookup": {
     "status": "submitted",
@@ -5093,9 +5093,9 @@
     "via": "reply"
   },
   "peepslocator": {
-    "status": "submitted",
-    "changed": "2026-09-12",
-    "via": "email"
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "penlink": {
     "status": "replied",
@@ -5637,13 +5637,13 @@
   "radaris": {
     "status": "confirmed",
     "changed": "2026-08-28",
-    "via": "email",
+    "via": "reply",
     "supplemented": true
   },
   "radaris_germany": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "rainbarrel": {
     "status": "confirmed",
@@ -5779,7 +5779,7 @@
   "rehold": {
     "status": "unreachable",
     "changed": "2026-08-17",
-    "via": null
+    "via": "web"
   },
   "reis": {
     "status": "submitted",
@@ -6696,9 +6696,9 @@
     "via": "reply"
   },
   "telephone_directories": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "email"
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "telesign": {
     "status": "submitted",
@@ -6999,7 +6999,7 @@
   "trustoria": {
     "status": "unreachable",
     "changed": "2026-08-20",
-    "via": null
+    "via": "web"
   },
   "truth_now": {
     "status": "confirmed",
@@ -7274,7 +7274,7 @@
   "veripages": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": "email",
+    "via": "reply",
     "supplemented": true
   },
   "verisk_marketing_solutions": {

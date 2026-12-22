@@ -2,7 +2,8 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-11-20)
+- Current: `confirmed` (updated 2026-12-22)
+- 2026-12-22: Late record: on 2026-11-20 Acxiom wrote that the request "has been processed" and that the details were added to its deletion file, so they are "and continue to be removed from all Acxiom data products in the future". That covers forward suppression. A portal comment on the same day came minutes before that letter.
 - Update (2026-11-20, later): three more automated messages arrived minutes
   apart from Acxiom's OneTrust portal (`noreply@onetrust-acxiom.com` /
   `PrivacyOMC@omnicomgroup.com`), evidently the support team transcribing the

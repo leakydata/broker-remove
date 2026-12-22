@@ -30,6 +30,8 @@ there". A NOT-LISTED verdict here means the record is not being published, not
 that it has been deleted. That is still the outcome the subject cares about
 most, and it is checkable, which the other is not.
 """
+import argparse
+import datetime
 import gzip, json, re, sys, time, zlib, urllib.parse, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from paths import ROOT, state  # noqa: E402
@@ -165,6 +167,17 @@ def check(item, subject):
 
 
 def main():
+    ap = argparse.ArgumentParser(
+        description="Check whether people-search sites that confirmed a removal "
+                    "list the subject again. Read-only, one query per site.")
+    ap.add_argument("ids", nargs="*", metavar="id",
+                    help="broker ids to check (default: all). Known: "
+                         + ", ".join(sorted(SITES)))
+    args = ap.parse_args()
+    unknown = [i for i in args.ids if i not in SITES]
+    if unknown:
+        ap.error(f"unknown id(s): {', '.join(unknown)}")
+
     prof = json.load(open(state("profile.json")))
     subject = {
         "first": prof["first_name"].title(),
@@ -173,8 +186,7 @@ def main():
         "city":  prof["city"].title(),
         "zip":   str(prof.get("zip_code", "")),
     }
-    only = sys.argv[1:] or None
-    items = [(k, v) for k, v in SITES.items() if not only or k in only]
+    items = [(k, v) for k, v in SITES.items() if not args.ids or k in args.ids]
     print(f"re-verifying {len(items)} public listings, read-only, one query each\n")
 
     out = []
@@ -205,8 +217,18 @@ def main():
   subject's own locality is absent from it. That is not a listing.
   BLOCKED and JS-SHELL are not verdicts -- the check could not see the page.
   NOT-LISTED means not published; it does NOT mean deleted (SF 388).""")
-    json.dump([{"id": b, "verdict": v, "url": u} for b, v, u, _ in out],
-              open(state("reverify.json"), "w"), indent=1)
+    # Merge, so checking one site does not discard the results for the others.
+    path = state("reverify.json")
+    try:
+        with open(path) as f:
+            saved = {r["id"]: r for r in json.load(f)}
+    except FileNotFoundError:
+        saved = {}
+    today = datetime.date.today().isoformat()
+    for b, v, u, _ in out:
+        saved[b] = {"id": b, "verdict": v, "url": u, "checked": today}
+    with open(path, "w") as f:
+        json.dump(list(saved.values()), f, indent=1)
     print(f"\nwrote {state('reverify.json')}")
 
 
