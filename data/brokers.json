@@ -26434,7 +26434,7 @@
    "domain": "zeeto.io",
    "priority": 2,
    "method": "postal",
-   "optout_url": "",
+   "optout_url": "https://www.zeeto.io/privacy-policy",
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
