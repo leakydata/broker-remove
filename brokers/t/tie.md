@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-09-29)
+- Current: `confirmed` (updated 2026-12-22)
+- 2026-12-22: Answered both open questions: identity data comes from licensed providers, and its records show none of the listed email addresses was ever supplied to a business. All stay on its suppression list.
 - Note: Recovered from the committed playbook brokers/t/tie.md, because the ledger carries no notes and this row's status had no evidence behind it: 2026-08-29 sent to info@meettie.com and cc'd info@revenueroll.com — the legal entity behind the Tie brand names itself "Revenue Roll Inc. DBA Tie" in its own privacy notice, so both addresses were used rather than guessing which one is monitored. This playbook was missing despite the request having gone out; found and backfilled during a routine sweep for acted-on brokers without a playbook. 2026-09-28: info@meettie.com confirmed completion — data either not found or permanently removed from active records and databases.
 
 ## Steps

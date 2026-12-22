@@ -8,19 +8,20 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `suppressed` (updated 2026-12-22)
+- 2026-12-22: Already-removed answer on the shared platform: its new Privacy Requests page says "We already have a confirmed removal request for that person" and that results are not returned.
 - Note: Sent 2026-08-20 07:20 UTC as ONE letter to the eleven optOutLight brands that have not confirmed, citing the five that have. This is the _DEFLECTIONS.md 40 move executed: the four same-template confirmations of 20 August, plus privaterecords on 19 August, quoted verbatim with their dates, and then a single yes/no question a database can answer - 'Was this site included in the removal that was applied for me on those five sites?' Explicitly does NOT ask anyone to confirm corporate structure, which is the thing a support agent cannot answer and which invites escalation to someone who says less. Three exits offered, all of which close the matter: yes (recorded complete), no (apply it now), or an unqualified we-hold-nothing. Plus the suppression-vs-one-time question framed so that 'one-time, we do not suppress' counts as a good answer rather than a refusal, the relatives/associates cross-listing question, and - specific to the inmate/sealed-record/mugshot brands in this group - a request for the SOURCE of any criminal entry whether or not it is removed, since an entry hidden rather than corrected returns on the next ingest.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
+*Checked 2026-12-22. This site is one of sixteen on a shared platform; see [[peoplesearcher]].*
 
-1. **Open the opt-out page:** https://www.publicsearcher.com/api/helper/optOutLight/search
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `support@publicsearcher.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the Privacy Requests page:** https://www.publicsearcher.com/api/helper/optOutLight/search
+2. **Choose "Remove My Information".** There is no CAPTCHA, no account and no search step. Leave the "on behalf of" box unticked if you are writing about yourself.
+3. **Fill in** name, middle initial, date of birth, city, ZIP, state and an email address you can open.
+4. **Submit, then click the link in the email** titled "OptOut Request Confirmation". Nothing is removed until you do. The page should then say "Removal confirmed".
+5. **Repeat for each city you used to live in.** The site treats the same name and birth date in another city as a new request.
+6. **One confirmed request covers the whole platform.** The other sites then answer "Already removed" for the same details, so there is no need to file on all sixteen.
 
 ## Gotchas
 

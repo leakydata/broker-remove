@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Second follow-up in the same thread: no reply to the August letter or the November one. Asked whether Dun & Bradstreet, its owner, now handles these requests.
 - Note: 2026-11-16 CHASED: 85 days of total silence since the 23 August letter. Sent a one-line chase asking whether any cookie ID, MAID or hashed-email match exists, with the fallback clause for state-coverage pushback.
 
 - Current: `submitted` (updated 2026-08-23)

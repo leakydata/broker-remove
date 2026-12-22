@@ -13,18 +13,14 @@
 
 ## Steps
 
-1. Email `support@privaterecords.net`. A named human replies within a day with the
-   full process — worth having in writing before touching the form.
-2. Go to `privaterecords.net/api/helper/optOutLight/search`. Enter first name, last
-   name, city, state. Zip / phone / email are optional.
-3. Press SEARCH. **Expect a CAPTCHA challenge** — see Gotchas if nothing happens.
-4. Identify **your own** listing. Do not pick a same-name stranger; check city and
-   age against what you know.
-5. Submit the email address to validate ownership.
-6. **Find the acknowledgement email and REPLY to it.** This is the step that
-   actually authorises removal; without it nothing happens.
-7. Phone fallback, staffed 8am–11pm EST: **(888) 270-9304**. A human who can locate
-   the record sidesteps the form entirely.
+*Checked 2026-12-22. This site is one of sixteen on a shared platform; see [[peoplesearcher]].*
+
+1. **Open the Privacy Requests page:** https://www.privaterecords.net/api/helper/optOutLight/search
+2. **Choose "Remove My Information".** There is no CAPTCHA, no account and no search step. Leave the "on behalf of" box unticked if you are writing about yourself.
+3. **Fill in** name, middle initial, date of birth, city, ZIP, state and an email address you can open.
+4. **Submit, then click the link in the email** titled "OptOut Request Confirmation". Nothing is removed until you do. The page should then say "Removal confirmed".
+5. **Repeat for each city you used to live in.** The site treats the same name and birth date in another city as a new request.
+6. **One confirmed request covers the whole platform.** The other sites then answer "Already removed" for the same details, so there is no need to file on all sixteen.
 
 ## Gotchas
 

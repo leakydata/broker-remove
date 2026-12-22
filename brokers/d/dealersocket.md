@@ -1,29 +1,27 @@
 # DealerSocket, LLC (Solera)
 
-- **Opt-out:** https://dealersocket.com/privacy-policy/
-- **Email:** dealersocketprivacy@solera.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://globaldsar.solera.com/webform/20bbc57b-6134-4535-8062-a1745b771851/061930e9-e599-4416-a1b5-734e73af0900
+- **Email:** dealersocketprivacy@solera.com (refuses requests)
+- **Method:** web_form — Web form.
 - **Domain:** dealersocket.com
 - **Priority: 1.**
 
 ## Status
 
 - Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: The privacy mailbox refused the letter and pointed to a web form. Form submitted and email confirmed; the page said "Your request is confirmed".
 - 2026-12-22: First request, to the address on California's register, with the Solera privacy address in copy. Solera's Privacy Center lists about two dozen group companies, each with its own form, including DMEautomotive, Explore Information Services (driver data), Enservio, Audatex and Spireon. One letter names them and asks which searched and which found a record. It also asks for a file copy where a law such as the FCRA or the DPPA prevents deletion.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Open Solera's form:** start at https://www.solera.com/privacy-policy and follow "Exercise Your Rights".
+2. **Choose one request type.** The list allows a single choice, so pick "Delete all of my personal information" and ask for the sale and sharing opt-out in the text box.
+3. **Name the group companies you mean** in the text box, for example DealerSocket, DMEautomotive, Explore Information Services, Enservio, Audatex and Spireon.
+4. **Type the picture letters and submit**, then click "Confirm email" in the message that follows. The request does not start until you do.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Email is refused.** The privacy mailbox answers that it "is not a channel for consumers to exercise their privacy rights" and points to the form.
 
 ## Verification
 

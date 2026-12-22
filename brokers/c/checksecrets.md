@@ -13,18 +13,14 @@
 
 ## Steps
 
-Email alone was sufficient — **no form, no account, no CAPTCHA, no ID**.
+*Checked 2026-12-22. This site is one of sixteen on a shared platform; see [[peoplesearcher]].*
 
-1. Write to `support@checksecrets.com`.
-2. Do not send sixteen separate letters. Send **one** letter to the whole
-   platform's support mailboxes at once, and say in the first paragraph that it
-   is one request to one operator rather than sixteen coincidentally similar
-   ones. See `_BROKER_FAMILIES.md` for the sixteen brands and the
-   `/api/helper/optOutLight/search` path that identifies them.
-3. **Lead with a sibling's granted request.** Quoting `privaterecords.net`'s
-   verbatim confirmation — a removal already granted, to the same person, on the
-   same platform — is what moved this. It is not an argument they can rebut.
-4. Expect replies within roughly half an hour, in a batch.
+1. **Open the Privacy Requests page:** https://www.checksecrets.com/api/helper/optOutLight/search
+2. **Choose "Remove My Information".** There is no CAPTCHA, no account and no search step. Leave the "on behalf of" box unticked if you are writing about yourself.
+3. **Fill in** name, middle initial, date of birth, city, ZIP, state and an email address you can open.
+4. **Submit, then click the link in the email** titled "OptOut Request Confirmation". Nothing is removed until you do. The page should then say "Removal confirmed".
+5. **Repeat for each city you used to live in.** The site treats the same name and birth date in another city as a new request.
+6. **One confirmed request covers the whole platform.** The other sites then answer "Already removed" for the same details, so there is no need to file on all sixteen.
 
 ## Gotchas
 

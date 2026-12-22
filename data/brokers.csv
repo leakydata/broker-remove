@@ -226,7 +226,7 @@ beeswax,Beeswax,beeswax.com,2,email,,privacy@beeswax.com,filed,brokers/b/beeswax
 belardi_wong,Belardi Wong,belardiwong.com,2,web_form,https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/400f54ed-fcbb-4749-ab5b-32f491c72390,privacy.officer@belardiwong.com,delivered,brokers/b/belardi_wong.md
 benutech,Benutech Inc,benutech.com,2,email,,chad.brown@benutech.com,filed,brokers/b/benutech.md
 big_village,Big Village,big-village.com,2,web_form,https://big-village.com/do-not-sell-or-share-my-personal-information/,jp.sardi@brightmountainmedia.com,filed,brokers/b/big_village.md
-bigdbm,BIGDBM,bigdbm.com,2,email,,privacy@bigdbm.com,filed,brokers/b/bigdbm.md
+bigdbm,BIGDBM,bigdbm.com,2,web_form,https://optout.bigdbm.com/,privacy@bigdbm.com,filed,brokers/b/bigdbm.md
 billtrust,Billtrust,billtrust.com,2,email,,privacyrequests@billtrust.com,delivered,brokers/b/billtrust.md
 biointelli,Biointelli Corporation,biointelli.net,2,email,,david.hines@biointelli.net,filed,brokers/b/biointelli.md
 birdeye,Birdeye,birdeye.com,2,web_form,https://birdeye.com/ccpa/,privacy@birdeye.com,delivered,brokers/b/birdeye.md
@@ -745,7 +745,7 @@ media_resource,"Media Resource Group, Inc.",mrginc.com,2,email,https://www.mrgin
 media_source_solutions,Media Source Solutions,mediasourcesolutions.com,2,email,,mvolpe@mediasourcesolutions.com,filed,brokers/m/media_source_solutions.md
 mediamath,Mediamath,mediamath.com,2,email,,,none,brokers/m/mediamath.md
 mediasoft,Mediasoft,mediasoftstudio.com,2,email,,info@mediasoftstudio.com,none,brokers/m/mediasoft.md
-mediavine,Mediavine,mediavine.com,2,email,,legal@mediavine.com,published,brokers/m/mediavine.md
+mediavine,Mediavine,mediavine.com,2,email,https://privacy.mediavine.com/,legal@mediavine.com,published,brokers/m/mediavine.md
 mediawallah,Mediawallah,mediawallah.com,2,email,,privacy@mediawallah.com,published,brokers/m/mediawallah.md
 medical_marketing_service,Medical Marketing Service Inc,mmslists.com,2,email,,privacy@mmslists.com,filed,brokers/m/medical_marketing_service.md
 medpro_systems,MedPro Systems,medprosystems.com,2,email,,privacy@medprosystems.com,filed,brokers/m/medpro_systems.md
@@ -915,7 +915,7 @@ perf_labs_inc_d_b_a_interseller,"Perf Labs, Inc. d/b/a Interseller",interseller.
 perion,Perion,perion.com,2,email,,privacy@hivestack.com,filed,brokers/p/perion.md
 permutive,"Permutive, Inc",permutive.com,2,email,,privacy@permutive.com,filed,brokers/p/permutive.md
 persistent_id,Persistent Id,persistent.id,2,email,,privacy@persistent.id,published,brokers/p/persistent_id.md
-personsearchers,PersonSearchers,personsearchers.com,2,web_form,https://personsearchers.com/optout,support@personsearchers.com,none,brokers/p/personsearchers.md
+personsearchers,PersonSearchers,personsearchers.com,2,web_form,https://www.personsearchers.com/api/helper/optOutLight/search,support@personsearchers.com,none,brokers/p/personsearchers.md
 persopo_com,Persopo Com,persopo.com,2,web_form,http://info.persopo.com/opt-out.html,privacy@persopo.com,none,brokers/p/persopo_com.md
 pgm_solutions_porch_group_media,PGM Solutions; Porch Group Media,porchgroupmedia.com,2,email,,privacy@porchgroupmedia.com,published,brokers/p/pgm_solutions_porch_group_media.md
 phantom_data,PHANTOM DATA LLC,phantomdata.io,2,email,https://app.phantomdata.io/privacy,support@phantomdata.io,published,brokers/p/phantom_data.md
@@ -962,7 +962,7 @@ public_data_check,Public Data Check,publicdatacheck.com,2,web_form,https://www.p
 public_information_services,Public Information Services,publicinfoservices.com,2,web_form,https://www.publicinfoservices.com/help-center/privacy-requests,privacyinfo@publicinfoservices.com,filed,brokers/p/public_information_services.md
 public_libraries,Public Libraries,publiclibraries.com,2,web_form,https://www.truthfinder.com/opt-out/v2/submit/,netadmin@publiclibraries.com,none,brokers/p/public_libraries.md
 public_record_reports,Public Record Reports,publicrecordreports.com,2,web_form,https://www.publicrecordreports.com/help-center/privacy-requests,support@publicrecordreports.com,none,brokers/p/public_record_reports.md
-publicnsa_llc_dba_bigdbm,PublicNSA LLC dba BIGDBM,bigdbm.com,2,email,,privacy@bigdbm.com,filed,brokers/p/publicnsa_llc_dba_bigdbm.md
+publicnsa_llc_dba_bigdbm,PublicNSA LLC dba BIGDBM,bigdbm.com,2,email,https://optout.bigdbm.com/,privacy@bigdbm.com,filed,brokers/p/publicnsa_llc_dba_bigdbm.md
 publicrecordcenter_com,Publicrecordcenter Com,publicrecordcenter.com,2,web_form,https://www.publicrecordcenter.com/remove.html,,none,brokers/p/publicrecordcenter_com.md
 publicrecordcom,"PublicRecordCom, LLC",publicrecord.com,2,email,,compliance@publicrecord.com,filed,brokers/p/publicrecordcom.md
 publicrecords_com,Publicrecords Com,publicrecords.com,2,web_form,https://suppression.peopleconnect.us/login,support@mailer.intelius.com,none,brokers/p/publicrecords_com.md
@@ -1383,7 +1383,7 @@ datalead,Datalead,datalead.io,1,email,,hello@fruits.co,none,brokers/d/datalead.m
 datanyze,Datanyze,datanyze.com,1,email,https://www.datanyze.com/privacy-center/request-removal,privacy@datanyze.com,none,brokers/d/datanyze.md
 dateas,Dateas,dateas.com,1,email,,consultas.es@dateas.com,published,brokers/d/dateas.md
 dato_capital,Dato Capital,datocapital.com,1,email,,privacy@netamo.com,none,brokers/d/dato_capital.md
-dealersocket,"DealerSocket, LLC (Solera)",dealersocket.com,1,email,https://dealersocket.com/privacy-policy/,dealersocketprivacy@solera.com,filed,brokers/d/dealersocket.md
+dealersocket,"DealerSocket, LLC (Solera)",dealersocket.com,1,web_form,https://globaldsar.solera.com/webform/20bbc57b-6134-4535-8062-a1745b771851/061930e9-e599-4416-a1b5-734e73af0900,dealersocketprivacy@solera.com,filed,brokers/d/dealersocket.md
 deepdy,Deepdy Ltd,deepdy.com,1,unknown,,,none,brokers/d/deepdy.md
 docplayer,Docplayer Inc,docplayer.net,1,unknown,,,none,brokers/d/docplayer.md
 doctorsatlas,Doctorsatlas,doctorsatlas.com,1,unknown,,,none,brokers/d/doctorsatlas.md
@@ -1404,7 +1404,7 @@ ezlocal_com,Ezlocal Com Inc,ezlocal.com,1,unknown,https://contact.ezlocal.com/fo
 facecheck_id,Facecheck Id,facecheck.id,1,web_form,https://facecheck.id/en/RemoveMyPhotos,,none,brokers/f/facecheck_id.md
 familysearch,Familysearch,familysearch.co,1,unknown,,,none,brokers/f/familysearch.md
 fandom,Fandom Inc,fandom.com,1,email,https://www.fandom.com/privacy-policy,DPO@fandom.com,published,brokers/f/fandom.md
-fastbase,Fastbase Inc,fastbase.com,1,email,,compliance@fastbase.com,none,brokers/f/fastbase.md
+fastbase,Fastbase Inc,fastbase.com,1,email,,support@fastbase.com,none,brokers/f/fastbase.md
 fetcher,Fetcher,fetcher.ai,1,email,,privacy@fetcher.ai,published,brokers/f/fetcher.md
 fifty,Fifty,fifty.io,1,unknown,,,none,brokers/f/fifty.md
 finalscout,Finalscout,finalscout.com,1,email,,privacy@finalscout.com,published,brokers/f/finalscout.md

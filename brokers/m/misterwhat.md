@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Replied that every country database was searched and nothing was found.
 - 2026-12-22: First request sent: delete, stop selling or sharing, and say whether a record was found. Sent to info@fabulabs.com, which the privacy policy shows only as a picture.
 
 ## Steps

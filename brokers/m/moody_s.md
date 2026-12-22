@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
+- Current: `failed` (updated 2026-12-22)
+- 2026-12-22: Refused on 2026-08-25 and again on 2026-11-17: no responsive personal information "subject to privacy requests under non-California US privacy acts". The form is for California residents only.
 - Note: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.
 - Earlier: 2026-08-25: covered by one family-scoped letter to privacy@moodys.com naming all five registered entities (Moody's, Moody's Analytics, Bureau van Dijk, Reis, Acquire Media) and asking which ones were actually actioned. The family was established by MX tenant fingerprinting, not guesswork: bvdinfo.com, moodys.com and reis.com all resolve to Proofpoint tenant 00520701. See scripts/mx_family_scan.py and _FAMILIES.md.
 
@@ -21,13 +22,9 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Refused, 2026-08-25, repeated 2026-11-17.** The reply said the company has no responsive personal information "subject to privacy requests under non-California US privacy acts", and offered its form to California residents only.
+- **Read that wording closely.** It does not say that no record exists, only that none falls under those laws.
+- **NewsEdge answered separately** that it held no responsive personal information.
 
 ## Verification
 

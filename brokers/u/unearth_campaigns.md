@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-21)
+- Current: `confirmed` (updated 2026-12-22)
+- 2026-12-22: Form submitted and email verified. The portal marked it Completed the same day: "We completed your deletion request." It did not say whether a record had been found.
 - 2026-12-21: Form filled again from scratch, naming Atlas Influence Targeting too. Only the penalty-of-perjury box and Submit are left, and those belong to the person. The state field is plain text, so any state is accepted. Nothing submitted yet.
 - Note: Email route refused, portal route found and staged 2026-08-20 09:40 UTC. Their autoresponder from privacy+noreply@unearthcampaigns.com: 'we are no longer able to process privacy requests submitted by email' - pointing at an online form and a toll-free number, 855-456-2646. The form is a KETCH privacy centre, and reaching it is not obvious: the rights-section links in the privacy policy are javascript:void(0) handlers that open a modal, so navigating to the #rights anchor renders nothing useful and a scripted fetch of the page finds no form at all. Path: /privacy-policy/#rights, click 'Submit a Privacy Request', Requests tab, 'Delete your data'. The form has a free-text Request Details box, which is the useful part - the whole identifier set and the modelled-layer argument went in there rather than being lost to a name-and-email-only intake. Left for the human: a declaration under penalty of perjury, and Submit. reCAPTCHA is invisible v3, nothing to solve. NOTE the email autoresponder itself is a null route: privacy+noreply@ accepts mail and processes nothing, so a request sent there and not followed up looks identical to a pending one.
 

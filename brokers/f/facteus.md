@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Deletion and opt-out submitted through the web form.
 - Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
 
 ## Steps

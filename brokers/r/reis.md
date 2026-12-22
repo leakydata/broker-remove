@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
+- Current: `failed` (updated 2026-12-22)
+- 2026-12-22: Answered through Moody's. Refused on 2026-08-25 and again on 2026-11-17: no responsive personal information "subject to privacy requests under non-California US privacy acts". The form is for California residents only.
 - Note: 2026-08-25: covered by one family-scoped letter to privacy@moodys.com naming all five registered entities (Moody's, Moody's Analytics, Bureau van Dijk, Reis, Acquire Media) and asking which ones were actually actioned. The family was established by MX tenant fingerprinting, not guesswork: bvdinfo.com, moodys.com and reis.com all resolve to Proofpoint tenant 00520701. See scripts/mx_family_scan.py and _FAMILIES.md.
 
 ## Steps

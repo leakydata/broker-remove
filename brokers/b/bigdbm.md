@@ -1,33 +1,31 @@
 # BIGDBM
 
+- **Opt-out:** https://optout.bigdbm.com/
 - **Email:** privacy@bigdbm.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** bigdbm.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Two forms, two results. The sensitive-data form was accepted: "We will process your request within 7 business days." The main opt-out form refused a complete submission as "suspicious or unauthorized activity" and gave the privacy mailbox as the fallback, so a second follow-up went there asking for the request to be handled by hand.
+- 2026-12-22: Its opt-out form at optout.bigdbm.com refused a complete submission as "suspicious or unauthorized activity" and gave the privacy mailbox as the fallback. Second follow-up sent there, asking for the request to be handled by hand. NOT YET OPTED OUT.
 - Note: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.
 - Earlier: 2026-08-25: two registrations share this contact - BIGDBM and PublicNSA LLC dba BIGDBM - so the letter asks them to cover both or say they are separate datasets. Identity-data asks led with the edges rather than the rows. First letter to carry the BDEX evidence: 4 of 12 matched and all four were defunct-provider addresses, used to justify searching prior identifiers rather than asserting it.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `privacy@bigdbm.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open https://optout.bigdbm.com/**, linked in the site footer as "Do Not Sell or Share My Personal Information". Tick "All", then fill in name, email, phone and address. Every state is offered.
+2. **Tick the confirmation box and submit.** Use your own computer or phone.
+3. **Do the same at https://optout-sensitive.bigdbm.com/** for sensitive data. That form has a reCAPTCHA box.
+4. **If it answers "Unsubscribe Request Blocked"**, email `privacy@bigdbm.com`, quote the message and ask for the request to be handled by hand. The error page itself gives that address.
+5. **The form takes one email, phone and address at a time.** List any others in the email.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **"Unsubscribe Request Blocked".** On 2026-12-22 a complete, truthful form was refused for "suspicious or unauthorized activity". The page says requests must come from a personal device. Nothing is recorded when this appears, so do not count it as submitted.
+- **The mailbox is slow or unread.** An August letter and a November follow-up had no reply by 2026-12-22.
 
 ## Verification
 

@@ -8,7 +8,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-21)
+- Current: `replied` (updated 2026-12-22)
+- 2026-12-22: Refused by email minutes after its own page confirmed the request and promised full removal "in 3 days or less". Reason given: the state of residence has no comprehensive privacy law. Appeal sent to the address on its Contact page, quoting that promise.
+- 2026-12-22: Second-step deletion form submitted. The page said the record would be fully removed in 3 days or less. Check with a fresh search after that.
 - 2026-12-21: The form now works in a browser. Order: Right to Delete, Member of the public, The subject of the request, then name and email. The Cloudflare check passed on its own. Filled up to the certification box, which the person must tick. After Submit they email a link to the real deletion form, valid 24 hours, and say removal takes 3 days. Nothing submitted yet.
 - Note: Email refused: 'In order to process your privacy request, please fill out the appropriate form at the link below. We do not accept privacy requests via email.' The form is a cascade of custom dropdowns and it is better designed than most: the rights list is explicit (Do Not Sell/Opt-out, Delete, Know/Access, Correct) and the capacity list includes MEMBER OF THE PUBLIC alongside PropertyReach Customer - the option Nielsen's form lacked entirely. Two structural notes: the rights selector is SINGLE-SELECT so deletion and opt-out need separate runs, and Cloudflare gates the page for about ten seconds before it paints. Could not drive it to completion under automation - the widgets are not real selects, and clicking an option's text label navigated to their Property API marketing page rather than choosing the option. Mapped the full path and handed off. Company is Property Reach, LP, 1915 21st St, Sacramento CA.
 
@@ -46,6 +48,8 @@ the company"*. Worth noting which operators get this right — it is a reasonabl
 proxy for whether the rest of the process was designed for real requests.
 
 Company of record: Property Reach, LP, 1915 21st St, Sacramento, CA.
+- **A confirmation page is not a removal.** On 2026-12-22 the final page promised removal "in 3 days or less". An email minutes later refused the request because the state of residence has no comprehensive privacy law. Save the confirmation page.
+- **Appeals go through the Contact page or by phone,** not by replying to the ticket. They ask you to name the law you rely on.
 
 ## Verification
 

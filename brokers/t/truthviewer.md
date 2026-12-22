@@ -8,21 +8,20 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `suppressed` (updated 2026-12-22)
+- 2026-12-22: Already-removed answer on the shared platform: its new Privacy Requests page says "We already have a confirmed removal request for that person" and that results are not returned.
 - Note: Sent 2026-08-20 07:20 UTC as ONE letter to the eleven optOutLight brands that have not confirmed, citing the five that have. This is the _DEFLECTIONS.md 40 move executed: the four same-template confirmations of 20 August, plus privaterecords on 19 August, quoted verbatim with their dates, and then a single yes/no question a database can answer - 'Was this site included in the removal that was applied for me on those five sites?' Explicitly does NOT ask anyone to confirm corporate structure, which is the thing a support agent cannot answer and which invites escalation to someone who says less. Three exits offered, all of which close the matter: yes (recorded complete), no (apply it now), or an unqualified we-hold-nothing. Plus the suppression-vs-one-time question framed so that 'one-time, we do not suppress' counts as a good answer rather than a refusal, the relatives/associates cross-listing question, and - specific to the inmate/sealed-record/mugshot brands in this group - a request for the SOURCE of any criminal entry whether or not it is removed, since an entry hidden rather than corrected returns on the next ingest.
 
 ## Steps
 
-One of the sixteen brands on the `/api/helper/optOutLight/search` platform —
-see `_BROKER_FAMILIES.md`. Email `support@truthviewer.com`; the platform has
-granted removals from the email thread alone, with no form, no account, no
-CAPTCHA and no identity document.
+*Checked 2026-12-22. This site is one of sixteen on a shared platform; see [[peoplesearcher]].*
 
-The effective letter is not a statutory argument. It is a **precedent**: five
-sibling brands have confirmed removal in writing for the same person, and the
-letter quotes them by name and date, then asks one question a database can
-answer — *was this site included in that removal, yes or no?* See
-`_DEFLECTIONS.md` §40.
+1. **Open the Privacy Requests page:** https://www.truthviewer.com/api/helper/optOutLight/search
+2. **Choose "Remove My Information".** There is no CAPTCHA, no account and no search step. Leave the "on behalf of" box unticked if you are writing about yourself.
+3. **Fill in** name, middle initial, date of birth, city, ZIP, state and an email address you can open.
+4. **Submit, then click the link in the email** titled "OptOut Request Confirmation". Nothing is removed until you do. The page should then say "Removal confirmed".
+5. **Repeat for each city you used to live in.** The site treats the same name and birth date in another city as a new request.
+6. **One confirmed request covers the whole platform.** The other sites then answer "Already removed" for the same details, so there is no need to file on all sixteen.
 
 ## Gotchas
 

@@ -126,8 +126,8 @@
     "via": "reply"
   },
   "acquire_media_u_s": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "not_found",
+    "changed": "2026-12-22",
     "via": "reply"
   },
   "acronymix": {
@@ -670,8 +670,8 @@
     "via": null
   },
   "atlas_influence_targeting": {
-    "status": "manual_required",
-    "changed": "2026-08-29",
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "atmospherik": {
@@ -1318,9 +1318,9 @@
     "via": "reply"
   },
   "checksecrets_peoplesearchusa_inmate_searcher_sealedrecords": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "choreograph": {
     "status": "confirmed",
@@ -2027,7 +2027,7 @@
   "dealersocket": {
     "status": "submitted",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "web"
   },
   "dealerx": {
     "status": "submitted",
@@ -2376,7 +2376,7 @@
   "elevar": {
     "status": "submitted",
     "changed": "2026-10-10",
-    "via": "email"
+    "via": "web"
   },
   "elocal_usa": {
     "status": "submitted",
@@ -2579,7 +2579,7 @@
   "facteus": {
     "status": "submitted",
     "changed": "2026-12-20",
-    "via": "email"
+    "via": "web"
   },
   "factori": {
     "status": "submitted",
@@ -3571,9 +3571,9 @@
     "via": "web"
   },
   "infomatics": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "infopay": {
     "status": "not_found",
@@ -4039,9 +4039,9 @@
     "via": "web"
   },
   "leadsherpa": {
-    "status": "manual_required",
-    "changed": "2026-08-29",
-    "via": "web"
+    "status": "replied",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "leadsive": {
     "status": "unreachable",
@@ -4491,7 +4491,7 @@
     "via": "reply"
   },
   "mediavine": {
-    "status": "submitted",
+    "status": "replied",
     "changed": "2026-12-22",
     "via": "email"
   },
@@ -4646,9 +4646,9 @@
     "via": "reply"
   },
   "misterwhat": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "reply"
   },
   "mixrank": {
     "status": "submitted",
@@ -4722,13 +4722,13 @@
     "via": "reply"
   },
   "moody_s": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "failed",
+    "changed": "2026-12-22",
     "via": "reply"
   },
   "moody_s_analytics": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "failed",
+    "changed": "2026-12-22",
     "via": "reply"
   },
   "morningstar": {
@@ -5633,14 +5633,14 @@
     "supplemented": true
   },
   "peoplesearch123": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "peoplesearcher": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "peoplesearchnow": {
     "status": "captcha_blocked",
@@ -5649,9 +5649,9 @@
     "supplemented": true
   },
   "peoplesearchusa": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "peoplesmart": {
     "status": "replied",
@@ -5695,9 +5695,9 @@
     "via": "reply"
   },
   "personsearchers": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "persopo_com": {
     "status": "submitted",
@@ -5896,9 +5896,9 @@
     "via": "email"
   },
   "private_reports_mugshot_look_public_searcher": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "privateeye": {
     "status": "unreachable",
@@ -5916,9 +5916,9 @@
     "via": "email"
   },
   "privatereports": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "privco": {
     "status": "acknowledged",
@@ -5971,9 +5971,9 @@
     "via": "email"
   },
   "propertyreach": {
-    "status": "manual_required",
-    "changed": "2026-08-19",
-    "via": "web"
+    "status": "replied",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "propertyrecord_com": {
     "status": "confirmed",
@@ -6082,9 +6082,9 @@
     "via": "email"
   },
   "publicsearcher": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "publicsrecords": {
     "status": "unreachable",
@@ -6314,9 +6314,9 @@
     "via": "web"
   },
   "reis": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "failed",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "reklaim": {
     "status": "submitted",
@@ -6405,8 +6405,8 @@
     "via": "reply"
   },
   "revenue_roll": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "confirmed",
+    "changed": "2026-12-22",
     "via": "reply"
   },
   "revenuebase": {
@@ -6676,9 +6676,9 @@
     "via": "email"
   },
   "sealedrecords": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "seamless": {
     "status": "replied",
@@ -6736,9 +6736,9 @@
     "via": "web"
   },
   "secretinfo": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "securitytrails": {
     "status": "replied",
@@ -7441,9 +7441,9 @@
     "supplemented": true
   },
   "the_people_searchers": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "the_real_yellow_pages": {
     "status": "not_found",
@@ -7671,14 +7671,14 @@
     "supplemented": true
   },
   "truthrecord": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "truthviewer": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "tunnl": {
     "status": "confirmed",
@@ -7707,8 +7707,8 @@
     "via": "email"
   },
   "unearth_campaigns": {
-    "status": "manual_required",
-    "changed": "2026-08-20",
+    "status": "confirmed",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "unify_ai_business": {

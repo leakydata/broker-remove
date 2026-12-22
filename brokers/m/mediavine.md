@@ -1,28 +1,27 @@
 # Mediavine
 
+- **Opt-out:** https://privacy.mediavine.com/
 - **Email:** legal@mediavine.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** email — The request center covers listed states only; write if yours is missing.
 - **Domain:** mediavine.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `replied` (updated 2026-12-22)
+- 2026-12-22: Email requests are refused by automatic reply. The request center offers deletion and opt-out only for listed states. The newsletter unsubscribe, open to anyone, went through. Asked its legal address to handle the rest voluntarily or refuse in writing.
 - 2026-12-22: First request sent, name and email addresses only, to be searched in plain text and hashed.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Use the Privacy Request Center:** https://privacy.mediavine.com/ . It verifies your email address first.
+2. **Deletion and opt-out are offered only to residents of the states on its list.** Choose your real state. If it is not there, do not pick another.
+3. **Anyone can use "Unsubscribe from all publisher newsletters".** It took effect within minutes.
+4. **If your state is missing**, write to `legal@mediavine.com` and ask them to handle the request voluntarily or to refuse it in writing.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **`privacy@mediavine.com` is not monitored.** It sends an automatic reply saying that email requests cannot be processed.
 
 ## Verification
 

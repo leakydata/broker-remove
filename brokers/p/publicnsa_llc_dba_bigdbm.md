@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Same company as BIGDBM and named in that thread. Its opt-out form at optout.bigdbm.com refused a complete submission as "suspicious or unauthorized activity" and gave the privacy mailbox as the fallback. Second follow-up sent there, asking for the request to be handled by hand. NOT YET OPTED OUT.
 - Note: 2026-08-29 COVERED BY CANONICAL (SILENT_FAILURES 177). duplicate_of=bigdbm, and both rows carry the identical address privacy@bigdbm.com -- so a letter was sent to this exact address for the canonical row 'bigdbm' (submitted). Not a separate send: the mailbox has the request, and whether the company files it under one brand name or the other is internal to them. Status set here so the queue stops offering a second letter to an address that already has one. NOT marked confirmed -- no confirmation was received for this row.
 
 ## Steps

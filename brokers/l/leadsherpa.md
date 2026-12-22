@@ -7,7 +7,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-21)
+- Current: `replied` (updated 2026-12-22)
+- 2026-12-22: Same company as PropertyReach and named in the appeal. Refused by email minutes after its own page confirmed the request and promised full removal "in 3 days or less". Reason given: the state of residence has no comprehensive privacy law. Appeal sent to the address on its Contact page, quoting that promise.
+- 2026-12-22: Same company and same request as PropertyReach, submitted the same day.
 - 2026-12-21: Same company and same form as PropertyReach, which is filled and waiting on the person to certify it.
 - Note: 2026-08-29 COVERED BY CANONICAL (SILENT_FAILURES 177). duplicate_of=propertyreach, and both rows carry the identical address compliance@propertyreach.com -- so the canonical row 'propertyreach' hit the same obstacle at this same address. Not a separate send: the mailbox has the request, and whether the company files it under one brand name or the other is internal to them. Status set here so the queue stops offering a second letter to an address that already has one. NOT marked confirmed -- no confirmation was received for this row.
 
