@@ -7,27 +7,25 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-16)
-- Note: 2026-11-16: their 08-31 canned reply (unrecorded until now) said they act as a processor, keep a master suppression file, and email requests will not be processed; the form at thedatagroup.com/privacy/consumer-optout-request-form/ is the route (the page now says a sufficiently detailed email also works). Form filled (name, address, state, ZIP, contact email, phone) in an open browser tab; left for the user: the identity-certification checkbox and the reCAPTCHA, then Submit.
-- Earlier: Recovered from the committed playbook brokers/t/the_data.md, because the ledger carries no notes and this row's status had no evidence behind it: Sent the DIRECT MAIL / LIST RENTAL variant (`_CATEGORY_VARIANTS.md`): asked for deletion plus permanent internal suppression, conceded minimal retention to honor the suppression, and named DMAchoice/optoutprescreen.com as the industry-wide levers already in place separately from this letter.
+- Current: `suppressed` (updated 2026-12-22)
+- Note: 2026-12-22, second answer, from a person: no records matched the details given, and the details were still added to the suppression list.
 
 ## Steps
 
-1. Email compliance@thedatagroup.com with delete/opt-out/suppress plus the list-partner disclosure ask.
+1. **Email compliance@thedatagroup.com** and ask to be added to the master suppression file.
+2. **Include all of these:** first and last name, street address, five-digit ZIP code and email address. Without them you are sent to the web form.
+3. **Add former addresses** in case a client list still carries them.
+4. **Only if email fails, use the form:** https://thedatagroup.com/privacy/consumer-optout-request-form/ . It ends in a CAPTCHA and a certification box. You do not need to do both.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Email works again.** In August the automatic reply refused email requests. By December the page and the reply both accepted them.
+- **They only suppress.** They process lists for clients and say they keep no consumer database, so there is nothing to delete or show you.
+- **Lists their clients already hold are not touched.** Contact those companies directly.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The reply arrives within seconds. It is automatic and says you were added if your email held every item listed above, so check that yours did.
 
 ## Who they are, and how to reach them
 

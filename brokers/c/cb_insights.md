@@ -1,7 +1,8 @@
 # Cb Insights Inc
 
+- **Opt-out:** https://preferences.cbinsights.com/privacy
 - **Email:** privacy@cbinsights.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** cbinsights.com
 - **Priority: 1.**
 
@@ -9,15 +10,14 @@
 
 - Current: `captcha_blocked` (updated 2026-11-16)
 - Note: 2026-11-16: sweep of August-October verification mail found CB Insights' 'final verification attempt' of 2026-09-02 never clicked; its DataGrail link now says 'Verification Link Expired. You must submit a new request.' So the September request never ran. Re-filed at preferences.cbinsights.com (US / Pennsylvania accepted, Deletion Request, relationship Other, comment naming the other addresses) up to the review page, which carries an hCaptcha. Handed to the user; the verification email that follows must be clicked within 7 days.
-- Earlier: EMAIL VERIFICATION PENDING, AND I COULD NOT CONFIRM IT CLOSED. CB Insights (via DataGrail) sent TWO verification emails 90 seconds apart -- one headed 'Privacy Request' and one 'Opt-Out Request' -- each with a 7-day window and a single 'Verify Email' button. Opened the DataGrail page in a browser and clicked the button twice (by element reference and by coordinate); the page did not change and no confirmation email followed, so I CANNOT TELL whether the verification registered. Stopped rather than keep retrying. Staged to handoff as a one-minute task. Worth noting the shape for its own sake: a request submitted by email produced a verification step that can only be completed in a browser, and whose success is not reported back by email. If it silently failed, the request lapses after seven days and NOTHING TELLS ANYONE -- the requester believes it is in flight and the company sees an unverified request expire. That is the SF 205/237/241 family again, arriving through a well-run consent platform rather than a broken one.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `privacy@cbinsights.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the request center:** https://preferences.cbinsights.com/privacy
+2. **Choose your country and state,** then "Start Deletion Request". States without a privacy law are accepted.
+3. **Enter name, email and relationship.** "Other" fits someone who was never a customer.
+4. **Press Review Request,** tick the human check and submit.
+5. **Click the link in the email that follows** within 7 days. The request does not start until you do.
 
 ## Gotchas
 

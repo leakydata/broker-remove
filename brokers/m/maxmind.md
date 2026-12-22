@@ -1,7 +1,8 @@
 # MaxMind
 
+- **Opt-out:** https://www.maxmind.com/en/data-deletion-and-verification
 - **Email:** [named individual]@maxmind.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** maxmind.com
 - **Priority: 2.**
 
@@ -13,11 +14,11 @@
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `[named individual]@maxmind.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the deletion form:** https://www.maxmind.com/en/data-deletion-and-verification
+2. **Choose your country and state.** If your state is not listed, choose "Other". No state is refused at this point.
+3. **Enter your name and one email address.** They act only on that address, so send the form again for each other address.
+4. **Decide whether to leave the IP address empty.** It is optional. Without it they cannot find data tied only to an IP address.
+5. **Tick both statements and press Submit.** The visible CAPTCHA was gone in December 2026. Only the background reCAPTCHA badge remains.
 
 ## Gotchas
 

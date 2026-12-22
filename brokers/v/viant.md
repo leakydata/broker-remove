@@ -1,24 +1,27 @@
 # Viant
 
+- **Opt-out:** https://privacyportal.onetrust.com/webform/18c06089-a9ec-473c-a6d8-23d20fea46af/43201dea-88d7-44cd-9142-e5b4f485e428
 - **Email:** privacy@viantinc.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** viantinc.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-11-15)
+- Current: `captcha_blocked` (updated 2026-11-16)
 - Note: 2026-11-15: filled the OneTrust deletion form. It ends with a reCAPTCHA checkbox and a perjury attestation, so it is now in the handoff queue. Not submitted.
-- Earlier: Recovered from the committed playbook brokers/v/viant.md, because the ledger carries no notes and this row's status had no evidence behind it: Emailed privacy@viantinc.com. People-based advertising platform (DSP); same ad-tech letter as vdx_tv.md.
 
 ## Steps
 
-1. Email `privacy@viantinc.com`.
-2. Use the "Ad tech / audience data" letter — same as `vdx_tv.md`.
+1. **Open the Viant form:** https://privacyportal.onetrust.com/webform/18c06089-a9ec-473c-a6d8-23d20fea46af/43201dea-88d7-44cd-9142-e5b4f485e428
+2. **Choose your country and state,** picking the state from the list that drops down. Typing alone does not count.
+3. **Choose "Request for Deletion"** and enter name and email.
+4. **Read the statement before pressing Agree.** It is made under penalty of perjury and says you are the person and the details are accurate.
+5. **Tick the CAPTCHA, submit,** and click the link in the email that follows.
 
 ## Gotchas
 
-None yet — no reply received.
+- **Email is not acted on.** Their automatic reply points to the form.
 
 ## Verification
 

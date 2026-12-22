@@ -1,15 +1,33 @@
 # USPhoneBook
 
-- **Opt-out:** https://www.usphonebook.com/removal
+- **Opt-out:** https://privacy.usphonebook.com/optout
 - **Email:** customercare@usphonebook.com (verified)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** usphonebook.com
 - **Priority: 4.**
 
+## The opt-out form changed (2026-12-22)
+
+The old opt-out address now redirects to https://privacy.usphonebook.com/optout . **Use these notes in place of
+any older steps on this page.**
+
+1. **Open** https://privacy.usphonebook.com/optout . A Cloudflare check runs first and usually clears by itself
+   in about ten seconds.
+2. **Enter your name, email and state,** then press Next.
+3. **The state decides the outcome.** The form lists all 50 states but only serves
+   those with a comprehensive privacy law. This site was not tested to the end. Four sister sites with the same form refused a state that has no such law.
+4. **Never pick a state you do not live in.** If yours is refused, the remaining
+   route is the phone number on the site's "Do Not Sell" page.
+
+The same form is used by PeopleFinders, SearchPeopleFree, SmartBackgroundChecks,
+PeopleSearchNow, FastPeopleSearch, CyberBackgroundChecks and USPhoneBook.
+TruePeopleSearch still had the older form, which does not ask for a state, but it has
+refused a later request over residence all the same.
+
 ## Status
 
-- Current: `manual_required` (updated 2026-09-11)
-- Note: REVERTED 2026-09-11 to manual_required. An adoption on 2026-08-28 ("Adopted from the shared ledger... No detail is carried across") overwrote a DELIBERATE downgrade to manual_required and set this row to submitted, where it has read ever since as though a request went in. It did not: the company refused the email route in writing, which is why the downgrade was made. Nothing was revisited afterwards, so the adoption has been the last word for two weeks. See _SILENT_FAILURES 434. THE HUMAN ACTION IS QUEUED, under a different broker id than this one: handoff item 'mississippi_tornado_alley' [form], which is explicitly the route for the WHOLE ESTATE -- ten brands on one filing, starting at fastpeoplesearch.com/removal then the privacy-rights page on each sibling. THE REFUSAL THAT CAUSED THE DOWNGRADE: the consolidated letter went to privacy@mtalley.zendesk.com, the address on Mississippi Tornado Alley's own California data broker registration, on the premise that the estate's PRIVACY address was a working channel distinct from the brands' customer-service desks. Their reply killed that premise: 'This email address is dedicated to customer service inquiries and is not intended for privacy-related requests. We do not accept privacy requests received via email.' -- the same macro the brands send, and signed 'FastPeopleSearch Customer Support'.
+- Current: `manual_required` (updated 2026-12-22)
+- Note: 2026-12-22: /removal now goes to the new state-gated form at privacy.<site>/optout, the same one on which four sister sites refused the state of residence today. Not submitted here. The FastPeopleSearch request sent in November (ticket 19503745) is still running.
 
 ## Steps
 

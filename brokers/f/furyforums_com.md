@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- 2026-12-22: First request sent to VerticalScope, which runs this forum and many others. It covers all of them.
+- Current: `confirmed` (updated 2026-12-22)
+- Note: VerticalScope answered in the thread: all six email addresses were checked across all of its sites. One forum account was found and is now anonymized and unsubscribed. No other account exists under any of the addresses.
 
 ## Steps
 

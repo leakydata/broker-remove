@@ -1,9 +1,27 @@
 # CyberBackgroundChecks
 
-- **Opt-out:** https://www.cyberbackgroundchecks.com/removal
+- **Opt-out:** https://privacy.cyberbackgroundchecks.com/optout
 - **Status: page-load gated.** Cloudflare "Performing security verification"
   blocks the page before any form is reachable.
 - **Priority: 4.**
+
+## The opt-out form changed (2026-12-22)
+
+The old opt-out address now redirects to https://privacy.cyberbackgroundchecks.com/optout . **Use these notes in place of
+any older steps on this page.**
+
+1. **Open** https://privacy.cyberbackgroundchecks.com/optout . A Cloudflare check runs first and usually clears by itself
+   in about ten seconds.
+2. **Enter your name, email and state,** then press Next.
+3. **The state decides the outcome.** The form lists all 50 states but only serves
+   those with a comprehensive privacy law. This site was not tested to the end. Four sister sites with the same form refused a state that has no such law.
+4. **Never pick a state you do not live in.** If yours is refused, the remaining
+   route is the phone number on the site's "Do Not Sell" page.
+
+The same form is used by PeopleFinders, SearchPeopleFree, SmartBackgroundChecks,
+PeopleSearchNow, FastPeopleSearch, CyberBackgroundChecks and USPhoneBook.
+TruePeopleSearch still had the older form, which does not ask for a state, but it has
+refused a later request over residence all the same.
 
 ## Blocked at the door
 Automation cannot reach the form at all — this is a page-load gate, not a submit

@@ -1,16 +1,34 @@
 # PeopleSearchNow
 
-- **Working route:** https://www.peoplesearchnow.com/privacy-rights
+- **Working route:** https://privacy.peoplesearchnow.com/optout
 - **Also:** `/opt-out`, `/do-not-sell`
 - **Email: REFUSED.** *"This email address is dedicated to customer service
   inquiries... We do not process privacy requests received via email."*
 - **Priority: 3.**
 
+## The opt-out form changed (2026-12-22)
+
+The old opt-out address now redirects to https://privacy.peoplesearchnow.com/optout . **Use these notes in place of
+any older steps on this page.**
+
+1. **Open** https://privacy.peoplesearchnow.com/optout . A Cloudflare check runs first and usually clears by itself
+   in about ten seconds.
+2. **Enter your name, email and state,** then press Next.
+3. **The state decides the outcome.** The form lists all 50 states but only serves
+   those with a comprehensive privacy law. A test with a state that has no such law was refused on the next page, before any record search.
+4. **Never pick a state you do not live in.** If yours is refused, the remaining
+   route is the phone number on the site's "Do Not Sell" page.
+
+The same form is used by PeopleFinders, SearchPeopleFree, SmartBackgroundChecks,
+PeopleSearchNow, FastPeopleSearch, CyberBackgroundChecks and USPhoneBook.
+TruePeopleSearch still had the older form, which does not ask for a state, but it has
+refused a later request over residence all the same.
+
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-10-11)
+- Current: `failed` (updated 2026-12-22)
 - Reference: `ticket 11440330, expires ~2026-09-09 03:28 UTC`
-- Note: STAGE 1 DRIVEN AND FULLY STAGED 2026-10-11; ONE reCAPTCHA CHECKBOX IS ALL THAT REMAINS. Opened https://www.peoplesearchnow.com/opt-out and filled every field on the live form: 'I am' set to The subject of the request, [PERSONAL] / [PERSONAL] / [PERSONAL], [EMAIL], and the authorisation-and-certification checkbox ticked -- accurate, since he is the subject and not an agent. A reCAPTCHA 'I'm not a robot' widget sits above Begin Removal Process and I did not touch it. THE ROW WAS email_pending ON A LINK THAT DIED FIVE WEEKS AGO: the stage-2 link was issued 2026-09-08 03:28 UTC with a 24-hour window and lapsed unclicked on 2026-09-09, so email_pending was asserting a live request that no longer existed. captcha_blocked is the honest state. WHAT MAKES THIS ONE WORTH DOING AS A JOINT EFFORT RATHER THAN A HANDOFF: the flow is two-stage and the 24-hour link is what killed the last attempt. The subject passes one checkbox; I WATCH THE INBOX AND CAN TAKE STAGE 2 IMMEDIATELY -- open the emailed link, fill the record-details form with the full identifier set, read back the confirmation. He does not need to be at a keyboard when the mail lands, which is precisely the failure mode that lost five weeks. Queue entry rewritten to say so, with the exact stage-1 values verified against the live form. ALSO RECORDED FROM THEIR OWN PAGE: 'Omitting information or providing inaccurate information on the opt-out form will only hinder the opt-out process' -- which is an argument FOR sending all twelve addresses and every prior address at stage 2, in their words rather than ours. Their stated timeline is three days plus a confirmation email.
+- Note: 2026-12-22: the opt-out now goes to a new form at privacy.<site>/optout with no CAPTCHA to tick. Filled it in truthfully and pressed Next. Refused at once: requests are only for residents of states with a comprehensive privacy law. No record search took place. The phone line on the Do Not Sell page is the only route left.
 
 ## Third member of the TruePeopleSearch platform family
 

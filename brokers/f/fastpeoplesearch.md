@@ -1,10 +1,28 @@
 # FastPeopleSearch
 
-- **Opt-out:** https://www.fastpeoplesearch.com/removal
+- **Opt-out:** https://privacy.fastpeoplesearch.com/optout
 - **Email:** support@fastpeoplesearch.com (verified)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** fastpeoplesearch.com
 - **Priority: 5.**
+
+## The opt-out form changed (2026-12-22)
+
+The old opt-out address now redirects to https://privacy.fastpeoplesearch.com/optout . **Use these notes in place of
+any older steps on this page.**
+
+1. **Open** https://privacy.fastpeoplesearch.com/optout . A Cloudflare check runs first and usually clears by itself
+   in about ten seconds.
+2. **Enter your name, email and state,** then press Next.
+3. **The state decides the outcome.** The form lists all 50 states but only serves
+   those with a comprehensive privacy law. This site was not tested to the end. Four sister sites with the same form refused a state that has no such law.
+4. **Never pick a state you do not live in.** If yours is refused, the remaining
+   route is the phone number on the site's "Do Not Sell" page.
+
+The same form is used by PeopleFinders, SearchPeopleFree, SmartBackgroundChecks,
+PeopleSearchNow, FastPeopleSearch, CyberBackgroundChecks and USPhoneBook.
+TruePeopleSearch still had the older form, which does not ask for a state, but it has
+refused a later request over residence all the same.
 
 ## Status
 
