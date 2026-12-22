@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Answered the follow-up: said the request went to an inbox it does not monitor and must go to privacychoice@semcasting.com. Both the August letter and the follow-up had gone to exactly that address, so it was sent there a third time, pointing this out and asking that the August date stand. It also offers privacychoice.com, but that needs an account.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: IP-address and household-level identity resolution for ad targeting. Tailored letter: IP-to-household association and the LINKAGE, device/MAID/cookie/CTV identifiers, hashed email in MD5/SHA-1/SHA-256, segments and scores, and explicitly THE EDGES between identifiers -- in an identity business the graph is the product and a name-keyed deletion leaves a record that reassembles on the next match. Asked which identifier types they matched on, whether the association is keyed to the ADDRESS rather than to the person, and which parts they hold as processor vs controller.
 

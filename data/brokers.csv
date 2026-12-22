@@ -1067,7 +1067,7 @@ seedtable,Seedtable,seedtable.com,2,email,,helloteam@seedtable.com,published,bro
 seekout,Seekout,seekout.com,2,web_form,https://www.seekout.com/privacy/choices,legal@seekout.com,filed,brokers/s/seekout.md
 semantiq,SEMANTIQ INC,semantiqhealth.com,2,email,,privacy@semantiqhealth.com,published,brokers/s/semantiq.md
 semasio,Semasio,semasio.com,2,email,,info@semasio.com,filed,brokers/s/semasio.md
-semcasting,Semcasting,semcasting.com,2,email,,jgreer@semcasting.com,filed,brokers/s/semcasting.md
+semcasting,Semcasting,semcasting.com,2,email,,privacychoice@semcasting.com,replied,brokers/s/semcasting.md
 senioroi,"SenioROI, LLC",senioroi.com,2,email,,jack.marks@senioroi.com,filed,brokers/s/senioroi.md
 sentilink,Sentilink,sentilink.com,2,email,,privacy@sentilink.com,published,brokers/s/sentilink.md
 sg360,Sg360,sg360.com,2,email,,charlesg@sg360.com,filed,brokers/s/sg360.md
@@ -1325,7 +1325,7 @@ amf_internet_services,Amf Internet Services Limited,anymailfinder.com,1,unknown,
 amfibi,Amfibi,amfibi.com,1,unknown,,,none,brokers/a/amfibi.md
 amone,Amone,amone.com,1,unknown,,,none,brokers/a/amone.md
 ancestry_com_uk,Ancestry Com Uk Limited,ancestry.co.uk,1,email,,support@ancestry.co.uk,published,brokers/a/ancestry_com_uk.md
-answerlady,Answerlady,answerlady.com,1,unknown,,,none,
+answerlady,Answerlady,answerlady.com,1,unknown,,,none,brokers/a/answerlady.md
 apartments_com,Apartments Com,apartments.com,1,unknown,,,none,brokers/a/apartments_com.md
 arizona_corporation_commission,Arizona Corporation Commission,,1,unknown,,,none,
 arrests_org,Arrests Org,arrests.org,1,unknown,,,none,brokers/a/arrests_org.md
@@ -1353,7 +1353,7 @@ canada_company_registry,Canada Company Registry,,1,unknown,,,none,
 cause_iq,Cause Iq,causeiq.com,1,unknown,https://www.causeiq.com/privacy_policy/ccpa/,help@causeiq.com,published,brokers/c/cause_iq.md
 cb_insights,Cb Insights Inc,cbinsights.com,1,email,,privacy@cbinsights.com,published,brokers/c/cb_insights.md
 census_info_us,Census Info Us,census-info.us,1,unknown,,,none,brokers/c/census_info_us.md
-chamberofcommerce_com,Chamberofcommerce Com,chamberofcommerce.com,1,unknown,,,none,
+chamberofcommerce_com,Chamberofcommerce Com,chamberofcommerce.com,1,email,https://www.chamberofcommerce.com/privacy-policy,support@chamberofcommerce.com,none,brokers/c/chamberofcommerce_com.md
 cience_technologies,Cience Technologies Inc,cience.com,1,email,,support@graph8.com,published,brokers/c/cience_technologies.md
 cityzor,Cityzor,cityzor.com,1,unknown,,,none,brokers/c/cityzor.md
 clay,Clay,clay.com,1,email,,privacy@clay.com,published,brokers/c/clay.md
@@ -1404,7 +1404,7 @@ ezlocal_com,Ezlocal Com Inc,ezlocal.com,1,unknown,https://contact.ezlocal.com/fo
 facecheck_id,Facecheck Id,facecheck.id,1,web_form,https://facecheck.id/en/RemoveMyPhotos,,none,brokers/f/facecheck_id.md
 familysearch,Familysearch,familysearch.co,1,unknown,,,none,brokers/f/familysearch.md
 fandom,Fandom Inc,fandom.com,1,email,https://www.fandom.com/privacy-policy,DPO@fandom.com,published,brokers/f/fandom.md
-fastbase,Fastbase Inc,fastbase.com,1,unknown,,,none,
+fastbase,Fastbase Inc,fastbase.com,1,email,,compliance@fastbase.com,none,brokers/f/fastbase.md
 fetcher,Fetcher,fetcher.ai,1,email,,privacy@fetcher.ai,published,brokers/f/fetcher.md
 fifty,Fifty,fifty.io,1,unknown,,,none,brokers/f/fifty.md
 finalscout,Finalscout,finalscout.com,1,email,,privacy@finalscout.com,published,brokers/f/finalscout.md
@@ -1415,14 +1415,14 @@ findlaw,Findlaw,findlaw.com,1,email,,privacy@internetbrands.com,none,brokers/f/f
 findwhocallsyou,Findwhocallsyou,findwhocallsyou.com,1,email,,findwhocallsyou@gmail.com,none,brokers/f/findwhocallsyou.md
 finfind_ltd_t_a_pomanda,Finfind Ltd T A Pomanda,pomanda.com,1,unknown,https://pomanda.com/help/privacy-data-and-gdpr/i-want-pomanda-to-remove-my-personal-data,,none,brokers/f/finfind_ltd_t_a_pomanda.md
 first_advantage,First Advantage Corporation,fadv.com,1,web_form,https://fadv.com/privacy-policy/,,none,brokers/f/first_advantage.md
-first_beat_media,First Beat Media,firstbeatmedia.com,1,unknown,,,none,
+first_beat_media,First Beat Media,phonelookup.com,1,web_form,https://www.phonelookup.com/contact,,none,brokers/f/first_beat_media.md
 flexera,Flexera,flexera.com,1,email,,dataprotectionteam@flexera.com,published,brokers/f/flexera.md
 foller_me,Foller Me,foller.me,1,unknown,,,none,brokers/f/foller_me.md
 freepeoplesearch_com,Freepeoplesearch Com,freepeoplesearch.com,1,unknown,,,none,brokers/f/freepeoplesearch_com.md
 freepeoplesearch_io,Freepeoplesearch Io,freepeoplesearch.io,1,email,,contact@freepeoplesearch.com,published,brokers/f/freepeoplesearch_io.md
 fullcontact,Fullcontact,fullcontact.com,1,email,,privacy@fullcontact.com,published,brokers/f/fullcontact.md
 fullenrich,Fullenrich,fullenrich.com,1,email,,support@fullenrich.com,published,brokers/f/fullenrich.md
-furyforums_com,Furyforums Com,furyforums.com,1,unknown,,,none,
+furyforums_com,Furyforums Com,furyforums.com,1,email,,privacy@verticalscope.com,none,brokers/f/furyforums_com.md
 geekadelphia,Geekadelphia,geekadelphia.com,1,unknown,,,none,brokers/g/geekadelphia.md
 genealogic_review,Genealogic Review,genealogic.review,1,email,,contact@genealogic.review,published,brokers/g/genealogic_review.md
 genius_media_group,Genius Media Group Inc,genius.com,1,email,,gdpr@genius.com,published,brokers/g/genius_media_group.md
@@ -1432,7 +1432,7 @@ getprospect,Getprospect Llc,getprospect.com,1,email,,support@getprospect.com,pub
 github,Github Inc,github.com,1,unknown,,,none,
 golden_recursion,Golden Recursion Inc,golden-support.com,1,email,,hello@golden-support.com,published,brokers/g/golden_recursion.md
 govqa,Govqa,govqa.com,1,unknown,,,none,brokers/g/govqa.md
-govtribe,Govtribe Inc,govtribe.com,1,unknown,,,none,
+govtribe,Govtribe Inc,govtribe.com,1,email,https://www.govexec.com/about/privacy-policy/,privacy@govexec.com,published,brokers/g/govtribe.md
 granicus,Granicus Llc,granicus.com,1,email,https://granicus.com/trust-center/us-privacy-notices/,privacy@granicus.com,published,brokers/g/granicus.md
 growjo,Growjo,growjo.com,1,unknown,,,none,brokers/g/growjo.md
 h1bdata_info,H1bdata Info,h1bdata.info,1,email,,admin@h1bdata.info,none,brokers/h/h1bdata_info.md
@@ -1459,7 +1459,7 @@ intentmacro,Intentmacro,intentmacro.com,1,email,,privacy@pharosiq.com,published,
 ipqualityscore,IPQualityScore,ipqualityscore.com,1,email,https://www.ipqualityscore.com/domain-reputation/optout.networkadvertising.org,Support@ipqualityscore.com,none,brokers/i/ipqualityscore.md
 jailbase,Jailbase,jailbase.com,1,unknown,,,none,brokers/j/jailbase.md
 jhonata_menezes_dos_santos_desenvolvimento,Jhonata Menezes Dos Santos Desenvolvimento,jmsdev.com.br,1,email,,jhonatamenezes@jmsdev.com.br,published,brokers/j/jhonata_menezes_dos_santos_desenvolvimento.md
-joblookup,Joblookup Ltd,joblookup.com,1,unknown,,,none,
+joblookup,Joblookup Ltd,joblookup.com,1,email,https://joblookup.com/us/privacy-policy,dpo@joblookup.com,published,brokers/j/joblookup.md
 kendo,Kendo Email App,kendoemailapp.com,1,email,,support@kendoemailapp.com,published,brokers/k/kendo.md
 knsee_com,Knsee Com,knsee.com,1,unknown,,,none,brokers/k/knsee_com.md
 kona_equity,Kona Equity,konaequity.com,1,web_form,https://www.konaequity.com/contact-us,,none,brokers/k/kona_equity.md
@@ -1483,10 +1483,10 @@ massachusetts_people_records,Massachusetts People Records,massachusettspeoplerec
 medifind,Medifind,medifind.com,1,email,https://www.medifind.com/privacy,privacy@medifind.com,published,brokers/m/medifind.md
 merchantcircle,Merchantcircle,merchantcircle.com,1,email,,support@merchantcircle.com,published,brokers/m/merchantcircle.md
 mississippi_people_records,Mississippi People Records,mississippipeoplerecords.org,1,unknown,https://mississippipeoplerecords.org/privacy-policy,privacy@mississippi.org,published,brokers/m/mississippi_people_records.md
-misterwhat,Misterwhat,,1,unknown,,,none,
+misterwhat,Misterwhat,misterwhat.com,1,email,https://www.misterwhat.com/content/privacy,info@fabulabs.com,published,brokers/m/misterwhat.md
 modern_hire,Modern Hire,modernhire.com,1,email,,support@modernhire.com,published,brokers/m/modern_hire.md
 morningstar,Morningstar,morningstar.com,1,email,,privacyenquiries@morningstar.com,published,brokers/m/morningstar.md
-movoto,Movoto Inc,movoto.com,1,unknown,,,none,
+movoto,Movoto Inc,movoto.com,1,email,https://www.movoto.com/about/ca_privacy/,privacy@ojolabs.com,none,brokers/m/movoto.md
 muck_rack,Muck Rack,muckrack.com,1,email,,hello@muckrack.com,published,brokers/m/muck_rack.md
 muraena,Muraena,muraena.ai,1,email,,support@muraena.ai,published,brokers/m/muraena.md
 my_funny_profile,My Funny Profile,myfunnyprofile.com,1,unknown,,,none,brokers/m/my_funny_profile.md
@@ -1496,13 +1496,13 @@ native_american_netroots,Native American Netroots,nativeamericannetroots.net,1,u
 ncprofiles_com,Ncprofiles Com,ncprofiles.com,1,unknown,,,none,brokers/n/ncprofiles_com.md
 nestfully,Nestfully Llc,nestfully.com,1,unknown,https://www.nestfully.com/pages/privacy-policy,info@nestfully.com,published,brokers/n/nestfully.md
 new_work_se,New Work Se,xing.com,1,unknown,https://privacy.xing.com/en/privacy-policy/what-rights-can-you-assert/right-of-access,info@xing.com,published,brokers/n/new_work_se.md
-newcon,Newcon,newcon.com,1,unknown,,,none,
+newcon,Newcon,newcon.io,1,unknown,,,none,brokers/n/newcon.md
 newyorkpublicrecords_org,Newyorkpublicrecords Org,newyorkpublicrecords.org,1,unknown,,,none,brokers/n/newyorkpublicrecords_org.md
 nocallername,Nocallername,nocallername.com,1,email,,support@nocallername.com,published,brokers/n/nocallername.md
 noon_ai,Noon Ai,noon.ai,1,unknown,,,none,brokers/n/noon_ai.md
 north_dakota_people_records,North Dakota People Records,northdakotapeoplerecords.org,1,unknown,,,none,brokers/n/north_dakota_people_records.md
 north_data,North Data Gmbh,northdata.com,1,email,,privacy@northdata.com,published,brokers/n/north_data.md
-npir_org,Npir Org,npir.org,1,unknown,,,none,
+npir_org,Npir Org,npir.org,1,web_form,https://npir.org/privacy,,none,brokers/n/npir_org.md
 numbercom,The Number,thenumber.com,1,email,,privacy@thenumber.com,none,brokers/n/numbercom.md
 numlooker,Numlooker,numlooker.com,1,unknown,,,none,brokers/n/numlooker.md
 ohio_resident_directory,Ohio Resident Directory,ohioresidentdirectory.com,1,unknown,,,none,brokers/o/ohio_resident_directory.md
@@ -1515,7 +1515,7 @@ opencallerlistings_com,Opencallerlistings Com,opencallerlistings.com,1,unknown,,
 opencorpdata,Opencorpdata,opencorpdata.com,1,unknown,,,none,brokers/o/opencorpdata.md
 opencorporates,Opencorporates Ltd,opencorporates.com,1,email,,data.protection@opencorporates.com,published,brokers/o/opencorporates.md
 opendatausa,Opendatausa,opendatausa.com,1,email,,contact_us@certlaw.com,none,brokers/o/opendatausa.md
-opengov,Opengov,opengov.com,1,unknown,,,none,
+opengov,Opengov,opengov.com,1,email,https://opengov.com/privacy-policy/,privacy@opengov.com,published,brokers/o/opengov.md
 optimal_fusion,Optimal Fusion,optimalfusion.com,1,email,,dataprotectionofficer@optimalfusion.com,published,brokers/o/optimal_fusion.md
 orbitly,Orbitly,orbitly.io,1,unknown,https://optout.orbitly.io/ccpa-request-to-opt-out,CCPARequest@orbitly.io,published,brokers/o/orbitly.md
 oregonpublicrecords_org,Oregonpublicrecords Org,oregonpublicrecords.org,1,unknown,,,none,brokers/o/oregonpublicrecords_org.md
@@ -1542,10 +1542,10 @@ pole_to_pole,Pole To Pole B V,poletopole.nl,1,email,,info@poletopole.nl,publishe
 poshmark,Poshmark Inc,poshmark.com,1,email,https://poshmark.com/privacy,privacy@poshmark.com,published,brokers/p/poshmark.md
 ppl_data_com,Ppl Data Com,ppl-data.com,1,unknown,,,none,brokers/p/ppl_data_com.md
 pplchecker,Pplchecker,pplchecker.com,1,unknown,,,none,brokers/p/pplchecker.md
-ppp_loan_info,Ppp Loan Info,,1,unknown,,,none,
-prehired,Prehired,prehired.com,1,unknown,,,none,
+ppp_loan_info,Ppp Loan Info,sbaloandata.org,1,email,https://www.sbaloandata.org/privacy,removals@sbaloandata.org,published,brokers/p/ppp_loan_info.md
+prehired,Prehired,prehired.io,1,unknown,,,none,brokers/p/prehired.md
 prezi,Prezi Inc,prezi.com,1,email,,privacy@prezi.com,published,brokers/p/prezi.md
-processingbordeaux,Processingbordeaux,,1,unknown,,,none,
+processingbordeaux,Processingbordeaux,processingbordeaux.org,1,email,https://www.processingbordeaux.org/privacy-policy,info@processingbordeaux.org,none,brokers/p/processingbordeaux.md
 profile_systems,Profile Systems,profile.systems,1,unknown,,,none,brokers/p/profile_systems.md
 propertychecker_com,Propertychecker Com,propertychecker.com,1,email,,support@propertychecker.com,published,brokers/p/propertychecker_com.md
 propertyshark,PropertyShark,propertyshark.com,1,email,,support@propertyshark.com,none,brokers/p/propertyshark.md
@@ -1564,7 +1564,7 @@ reverse_caller_lookup,Reverse Caller Lookup,reversecallerlookup.com,1,email,,,no
 reverse_contact_visum_sas,Reverse Contact Visum Sas,reversecontact.com,1,unknown,https://help.reversecontact.com/en/articles/10269483-is-reverse-contact-gdpr-ccpa-compliant,dpo@reversecontact.com,published,brokers/r/reverse_contact_visum_sas.md
 reverseaustralia,Reverseaustralia,reverseaustralia.com,1,unknown,,,none,brokers/r/reverseaustralia.md
 reverselookups_org,Reverselookups Org,reverselookups.org,1,unknown,,,none,brokers/r/reverselookups_org.md
-revonect,Revonect,revonect.com,1,unknown,,,none,
+revonect,Revonect,revonect.com,1,email,,support@revonect.com,none,brokers/r/revonect.md
 rhodeislandpeoplerecords_org,Rhodeislandpeoplerecords Org,rhodeislandpeoplerecords.org,1,unknown,,,none,brokers/r/rhodeislandpeoplerecords_org.md
 robokiller,Robokiller,robokiller.com,1,email,https://support.bendingspoons.com/privacy?app=1022831885,privacy@bendingspoons.com,published,brokers/r/robokiller.md
 saavn_media,Saavn Media Limited,jiosaavn.com,1,email,,legal@jiosaavn.com,published,brokers/s/saavn_media.md
@@ -1583,7 +1583,7 @@ searchmobilenumber_com,Searchmobilenumber Com,searchmobilenumber.com,1,unknown,,
 searqle,Searqle,searqle.io,1,unknown,,,none,brokers/s/searqle.md
 seekhd,SeekHD,seekhd.com,1,email,https://www.seekhd.com/optout,contact@seekhd.com,none,brokers/s/seekhd.md
 seethroughny,Seethroughny,seethroughny.net,1,unknown,,,none,brokers/s/seethroughny.md
-shadow,Shadow Inc,shadowinc.com,1,unknown,,,none,
+shadow,Shadow Inc,shadowinc.io,1,email,,hello@shadowinc.io,none,brokers/s/shadow.md
 shortlyst,Shortlyst,shortlyst.io,1,unknown,,,none,brokers/s/shortlyst.md
 signalhire,Signalhire,signalhire.com,1,email,,support@signalhire.com,published,brokers/s/signalhire.md
 simplecontacts,Simplecontacts,simplecontacts.com,1,unknown,https://www.simplecontacts.com/opt-out,support@simplecontacts.com,published,brokers/s/simplecontacts.md
@@ -1595,7 +1595,7 @@ soundcloud_global_limited_co_kg,Soundcloud Global Limited Co Kg,soundcloud.com,1
 sprouts_ai,Sprouts Ai,sprouts.ai,1,email,,privacy@sprouts.ai,published,brokers/s/sprouts_ai.md
 stageresearch,Stageresearch,stage-research.net,1,unknown,,,none,brokers/s/stageresearch.md
 stanatwork,Stanatwork,stanatwork.com,1,unknown,,,none,brokers/s/stanatwork.md
-state_information_services,State Information Services,,1,unknown,,,none,
+state_information_services,State Information Services,stateinfoservices.com,1,unknown,,,none,brokers/s/state_information_services.md
 streetdirectory_pte,Streetdirectory Pte Ltd,streetdirectory.com,1,email,,carecenter@streetdirectory.com,published,brokers/s/streetdirectory_pte.md
 subsplash,Subsplash,subsplash.com,1,email,,hello@subsplash.com,none,brokers/s/subsplash.md
 success_ai,Success Ai,success.ai,1,email,,support@success.ai,published,brokers/s/success_ai.md

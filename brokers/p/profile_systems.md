@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: The site returned errors (403 and 503) and no contact address could be found.
 
 ## Steps
 

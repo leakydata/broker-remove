@@ -534,6 +534,11 @@
     "changed": "2026-08-26",
     "via": "email"
   },
+  "answerlady": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "anteriad": {
     "status": "confirmed",
     "changed": "2026-11-16",
@@ -1287,6 +1292,11 @@
     "via": "web"
   },
   "chalice_ai": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
+  "chamberofcommerce_com": {
     "status": "submitted",
     "changed": "2026-12-22",
     "via": "email"
@@ -2617,6 +2627,11 @@
     "changed": "2026-11-17",
     "via": "reply"
   },
+  "fastbase": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "fastpeoplesearch": {
     "status": "submitted",
     "changed": "2026-11-18",
@@ -2737,6 +2752,11 @@
     "status": "submitted",
     "changed": "2026-11-17",
     "via": "reply"
+  },
+  "first_beat_media": {
+    "status": "captcha_blocked",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "first_direct_national_list_services": {
     "status": "confirmed",
@@ -2944,6 +2964,11 @@
     "changed": "2026-09-01",
     "via": "email"
   },
+  "furyforums_com": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "fusable": {
     "status": "failed",
     "changed": "2026-08-28",
@@ -3078,6 +3103,11 @@
   },
   "govqa": {
     "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
+  "govtribe": {
+    "status": "submitted",
     "changed": "2026-12-22",
     "via": "email"
   },
@@ -3788,6 +3818,11 @@
     "changed": "2026-10-11",
     "via": "email",
     "supplemented": true
+  },
+  "joblookup": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "juicebox_app": {
     "status": "confirmed",
@@ -4610,6 +4645,11 @@
     "changed": "2026-11-25",
     "via": "reply"
   },
+  "misterwhat": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "mixrank": {
     "status": "submitted",
     "changed": "2026-08-23",
@@ -4700,6 +4740,11 @@
     "status": "suppressed",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "movoto": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "mr": {
     "status": "not_found",
@@ -4905,6 +4950,11 @@
     "changed": "2026-11-16",
     "via": "web"
   },
+  "newcon": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "newhampshirearrests_org": {
     "status": "submitted",
     "changed": "2026-09-18",
@@ -5091,6 +5141,11 @@
   "npi_profile": {
     "status": "not_found",
     "changed": "2026-08-19",
+    "via": "web"
+  },
+  "npir_org": {
+    "status": "not_found",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "numbercom": {
@@ -5287,6 +5342,11 @@
     "changed": "2026-09-02",
     "via": null
   },
+  "opengov": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "openpeoplesearch": {
     "status": "confirmed",
     "changed": "2026-10-10",
@@ -5437,6 +5497,11 @@
   "paramount_direct_marketing": {
     "status": "captcha_blocked",
     "changed": "2026-08-19",
+    "via": "web"
+  },
+  "parcellookup_com": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "path2response": {
@@ -5795,6 +5860,11 @@
     "changed": "2026-12-22",
     "via": "web"
   },
+  "ppp_loan_info": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "precisely": {
     "status": "submitted",
     "changed": "2026-08-19",
@@ -5809,6 +5879,11 @@
     "status": "not_found",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "prehired": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "preqin": {
     "status": "not_found",
@@ -5850,10 +5925,20 @@
     "changed": "2026-12-22",
     "via": "reply"
   },
+  "processingbordeaux": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "prodpro": {
     "status": "submitted",
     "changed": "2026-08-29",
     "via": "email"
+  },
+  "profile_systems": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "propbot": {
     "status": "submitted",
@@ -6359,6 +6444,11 @@
     "changed": "2026-12-22",
     "via": "reply"
   },
+  "revonect": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "revoptimal": {
     "status": "confirmed",
     "changed": "2026-09-02",
@@ -6688,7 +6778,7 @@
   "semcasting": {
     "status": "submitted",
     "changed": "2026-08-20",
-    "via": "email"
+    "via": "reply"
   },
   "senioroi": {
     "status": "submitted",
@@ -6709,6 +6799,11 @@
     "status": "submitted",
     "changed": "2026-08-20",
     "via": null
+  },
+  "shadow": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "share_local_media": {
     "status": "submitted",
@@ -6973,7 +7068,7 @@
     "via": "reply"
   },
   "spycloud": {
-    "status": "replied",
+    "status": "failed",
     "changed": "2026-12-22",
     "via": "web"
   },
@@ -7026,6 +7121,11 @@
     "status": "submitted",
     "changed": "2026-08-20",
     "via": "reply"
+  },
+  "state_information_services": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "statecourts": {
     "status": "submitted",

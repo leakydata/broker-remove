@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: The site did not load. It is a shared address used by county assessor offices, not one company, so the county that holds a parcel record is the place to ask.
 
 ## Steps
 

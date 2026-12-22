@@ -21786,10 +21786,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "semcasting",
-   "email_to": "jgreer@semcasting.com",
+   "email_to": "privacychoice@semcasting.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacychoice@semcasting.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "jgreer@semcasting.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -21799,7 +21799,8 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "notes": "Asks for requests at privacychoice@semcasting.com. privacychoice.com needs an account.",
+   "route_evidence": "replied"
   },
   {
    "id": "senioroi",
@@ -27012,14 +27013,13 @@
    "id": "answerlady",
    "name": "Answerlady",
    "domain": "answerlady.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
    "method": "unknown",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "answerlady",
-   "optery_url": "https://www.optery.com/data-brokers/answerlady/",
+   "notes": "Now forwards to PeopleFinders. Use the PeopleFinders entry.",
    "route_evidence": "none"
   },
   {
@@ -27446,15 +27446,17 @@
    "id": "chamberofcommerce_com",
    "name": "Chamberofcommerce Com",
    "domain": "chamberofcommerce.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "email",
+   "optout_url": "https://www.chamberofcommerce.com/privacy-policy",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "chamberofcommerce-com",
-   "optery_url": "https://www.optery.com/data-brokers/chamberofcommerce-com/",
-   "route_evidence": "none"
+   "email_verified": false,
+   "email_to": "support@chamberofcommerce.com",
+   "email_verified_by": "privacy_policy",
+   "route_evidence": "none",
+   "notes": "The privacy policy names unsubscribe@chamberofcommerce.com for removals, but that address rejects outside mail. A private business directory, not an official chamber."
   },
   {
    "id": "cience_technologies",
@@ -28315,15 +28317,17 @@
    "id": "fastbase",
    "name": "Fastbase Inc",
    "domain": "fastbase.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
+   "method": "email",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "fastbase-inc",
-   "optery_url": "https://www.optery.com/data-brokers/fastbase-inc/",
-   "route_evidence": "none"
+   "email_to": "compliance@fastbase.com",
+   "email_verified": false,
+   "email_verified_by": "optery_directory",
+   "route_evidence": "none",
+   "notes": "B2B lead data. The privacy page now loads only an app shell, so the address comes from a removal directory."
   },
   {
    "id": "fetcher",
@@ -28502,16 +28506,15 @@
   {
    "id": "first_beat_media",
    "name": "First Beat Media",
-   "domain": "firstbeatmedia.com",
-   "domain_source": "derived_from_optery_slug",
+   "domain": "phonelookup.com",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "web_form",
+   "optout_url": "https://www.phonelookup.com/contact",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "first-beat-media",
-   "optery_url": "https://www.optery.com/data-brokers/first-beat-media/",
-   "route_evidence": "none"
+   "route_evidence": "none",
+   "notes": "Runs PhoneLookup.com, a reverse phone directory. Removal is either self-service, which needs an account and a code sent to the phone, or by hand through the contact form (topic Remove Listing, hCaptcha). The site has a public list of live searches, so do not look your number up first."
   },
   {
    "id": "flexera",
@@ -28617,15 +28620,17 @@
    "id": "furyforums_com",
    "name": "Furyforums Com",
    "domain": "furyforums.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
+   "method": "email",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "furyforums-com",
-   "optery_url": "https://www.optery.com/data-brokers/furyforums-com/",
-   "route_evidence": "none"
+   "email_to": "privacy@verticalscope.com",
+   "email_verified": false,
+   "email_verified_by": "optery_directory",
+   "route_evidence": "none",
+   "notes": "One of many forums run by VerticalScope. One letter can cover all of them."
   },
   {
    "id": "geekadelphia",
@@ -28774,15 +28779,17 @@
    "id": "govtribe",
    "name": "Govtribe Inc",
    "domain": "govtribe.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "email",
+   "optout_url": "https://www.govexec.com/about/privacy-policy/",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "govtribe-inc",
-   "optery_url": "https://www.optery.com/data-brokers/govtribe-inc/",
-   "route_evidence": "none"
+   "email_to": "privacy@govexec.com",
+   "email_verified_by": "privacy_policy",
+   "route_evidence": "published",
+   "notes": "Owned by GovExec, whose privacy policy applies. Sells government buyer contacts. Ask for the subject line \"US Data Privacy Rights Request\".",
+   "email_verified": true
   },
   {
    "id": "granicus",
@@ -29104,7 +29111,7 @@
    "optery_slug": "iheartmedia-inc",
    "email_to": "privacy@iheartmedia.com",
    "email_verified_by": "privacy_policy",
-   "notes": "Phone route for requests: 1-800-317-8708.",
+   "notes": "Phone route for requests: 1-800-317-8708. The cookie opt-out is at iheart.com/ccpa; the request form at iheart.com/privacycontrols lists only certain states and is signed under penalty of perjury.",
    "email_verified": true,
    "route_evidence": "published"
   },
@@ -29228,15 +29235,17 @@
    "id": "joblookup",
    "name": "Joblookup Ltd",
    "domain": "joblookup.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "email",
+   "optout_url": "https://joblookup.com/us/privacy-policy",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "joblookup-ltd",
-   "optery_url": "https://www.optery.com/data-brokers/joblookup-ltd/",
-   "route_evidence": "none"
+   "email_to": "dpo@joblookup.com",
+   "email_verified_by": "privacy_policy",
+   "route_evidence": "published",
+   "notes": "UK job board run by JobLookup Ltd.",
+   "email_verified": true
   },
   {
    "id": "kendo",
@@ -29591,15 +29600,18 @@
   {
    "id": "misterwhat",
    "name": "Misterwhat",
-   "domain": "",
+   "domain": "misterwhat.com",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "email",
+   "optout_url": "https://www.misterwhat.com/content/privacy",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "misterwhat",
-   "optery_url": "https://www.optery.com/data-brokers/misterwhat/",
-   "route_evidence": "none"
+   "email_to": "info@fabulabs.com",
+   "email_verified_by": "privacy_policy",
+   "route_evidence": "published",
+   "notes": "Business directory. The contact address in the privacy policy is shown as a picture, so scripts miss it.",
+   "email_verified": true
   },
   {
    "id": "modern_hire",
@@ -29636,15 +29648,17 @@
    "id": "movoto",
    "name": "Movoto Inc",
    "domain": "movoto.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "email",
+   "optout_url": "https://www.movoto.com/about/ca_privacy/",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "movoto-inc",
-   "optery_url": "https://www.optery.com/data-brokers/movoto-inc/",
-   "route_evidence": "none"
+   "email_verified": false,
+   "email_to": "privacy@ojolabs.com",
+   "email_verified_by": "privacy_policy",
+   "route_evidence": "none",
+   "notes": "Run by OJO Labs. The site shows a press-and-hold human check to automated browsers."
   },
   {
    "id": "muck_rack",
@@ -29799,15 +29813,14 @@
   {
    "id": "newcon",
    "name": "Newcon",
-   "domain": "newcon.com",
-   "domain_source": "derived_from_optery_slug",
+   "domain": "newcon.io",
    "priority": 1,
    "method": "unknown",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "newcon",
-   "optery_url": "https://www.optery.com/data-brokers/newcon/",
+   "notes": "Conference-video platform that closed. The site no longer loads. newcon.com is unrelated.",
    "route_evidence": "none"
   },
   {
@@ -29890,14 +29903,13 @@
    "id": "npir_org",
    "name": "Npir Org",
    "domain": "npir.org",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "web_form",
+   "optout_url": "https://npir.org/privacy",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "npir-org",
-   "optery_url": "https://www.optery.com/data-brokers/npir-org/",
+   "notes": "Republishes the federal register of health-care providers (NPPES). People who are not in that register are not on the site.",
    "route_evidence": "none"
   },
   {
@@ -30092,15 +30104,17 @@
    "id": "opengov",
    "name": "Opengov",
    "domain": "opengov.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "email",
+   "optout_url": "https://opengov.com/privacy-policy/",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "opengov",
-   "optery_url": "https://www.optery.com/data-brokers/opengov/",
-   "route_evidence": "none"
+   "email_to": "privacy@opengov.com",
+   "email_verified_by": "privacy_policy",
+   "route_evidence": "published",
+   "notes": "Software for government agencies. Says the agencies, not OpenGov, control most of the data, and that it does not sell personal data.",
+   "email_verified": true
   },
   {
    "id": "optimal_fusion",
@@ -30241,7 +30255,8 @@
    "optery_slug": "parcellookup-com",
    "optery_url": "https://www.optery.com/data-brokers/parcellookup-com/",
    "route_evidence": "none",
-   "category_hint": "People Search"
+   "category_hint": "People Search",
+   "notes": "Not one company: a shared address used by county assessor offices for parcel searches. The site did not load on 2026-12-22."
   },
   {
    "id": "peeplookup",
@@ -30517,28 +30532,30 @@
   {
    "id": "ppp_loan_info",
    "name": "Ppp Loan Info",
-   "domain": "",
+   "domain": "sbaloandata.org",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "email",
+   "optout_url": "https://www.sbaloandata.org/privacy",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "ppp-loan-info",
-   "optery_url": "https://www.optery.com/data-brokers/ppp-loan-info/",
-   "route_evidence": "none"
+   "email_to": "removals@sbaloandata.org",
+   "email_verified": true,
+   "email_verified_by": "privacy_policy",
+   "route_evidence": "published",
+   "notes": "ppp-loan.info now redirects here. Republishes SBA 7(a) and 504 loan records; keeps pages for private individuals out of search engines."
   },
   {
    "id": "prehired",
    "name": "Prehired",
-   "domain": "prehired.com",
-   "domain_source": "derived_from_optery_slug",
+   "domain": "prehired.io",
    "priority": 1,
    "method": "unknown",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "prehired",
-   "optery_url": "https://www.optery.com/data-brokers/prehired/",
+   "notes": "A sales training company that closed. The old address now leads to an unrelated streaming site, so do not visit it or send it anything. prehired.com is a different company.",
    "route_evidence": "none"
   },
   {
@@ -30561,15 +30578,18 @@
   {
    "id": "processingbordeaux",
    "name": "Processingbordeaux",
-   "domain": "",
+   "domain": "processingbordeaux.org",
    "priority": 1,
-   "method": "unknown",
-   "optout_url": "",
+   "method": "email",
+   "optout_url": "https://www.processingbordeaux.org/privacy-policy",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "processingbordeaux",
-   "optery_url": "https://www.optery.com/data-brokers/processingbordeaux/",
-   "route_evidence": "none"
+   "email_to": "info@processingbordeaux.org",
+   "email_verified": false,
+   "email_verified_by": "optery_directory",
+   "route_evidence": "none",
+   "notes": "US and Canada phone directory. The contact page refuses scripts."
   },
   {
    "id": "profile_systems",
@@ -30584,7 +30604,8 @@
    "optery_url": "https://www.optery.com/data-brokers/profile-systems/",
    "route_evidence": "none",
    "country": "United States",
-   "category_hint": "People Search"
+   "category_hint": "People Search",
+   "notes": "The site returned errors (403 and 503) on 2026-12-22 and publishes no contact that could be found."
   },
   {
    "id": "propertychecker_com",
@@ -30877,15 +30898,17 @@
    "id": "revonect",
    "name": "Revonect",
    "domain": "revonect.com",
-   "domain_source": "derived_from_optery_slug",
    "priority": 1,
-   "method": "unknown",
+   "method": "email",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "revonect",
-   "optery_url": "https://www.optery.com/data-brokers/revonect/",
-   "route_evidence": "none"
+   "email_to": "support@revonect.com",
+   "email_verified": false,
+   "email_verified_by": "optery_directory",
+   "route_evidence": "none",
+   "notes": "Professional people search. The site was returning error 503 on 2026-12-22."
   },
   {
    "id": "rhodeislandpeoplerecords_org",
@@ -31192,16 +31215,18 @@
   {
    "id": "shadow",
    "name": "Shadow Inc",
-   "domain": "shadowinc.com",
-   "domain_source": "derived_from_optery_slug",
+   "domain": "shadowinc.io",
    "priority": 1,
-   "method": "unknown",
+   "method": "email",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "shadow-inc-2",
-   "optery_url": "https://www.optery.com/data-brokers/shadow-inc-2/",
-   "route_evidence": "none"
+   "email_to": "hello@shadowinc.io",
+   "email_verified": false,
+   "email_verified_by": "bounced",
+   "route_evidence": "none",
+   "notes": "Listed at shadowinc.io, but that site is now a small business blog with no sign of the original company, and hello@shadowinc.io bounces. Do not send it personal details."
   },
   {
    "id": "shortlyst",
@@ -31382,14 +31407,14 @@
   {
    "id": "state_information_services",
    "name": "State Information Services",
-   "domain": "",
+   "domain": "stateinfoservices.com",
    "priority": 1,
    "method": "unknown",
    "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "state-information-services",
-   "optery_url": "https://www.optery.com/data-brokers/state-information-services/",
+   "notes": "New Jersey property records only. The site no longer loads.",
    "route_evidence": "none"
   },
   {
