@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Not searched: looks up Argentine tax numbers only.
 
 ## Steps
 

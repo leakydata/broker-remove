@@ -48,6 +48,11 @@
     "via": "reply",
     "supplemented": true
   },
+  "411reverselookup_ca": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "4c_insights": {
     "status": "submitted",
     "changed": "2026-11-16",
@@ -297,6 +302,11 @@
     "changed": "2026-08-16",
     "via": "email"
   },
+  "ai_lounge": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "aidentified": {
     "status": "replied",
     "changed": "2026-09-16",
@@ -337,6 +347,11 @@
     "changed": "2026-11-17",
     "via": "reply"
   },
+  "alignable": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "alikeaudience": {
     "status": "confirmed",
     "changed": "2026-12-16",
@@ -367,6 +382,11 @@
   "allareacodes": {
     "status": "captcha_blocked",
     "changed": "2026-11-17",
+    "via": "web"
+  },
+  "allhighschools_com": {
+    "status": "not_found",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "alliant": {
@@ -938,6 +958,11 @@
     "changed": "2026-11-16",
     "via": "email"
   },
+  "bluaziende": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "blue_action": {
     "status": "submitted",
     "changed": "2026-08-17",
@@ -983,6 +1008,11 @@
     "status": "not_found",
     "changed": "2026-08-27",
     "via": "reply"
+  },
+  "brady_list": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "brandwatch": {
     "status": "submitted",
@@ -1673,6 +1703,11 @@
     "changed": "2026-09-15",
     "via": "email"
   },
+  "cpadirectory_com": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "crawlbee": {
     "status": "unreachable",
     "changed": "2026-08-25",
@@ -1754,6 +1789,11 @@
     "status": "submitted",
     "changed": "2026-08-25",
     "via": null
+  },
+  "cuit_online": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "customer_communications": {
     "status": "failed",
@@ -2383,6 +2423,11 @@
     "changed": "2026-12-03",
     "via": "email"
   },
+  "enp_network": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "enrich_layer": {
     "status": "replied",
     "changed": "2026-11-23",
@@ -2658,6 +2703,11 @@
     "changed": "2026-12-20",
     "via": null
   },
+  "finfind_ltd_t_a_pomanda": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "finsum": {
     "status": "submitted",
     "changed": "2026-11-16",
@@ -2931,9 +2981,9 @@
     "via": "email"
   },
   "gather_analytics": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "geekadelphia": {
     "status": "not_found",
@@ -3908,6 +3958,11 @@
     "changed": "2026-09-01",
     "via": "email"
   },
+  "lawyers_com": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "lead411": {
     "status": "submitted",
     "changed": "2026-08-18",
@@ -3922,6 +3977,11 @@
     "status": "manual_required",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "leadar": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "leadership_connect": {
     "status": "manual_required",
@@ -3995,9 +4055,9 @@
     "via": "email"
   },
   "leverage_digital": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "lexisnexis": {
     "status": "replied",
@@ -4240,9 +4300,9 @@
     "via": "email"
   },
   "magnite": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "mailinglists_com": {
     "status": "submitted",
@@ -5629,6 +5689,11 @@
     "changed": "2026-11-16",
     "via": "reply"
   },
+  "pininthemap_com": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "pipl": {
     "status": "confirmed",
     "changed": "2026-09-04",
@@ -6274,6 +6339,11 @@
     "changed": "2026-09-17",
     "via": "email"
   },
+  "reverseaustralia": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "reverselookups_org": {
     "status": "unreachable",
     "changed": "2026-12-22",
@@ -6599,6 +6669,11 @@
     "status": "confirmed",
     "changed": "2026-09-12",
     "via": "reply"
+  },
+  "seethroughny": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "semantiq": {
     "status": "not_found",
@@ -7043,6 +7118,11 @@
     "changed": "2026-12-22",
     "via": "email"
   },
+  "suggestadoctor_com": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "supplier_io": {
     "status": "not_found",
     "changed": "2026-11-17",
@@ -7248,6 +7328,11 @@
     "status": "replied",
     "changed": "2026-10-10",
     "via": "reply"
+  },
+  "the_national_directory_of_registered_tax_return_preparers_professionals": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "the_org": {
     "status": "manual_required",

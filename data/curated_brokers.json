@@ -29596,6 +29596,54 @@
       "source": "optery",
       "optery_slug": "zaubee",
       "email_to": null
+    },
+    {
+      "id": "ai_lounge",
+      "name": "AI Lounge",
+      "domain": "lounge.ai",
+      "priority": 2,
+      "method": "email",
+      "optout_url": "",
+      "email_to": "ryan@lounge.ai",
+      "needs_email_confirm": null,
+      "source": "inbound_email",
+      "optery_slug": ""
+    },
+    {
+      "id": "brady_list",
+      "name": "Brady List",
+      "domain": "giglio-bradylist.com",
+      "priority": 1,
+      "method": "web_form",
+      "optout_url": "https://giglio-bradylist.com/request-removal-0",
+      "email_to": null,
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "brady-list"
+    },
+    {
+      "id": "allhighschools_com",
+      "name": "AllHighSchools.com",
+      "domain": "allhighschools.com",
+      "priority": 1,
+      "method": "web_form",
+      "optout_url": "https://www.allhighschools.com/remove-name/",
+      "email_to": null,
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "allhighschools-com"
+    },
+    {
+      "id": "leadar",
+      "name": "LeadAR (Plocamium Holdings)",
+      "domain": "leadar.io",
+      "priority": 1,
+      "method": "email",
+      "optout_url": "https://leadar.io/privacy.html",
+      "email_to": "leads@leadar.io",
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "leadar-2"
     }
   ],
   "count": 1517

@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Not searched: lists registered tax return preparers only. Its opt-out form is written for California residents.
 
 ## Steps
 

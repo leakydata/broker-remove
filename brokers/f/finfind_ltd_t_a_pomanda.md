@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Not searched: republishes the UK Companies House register (companies and their directors). For a UK director it offers removal from search engines, not from the site.
 
 ## Steps
 

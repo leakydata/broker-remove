@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Answered within ten hours of the follow-up (the August letter to the DPO address had gone unanswered): it has no records associated with the personal information submitted. It did not say which kinds of identifier it searched. It points to its User Choice Portal for cookie and device choices, which works per browser or device.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Sell-side ad platform spanning web, mobile and CTV. Same identity-graph framing as LiveIntent, plus two explicit questions: which identifier types did you match on, and which parts of this do you hold as a PROCESSOR for publishers/buyers rather than as controller - so requests go to the right party. Deliberately did NOT supply a device advertising ID: if they hold one they can find it from the identifiers given; if they do not, supplying one creates the association being removed.
 

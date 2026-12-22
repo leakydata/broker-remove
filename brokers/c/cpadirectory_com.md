@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Not searched: lists certified public accountants only. For one who is listed, the form on the opt-out page asks for name, email, the page address and a declaration under penalty of perjury.
 
 ## Steps
 

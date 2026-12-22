@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
+- Current: `confirmed` (updated 2026-12-22)
+- 2026-12-22: Two notices two days after the request, through its privacy platform (trustsuperset.com): erasure completed and opt-out of data sales completed. As usual with that platform, neither says whether a record had been found.
 - Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
 
 ## Steps

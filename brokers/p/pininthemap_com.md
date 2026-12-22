@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Not a directory of people: a tool for marking a spot on a map and sharing the link. It holds only what a visitor types in.
 
 ## Steps
 
