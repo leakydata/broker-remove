@@ -794,10 +794,19 @@ def main():
     else:
         raise SystemExit("give a broker_id or --all-blocked")
 
+    written = 0
     for bid in targets:
         b = reg.get(bid)
         if not b:
             print(f"  skip unknown broker: {bid}")
+            continue
+        # With no address on file, guess_to() makes up privacy@<domain>. On a
+        # domain a court has handed to somebody else, that sends a full
+        # identifier set to a company that holds no record.
+        if b.get("email_verified_by") == "domain_seized" and not args.to:
+            print(f"  skip {bid}: the domain on file was transferred by court "
+                  f"order, so mail there does not reach the operator. See the "
+                  f"playbook, or pass --to with an address you have checked.")
             continue
         # Never minimise on a guess. The heuristic warns; the operator decides.
         # Over-sending is a bounded disclosure the requester chose to make;
@@ -816,8 +825,9 @@ def main():
         path = OUTDIR / f"{bid}.eml.txt"
         path.write_text(render(b, prof, args.to, args.contact, keys))
         print(f"  wrote {path}  [keys={keys}]")
+        written += 1
 
-    print(f"\n{len(targets)} email(s) in {OUTDIR}/ — review the To: address before sending.")
+    print(f"\n{written} email(s) in {OUTDIR}/ — review the To: address before sending.")
 
 
 if __name__ == "__main__":
