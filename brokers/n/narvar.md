@@ -1,14 +1,16 @@
 # Narvar, Inc
 
-- **Email:** legal@narvar.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://narvar.my.onetrust.com/webform/04b3731f-2a9a-42ce-bd6b-106d4b4ec3bf/a7c944bf-3cec-4f00-9dc5-dea5bf2b6f4f
+- **Email:** legal@narvar.com (refuses requests)
+- **Method:** web_form — reCAPTCHA at submit; phone 866-528-0244.
 - **Domain:** corp.narvar.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-09-16)
-- Note: legal@narvar.com autoresponder 2026-09-15 23:33: 'THIS EMAIL WAS RECEIVED. Thank you for contacting the Narvar Legal email. This email is to answer general questions regarding how Narvar handles requests from consumers to exercise their privacy rights.' Template, not a human. Note it CC'd legal@narvar.com back to itself, so watch for a loop (the SF 56 pattern).
+- Current: `captcha_blocked` (updated 2026-12-21)
+- Note: 2026-12-21: The DSAR form ends in a reCAPTCHA checkbox that only appears after choosing "End consumer", along with a required retailer name. Everything else filled; handed off. Phone alternative 866-528-0244.
+- Earlier: legal@narvar.com autoresponder 2026-09-15 23:33: 'THIS EMAIL WAS RECEIVED. Thank you for contacting the Narvar Legal email. This email is to answer general questions regarding how Narvar handles requests from consumers to exercise their privacy rights.' Template, not a human. Note it CC'd legal@narvar.com back to itself, so watch for a loop (the SF 56 pattern).
 
 ## Steps
 

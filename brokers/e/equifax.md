@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-10)
-- Note: 2026-08-24 second reply: claims Work Number is a processor and access/correction/deletion must go to the employer. Correct for deletion, incorrect for ACCESS - The Work Number is a CRA under the FCRA, s609 file disclosure comes from the CRA not the furnisher, and Equifax already runs an employee portal for the Employment Data Report and freeze. Pushed back on that specific point plus the four still unanswered.
+- Current: `replied` (updated 2026-12-21)
+- Note: 2026-12-21: Privacy team confirmed that a permanent opt-out has been processed and is in effect. The Work Number has no freeze on file, and they will not place one by email: it has to be set at employees.theworknumber.com/employee-data-freeze by the person themselves.
+- Earlier: 2026-08-24 second reply: claims Work Number is a processor and access/correction/deletion must go to the employer. Correct for deletion, incorrect for ACCESS - The Work Number is a CRA under the FCRA, s609 file disclosure comes from the CRA not the furnisher, and Equifax already runs an employee portal for the Employment Data Report and freeze. Pushed back on that specific point plus the four still unanswered.
 - Update (2026-10-23): 58 days of silence since the 26 August follow-up (the
   five-entity scope question, the Equifax Workforce Solutions
   processor-vs-broker contradiction, and the DataX file-disclosure ask) —

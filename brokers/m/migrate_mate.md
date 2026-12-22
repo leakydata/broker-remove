@@ -1,7 +1,7 @@
 # Migrate Mate Inc.
 
 - **Opt-out:** https://rotto.com/privacy-request
-- **Email:** [named individual]@rotto.com (verified)
+- **Email:** privacy@rotto.com (in their privacy policy)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** rotto.com
 - **Priority: 2.**
@@ -9,7 +9,8 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: sent statutory delete/opt-out/suppress request.
+- Note: 2026-12-21: Rotto found no profile under the email address and asked for a LinkedIn link by reply, but its sender noreply@rotto.com hard-bounces. Sent the link to privacy@rotto.com, the address in their privacy policy. They hold the request open until 2027-01-04.
+- Earlier: 2026-12-21: sent statutory delete/opt-out/suppress request.
 
 ## Steps
 

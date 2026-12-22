@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to compliance@alpinedigitalgroup.com (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `not_found` (updated 2026-12-21)
+- Note: 2026-12-21: Reply from privacy@mg.alpinedigitalgroup.com: searched the email addresses, phone number and name, found nothing, and added them to their do-not-sell and do-not-contact lists. Offers an appeal by replying with "Appeal" in the subject.
+- Earlier: Sent statutory deletion/opt-out letter to compliance@alpinedigitalgroup.com (state-registry-verified contact), 2026-12-18. No reply yet.
 
 ## Steps
 

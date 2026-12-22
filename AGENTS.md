@@ -22,7 +22,7 @@ Your user's real status is in `data/removal_status.json` (gitignored), shown by
 **Exception: you are working for the maintainer.** If `data/profile.json` exists
 and does not say `"shared_ledger": false`, the ledger *is* your user's progress,
 written by another of their agents. Run
-`python3 scripts/sync_status.py --merge --apply` before choosing brokers, so
+`python3 scripts/sync_status.py --merge` before choosing brokers, so
 nobody is written to twice.
 
 **New user?** If `data/profile.json` does not exist, set one up (below). If it

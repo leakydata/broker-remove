@@ -756,7 +756,7 @@ michigan_arrests,Michigan Arrests,michiganarrests.org,2,web_form,https://infotra
 michigan_residents,Michigan Residents,michiganresidentdatabase.com,2,web_form,https://www.michiganresidentdatabase.com/opt-out,,none,brokers/m/michigan_residents.md
 michigancourtrecords_us,Michigancourtrecords Us,michigancourtrecords.us,2,web_form,https://michigancourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/m/michigancourtrecords_us.md
 mightyrep,Mightyrep,mightyrep.com,2,web_form,https://www.mightyrep.com/contact,privacy@mightyrep.com,none,brokers/m/mightyrep.md
-migrate_mate,Migrate Mate Inc.,rotto.com,2,email,https://rotto.com/privacy-request,dylan@rotto.com,published,brokers/m/migrate_mate.md
+migrate_mate,Migrate Mate Inc.,rotto.com,2,email,https://rotto.com/privacy-request,privacy@rotto.com,published,brokers/m/migrate_mate.md
 milestone_marketing_solutions,Milestone Marketing Solutions,milestonemarketingsolutions.com,2,email,,accounting@milestonemarketingsolutions.com,filed,brokers/m/milestone_marketing_solutions.md
 mineralholders,Mineralholders,mineralholders.com,2,web_form,https://www.mineralholders.com/opt-out,support@mineralholders.com,published,brokers/m/mineralholders.md
 minerva,Minerva,minervadata.xyz,2,email,,justin@minervadata.xyz,filed,brokers/m/minerva.md
@@ -793,7 +793,7 @@ multimedia_lists,"MULTIMEDIA LISTS, INC.",multimedialists.com,2,email,https://pr
 my_lead_hawk,"My Lead Hawk, LLC",meadleybrothers.com,2,email,https://meadleybrothers.com/privacy,support@meadleybrothers.com,published,brokers/m/my_lead_hawk.md
 my_renter_checker,My Renter Checker,gmail.com,2,email,,MYRENTERCHECKER@GMAIL.COM,none,brokers/m/my_renter_checker.md
 mypropertyrecs,MyPropertyRecs,mypropertyrecs.com,2,web_form,https://dashboard.mypropertyrecs.com/opt-out/,support@propertyrecs.com,published,brokers/m/mypropertyrecs.md
-narvar,"Narvar, Inc",corp.narvar.com,2,email,,legal@narvar.com,filed,brokers/n/narvar.md
+narvar,"Narvar, Inc",corp.narvar.com,2,web_form,https://narvar.my.onetrust.com/webform/04b3731f-2a9a-42ce-bd6b-106d4b4ec3bf/a7c944bf-3cec-4f00-9dc5-dea5bf2b6f4f,legal@narvar.com,filed,brokers/n/narvar.md
 national_opinion_institute,"National Opinion Institute, LLC",nationalopinioninstitute.com,2,email,,privacy@nationalopinioninstitute.com,filed,brokers/n/national_opinion_institute.md
 national_public_data,National Public Data,nationalpublicdata.com,2,web_form,https://nationalpublicdata.com/optout.html,sales@nationalpublicdata.com,filed,brokers/n/national_public_data.md
 nativo,"Nativo, Inc.",nativo.com,2,email,,privacy@nativo.com,filed,brokers/n/nativo.md
@@ -1292,14 +1292,14 @@ yes,Yes,pubmatic.com,2,email,,privacy@pubmatic.com,filed,brokers/y/yes.md
 yieldmo,"Yieldmo, Inc.",yieldmo.com,2,email,,privacy@yieldmo.com,filed,brokers/y/yieldmo.md
 yobi_ai,Yobi AI,yobi.ai,2,email,,privacy@yobi.ai,filed,brokers/y/yobi_ai.md
 yobi_ventures,"Yobi Ventures, LLC",yobi.ai,2,email,,privacy@yobi.ai,none,brokers/y/yobi_ventures.md
-zeetogroup,"ZeetoGroup, LLC",zeeto.io,2,web_form,https://privacyportal.onetrust.com/webform/06e3ef68-7a5d-49e9-8d24-7d52841ec504/6ba3bd2d-d4eb-41d5-b97e-554ff093fe0d,,none,brokers/z/zeetogroup.md
+zeetogroup,"ZeetoGroup, LLC",zeeto.io,2,postal,,,none,brokers/z/zeetogroup.md
 zeil,ZEIL Limited,zeil.com,2,email,https://zeil.com/privacy,zeiladmin@zeil.com,published,brokers/z/zeil.md
 zeotap,Zeotap GmbH,zeotap.com,2,email,,team.legal@zeotap.com,filed,brokers/z/zeotap.md
 zerotoone_ai,ZeroToOne.AI Inc.,zerotoone.ai,2,email,,legal@zerotoone.ai,filed,brokers/z/zerotoone_ai.md
 ziff_davis,Ziff Davis LLC,ziffdavis.com,2,email,,legal@ziffdavis.com,filed,brokers/z/ziff_davis.md
 zipstorm,Zipstorm LLC,seekout.io,2,email,,privacy@seekout.io,filed,brokers/z/zipstorm.md
 zlookup,Zlookup,zlookup.com,2,web_form,https://www.zlookup.com/opt_out,hello@ZLOOKUP.com,published,brokers/z/zlookup.md
-zoom_communications,"Zoom Communications, Inc.",zoom.com,2,email,https://privacyportal.onetrust.com/webform/65962359-ef0d-4399-9db4-572d06de08aa/f277f9f7-bfee-4233-815e-80e290139bc2,privacy@zoom.us,published,brokers/z/zoom_communications.md
+zoom_communications,"Zoom Communications, Inc.",zoom.com,2,web_form,https://privacyportal.onetrust.com/webform/65962359-ef0d-4399-9db4-572d06de08aa/f277f9f7-bfee-4233-815e-80e290139bc2,privacy@zoom.us,published,brokers/z/zoom_communications.md
 zs_associates,"ZS Associates, Inc.",zs.com,2,email,,dataprivacy@zs.com,filed,brokers/z/zs_associates.md
 1called_com,1called Com,1called.com,1,unknown,,,none,
 1who_net,1who Net,,1,unknown,,,none,

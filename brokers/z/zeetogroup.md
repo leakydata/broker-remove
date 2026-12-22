@@ -1,21 +1,23 @@
 # ZeetoGroup, LLC
 
-- **Opt-out:** https://privacyportal.onetrust.com/webform/06e3ef68-7a5d-49e9-8d24-7d52841ec504/6ba3bd2d-d4eb-41d5-b97e-554ff093fe0d
-- **Email:** support@zeetogroup.com — **dead domain, hard-bounces**
-- **Method:** web_form — their OneTrust form is the only working route; see Gotchas.
+- **Opt-out:** none working; the OneTrust form in their policy is withdrawn (2026-12-21)
+- **Email:** support@zeetogroup.com and legal@zeeto.io — **both hard-bounce**
+- **Method:** postal mail only; see Status.
 - **Domain:** zeeto.io
 - **Priority: 2.**
 
 ## Status
 
 - Current: `manual_required` (updated 2026-12-21)
-- Note: 2026-12-21: support@zeetogroup.com hard-bounced (Gmail 5.1.3, "no such user"). Direct DNS lookup confirms `zeetogroup.com` has no A record at all -- NXDOMAIN, not merely a bad mailbox. Fetched ZeetoGroup's live privacy policy at zeeto.io (the operating domain, which does resolve) and it still names support@zeetogroup.com as the sole contact for requests, appeals and children's-privacy questions -- the legal entity's own domain died out from under its own published policy, and nobody updated the page. Live alternatives per that same policy: the OneTrust webform above (policy calls it "fastest"), or postal mail to ZeetoGroup, LLC, Attn: Privacy, 3131 West Bolt Street, Unit A19, Fort Worth, TX 76110. No working email route exists. Handoff queued for the web form.
+- Note: 2026-12-21: Both published electronic routes are dead. The OneTrust form linked from their policy says "The requested content is no longer available", and legal@zeeto.io, the policy's other contact, hard-bounced. Only postal mail is left: ZeetoGroup, Attn: Legal Department, 3131 W Bolt St #A19, Fort Worth, TX 76110.
+- Earlier: 2026-12-21: support@zeetogroup.com hard-bounced (Gmail 5.1.3, "no such user"). Direct DNS lookup confirms `zeetogroup.com` has no A record at all -- NXDOMAIN, not merely a bad mailbox. Fetched ZeetoGroup's live privacy policy at zeeto.io (the operating domain, which does resolve) and it still names support@zeetogroup.com as the sole contact for requests, appeals and children's-privacy questions -- the legal entity's own domain died out from under its own published policy, and nobody updated the page. Live alternatives per that same policy: the OneTrust webform above (policy calls it "fastest"), or postal mail to ZeetoGroup, LLC, Attn: Privacy, 3131 West Bolt Street, Unit A19, Fort Worth, TX 76110. No working email route exists. Handoff queued for the web form.
 - Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. Bounced.
 
 ## Steps
 
 1. Do NOT email support@zeetogroup.com -- confirmed dead domain (NXDOMAIN), not just a bad mailbox.
-2. Use the OneTrust webform above, or write postal mail to the Fort Worth address.
+2. Do NOT email legal@zeeto.io either -- it hard-bounces too (2026-12-21), and the OneTrust form is withdrawn.
+3. Write to ZeetoGroup, Attn: Legal Department, 3131 W Bolt St #A19, Fort Worth, TX 76110.
 
 ## Gotchas
 

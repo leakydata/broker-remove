@@ -387,9 +387,9 @@
     "via": null
   },
   "alpine_digital": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "altair_data_resources": {
     "status": "confirmed",
@@ -2294,9 +2294,9 @@
     "supplemented": true
   },
   "equifax": {
-    "status": "submitted",
-    "changed": "2026-10-23",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "equifax_workforce_solutions": {
     "status": "submitted",
@@ -2779,9 +2779,9 @@
     "via": "reply"
   },
   "g2_stack": {
-    "status": "replied",
-    "changed": "2026-11-23",
-    "via": "reply"
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "gale": {
     "status": "confirmed",
@@ -4441,8 +4441,8 @@
     "via": "email"
   },
   "narvar": {
-    "status": "acknowledged",
-    "changed": "2026-09-16",
+    "status": "captcha_blocked",
+    "changed": "2026-12-22",
     "via": "reply"
   },
   "national_opinion_institute": {
@@ -7695,8 +7695,8 @@
     "via": "reply"
   },
   "zoom_communications": {
-    "status": "manual_required",
-    "changed": "2026-12-21",
+    "status": "captcha_blocked",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "zoominfo": {

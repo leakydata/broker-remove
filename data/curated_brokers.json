@@ -15674,8 +15674,8 @@
       "name": "Narvar, Inc",
       "domain": "corp.narvar.com",
       "priority": 2,
-      "method": "email",
-      "optout_url": "",
+      "method": "web_form",
+      "optout_url": "https://narvar.my.onetrust.com/webform/04b3731f-2a9a-42ce-bd6b-106d4b4ec3bf/a7c944bf-3cec-4f00-9dc5-dea5bf2b6f4f",
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
@@ -15686,7 +15686,8 @@
         "2026"
       ],
       "legal_name": null,
-      "listing_basis": "state_register"
+      "listing_basis": "state_register",
+      "notes": "Refuses email: legal@narvar.com says requests sent there are deleted. Use the form (linked from their policy, reCAPTCHA) or call 866-528-0244."
     },
     {
       "id": "national_opinion_institute",
@@ -28092,8 +28093,8 @@
       "name": "ZeetoGroup, LLC",
       "domain": "zeeto.io",
       "priority": 2,
-      "method": "web_form",
-      "optout_url": "https://privacyportal.onetrust.com/webform/06e3ef68-7a5d-49e9-8d24-7d52841ec504/6ba3bd2d-d4eb-41d5-b97e-554ff093fe0d",
+      "method": "postal",
+      "optout_url": "",
       "needs_email_confirm": null,
       "source": "tx_data_broker_registry",
       "optery_slug": null,
@@ -28105,7 +28106,7 @@
         "TX"
       ],
       "legal_name": null,
-      "notes": "support@zeetogroup.com hard-bounced 2026-12-20 (5.1.3, no such user); zeetogroup.com has no DNS A record at all. Same dead address is the only one published on ZeetoGroup's live privacy policy at zeeto.io. Verified live alternatives from that same policy: OneTrust webform (above, described as fastest) and postal mail to ZeetoGroup, LLC, Attn: Privacy, 3131 West Bolt Street, Unit A19, Fort Worth, TX 76110."
+      "notes": "No working electronic route as of 2026-12-21: support@zeetogroup.com and legal@zeeto.io both hard-bounce, and the OneTrust form linked from the policy says the content is no longer available. Postal mail only: ZeetoGroup, Attn: Legal Department, 3131 W Bolt St #A19, Fort Worth, TX 76110."
     },
     {
       "id": "pebblepost",
@@ -28418,7 +28419,7 @@
       "name": "Zoom Communications, Inc.",
       "domain": "zoom.com",
       "priority": 2,
-      "method": "email",
+      "method": "web_form",
       "optout_url": "https://privacyportal.onetrust.com/webform/65962359-ef0d-4399-9db4-572d06de08aa/f277f9f7-bfee-4233-815e-80e290139bc2",
       "needs_email_confirm": null,
       "source": "tx_data_broker_registry",
@@ -28675,13 +28676,14 @@
       "needs_email_confirm": null,
       "source": "tx_data_broker_registry",
       "optery_slug": null,
-      "email_to": "dylan@rotto.com",
+      "email_to": "privacy@rotto.com",
       "email_verified": true,
-      "email_verified_by": "tx_data_broker_registry",
+      "email_verified_by": "privacy_policy",
       "registry_states": [
         "TX"
       ],
-      "legal_name": null
+      "legal_name": null,
+      "notes": "privacy@rotto.com is published in the privacy policy (2026-12-21); the state filing names an individual mailbox instead. Request emails come from noreply@rotto.com, which bounces even when they ask you to reply."
     },
     {
       "id": "cmi_media",
