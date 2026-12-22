@@ -7,7 +7,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-19)
+- Current: `replied` (updated 2026-12-21)
+- Note: 2026-12-21: nothing found under the submitting email address; answered in the portal with the other addresses. Awaiting that search.
+- Earlier: `captcha_blocked` (updated 2026-12-19)
 - 2026-12-19 (later same day): emailed `privacy@ziffdavis.com` asking them to
   send the YSCA53HYFX comment's text by email and keep the request open past
   the 7-day window rather than requiring the CAPTCHA-gated portal. Got only a
@@ -67,6 +69,13 @@ both appear to route to the same OneTrust tenant.
 - Multiple simultaneous OneTrust request IDs can exist on the same consolidated
   letter (three registry rows folded into one email in the 8/30 letter) —
   don't assume a new Request ID is a new, unrelated submission.
+
+- **A null result may cover only the email address on the request.** Their
+  answer speaks of "the provided email address", singular, although the emailed
+  letter listed twelve. Reply inside the portal with the other addresses. An
+  unanswered comment closes the request after 7 days.
+- **"Needs Attention" is used for everything**, including a plain opt-out
+  acknowledgement and a 30-day extension notice, so most comments need no reply.
 
 ## Verification
 

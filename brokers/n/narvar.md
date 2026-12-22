@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-21)
-- Note: 2026-12-21: The DSAR form ends in a reCAPTCHA checkbox that only appears after choosing "End consumer", along with a required retailer name. Everything else filled; handed off. Phone alternative 866-528-0244.
+- Current: `replied` (updated 2026-12-21)
+- Note: 2026-12-21: Form submitted. An automatic answer arrived within seconds: Narvar is a processor for retailers, will not act on a consumer request, and says to contact the shop you bought from.
+- Earlier: 2026-12-21: The DSAR form ends in a reCAPTCHA checkbox that only appears after choosing "End consumer", along with a required retailer name. Everything else filled; handed off. Phone alternative 866-528-0244.
 - Earlier: legal@narvar.com autoresponder 2026-09-15 23:33: 'THIS EMAIL WAS RECEIVED. Thank you for contacting the Narvar Legal email. This email is to answer general questions regarding how Narvar handles requests from consumers to exercise their privacy rights.' Template, not a human. Note it CC'd legal@narvar.com back to itself, so watch for a loop (the SF 56 pattern).
 
 ## Steps
