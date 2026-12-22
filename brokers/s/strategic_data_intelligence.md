@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Its compliance officer answered last night's follow-up: SDI arranges sales between data vendors and buyers, and says it stores and delivers no personal data itself, holds nothing about the requester and sent nothing to anyone. It advised writing to the vendors, so asked which vendors supply its US consumer data. The answer cites the GDPR although the request did not.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Sent 2026-08-20 05:36 UTC to Info@SDIntelligence.com. Address found only on strategicdataintelligence.com/contact-us/ - the sibling domain; sdintelligence.com, the domain they actually trade under, publishes no contact address at all and merely links out. Opened with that as a fault report: anyone exercising a privacy right against the operating domain has nothing to write to. Standard delete/suppress/name-the-source triad, with the unqualified-negative exit offered.
 

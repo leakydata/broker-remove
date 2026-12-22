@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: pharosIQ's privacy policy names Contentgine, Inc. as its former name, so privacy@pharosiq.com is the working contact; the address in the state registration never answered. Asked pharosIQ whether its earlier empty search covered Contentgine.
 - Note: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.
 - Earlier: 2026-08-25: emailed [named individual]@contentgine.com - person-shaped registry contact, forward-this-internally opener. B2B content syndication / intent data. Central argument: CONTENT ENGAGEMENT IS BEHAVIOURAL DATA ABOUT A PERSON - a record that a named individual downloaded a particular white paper at a particular time is a statement about their interests and their employer's purchasing intentions, more revealing than a contact record and invisible to the person. Asked which assets, which dates, and WHICH CLIENTS RECEIVED THE RESULTING LEAD, since once a lead is sold it is beyond their control. Plus the Kaspr-derived-address argument and the full LinkedIn URL suppression ask with both qualifications.
 

@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `replied` (updated 2026-12-22)
+- 2026-12-22: Customer care answered in about three hours, but checked only for iHeartRadio accounts under the email addresses and found none. Asked in the same ticket about station contest entries and marketing lists by name and phone, the advertising and audience data, and the opt-out from sale.
 - 2026-12-22: First request to the privacy address in the iHeart privacy notice. An automatic answer opened a ticket within a minute. The notice also gives 1-800-317-8708 for requests.
 
 ## Steps

@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Answered the follow-up within a day: nothing found in any of its files, details added to its global suppression list. It says it first answered on 1 October; that message never reached the inbox and was probably filtered as spam. It asked for a confirmation that the answer arrived, which was sent.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Recovered from the committed playbook brokers/k/key_marketing_advantage.md, because the ledger carries no notes and this row's status had no evidence behind it: No note in the playbook; its status line records `submitted` as of 2026-08-18. That is the whole of the evidence for this row.
 

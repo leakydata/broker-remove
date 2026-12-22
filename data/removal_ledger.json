@@ -3461,9 +3461,9 @@
     "via": null
   },
   "iheartmedia": {
-    "status": "submitted",
+    "status": "replied",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "reply"
   },
   "illinois_arrests": {
     "status": "covered_by_sibling",
@@ -3840,8 +3840,8 @@
     "via": "reply"
   },
   "key_marketing_advantage": {
-    "status": "submitted",
-    "changed": "2026-08-18",
+    "status": "not_found",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "keyopinionleaders": {
@@ -6816,8 +6816,8 @@
     "via": "reply"
   },
   "smartmove": {
-    "status": "submitted",
-    "changed": "2026-08-20",
+    "status": "not_found",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "snoopstation": {
@@ -7088,8 +7088,8 @@
     "via": "email"
   },
   "strategic_data_intelligence": {
-    "status": "submitted",
-    "changed": "2026-08-20",
+    "status": "not_found",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "streetdirectory_pte": {
@@ -7159,9 +7159,9 @@
     "via": "email"
   },
   "t_mobile": {
-    "status": "replied",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "taboola": {
     "status": "not_found",
@@ -7845,8 +7845,8 @@
     "via": "email"
   },
   "veripages": {
-    "status": "submitted",
-    "changed": "2026-08-17",
+    "status": "manual_required",
+    "changed": "2026-12-22",
     "via": "reply",
     "supplemented": true
   },

@@ -5315,9 +5315,9 @@
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
-      "email_to": "paul@contentgine.com",
+      "email_to": "privacy@pharosiq.com",
       "email_verified": true,
-      "email_verified_by": "ca_data_broker_registry",
+      "email_verified_by": "privacy_policy",
       "registry_years": [
         "2020-2023"
       ],
@@ -11998,10 +11998,9 @@
       "needs_email_confirm": null,
       "source": "optery",
       "optery_slug": "intentmacro",
-      "email_to": "paul@intentmacro.com",
+      "email_to": "privacy@pharosiq.com",
       "email_verified": true,
-      "email_verified_by": "ca_data_broker_registry",
-      "email_alt": "privacy@pharosiq.com",
+      "email_verified_by": "privacy_policy",
       "registry_years": [
         "2020-2023"
       ],
@@ -23358,8 +23357,8 @@
       "name": "T-Mobile USA, Inc.",
       "domain": "t-mobile.com",
       "priority": 2,
-      "method": "email",
-      "optout_url": "",
+      "method": "web_form",
+      "optout_url": "https://www.t-mobile.com/privacy-center/personal-data-request.html",
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,

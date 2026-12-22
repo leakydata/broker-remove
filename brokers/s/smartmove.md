@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: CTAM answered the corrected request overnight: no record matching the details, and it will not publish, sell or share what was sent. It holds only complete US mailing addresses, no email addresses, so list every address when writing. The same message opens with a standard line about searching within 45 days and then says the request is fulfilled.
 - 2026-12-21: CORRECTED REQUEST. The August letter treated this as tenant screening, which is TransUnion's SmartMove, a different product. CTAM's SmartMove (CTAM LeadShare Corp., smartmove.us) sells home-address mover leads, and its registry filing says home addresses are the only data it collects and that requests giving only a name, email or phone cannot be matched. So send it ADDRESSES. New request with current and earlier addresses sent to info@ and compliance@.
 - Note: Sent 2026-08-20 05:37 UTC to info@ctam.com (confirmed on site; ctam.com is Cloudflare-blocked to scripted fetches). Tenant screening. Same CRA-or-not forced choice as Sterling, plus the argument for why the stakes differ here: a tenant-screening record can cost someone a home, it is consulted when the subject has least leverage, and its commonest defect is a mismatch - a common name attached to another person's eviction, judgment or criminal record. Asked for the entry AND its source whether or not they remove it, because a suppressed-not-corrected entry returns on the next ingest and cannot be fixed at source without knowing the source. Also flagged that rental history is filed by address, so prior addresses carry the interesting records.
 
