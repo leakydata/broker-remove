@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `replied` (updated 2026-12-22)
+- 2026-12-22: Automatic answer within three minutes: nothing happens until you say which you are: a listed provider, an account holder, or neither. Answered "neither" and asked for a check of the user, newsletter and marketing lists. They say that outside provider profiles and accounts they generally hold nothing about a person.
 - 2026-12-22: First request to the Privacy Officer address in its policy, which promises an answer within 45 days. It lists doctors, so a request from anyone with a common name should say whether they are one.
 
 ## Steps

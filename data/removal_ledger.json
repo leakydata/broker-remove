@@ -4411,9 +4411,9 @@
     "via": null
   },
   "medifind": {
-    "status": "submitted",
+    "status": "replied",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "reply"
   },
   "medpro_systems": {
     "status": "replied",
