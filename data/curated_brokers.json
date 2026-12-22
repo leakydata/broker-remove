@@ -29159,6 +29159,46 @@
       "email_verified": true,
       "email_verified_by": "privacy_policy",
       "notes": "Run by Hibu. The online opt-out is offered only to residents of listed states; everyone else should write to the US privacy officer."
+    },
+    {
+      "id": "wellness_com",
+      "name": "Wellness Com Inc",
+      "domain": "wellness.com",
+      "priority": 1,
+      "method": "unknown",
+      "optout_url": "https://www.wellness.com/docs/11323/wellness-com-privacy-policy",
+      "email_to": null,
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "wellness-com-inc",
+      "notes": "Directory of health providers. Optery slug wellness-com means wellness.com, not wellnesscom.com, which is for sale."
+    },
+    {
+      "id": "salesblink",
+      "name": "Salesblink",
+      "domain": "salesblink.io",
+      "priority": 1,
+      "method": "web_form",
+      "optout_url": "https://salesblink.io/contact-us",
+      "email_to": null,
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "salesblink",
+      "notes": "Requests go through the live chat on the contact page, as the privacy policy directs. No email address is published."
+    },
+    {
+      "id": "reunion_com",
+      "name": "Reunion Com",
+      "domain": "reunion.com",
+      "priority": 1,
+      "method": "web_form",
+      "optout_url": "https://www.mylife.com/ccpa/index.pubview",
+      "email_to": null,
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "reunion-com",
+      "parent": "mylife",
+      "notes": "MyLife's former name. Its privacy links lead to mylife.com."
     }
   ],
   "count": 1517

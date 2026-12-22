@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `covered_by_sibling` (updated 2026-12-22)
+- 2026-12-22: No records of its own. Clicking the lookup box opens a BeenVerified sales page through an affiliate link. Opt out at BeenVerified.
 
 ## Steps
 

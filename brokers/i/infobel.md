@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `captcha_blocked` (updated 2026-12-22)
+- 2026-12-22: The privacy page dpo.infobel.com sits behind a Cloudflare 'Verify you are human' box that did not clear by itself in 15 seconds. Handed to the person.
 
 ## Steps
 

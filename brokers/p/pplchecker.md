@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: A hosting company's 'Coming Soon' page, with a certificate that does not match. No site.
 
 ## Steps
 

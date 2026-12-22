@@ -4,6 +4,11 @@
     "changed": "2026-08-24",
     "via": "email"
   },
+  "1called_com": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "33_mile_radius": {
     "status": "submitted",
     "changed": "2026-08-15",
@@ -169,6 +174,11 @@
   "addresssearch_com": {
     "status": "confirmed",
     "changed": "2026-10-17",
+    "via": "web"
+  },
+  "addrhistory": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "adeptid": {
@@ -438,6 +448,11 @@
     "changed": "2026-09-17",
     "via": "email"
   },
+  "amfibi": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "amone": {
     "status": "manual_required",
     "changed": "2026-12-16",
@@ -503,6 +518,11 @@
     "status": "submitted",
     "changed": "2026-08-27",
     "via": "email"
+  },
+  "apartments_com": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "apollo_interactive": {
     "status": "submitted",
@@ -654,6 +674,11 @@
     "changed": "2026-08-17",
     "via": "email"
   },
+  "audiencefirst_media": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "audiencemix": {
     "status": "not_found",
     "changed": "2026-10-06",
@@ -740,6 +765,11 @@
     "status": "unreachable",
     "changed": "2026-09-12",
     "via": "email"
+  },
+  "background_checks_org": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "background_hawk": {
     "status": "replied",
@@ -1111,6 +1141,11 @@
     "changed": "2026-09-17",
     "via": "email"
   },
+  "callercenter_com": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "calleridtest": {
     "status": "unreachable",
     "changed": "2026-12-22",
@@ -1205,6 +1240,11 @@
     "status": "submitted",
     "changed": "2026-08-17",
     "via": null
+  },
+  "census_info_us": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "chalice_ai": {
     "status": "submitted",
@@ -1638,6 +1678,11 @@
     "status": "submitted",
     "changed": "2026-08-18",
     "via": "reply"
+  },
+  "criminalpages_com": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "criminalrecords_com": {
     "status": "covered_by_sibling",
@@ -3180,6 +3225,11 @@
     "changed": "2026-08-18",
     "via": "reply"
   },
+  "homes_com": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "homeyou": {
     "status": "submitted",
     "changed": "2026-09-18",
@@ -3349,6 +3399,11 @@
     "status": "submitted",
     "changed": "2026-11-16",
     "via": "email"
+  },
+  "infobel": {
+    "status": "captcha_blocked",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "infocore": {
     "status": "replied",
@@ -3740,6 +3795,12 @@
     "status": "confirmed",
     "changed": "2026-09-06",
     "via": "reply"
+  },
+  "la_county_arrest_records": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web",
+    "supplemented": true
   },
   "ladders": {
     "status": "unreachable",
@@ -4171,6 +4232,11 @@
   "massachusetts_arrests": {
     "status": "covered_by_sibling",
     "changed": "2026-09-08",
+    "via": "web"
+  },
+  "massachusetts_people_records": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "massachusettsarrests_org": {
@@ -4802,6 +4868,11 @@
     "changed": "2026-09-07",
     "via": "web"
   },
+  "north_dakota_people_records": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "northcarolinaarrests_org": {
     "status": "submitted",
     "changed": "2026-09-18",
@@ -4951,6 +5022,11 @@
     "via": "web",
     "supplemented": true
   },
+  "oldphonebook_com": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "oms_small_medium_businesses_directory": {
     "status": "submitted",
     "changed": "2026-09-18",
@@ -5010,6 +5086,11 @@
     "status": "submitted",
     "changed": "2026-12-22",
     "via": "email"
+  },
+  "opencallerlistings_com": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "opendatausa": {
     "status": "unreachable",
@@ -5378,6 +5459,11 @@
     "changed": "2026-08-19",
     "via": "web"
   },
+  "phonehistory_com": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "phonenumberinfo_us": {
     "status": "unreachable",
     "changed": "2026-08-19",
@@ -5487,6 +5573,11 @@
   "ppl_data_com": {
     "status": "unreachable",
     "changed": "2026-10-17",
+    "via": "web"
+  },
+  "pplchecker": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "precisely": {
@@ -5973,6 +6064,11 @@
     "changed": "2026-11-16",
     "via": "reply"
   },
+  "reunion_com": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "rev": {
     "status": "not_found",
     "changed": "2026-11-18",
@@ -6068,6 +6164,11 @@
     "changed": "2026-11-21",
     "via": "reply"
   },
+  "rmi_direct_marketing": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "rmt_labs": {
     "status": "submitted",
     "changed": "2026-12-21",
@@ -6142,6 +6243,11 @@
     "status": "submitted",
     "changed": "2026-08-28",
     "via": "email"
+  },
+  "salesblink": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "saleseer": {
     "status": "submitted",
@@ -6948,6 +7054,11 @@
     "changed": "2026-08-29",
     "via": "email"
   },
+  "the_real_yellow_pages": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "the_swarm": {
     "status": "confirmed",
     "changed": "2026-11-16",
@@ -7275,9 +7386,19 @@
     "changed": "2026-09-02",
     "via": "email"
   },
+  "usaphonesbook": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "usatrace": {
     "status": "not_found",
     "changed": "2026-08-19",
+    "via": "web"
+  },
+  "usawhitepages": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "usdatacorporation": {

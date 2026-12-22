@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: The number's page shows only the area code, carrier and a BeenVerified advert, with no owner name. Its Remove My Number page says it no longer keeps names or addresses. The site blocks scripts but opens in a normal browser.
 
 ## Steps
 
