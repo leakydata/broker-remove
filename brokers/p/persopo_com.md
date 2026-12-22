@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: The name search on persopo.com forwards straight to TruthFinder results through an affiliate link, so what a visitor sees there is the TruthFinder listing. A TruthFinder suppression is what counts. The request to Persopo itself is still unanswered.
 - Note: People search. Standard four asks plus the five this category never volunteers: suppression vs one-time removal, EVERY matching record rather than one (16 addresses across three states under five name spellings routinely produce records a matching engine cannot reconcile), relatives-and-associates scope, the FCRA position reconciled against their own not-a-CRA disclaimer, and sources/recipients. Also asked whether the site shares an index with any sibling property.
 
 ## Steps

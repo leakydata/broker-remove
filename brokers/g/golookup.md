@@ -10,7 +10,8 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-10-08)
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Asked the new domain holder on 2026-12-22 to delete the October letter, which was meant for the former operator.
 - **2026-10-08: golookup.com is dead — seized by court order, not just unresponsive.**
   support@atlas.net replied to the 2026-10-04 statutory letter: *"Atlas Data
   Privacy Corporation did not acquire any part of these businesses... Only the

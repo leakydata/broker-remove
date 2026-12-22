@@ -1,5 +1,5 @@
 id,name,domain,priority,method,optout_url,email,route_evidence,playbook
-acxiom,Acxiom,acxiom.com,5,web_form,https://isapps.acxiom.com/optout/optout.aspx,askprivacy@acxiom.com,filed,brokers/a/acxiom.md
+acxiom,Acxiom,acxiom.com,5,web_form,https://isapps.acxiom.com/optout/optout.aspx,askprivacy@acxiom.com,published,brokers/a/acxiom.md
 beenverified,BeenVerified,beenverified.com,5,web_form,https://www.beenverified.com/svc/optout/search/optouts,legal@ltvco.com,filed,brokers/b/beenverified.md
 dataaxle,Data Axle (infoUSA),data-axle.com,5,web_form_captcha,https://www.data-axle.com/privacy-rights-request/,privacyteam@data-axle.com,published,brokers/d/dataaxle.md
 enformion,Enformion,enformion.com,5,web_form,https://www.enformion.com/privacy-policy/,compliance@enformion.com,filed,brokers/e/enformion.md
@@ -839,7 +839,7 @@ north_carolina_residents,North Carolina Residents,northcarolinaresidentdatabase.
 north_dakota_arrests,North Dakota Arrests,ndarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/n/north_dakota_arrests.md
 northcarolinaarrests_org,North Carolina Arrests,northcarolinaarrests.org,2,unknown,,,none,brokers/n/northcarolinaarrests_org.md
 northcarolinacourtrecords_us,Northcarolinacourtrecords Us,northcarolinacourtrecords.us,2,web_form,https://northcarolinacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/n/northcarolinacourtrecords_us.md
-northcarolinapublicrecords_org,Northcarolinapublicrecords Org,northcarolinapublicrecords.org,2,web_form,https://www.truthfinder.com/opt-out/v2/submit/,,none,brokers/n/northcarolinapublicrecords_org.md
+northcarolinapublicrecords_org,Northcarolinapublicrecords Org,northcarolinapublicrecords.org,2,unknown,,,none,brokers/n/northcarolinapublicrecords_org.md
 northdakotaarrests_org,North Dakota Arrests,northdakotaarrests.org,2,unknown,,,none,brokers/n/northdakotaarrests_org.md
 northdakotacourtrecords_us,Northdakotacourtrecords Us,northdakotacourtrecords.us,2,web_form,https://northdakotacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/n/northdakotacourtrecords_us.md
 notariescalifornia_com,Notariescalifornia Com,notariescalifornia.com,2,web_form,http://www.notariescalifornia.com/about,contact@licensedata.org,delivered,brokers/n/notariescalifornia_com.md
@@ -1555,7 +1555,7 @@ publicsrecords,Publicsrecords,publicsrecords.com,1,unknown,,,none,brokers/p/publ
 pulsepoint,Pulsepoint,pulsepoint.com,1,unknown,,,none,
 radaris_germany,Radaris Germany,radaris.de,1,web_form,https://radaris.de/ng/page/contact,,none,brokers/r/radaris_germany.md
 realsatisfied,Realsatisfied,realsatisfied.com,1,email,,support@realsatisfied.com,published,brokers/r/realsatisfied.md
-realtyverify,Realtyverify,realtyverify.com,1,email,,legal@privacybee.com,none,brokers/r/realtyverify.md
+realtyverify,Realtyverify,realtyverify.com,1,unknown,,,none,brokers/r/realtyverify.md
 redfin,Redfin Corporation,redfin.com,1,unknown,,,none,
 reunion_com,Reunion Com,reunion.com,1,unknown,,,none,
 reverse_caller_lookup,Reverse Caller Lookup,reversecallerlookup.com,1,email,,,none,brokers/r/reverse_caller_lookup.md

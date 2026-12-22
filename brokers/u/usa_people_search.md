@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-09-05)
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Searched the live site by name in the current town, two former towns and by full name across the state. Same-name records came up, but none matched on middle name, age and address history, so there is no listing to remove. The removal form, with its CAPTCHA, is not needed.
 - Note: Staged 2026-09-05, blocked on reCAPTCHA. Three-stage process by their own design: this form only causes them to EMAIL a link to the actual opt-out form, that link expires in 24 hours, and the record details are entered at stage 3. So a 'submitted' here would be three steps short of a removal. Filled as subject-of-the-request, [PERSONAL], confirmation gmail, authorization radio selected. Their reCAPTCHA widget prints 'This site is exceeding reCAPTCHA Enterprise free quota' -- the exact same warning appears on smartbackgroundchecks.com/optout, which suggests one exhausted key gating the opt-out route across a family of people-search sites.
 
 ## Steps

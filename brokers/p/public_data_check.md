@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Tried a live check. The site shows results only after agreeing to terms that include an arbitration clause, so the listing was not checked.
 - Reference: `202JDV-Y1PKN`
 - Note: Zendesk ticket 202JDV-Y1PKN issued. Corroborating evidence for the shared-operator inference with publicinfoservices.com: both replied within 27 seconds of each other with WORD-FOR-WORD identical acknowledgements differing only in the brand name - 'Your email has been received and is being reviewed by X support staff'. Same template plus same-minute replies are ranks 7 and 8 in the family signal list, and they corroborate the rank-2 signal that prompted the consolidation (shared Cloudflare nameserver pair). One honest counter-note: they run SEPARATE Zendesk subdomains with unrelated ticket sequences, which is normal for one company running two brands but is not itself evidence of shared ownership.
 

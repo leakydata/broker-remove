@@ -227,13 +227,15 @@ def fetch(url, timeout=12):
         return None, False
 
 
-# A people-search domain can be handed to somebody else by a court. The new owner
-# puts up a notice, and the notice carries the new owner's address -- which this
+# A people-search domain can be handed to somebody else by a court, or bought and
+# shut down by a privacy company. The new owner puts up a notice, and the notice carries the new owner's address -- which this
 # script once recorded as the broker's own verified opt-out contact. A letter
 # sent there gives a full identifier set to a company that holds no record.
 SEIZED = re.compile(r"domain has been transferred by court order|"
                     r"transferred to Atlas Data Privacy|"
-                    r"is now controlled by Atlas Data Privacy", re.I)
+                    r"is now controlled by Atlas Data Privacy|"
+                    r"this domain has been seized|"
+                    r"Privacy Bee acquired this domain", re.I)
 
 
 def page_text(html):
@@ -395,7 +397,7 @@ def check(b):
         found, answered, served = emails_on_site(domain)
     except DomainSeized:
         out["verdict"] = "SEIZED"
-        out["why"] = "the domain shows a court-transfer notice; there is no operator here"
+        out["why"] = "the domain shows a takeover notice; there is no operator here"
         return out
     out["found"] = sorted(found)[:8]
     if not answered:

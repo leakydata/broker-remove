@@ -9,6 +9,7 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: Second try at 2 AM: stuck on the Cloudflare check, never reached the site.
 - 2026-12-22: The site answered with a Cloudflare 522 (server timed out) today. One reading only, so the status stands; check again before closing.
 - Note: FAMILY CONFIRMED (Cloudflare NS pair coleman+paloma): cocofinder.com, fastpeoplesearch.io, findpeoplefast.net, realpeoplesearch.com, searchpeoplefree.net, truepeoplesearch.net, usphonelookup.com -- seven brokers, one Cloudflare account. All four that have replied sent a BYTE-IDENTICAL template within 25 minutes: 'To ensure we accurately locate your specific record and avoid inadvertently removing another individual's information, we need a few more details to cross-reference our database' followed by the same five bullets (Profile Page URL(s) / Full Name / Associated Address / Associated Phone Number / Associated Email Address). Replied to all four with the full identifier set, declining to make a profile-URL hunt the precondition, and asking them to name the shared operator and treat the request as covering all seven.
 

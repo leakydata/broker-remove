@@ -4722,9 +4722,9 @@
     "via": "reply"
   },
   "northcarolinapublicrecords_org": {
-    "status": "replied",
-    "changed": "2026-09-07",
-    "via": "email"
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "northdakotaarrests_org": {
     "status": "submitted",
@@ -5245,7 +5245,7 @@
   "persopo_com": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "reply"
+    "via": "web"
   },
   "pgm_solutions_porch_group_media": {
     "status": "confirmed",
@@ -5506,7 +5506,7 @@
   "public_data_check": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "email"
+    "via": "web"
   },
   "public_information_services": {
     "status": "submitted",
@@ -5727,9 +5727,9 @@
     "via": "email"
   },
   "realtyverify": {
-    "status": "submitted",
-    "changed": "2026-10-04",
-    "via": "email"
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "recordsfinder": {
     "status": "submitted",
@@ -7120,9 +7120,9 @@
     "via": null
   },
   "usa_people_search": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": null
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "usadata": {
     "status": "replied",

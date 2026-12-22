@@ -801,12 +801,19 @@ def main():
             print(f"  skip unknown broker: {bid}")
             continue
         # With no address on file, guess_to() makes up privacy@<domain>. On a
-        # domain a court has handed to somebody else, that sends a full
+        # domain that now belongs to somebody else, that sends a full
         # identifier set to a company that holds no record.
         if b.get("email_verified_by") == "domain_seized" and not args.to:
-            print(f"  skip {bid}: the domain on file was transferred by court "
-                  f"order, so mail there does not reach the operator. See the "
+            print(f"  skip {bid}: the domain on file now belongs to somebody "
+                  f"else, so mail there does not reach the operator. See the "
                   f"playbook, or pass --to with an address you have checked.")
+            continue
+        # Same risk, unconfirmed: the only address found is at another company.
+        if (b.get("email_verified_by") == "offdomain_needs_confirmation"
+                and not args.to):
+            print(f"  skip {bid}: {b.get('email_to')} is at another company and "
+                  f"nobody has confirmed it speaks for this broker. If you have, "
+                  f"pass it with --to.")
             continue
         # Never minimise on a guess. The heuristic warns; the operator decides.
         # Over-sending is a bounded disclosure the requester chose to make;
