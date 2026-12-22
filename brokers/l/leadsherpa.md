@@ -1,35 +1,25 @@
 # LeadSherpa
 
-- **Email:** compliance@propertyreach.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.propertyreach.com/privacy-rights
+- **Email:** compliance@propertyreach.com (answers only with a link to the form)
+- **Method:** web_form — Web form, shared with PropertyReach.
 - **Domain:** propertyreach.com
 - **Priority: 2.**
 
 ## Status
 
 - Current: `replied` (updated 2026-12-22)
-- 2026-12-22: Same company as PropertyReach and named in the appeal. Refused by email minutes after its own page confirmed the request and promised full removal "in 3 days or less". Reason given: the state of residence has no comprehensive privacy law. Appeal sent to the address on its Contact page, quoting that promise.
-- 2026-12-22: Same company and same request as PropertyReach, submitted the same day.
-- 2026-12-21: Same company and same form as PropertyReach, which is filled and waiting on the person to certify it.
-- Note: 2026-08-29 COVERED BY CANONICAL (SILENT_FAILURES 177). duplicate_of=propertyreach, and both rows carry the identical address compliance@propertyreach.com -- so the canonical row 'propertyreach' hit the same obstacle at this same address. Not a separate send: the mailbox has the request, and whether the company files it under one brand name or the other is internal to them. Status set here so the queue stops offering a second letter to an address that already has one. NOT marked confirmed -- no confirmation was received for this row.
+- Note: 2026-12-22: Same company as PropertyReach. The emailed appeal was not taken up; the separate opt-out-of-sale form is filled in and waiting for the person to certify it.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `compliance@propertyreach.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Use the PropertyReach form:** https://www.propertyreach.com/privacy-rights . Lead Sherpa belongs to the same company, and email requests are refused.
+2. **Follow the steps in [propertyreach.md](../p/propertyreach.md).** File the deletion and the opt-out of sale as two separate requests.
+3. **Name Lead Sherpa** wherever the form or an appeal has room for a comment.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **One request covers both brands only if they say so.** Ask for that in writing.
 
 ## Verification
 

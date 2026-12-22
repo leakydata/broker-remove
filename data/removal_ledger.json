@@ -913,9 +913,9 @@
     "via": null
   },
   "bigdbm": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "billtrust": {
     "status": "replied",
@@ -4491,7 +4491,7 @@
     "via": "reply"
   },
   "mediavine": {
-    "status": "replied",
+    "status": "failed",
     "changed": "2026-12-22",
     "via": "email"
   },
@@ -6031,8 +6031,8 @@
     "via": null
   },
   "publicnsa_llc_dba_bigdbm": {
-    "status": "submitted",
-    "changed": "2026-08-29",
+    "status": "suppressed",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "publicrecordcenter_com": {

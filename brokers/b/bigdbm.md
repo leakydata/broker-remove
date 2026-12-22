@@ -8,11 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- 2026-12-22: Two forms, two results. The sensitive-data form was accepted: "We will process your request within 7 business days." The main opt-out form refused a complete submission as "suspicious or unauthorized activity" and gave the privacy mailbox as the fallback, so a second follow-up went there asking for the request to be handled by hand.
-- 2026-12-22: Its opt-out form at optout.bigdbm.com refused a complete submission as "suspicious or unauthorized activity" and gave the privacy mailbox as the fallback. Second follow-up sent there, asking for the request to be handled by hand. NOT YET OPTED OUT.
-- Note: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.
-- Earlier: 2026-08-25: two registrations share this contact - BIGDBM and PublicNSA LLC dba BIGDBM - so the letter asks them to cover both or say they are separate datasets. Identity-data asks led with the edges rather than the rows. First letter to carry the BDEX evidence: 4 of 12 matched and all four were defunct-provider addresses, used to justify searching prior identifiers rather than asserting it.
+- Current: `suppressed` (updated 2026-12-22)
+- Note: 2026-12-22: Notice sent within a minute of the forms: no matching record found, and the submitted details were added to its suppression list. It offers to add other names, emails and addresses sent to the privacy mailbox, so the full list went there with a request to search before suppressing.
 
 ## Steps
 
@@ -24,8 +21,10 @@
 
 ## Gotchas
 
-- **"Unsubscribe Request Blocked".** On 2026-12-22 a complete, truthful form was refused for "suspicious or unauthorized activity". The page says requests must come from a personal device. Nothing is recorded when this appears, so do not count it as submitted.
+- **"Unsubscribe Request Blocked".** On 2026-12-22 a complete, truthful form was refused for "suspicious or unauthorized activity". The page says requests must come from a personal device. Do not count that attempt as submitted; wait for the emailed notice described below.
 - **The mailbox is slow or unread.** An August letter and a November follow-up had no reply by 2026-12-22.
+- **Look for two emails, not one.** The first only says the request will be processed within 7 business days. The second is the result: whether a matching record was found, and that your details were added to the suppression list. Both came within a minute on 2026-12-22.
+- **"No matching record" covers only what you typed in the form.** The notice invites you to email `privacy@bigdbm.com` with other names, emails and addresses. Send the old ones, and ask for a search before they are suppressed. Put "Appeal" in the subject line if you disagree with the result.
 
 ## Verification
 
