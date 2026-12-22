@@ -9013,7 +9013,7 @@ have manufactured a false accusation out of its own tooling.
 
 | # | Age / born | Home | Address history | Verdict |
 |---|---|---|---|---|
-| 1 | 47 / 1978 | Bradford, ME | Bradford ME, Charleston ME, **[subject's current city]**, [TOWN], Fort Lauderdale FL, Lehi UT | **not him** — different middle initial, born a year earlier, none of the sixteen prior addresses match |
+| 1 | [AGE] | Bradford, ME | Bradford ME, Charleston ME, **[subject's current city]**, [TOWN], Fort Lauderdale FL, Lehi UT | **not him** — different middle initial, born a year earlier, none of the sixteen prior addresses match |
 | 2 | 36 / 1990 | Albion, IN | Albion IN, Patrick AFB FL, Pittsfield MA… | not him |
 | 3 | deceased | [TOWN] | [TOWN], Bradford ME, Bangor ME… | not him |
 
@@ -28290,7 +28290,7 @@ whose locations include the subject's own city.
 **Whether that is a failure is genuinely undecided, and this entry is not going
 to decide it.** The captured excerpt reads:
 
-> *"[name] — Bradford, ME — [AGE] — Locations Include: Bradford, ME ·
+> *"[name] — Bradford, ME — [AGE] Years Old — Locations Include: Bradford, ME ·
 > [TOWN] · [subject's own city], PA · Lehi, U…"*
 
 The third town is the subject's own city, which is what tripped the locality
@@ -28358,7 +28358,7 @@ the limitation travels with the output instead of living in my prose.
 `/name/{first}-{last}/`, which 404s. USSearch is PeopleConnect, so it uses the
 same `/results/?firstName=…` shape as TruthFinder — and that path answers:
 
-> *"Verified Name Match — [AGE] years old — Locations: Bradford, ME ·
+> *"Verified Name Match — [name], [AGE] years old — Locations: Bradford, ME ·
 > [TOWN] · [subject's own city], PA · Lehi, U…"*
 
 The same cluster TruthFinder publishes. **A 404 reads as "no such page", so this
