@@ -4863,6 +4863,11 @@
     "via": "web",
     "supplemented": true
   },
+  "north_data": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "north_dakota_arrests": {
     "status": "covered_by_sibling",
     "changed": "2026-09-07",
@@ -5091,6 +5096,11 @@
     "status": "unreachable",
     "changed": "2026-12-22",
     "via": "web"
+  },
+  "opencorporates": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "opendatausa": {
     "status": "unreachable",
@@ -5977,6 +5987,11 @@
     "status": "submitted",
     "changed": "2026-08-19",
     "via": "reply"
+  },
+  "redfin": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "redi_data": {
     "status": "replied",
