@@ -1,26 +1,35 @@
 # Lob.com, Inc.
 
+- **Opt-out:** https://privacy.lob.com/
 - **Email:** privacy.inbox@lob.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** lob.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-09-05)
-- Note: 2026-09-05 (§341): THE BEST-DESIGNED PORTAL OF THE WEEK, AND THE ONLY BLOCKER IS A CAPTCHA. Lob's DataGrail request centre PRE-SELECTS United States / Pennsylvania from the browser rather than making a PA resident hunt for a state that is not there (contrast Epsilon, §314), and offers ALL FOUR rights to that resident: Access, Deletion, Transfer, Update Inaccuracies. Filed the ACCESS request first per §317 and said so in the comments, flagging that the deletion will follow and asking them to establish what they hold before deleting. THE DISCLOSURE THAT MAKES THIS FORM UNUSUAL: 'Mailing Address -- Lob's records are organized using postal information. WITHOUT YOUR MAILING ADDRESS, LOB IS UNABLE TO LOCATE THE CORRECT RECORDS.' That is the company telling the consumer what its search key IS, which is precisely the fact §330 had to establish experimentally at another company over two rounds. It also vindicates the comment I had already written: for a direct-mail and address-verification business the postal address is the key and the email address on the form is nearly irrelevant. Everything staged and shown back on a REVIEW page -- name, email, mailing address, relationship 'Other', full comments, jurisdiction -- then 'Complete the Captcha'. Not solved; queued for handoff with instructions to file the deletion separately AFTER the access response arrives.
+- Current: `submitted` (updated 2026-12-22)
+- Note: 2026-12-22: deletion request submitted and email verified ('Your deletion request will now be processed'). Their email says a separate opt-out request is what adds a person to the suppression list, but the portal shows no opt-out choice for this state, so suppression was requested by reply in the same thread.
 
 ## Steps
 
-Emailed privacy.inbox@lob.com. Client-uploaded-SaaS/processor variant: no direct account, likely reached via a business's use of Lob's address-verification or direct-mail API -- asked which client's use of the platform produced a record.
+1. **Open the privacy center:** https://privacy.lob.com/ . Country and state may already be filled in. States without a privacy law are offered all the choices.
+2. **Choose "Start Deletion Request".**
+3. **Enter name, email and mailing address.** Lob files records by postal address and says it cannot find you without one.
+4. **For the relationship, choose "Other"** if you never dealt with Lob directly.
+5. **List every former address in Additional Comments,** and ask which one matched.
+6. **Press Review Request, tick the hCaptcha box, then Submit Request.**
+7. **Open the emailed link and press Verify Email.** Opening the link alone is not enough. It lasts 7 days.
+8. **Reply to that email and ask to be put on the suppression list.** Lob says an opt-out request is what stops future sale, but the portal may show no opt-out choice for your state.
 
 ## Gotchas
 
-No reply yet -- nothing to report.
+- **The hCaptcha is on the review page,** so everything else can be filled in first.
+- **Lob mostly acts for its customers.** Ask which customer supplied your address, so you can write to them too.
 
 ## Verification
 
-No reply yet.
+The page says "Identity Verified. Your deletion request will now be processed." Wait for an email saying the suppression is in place.
 
 ## Who they are, and how to reach them
 

@@ -48,6 +48,7 @@ Company of record: Property Reach, LP, 1915 21st St, Sacramento, CA.
 - **A confirmation page is not a removal.** On 2026-12-22 the final page promised removal "in 3 days or less". An email minutes later refused the request because the state of residence has no comprehensive privacy law. Save the confirmation page.
 - **Appeals go through the Contact page or by phone,** not by replying to the ticket. They ask you to name the law you rely on. An appeal emailed to the support address on that page got a stock reply pointing back to the form.
 - **If deletion is refused, file the opt-out of sale as well.** It is a separate choice on the same form. The privacy notice says opt-outs need no verification and are applied to phone numbers, emails and mailing addresses "as a courtesy" even where the data is public. Property ownership records stay, and it advises repeating the request from time to time.
+- **The opt-out gets a real search where the deletion was refused.** On 2026-12-22 the deletion was turned down because of the state of residence. The opt-out from the same person, later that day, came back as "unable to locate your information". It takes one address, so reply with former addresses and ask for a second look.
 
 ## Verification
 

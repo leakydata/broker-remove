@@ -1,33 +1,30 @@
 # DealMachine
 
+- **Opt-out:** https://privacyrequest.dealmachine.com/remove
 - **Email:** support@dealmachine.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** dealmachine.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-15)
-- Note: Found 2026-11-15: a reply from 2026-08-27 had never been recorded. It said email requests are not processed and deletion must go through privacyrequest.dealmachine.com/remove, which verifies by email and SMS and needs no account. The SMS step needs the user, so it is in the handoff queue.
-- Earlier: 2026-08-25 UPDATE: first reply came from an AI agent that identified itself - 'I'm AI Support Assistant, DealMachine's AI Agent and I'm well trained to answer your query but you can reply and ask for the team at any time.' It then did the RIGHT thing: 'Your request involves legal compliance matters that require careful handling by our specialized team. A human agent will review your complete submission and respond directly... You won't need to repeat the details you've already provided.' That is automation that ROUTES rather than automation that ABSORBS - the exact opposite of the DemandScience canned-response loop at _DEFLECTIONS.md 56. It identified itself, recognised the request as out of its competence, escalated, offered a human on request, and explicitly preserved the submission. Awaiting the human reply.
+- Current: `submitted` (updated 2026-12-22)
+- Reference: `ab45c1f5-fd7e-4813-930b-d5a73bc75f3e`
+- Note: 2026-12-22: Deletion request for the whole profile submitted on its removal page and verified by email and text code. A person will process it within 45 days.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `support@dealmachine.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the removal page:** https://privacyrequest.dealmachine.com/remove . Emailed requests are not processed.
+2. **Choose "My profile".** The other choices are "My email", "My phone" and "Unlink me from a property", and each covers less.
+3. **Enter name, email and phone.** Phone is required for "My profile" and optional for "My email".
+4. **Agree to the one-time code** by text or automated call. It is only used to check the request.
+5. **List former addresses and other emails** in Additional Information, and ask to be unlinked from every property.
+6. **Submit, then complete the email and text checks.** No account is needed.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **No CAPTCHA was visible** when the page was filled in on 2026-12-22. The text code is the step that needs the person.
+- **The support address answers with an AI assistant first.** It passed the request to a person, who pointed to the page above.
 
 ## Verification
 

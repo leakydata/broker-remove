@@ -1,7 +1,8 @@
 # OwnerIQ
 
+- **Opt-out:** https://inmar.bigidprivacy.cloud/consumer/#/N13fbJBDTu/1
 - **Email:** privacy_office@inmar.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** inmar.com
 - **Priority: 2.**
 
@@ -12,15 +13,21 @@
 
 ## Steps
 
-Emailed privacy_office@inmar.com -- OwnerIQ's registered contact is its parent, Inmar. Ad-tech/audience-data variant: hashed email, cookie/MAID, modelled purchase-intent segments, cross-context ad-sharing opt-out.
+1. **Open the Inmar Privacy Center:** https://inmar.bigidprivacy.cloud/consumer/#/N13fbJBDTu/1 . Inmar owns OwnerIQ. This page replaced an older OneTrust form that ended in a picture CAPTCHA.
+2. **Choose your country and state,** then "Consumer" and "Myself". States without a privacy law are accepted.
+3. **Choose "Delete Your Data".** "Don't Sell or Share / Opt Out" is a separate request, so run the form again for that.
+4. **Enter name, email and phone.** For "services provided on behalf of another organization", "Not Sure" is an available answer.
+5. **Click Confirm in the email that follows.** Nothing starts until you do. The page then shows a request number and a progress bar.
 
 ## Gotchas
 
-No reply yet -- nothing to report.
+- **An earlier email answer is not a search.** In August 2026 the privacy office wrote that OwnerIQ stopped collecting in 2025 and had purged everything "in identifiable form". That is a statement about the platform, true for anyone who asks. It does not cover hashed emails or Inmar's other businesses, such as coupons and promotions.
+- **The form has no comment box.** Send extra emails or former addresses to the privacy office and quote the request number.
+- No CAPTCHA appeared on 2026-12-22, only an invisible reCAPTCHA badge.
 
 ## Verification
 
-No reply yet.
+Reopen the link in the confirmation email. It shows whether the request is still "Received" or "Completed".
 
 ## Who they are, and how to reach them
 

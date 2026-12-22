@@ -1,6 +1,6 @@
 # Furyforums Com
 
-- **Email:** privacy@verticalscope.com — **unverified, may bounce**
+- **Email:** privacy@verticalscope.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** furyforums.com
 - **Priority: 1.**
@@ -12,18 +12,17 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Email privacy@verticalscope.com.** VerticalScope runs this forum and many others, some under the Fora name.
+2. **List every email address you may have used,** and ask them to search all their sites.
+3. **Ask for accounts to be anonymized** and for your addresses to come off all mailing lists.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The answer took under three hours** and came from policy@fora.com. One forum account was found and anonymized.
+- **Do not reply to policy@fora.com.** It bounces. Write to the privacy address in the same thread.
+- **They did not say which sites were searched.** Ask, because the answer only names the site where something was found.
+- **Anonymizing keeps old posts online** without your name. Ask separately if a post itself contains personal details.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Look up your old username on the forum. An anonymized account no longer shows it.

@@ -1,6 +1,6 @@
 # Leadpost
 
-- **Opt-out:** https://client.leadpost.com/PrivacyRequest
+- **Opt-out:** https://leadpost.com/PrivacyRequest
 - **Email:** delete_mydata@leadpost.com — **unverified, may bounce**
 - **Method:** web_form — Web form.
 - **Domain:** leadpost.com
@@ -8,18 +8,18 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-09-06)
-- Reference: `outbox/staged/leadpost_privacyrequest.txt`
-- Note: FORM FOUND, FILLED OUT ON PAPER, AND STAGED FOR A HUMAN: outbox/staged/leadpost_privacyrequest.txt. client.leadpost.com/PrivacyRequest redirects to app.leadpost.com/OptOut/PrivacyRequest and carries reCAPTCHA v2 with a VISIBLE CHECKBOX -- div class=g-recaptcha, no data-size=invisible, api.js loaded without a render= parameter, so it is the tick-the-box variant rather than a scored background check. One human click; everything else is settled in the staged file. BEST-DESIGNED CONSUMER FORM SEEN IN THIS PROJECT SO FAR. It offers four rights as INDEPENDENT CHECKBOXES rather than one undifferentiated privacy request: Delete My Data; Send me a Copy of my Data; Send me Who Recieved my Data; Opt Out of Future Data Collection. The third is the unusual one -- most companies make you ask for the recipients list in prose and then answer in categories; LeadPost put 1798.115 on the form as a tick box. Staged instruction is to tick all four. THE FOURTH MATTERS MORE HERE THAN AT MOST BROKERS: LeadPost's business is identifying anonymous website visitors and resolving them to a named person with a postal address, so a deletion without an opt-out from future collection is undone the next time the subject loads a page carrying their pixel. Delete plus opt-out is the pair that holds; either alone does not. Fields staged: email, first and last name, street address, [PERSONAL], PA, [PERSONAL], United States. PHONE LEFT BLANK deliberately -- not needed to identify the record, and supplying a number to a visitor-identification company adds a key they may not hold; if the form insists, that refusal is itself worth recording. Staged file also carries the route history so nobody re-treads it: delete_mydata@ is an autoresponder pointing at this form signed 'Eric', privacy@ is an untested site-published fallback, amanda@ is the named contact, and support@leadpost.com is what the form itself names for technical problems -- which is the right escalation if the CAPTCHA or submission misbehaves, since a form that cannot be submitted IS a technical issue with the request.
+- Current: `confirmed` (updated 2026-12-22)
+- Reference: `4941079`
+- Note: 2026-12-22: form submitted with all four rights ticked, emailed link opened, then a confirmation email within seconds. It says they deleted any data stored, and also that a search found nothing held and no companies it was shared with.
 
 ## Steps
 
-1. Email `delete_mydata@leadpost.com` — a dedicated address, so a real process is
-   likely.
-2. Ask for the **visitor-identification records**, not only the contact record.
-3. Ask which clients received the details.
-4. Ask for permanent suppression, and for do-not-contact entries held
-   independently.
+1. **Open the form:** https://leadpost.com/PrivacyRequest . Email requests get an automatic reply pointing here.
+2. **Enter email, name and address.** The phone box can stay empty.
+3. **Tick all four rights:** delete, copy of my data, who received my data, and opt out of future collection.
+4. **Tick the reCAPTCHA box and press Submit.**
+5. **Open the link in the email they send.** Nothing happens until you do.
+6. **Follow up if the copy leaves out website visits.** Ask for the visitor-identification records too.
 
 ## Gotchas
 
@@ -40,7 +40,9 @@ answer at least yields the next address to write to (`_DEFLECTIONS.md` §21).
 
 ## Verification
 
-Nothing public to search. The practical check is negative and slow: if mail keeps
+A second email with a confirmation ID arrives within a minute. It says any data was
+deleted and, in the same message, that a search found nothing, so it does not show
+whether they ever held a record. Nothing public to search. The practical check is negative and slow: if mail keeps
 arriving from their clients, the exported copies were never addressed. Ask for the
 client list so that becomes actionable rather than merely irritating.
 

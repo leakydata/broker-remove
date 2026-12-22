@@ -110,9 +110,9 @@
     "via": "reply"
   },
   "accurate_append": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-12",
-    "via": "web",
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "email",
     "supplemented": true
   },
   "ace_agents": {
@@ -223,12 +223,12 @@
     "supplemented": true
   },
   "adstra": {
-    "status": "email_pending",
+    "status": "submitted",
     "changed": "2026-12-22",
     "via": "web"
   },
   "adstra_american_list_counsel": {
-    "status": "email_pending",
+    "status": "submitted",
     "changed": "2026-12-22",
     "via": "web"
   },
@@ -2045,9 +2045,9 @@
     "via": "email"
   },
   "dealmachine": {
-    "status": "manual_required",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "decide": {
     "status": "not_found",
@@ -2965,7 +2965,7 @@
     "via": "email"
   },
   "furyforums_com": {
-    "status": "submitted",
+    "status": "replied",
     "changed": "2026-12-22",
     "via": "email"
   },
@@ -4034,12 +4034,12 @@
     "via": "reply"
   },
   "leadpost": {
-    "status": "captcha_blocked",
-    "changed": "2026-09-06",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "leadsherpa": {
-    "status": "replied",
+    "status": "not_found",
     "changed": "2026-12-22",
     "via": "email"
   },
@@ -4211,9 +4211,9 @@
     "via": "email"
   },
   "lob_com": {
-    "status": "captcha_blocked",
-    "changed": "2026-09-05",
-    "via": "reply",
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "web",
     "supplemented": true
   },
   "local_crime_news": {
@@ -5458,8 +5458,8 @@
     "via": "email"
   },
   "owneriq": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-12",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web",
     "supplemented": true
   },
@@ -5565,9 +5565,9 @@
     "via": "email"
   },
   "people_data_labs": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-12",
-    "via": "web",
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "email",
     "supplemented": true
   },
   "people_search_expert": {
@@ -5971,7 +5971,7 @@
     "via": "email"
   },
   "propertyreach": {
-    "status": "replied",
+    "status": "not_found",
     "changed": "2026-12-22",
     "via": "email"
   },

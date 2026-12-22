@@ -110,7 +110,7 @@ absolute_people_search,Absolute People Search,absolutepeoplesearch.com,2,email,,
 academixdirect,AcademixDirect,academixdirect.com,2,email,,tp-compliance@academixdirect.com,delivered,brokers/a/academixdirect.md
 accenture,Accenture LLP,accenture.com,2,email,,regulatory.licenses@accenture.com,filed,brokers/a/accenture.md
 accudata_integrated_marketing,"AccuData Integrated Marketing, Inc.",accudata.com,2,email,,privacy.compliance@accudata.com,filed,brokers/a/accudata_integrated_marketing.md
-accurate_append,Accurate Append Inc.,accurateappend.com,2,email,,shawn@accurateappend.com,filed,brokers/a/accurate_append.md
+accurate_append,Accurate Append Inc.,accurateappend.com,2,web_form,https://clients.accurateappend.com/Public/OptOut,shawn@accurateappend.com,filed,brokers/a/accurate_append.md
 ace_agents,Ace Agents,aceagents.ai,2,web_form,https://www.aceagents.ai/privacy,admin@academixdirect.com,filed,brokers/a/ace_agents.md
 ach_address_clearing_house,Ach Address Clearing House,achcoop.com,2,web_form,https://www.achcoop.com/do-not-sell-my-personal-info,privacy@achcoop.com,delivered,brokers/a/ach_address_clearing_house.md
 acquire_media_u_s,"Acquire Media U.S., LLC",newsedge.com,2,email,,newsedgesupport@moodys.com,filed,brokers/a/acquire_media_u_s.md
@@ -390,7 +390,7 @@ date_detective,Date Detective Inc,date-detective.app,2,email,,support@date-detec
 datonics,Datonics LLC,datonics.com,2,email,,accounting@datonics.com,filed,brokers/d/datonics.md
 dealerx,Dealerx,dealerx.com,2,email,,privacy@dealerx.com,delivered,brokers/d/dealerx.md
 dealfront_finland_oy,Dealfront Finland Oy,leadfeeder.com,2,email,,dpo@leadfeeder.com,filed,brokers/d/dealfront_finland_oy.md
-dealmachine,DealMachine,dealmachine.com,2,email,,support@dealmachine.com,filed,brokers/d/dealmachine.md
+dealmachine,DealMachine,dealmachine.com,2,web_form,https://privacyrequest.dealmachine.com/remove,support@dealmachine.com,filed,brokers/d/dealmachine.md
 decide,Decide,decide.co,2,email,,privacy@decide.co,delivered,brokers/d/decide.md
 decisionlinks,Decisionlinks,decisionlinks.com,2,web_form,https://www.decisionlinks.com/legal-pages/your-privacy-choices,support@decisionlinks.com,delivered,brokers/d/decisionlinks.md
 deep_root,Deep Root,tunnldata.com,2,web_form,https://privacy.deeprootanalytics.com/,notice@tunnldata.com,delivered,brokers/d/deep_root.md
@@ -426,7 +426,7 @@ dmdatabases_com,Dmdatabases Com,dmdatabases.com,2,email,,optout@dmdatabases.com,
 dobsearch_com,Dobsearch Com,dobsearch.com,2,web_form,https://www.dobsearch.com/people-finder/block-record-request.php,,none,brokers/d/dobsearch_com.md
 dojomojo,Dojomojo,proxima.ai,2,email,,privacy@proxima.ai,filed,brokers/d/dojomojo.md
 domainbigdata,DomainBigData,domainbigdata.com,2,web_form,https://domainbigdata.com/,,none,brokers/d/domainbigdata.md
-domainiq,DomainIQ,domainiq.com,2,web_form,https://domainiq.com/contact,,none,brokers/d/domainiq.md
+domainiq,DomainIQ,domainiq.com,2,web_form,https://www.domainiq.com/removal_request,,none,brokers/d/domainiq.md
 donorbase,DonorBase,dataaxlenonprofit.com,2,email,,doba_privacy@donorbase.com,filed,brokers/d/donorbase.md
 donorbureau,DonorBureau,donorbureau.com,2,email,,ccpa@donorbureau.com,filed,brokers/d/donorbureau.md
 draup,"Draup, Inc.",draup.com,2,email,,amareshr@draup.com,filed,brokers/d/draup.md
@@ -673,7 +673,7 @@ lead_me_media,Lead Me Media,leadmemedia.com,2,email,,californiaregistry@leadmeme
 leadership_connect,Leadership Connect,leadershipconnect.io,2,web_form,https://leadershipconnect.io/opt-out/,,none,brokers/l/leadership_connect.md
 leadiq,Leadiq,leadiq.com,2,web_form,https://leadiq.com/request-removal,privacy@leadiq.com,published,brokers/l/leadiq.md
 leadloft,LeadLoft Inc.,leadloft.com,2,email,,privacy@leadloft.com,filed,brokers/l/leadloft.md
-leadpost,Leadpost,leadpost.com,2,web_form,https://client.leadpost.com/PrivacyRequest,amanda@leadpost.com,filed,brokers/l/leadpost.md
+leadpost,Leadpost,leadpost.com,2,web_form,https://leadpost.com/PrivacyRequest,amanda@leadpost.com,filed,brokers/l/leadpost.md
 leadsherpa,LeadSherpa,propertyreach.com,2,web_form,https://www.propertyreach.com/privacy-rights,compliance@propertyreach.com,filed,brokers/l/leadsherpa.md
 leadsmarket_com,Leadsmarket Com,leadsmarket.com,2,email,,compliance@leadsmarket.com,published,brokers/l/leadsmarket_com.md
 leadspace,Leadspace,leadspace.com,2,email,,compliance_privacy@leadspace.com,published,brokers/l/leadspace.md
@@ -702,7 +702,7 @@ listsonline,Listsonline,listsonline.com,2,email,,privacyofficer@listsonline.com,
 live_data_technologies,Live Data Technologies,livedatatechnologies.com,2,email,,remove@livedatatechnologies.com,published,brokers/l/live_data_technologies.md
 liveintent,Liveintent,liveintent.com,2,email,,privacy@zetaglobal.com,filed,brokers/l/liveintent.md
 lizdev,Lizdev,lizdev.com,2,email,,privacyanddatacompliancereview@lizdev.com,published,brokers/l/lizdev.md
-lob_com,"Lob.com, Inc.",lob.com,2,email,,privacy.inbox@lob.com,filed,brokers/l/lob_com.md
+lob_com,"Lob.com, Inc.",lob.com,2,web_form,https://privacy.lob.com/,privacy.inbox@lob.com,filed,brokers/l/lob_com.md
 local_crime_news,Local Crime News,localcrimenews.com,2,web_form,https://dataconnect.force.com/contactremoval/s/contactsupport,removalrequests@unitedreporting.com,none,brokers/l/local_crime_news.md
 locate_friend,Locate Friend,locate-friend.com,2,web_form,https://www.locate-friend.com/optout,support@locate-friend.com,none,brokers/l/locate_friend.md
 locatesmarter,Locatesmarter,locatesmarter.com,2,email,,teri.ettelson@locatesmarter.com,filed,brokers/l/locatesmarter.md
@@ -885,7 +885,7 @@ outkeep,Outkeep LLC,outkeep.com,2,email,https://outkeep.com/legal/,george.linvil
 outlogic,"Outlogic, LLC",outlogic.io,2,email,,privacy@outlogic.io,filed,brokers/o/outlogic.md
 outreach_io,Outreach Io,outreach.io,2,web_form,https://preferences.outreach.io/form/opt_out?locationCode=US,privacy@outreach.io,published,brokers/o/outreach_io.md
 outward_media,Outward Media,outwardmedia.com,2,email,,privacy@outwardmedia.com,published,brokers/o/outward_media.md
-owneriq,OwnerIQ,inmar.com,2,email,https://privacyportal.onetrust.com/webform/fa9f2f77-33ff-473b-ae55-579e2e693a91/b9c860bc-cc13-4db1-b995-395c9fcbe3c7,privacy_office@inmar.com,filed,brokers/o/owneriq.md
+owneriq,OwnerIQ,inmar.com,2,web_form,https://inmar.bigidprivacy.cloud/consumer/#/N13fbJBDTu/1,privacy_office@inmar.com,filed,brokers/o/owneriq.md
 pacificeast,Pacificeast,pacificeast.com,2,web_form,https://www.pacificeast.com/contact-us-privacy/,privacy@pacificeast.com,published,brokers/p/pacificeast.md
 parade_pet,Parade Pet,goodboystudios.com,2,email,,hello@goodboystudios.com,none,brokers/p/parade_pet.md
 paramount_direct_marketing,Paramount Direct Marketing,paramountdirectmarketing.com,2,web_form_captcha,https://www.paramountdirectmarketing.com/do-not-sell-non-ca,,none,brokers/p/paramount_direct_marketing.md
@@ -1422,7 +1422,7 @@ freepeoplesearch_com,Freepeoplesearch Com,freepeoplesearch.com,1,unknown,,,none,
 freepeoplesearch_io,Freepeoplesearch Io,freepeoplesearch.io,1,email,,contact@freepeoplesearch.com,published,brokers/f/freepeoplesearch_io.md
 fullcontact,Fullcontact,fullcontact.com,1,email,,privacy@fullcontact.com,published,brokers/f/fullcontact.md
 fullenrich,Fullenrich,fullenrich.com,1,email,,support@fullenrich.com,published,brokers/f/fullenrich.md
-furyforums_com,Furyforums Com,furyforums.com,1,email,,privacy@verticalscope.com,none,brokers/f/furyforums_com.md
+furyforums_com,Furyforums Com,furyforums.com,1,email,,privacy@verticalscope.com,replied,brokers/f/furyforums_com.md
 geekadelphia,Geekadelphia,geekadelphia.com,1,unknown,,,none,brokers/g/geekadelphia.md
 genealogic_review,Genealogic Review,genealogic.review,1,email,,contact@genealogic.review,published,brokers/g/genealogic_review.md
 genius_media_group,Genius Media Group Inc,genius.com,1,email,,gdpr@genius.com,published,brokers/g/genius_media_group.md

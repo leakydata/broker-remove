@@ -7,13 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (added 2026-09-18)
-- Note: Not previously in this registry, despite priority 5 -- People Data
-  Labs is one of the largest identity-data aggregators feeding B2B
-  enrichment, recruiting and ad-tech tools, and was missing entirely until
-  hireEZ's data-subject reply (2026-09-17, see `hireez.md`) named it as a
-  source of candidate contact data and pointed to this do-not-sell form.
-  Browser-gated: **needs a human** to submit it. Nothing sent yet.
+- Current: `suppressed` (updated 2026-12-22)
+- Note: 2026-12-22: form submitted with extra identifiers, emailed link opened. Confirmation email: opted out of the database, 'We will no longer sell your data'. This is an opt-out of sale; it does not say the record was deleted.
 
 ## Steps
 
@@ -23,10 +18,15 @@
    or by following up if it only takes structured fields) whether removal
    here also reaches copies already licensed to downstream customers, or only
    PDL's own index going forward.
-3. If gated by CAPTCHA, stage the form fully and hand off only the CAPTCHA
+3. Open "Add more identifiers" before submitting. It takes several emails, a
+   phone number, mailing addresses and a profile link, and more matches mean
+   more suppressed. Choose "Other U.S. state or territory" if yours is not listed.
+4. Tick the three statements, then the reCAPTCHA box.
+5. If gated by CAPTCHA, stage the form fully and hand off only the CAPTCHA
    click.
-4. Record whatever confirmation/reference the form or a follow-up email
-   provides.
+6. Press the button in the confirmation email. The request does not count until
+   you do.
+7. Wait for the "Opt Out Success" email, which arrives within minutes.
 
 ## Gotchas
 
@@ -42,4 +42,5 @@
 
 ## Verification
 
-Not yet submitted.
+The success email says "We will no longer sell your data". That is an opt-out of
+sale, not a deletion.

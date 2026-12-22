@@ -1,6 +1,6 @@
 # DomainIQ
 
-- **Opt-out:** https://domainiq.com/contact
+- **Opt-out:** https://www.domainiq.com/removal_request
 - **Method:** web_form — Web form.
 - **Domain:** domainiq.com
 - **Priority: 2.**
@@ -12,26 +12,21 @@
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Open the opt-out page:** https://domainiq.com/contact
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the removal page:** https://www.domainiq.com/removal_request . It is newer than the general contact form and has no CAPTCHA.
+2. **List the report pages,** one per line. A name page looks like `https://www.domainiq.com/name/john-smith`.
+3. **Enter your name and email,** and choose "The information is about me".
+4. **Say what to remove and why.** With a common name, tell them to act only on records that carry your email addresses.
+5. **Tick the statement that the information is true and about you,** then press Send request.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They only promise to hide details on the pages you list.** Ask for the stored history and data supplied to customers to be covered as well.
+- **Requests are reviewed by hand** and can be turned down.
+- **They cannot change WHOIS records.** For a domain you still own, ask the registrar to turn on privacy.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Reopen the listed report pages after they reply.
 
 ## If they ignore you
 
