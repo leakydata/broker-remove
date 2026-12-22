@@ -1,26 +1,23 @@
 # Adstra American List Counsel
 
-- **Opt-out:** https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/f54a1b10-bb5d-4c99-9521-3e08dc527583
+- **Opt-out:** https://privacy.adstradata.com/?multibrand-group=adstra-llc
 - **Email:** privacy.officer@adstradata.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form — Web form. Email and text-message checks follow.
 - **Domain:** adstradata.com
 - **Priority: 1.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-12)
-- Note: Autoreply from privacy.officer@adstradata.com, 2026-09-12 07:50 UTC, in capitals: 'THIS EMAIL INBOX IS NOT MONITORED REGULARLY.' It names four OneTrust webforms -- deletion, information/access, opt-out of disclosure for third-party direct marketing, and the aboutads.info industry cookie opt-out. The letter was delivered and read by nothing. This is the 447 pattern in its clearest form yet: the address is published by the company on its own site, resolves, has MX, accepts mail, and returns a 200-equivalent -- every proxy for deliverability passes, and the mailbox is a wall. Handoff already staged with all three useful form URLs, the free-text paragraph, and the instruction to skip the aboutads link (an industry cookie opt-out removes nothing Adstra holds). Adstra is a list compiler, so the prior addresses matter more here than the current one. Browser automation was unavailable this session (extension not connected), so the forms stay with a human.
+- Current: `email_pending` (updated 2026-12-22)
+- Note: 2026-12-22: Same company as Adstra and same request, submitted in its new request center. Email confirmed; a text-message code is the last step.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Open the opt-out page:** https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/f54a1b10-bb5d-4c99-9521-3e08dc527583
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacy.officer@adstradata.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **American List Counsel is part of Adstra; one request covers both.** Open the request center: https://privacy.adstradata.com/?multibrand-group=adstra-llc , linked from Adstra's privacy policy. Choose your country and state; every state gets the same choices.
+2. **Pick "Start Deletion Request".** Phone, name, email, address and zip are required. Choose "Other" for your relationship to the company.
+3. **Use the comments box.** List former addresses, other emails and other names, and ask for an opt-out of sale and a suppression entry. Adstra compiles lists, so old details matter.
+4. **Tick the human check on the review page and submit.**
+5. **Verify twice within 7 days:** open the link they email you and press Verify Email, then enter the code they text to your phone. Nothing starts until both are done.
 
 ## Gotchas
 

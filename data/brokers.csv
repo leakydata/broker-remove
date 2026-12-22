@@ -126,7 +126,7 @@ adprime,Adprime,adprime.com,2,email,,privacy@adprime.com,filed,brokers/a/adprime
 adrea_rubin_marketing,"Adrea Rubin Marketing, Inc.",adrearubin.com,2,email,,info@adrearubin.com,none,brokers/a/adrea_rubin_marketing.md
 adrea_rubin_media_inc_dba_calibrant_digital,"Adrea Rubin Media, Inc. dba Calibrant Digital",calibrant.com,2,email,,info@adrearubin.com,none,brokers/a/adrea_rubin_media_inc_dba_calibrant_digital.md
 adsquare,Adsquare,adsquare.com,2,email,,privacy@adsquare.com,filed,brokers/a/adsquare.md
-adstra,Adstra LLC,adstradata.com,2,email,,privacy.officer@adstradata.com,filed,brokers/a/adstra.md
+adstra,Adstra LLC,adstradata.com,2,web_form,https://privacy.adstradata.com/?multibrand-group=adstra-llc,privacy.officer@adstradata.com,filed,brokers/a/adstra.md
 adswizz,"AdsWizz, Inc.",adswizz.com,2,email,,privacy@adswizz.com,filed,brokers/a/adswizz.md
 adttribution,Adttribution,adttribution.com,2,web_form,https://www.adttribution.com/opt-out.html,hello@adttribution.com,published,brokers/a/adttribution.md
 affinity,Affinity,affinity.co,2,email,,privacy@affinity.co,filed,brokers/a/affinity.md
@@ -1310,7 +1310,7 @@ zs_associates,"ZS Associates, Inc.",zs.com,2,email,,dataprivacy@zs.com,filed,bro
 adapt_io,Adapt Io,adapt.io,1,email,,support@adapt.io,published,brokers/a/adapt_io.md
 address_scoop,Address Scoop,addressscoop.com,1,email,,support@addressscoop.com,published,brokers/a/address_scoop.md
 addrhistory,Addrhistory,addrhistory.com,1,unknown,,,none,brokers/a/addrhistory.md
-adstra_american_list_counsel,Adstra American List Counsel,adstradata.com,1,unknown,https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/f54a1b10-bb5d-4c99-9521-3e08dc527583,privacy.officer@adstradata.com,published,brokers/a/adstra_american_list_counsel.md
+adstra_american_list_counsel,Adstra American List Counsel,adstradata.com,1,web_form,https://privacy.adstradata.com/?multibrand-group=adstra-llc,privacy.officer@adstradata.com,published,brokers/a/adstra_american_list_counsel.md
 aeroleads,Aeroleads,aeroleads.com,1,email,,,none,brokers/a/aeroleads.md
 affluense_ai,Affluense Ai,affluense.ai,1,email,,privacy@affluense.ai,published,brokers/a/affluense_ai.md
 aged_solar_leads,Aged Solar Leads Llc,agedsolarleads.com,1,email,,info@agedsolarleads.com,published,brokers/a/aged_solar_leads.md

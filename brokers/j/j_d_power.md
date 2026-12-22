@@ -8,16 +8,20 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- 2026-12-22: OneTrust sent "Your Privacy Request Needs Attention" for four requests on 2026-09-17 and for four more on 2026-12-22. The September notices were missed until today. The notices do not say what the comment is; reading it needs the portal, which has an image CAPTCHA and an emailed code. Wrote again to the privacy mailbox, past the 45-day period, asking for the comment text and a decision by email.
-- Note: Recovered from the committed playbook brokers/j/j_d_power.md, because the ledger carries no notes and this row's status had no evidence behind it: No note in the playbook; its status line records `submitted` as of 2026-08-18. That is the whole of the evidence for this row.
+- Current: `confirmed` (updated 2026-12-22)
+- Reference: `GK2SBQWDRE`
+- Note: 2026-12-22: Read in the portal: all four November requests are marked resolved. "We have either deleted or anonymized the personal information we held about you", and its service providers and processors were told to delete it too. The September requests no longer appear in the portal list.
 
 ## Steps
 
-1. Email `jdpowerprivacy@jdpa.com` with the standard deletion/opt-out request. J.D. Power runs consumer surveys and market research, so any record is likely survey-response or panel data rather than a people-search listing.
+1. **Use the web form above.** An image CAPTCHA is the last field.
+2. **Watch for "Your Privacy Request Needs Attention".** It says only that a comment was added. The comment is the decision, so do read it.
+3. **Read it in the portal.** Press View request in that email, enter your email and the picture letters, then the code they email you. The code lasts 15 minutes, and the portal logs you out when idle.
 
 ## Gotchas
 
+- **Their "needs attention" email can be good news.** On 2026-12-22 all four comments said the data had been deleted or anonymized and that service providers had been told to delete it.
+- **Old requests drop off the portal list.** Requests from September were no longer shown in December, so save the comment text when you see it.
 - Large, established company with a dedicated privacy address (`jdpowerprivacy@jdpa.com`) — a reasonable candidate for a substantive reply rather than silence.
 
 ## Verification

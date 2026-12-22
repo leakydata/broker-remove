@@ -223,13 +223,13 @@
     "supplemented": true
   },
   "adstra": {
-    "status": "replied",
-    "changed": "2026-10-10",
-    "via": "email"
+    "status": "email_pending",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "adstra_american_list_counsel": {
-    "status": "captcha_blocked",
-    "changed": "2026-09-23",
+    "status": "email_pending",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "adswizz": {
@@ -740,9 +740,9 @@
     "via": "email"
   },
   "autodata_solutions": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "reply"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "automotive_mastermind": {
     "status": "submitted",
@@ -3774,9 +3774,9 @@
     "via": "web"
   },
   "j_d_power": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "reply"
+    "status": "confirmed",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "jailbase": {
     "status": "unreachable",
