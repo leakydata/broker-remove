@@ -2047,7 +2047,7 @@
   "dealmachine": {
     "status": "suppressed",
     "changed": "2026-12-22",
-    "via": "reply"
+    "via": "web"
   },
   "decide": {
     "status": "not_found",
@@ -5058,8 +5058,8 @@
     "via": "reply"
   },
   "none": {
-    "status": "replied",
-    "changed": "2026-09-01",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "noon_ai": {

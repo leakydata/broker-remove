@@ -1,4 +1,4 @@
-# None
+# None (FinThrive)
 
 - **Email:** privacy@finthrive.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
@@ -7,20 +7,24 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-08-28)
-- Note: AUTO-REPLY, AND A DEFECT WORTH MORE THAN THE REQUEST. [named individual]@finthrive.com replies 'This mailbox is not set up to receive privacy requests' and links a OneTrust web form whose URL contains /DRAFT/ and form id f88f0580. FinThrive's OWN PUBLISHED PRIVACY POLICY links a DIFFERENT form id, c3d22390, with no draft segment. ONE CHECK MADE IT REPORTABLE: requesting the auto-reply's form id at the published path -- the same URL with /draft/ removed -- returns 404. So the form their mailbox directs privacy requests to EXISTS ONLY AS A DRAFT. STATED THE LIMIT OF WHAT I KNOW, deliberately: I do not know what happens to a submission made through a draft form; it may route perfectly well. Both URLs load the identical OneTrust SPA shell and cannot be told apart from outside without putting real data through each, which would be a silly way to find out. They can check it in a minute from inside the console, which is why I wrote rather than guessed. WHY IT MATTERS -- the failure shape: if draft submissions do not reach the live workflow, the person who submits one BELIEVES THEY HAVE FILED A REQUEST. Form, confirmation, stop. Nothing looks wrong from their side and nothing looks wrong from FinThrive's either, because the request never appears. NOBODY IS IN A POSITION TO NOTICE -- the SF 205/237 family. And it would never surface in their register metrics: a request that never arrives is not a denied request, it is in neither the numerator nor the denominator. Their filing reports 63 received / 63 complied in whole / 0 denied / 8.9 days, which is among the best on the register -- said so, and said it was why I expected a straight answer. Asked two small things: which form is authoritative, and whether any submissions have come in through the draft link, since those people are owed a reply they think they are already waiting on. Offered to refile through whichever form is live.
+- Current: `submitted` (updated 2026-12-22)
+- Note: 2026-12-22: the published web form makes the sender attest to living in one US state, so it cannot be used honestly from elsewhere. Followed up in the September thread, copied to the privacy mailbox, asking for a person to handle it by email or to say plainly that only that state's residents are accepted.
 
 ## Steps
 
 Emailed privacy@finthrive.com. Registry trade name is literally "None" -- addressed the letter to FinThrive (TSG Holdco, LLC) instead. Category unclear from outside -- asked which of five data-type categories applies and asked explicitly whether any record carries a health-related attribute, since FinThrive is healthcare revenue-cycle software and the registry listing doesn't explain the relationship to a consumer.
 
+Then follow up in the same thread if you do not live in California (see below).
+
 ## Gotchas
 
-No reply yet -- nothing to report.
+- **The published web form is for California residents only.** Read on 2026-12-22: submitting it attests that you live in California, or act for someone who does. Do not use it otherwise.
+- **The mailbox auto-reply links a draft form,** not the one in their privacy policy.
+- **The mailboxes answer automatically** and say they do not take privacy requests. No person had answered by 2026-12-22.
 
 ## Verification
 
-No reply yet.
+Nothing to check yet. Only automatic replies so far.
 
 ## Who they are, and how to reach them
 

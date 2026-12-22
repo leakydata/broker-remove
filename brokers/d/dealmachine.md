@@ -10,7 +10,7 @@
 
 - Current: `suppressed` (updated 2026-12-22)
 - Reference: `ab45c1f5-fd7e-4813-930b-d5a73bc75f3e`
-- Note: 2026-12-22: answered within three hours. Main email address and phone number removed and suppressed. No contact profile was found for them, so no property links were changed. Other email addresses each need their own request and emailed code.
+- Note: 2026-12-22: a second email address was submitted through the removal page and verified. The page says up to 45 days. Further addresses are still to be sent.
 
 ## Steps
 
