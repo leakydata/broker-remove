@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: First request sent to a support mailbox, because no privacy address is published. Now called DaVinci Commerce.
 
 ## Steps
 

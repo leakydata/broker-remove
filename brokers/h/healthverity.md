@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: First request sent. If the data is de-identified, it asks them to build the token from the details given and exclude the records under it.
 
 ## Steps
 

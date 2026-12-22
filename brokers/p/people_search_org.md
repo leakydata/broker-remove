@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-08-19)
+- Current: `captcha_blocked` (updated 2026-12-22)
+- 2026-12-22: Opens in a real browser and is free to search. The state filter picks the wrong state if you type into it; use the state links instead. Every record has its own "request removal" link, which opens a form for that one record: name, email, reason, a small human-check question, and an "I hereby certify that I am this person" box. They say 24 to 48 hours. Search every state page, because a record can sit under an old town: one was found that way, with a partly hidden email address that settled the match. The form is filled; the human check, the certify box and Submit are left for the person.
 - Note: No email route exists at all. The registry carried support@peoplesearch.org - note the missing hyphen, a DIFFERENT domain from their actual people-search.org, and the same one-character trap as npi_profile. Neither spelling publishes an MX record, so both would have bounced silently. Their site publishes no address anywhere. The only route is per-record and URL-keyed: 'If you wish to have your information removed from our database, please press the removal request removal button on the record widget' - meaning you must locate your own record page first. That makes it the Lookups.io pattern: acting on the wrong record removes a stranger's listing, so the record must be positively identified before touching it. Queued rather than guessed.
 
 ## Steps

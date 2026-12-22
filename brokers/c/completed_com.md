@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: The domain is parked at a registrar: "There is no website configured for this address yet."
 
 ## Steps
 

@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-12-21)
+- Current: `confirmed` (updated 2026-12-22)
+- 2026-12-22: Their notification address wrote that the deletion request "has been processed and completed", the day after the emailed confirm link was clicked. Fast and without extra steps.
 - Note: 2026-12-21: alerts@nyne.ai sent an automated "Confirm your privacy request" email with a one-click confirmation link, valid 72 hours from send (sent 2026-12-20 10:30 UTC, so expires ~2026-12-23 10:30 UTC). No CAPTCHA -- just a click -- but this session has no browser, so it's queued as a handoff for a human. If the link expires unclicked, the form at https://nyne.ai/privacy-request-form/ issues a fresh one on resubmission.
 - Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md.
 

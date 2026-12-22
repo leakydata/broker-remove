@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: Cloudflare error 522, the server behind it does not answer. One reading; try again later before treating it as gone.
 
 ## Steps
 

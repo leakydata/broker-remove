@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: First request sent to the data protection officer. The company is in France, so it relies on GDPR articles 17, 19 and 21.
 
 ## Steps
 

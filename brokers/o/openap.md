@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: First request sent, name and email addresses only. Asks for any household ID to be deleted too; no device IDs supplied.
 
 ## Steps
 

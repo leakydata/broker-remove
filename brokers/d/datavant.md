@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `captcha_blocked` (updated 2026-12-22)
+- 2026-12-22: OneTrust form, open to every state. It takes ONE request type per submission although the label says "type(s)". Filled as Patient and Data Deletion; the reCAPTCHA and Submit are left for the person. For do-not-sell, submit it a second time.
 
 ## Steps
 

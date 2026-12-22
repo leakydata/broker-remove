@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: First request sent, name and email addresses only, to be searched in plain text and hashed.
 
 ## Steps
 

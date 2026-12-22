@@ -47,6 +47,7 @@ import socket
 import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from html import unescape
 from concurrent.futures import ThreadPoolExecutor
@@ -72,7 +73,17 @@ EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 # Addresses that are noise rather than a privacy contact.
 NOISE = re.compile(
     r"(sentry|wixpress|\.png|\.jpg|\.gif|\.webp|example\.|domain\.com|"
-    r"yourdomain|sentry\.io|@2x|u003e|schema\.org)", re.I)
+    r"yourdomain|sentry\.io|@2x|schema\.org|"
+    r"^(you|your|name|user|email|john|jane|someone)@)", re.I)
+
+# Cloudflare replaces each published address with a hex string and decodes it in
+# the browser. Reading only plain text, this script reported NO_EMAIL for sites
+# that publish a privacy@ address in the first paragraph of their policy.
+CF_EMAIL = re.compile(r"(?:data-cfemail=[\"']|email-protection#)([0-9a-fA-F]{10,})")
+
+# Links on the home page worth following. The site's own link beats a guessed
+# path: a policy at /about/privacy-policy is invisible to PATHS.
+POLICY_LINK = re.compile(r"privacy|ccpa|do-?not-?sell|opt-?out|your-?choices|remov", re.I)
 
 # Ranked by how well the local-part signals a route for THIS kind of request.
 # Purpose-built removal addresses come first: a broker that publishes
@@ -242,6 +253,46 @@ def page_text(html):
     return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", html)))
 
 
+def decode_cfemail(blob):
+    """Undo Cloudflare's address hiding: the first byte is an XOR key."""
+    try:
+        raw = bytes.fromhex(blob)
+    except ValueError:
+        return ""
+    return bytes(c ^ raw[0] for c in raw[1:]).decode("utf-8", "replace")
+
+
+def addresses(html):
+    """Every address on a page: plain, HTML-escaped, or hidden by Cloudflare."""
+    text = unescape(html).replace("\\u003e", ">").replace("\\u003c", "<")
+    found = set(EMAIL_RE.findall(text))
+    for blob in CF_EMAIL.findall(html):
+        # A mailto can carry a stray encoded space, or a ?subject= tail.
+        plain = urllib.parse.unquote(decode_cfemail(blob))
+        found.update(EMAIL_RE.findall(plain))
+    return {a.lower().rstrip(".") for a in found
+            if len(a) < 80 and not NOISE.search(a)}
+
+
+def policy_links(html, base, domain, limit=4):
+    """The home page's own privacy links, kept to the broker's site."""
+    out = []
+    for href in re.findall(r"""href=["']([^"'#]+)""", html):
+        if not POLICY_LINK.search(href):
+            continue
+        url = urllib.parse.urljoin(base, unescape(href))
+        parts = urllib.parse.urlsplit(url)
+        host = (parts.hostname or "").removeprefix("www.")
+        if parts.scheme not in ("http", "https") or not (
+                host == domain or host.endswith("." + domain)):
+            continue
+        if re.search(r"\.(css|js|png|jpe?g|svg|webp|pdf|woff2?)$", parts.path, re.I):
+            continue
+        if url not in out:
+            out.append(url)
+    return out[:limit]
+
+
 class DomainSeized(Exception):
     """The domain now shows a court-transfer notice, not the broker's site."""
 
@@ -254,17 +305,20 @@ def emails_on_site(domain):
     found = set()
     answered = served = False
     for scheme in ("https://", "https://www."):
-        for path in PATHS:
-            html, responded = fetch(f"{scheme}{domain}{path}")
+        base = f"{scheme}{domain}/"
+        home, responded = fetch(base)
+        answered = answered or responded
+        urls = (policy_links(home, base, domain.removeprefix("www.")) if home else [])
+        urls += [f"{scheme}{domain}{path}" for path in PATHS]
+        for url in dict.fromkeys(urls):
+            html, responded = (home, True) if url == base and home else fetch(url)
             answered = answered or responded
             if html is None:
                 continue
             served = True
             if SEIZED.search(page_text(html)):
                 raise DomainSeized(domain)
-            for m in EMAIL_RE.findall(html):
-                if not NOISE.search(m) and len(m) < 80:
-                    found.add(m.lower().rstrip("."))
+            found |= addresses(html)
             # Stop early only once something in the privacy/legal tier turns up.
             # The old rule was "stop at the first page with any address", which
             # is fine when checking an address someone already chose and wrong

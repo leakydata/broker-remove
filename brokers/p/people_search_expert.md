@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Blocks scripts, but the Cloudflare page clears by itself in a browser. It says "0 records found" for a town it has nothing on, so also search the bare name: that returned 19 records nationwide, none in any state that applies. It advertises Persopo.
 
 ## Steps
 

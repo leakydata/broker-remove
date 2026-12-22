@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: The privacy address in its own policy bounced (550 5.4.1, recipient rejected). Sent again to the support address listed beside it.
 
 ## Steps
 

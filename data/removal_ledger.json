@@ -396,6 +396,12 @@
     "changed": "2026-08-24",
     "via": null
   },
+  "altrata": {
+    "status": "replied",
+    "changed": "2026-12-22",
+    "via": "reply",
+    "supplemented": true
+  },
   "always_on_data": {
     "status": "submitted",
     "changed": "2026-12-18",
@@ -437,6 +443,11 @@
     "changed": "2026-12-16",
     "via": null,
     "supplemented": true
+  },
+  "ampersand_tv": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "amplemarket": {
     "status": "confirmed",
@@ -567,6 +578,11 @@
     "status": "not_found",
     "changed": "2026-10-02",
     "via": "reply"
+  },
+  "arrests_org": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "arrestwarrant_org": {
     "status": "acknowledged",
@@ -1095,6 +1111,11 @@
     "changed": "2026-09-17",
     "via": "email"
   },
+  "calleridtest": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "callersmart": {
     "status": "replied",
     "changed": "2026-09-01",
@@ -1184,6 +1205,11 @@
     "status": "submitted",
     "changed": "2026-08-17",
     "via": null
+  },
+  "chalice_ai": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "chartboost_loopme": {
     "status": "submitted",
@@ -1438,6 +1464,11 @@
     "status": "submitted",
     "changed": "2026-08-25",
     "via": "reply"
+  },
+  "completed_com": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "comscore": {
     "status": "not_found",
@@ -1798,6 +1829,11 @@
     "via": "reply",
     "supplemented": true
   },
+  "datalinx_ai": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "dataman": {
     "status": "not_found",
     "changed": "2026-09-01",
@@ -1842,6 +1878,11 @@
     "status": "submitted",
     "changed": "2026-08-28",
     "via": "email"
+  },
+  "datavant": {
+    "status": "captcha_blocked",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "datax": {
     "status": "submitted",
@@ -2385,6 +2426,11 @@
     "changed": "2026-08-23",
     "via": "reply"
   },
+  "explorium": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "eyeota": {
     "status": "submitted",
     "changed": "2026-11-16",
@@ -2571,6 +2617,11 @@
     "status": "not_found",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "firsthand_ai": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "five_by_five": {
     "status": "submitted",
@@ -2962,6 +3013,11 @@
     "changed": "2026-09-05",
     "via": "web"
   },
+  "growjo": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "growthcode": {
     "status": "confirmed",
     "changed": "2026-11-26",
@@ -3040,6 +3096,11 @@
   "healthlink_dimensions": {
     "status": "email_pending",
     "changed": "2026-09-02",
+    "via": "email"
+  },
+  "healthverity": {
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "healthwise_data": {
@@ -3527,6 +3588,11 @@
     "changed": "2026-11-17",
     "via": "reply"
   },
+  "jivox": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "jkid_consulting": {
     "status": "submitted",
     "changed": "2026-11-16",
@@ -3571,6 +3637,11 @@
   "kb_synergy": {
     "status": "submitted",
     "changed": "2026-08-18",
+    "via": "email"
+  },
+  "kendo": {
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "kentucky_arrests": {
@@ -3724,6 +3795,11 @@
   "leadsherpa": {
     "status": "manual_required",
     "changed": "2026-08-29",
+    "via": "web"
+  },
+  "leadsive": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "leadsmarket_com": {
@@ -3914,6 +3990,11 @@
     "changed": "2026-09-11",
     "via": "email",
     "supplemented": true
+  },
+  "locatefamily_com": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "locatepeople_org": {
     "status": "unreachable",
@@ -4147,6 +4228,11 @@
     "status": "submitted",
     "changed": "2026-08-19",
     "via": "reply"
+  },
+  "mediavine": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "mediawallah": {
     "status": "confirmed",
@@ -4660,6 +4746,11 @@
     "changed": "2026-09-02",
     "via": "web"
   },
+  "nimbus_ads": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "njpropertyrecords": {
     "status": "replied",
     "changed": "2026-11-17",
@@ -4761,6 +4852,11 @@
     "changed": "2026-09-23",
     "via": "email"
   },
+  "numberly": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "numlooker": {
     "status": "submitted",
     "changed": "2026-09-18",
@@ -4783,9 +4879,9 @@
     "via": "email"
   },
   "nyne_ai": {
-    "status": "submitted",
-    "changed": "2026-12-21",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "oan_online_advertising_network": {
     "status": "acknowledged",
@@ -4909,6 +5005,11 @@
     "status": "acknowledged",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "openap": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "opendatausa": {
     "status": "unreachable",
@@ -5123,9 +5224,14 @@
     "via": "web",
     "supplemented": true
   },
+  "people_search_expert": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "people_search_org": {
-    "status": "manual_required",
-    "changed": "2026-08-19",
+    "status": "captcha_blocked",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "peoplebyname": {
@@ -5137,6 +5243,11 @@
     "status": "submitted",
     "changed": "2026-08-18",
     "via": "reply"
+  },
+  "peoplefastfind": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "peoplefind_com": {
     "status": "covered_by_sibling",
@@ -5559,6 +5670,11 @@
     "changed": "2026-11-17",
     "via": "reply"
   },
+  "publicrecordscenter": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "publicrecordsnow": {
     "status": "submitted",
     "changed": "2026-09-18",
@@ -5574,10 +5690,20 @@
     "changed": "2026-08-19",
     "via": "email"
   },
-  "purecars": {
-    "status": "submitted",
-    "changed": "2026-10-12",
+  "publicsrecords": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
     "via": "web"
+  },
+  "pulsepoint": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
+  "purecars": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "pwc": {
     "status": "suppressed",
@@ -5654,6 +5780,11 @@
   "rampedup": {
     "status": "unreachable",
     "changed": "2026-09-01",
+    "via": "email"
+  },
+  "raptive_cafemedia": {
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "rategain_adara": {
@@ -6600,6 +6731,11 @@
     "changed": "2026-09-05",
     "via": "email"
   },
+  "success_ai": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "supplier_io": {
     "status": "not_found",
     "changed": "2026-11-17",
@@ -6859,6 +6995,11 @@
     "via": "reply",
     "supplemented": true
   },
+  "tinuiti": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "titan_locators": {
     "status": "submitted",
     "changed": "2026-12-20",
@@ -7113,6 +7254,11 @@
     "status": "suppressed",
     "changed": "2026-10-23",
     "via": "reply"
+  },
+  "us_people_search": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "us_search": {
     "status": "submitted",
@@ -7452,6 +7598,16 @@
     "changed": "2026-08-20",
     "via": "email"
   },
+  "webmd": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
+  "webmd_health": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "wednesday": {
     "status": "submitted",
     "changed": "2026-12-20",
@@ -7624,6 +7780,11 @@
     "changed": "2026-11-17",
     "via": "web"
   },
+  "yellowbook": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "yes": {
     "status": "replied",
     "changed": "2026-11-16",
@@ -7643,6 +7804,11 @@
     "status": "submitted",
     "changed": "2026-09-03",
     "via": "email"
+  },
+  "youmail": {
+    "status": "replied",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "zabasearch": {
     "status": "confirmed",

@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: The domain now carries an unrelated sports-betting site. No people data left.
 
 ## Steps
 
