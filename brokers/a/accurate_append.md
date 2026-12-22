@@ -9,7 +9,7 @@
 ## Status
 
 - Current: `suppressed` (updated 2026-12-22)
-- Note: 2026-12-22: 15 submissions, one per address, each answered by an email saying the listed details were processed and opted out. Two former addresses remain. The emails confirm the opt-out only, not the deletion that was also ticked.
+- Note: 2026-12-22: every known address submitted, one form each. Each confirmation email says the listed details were processed and opted out. They confirm the opt-out only, not the deletion that was also ticked.
 
 ## Steps
 

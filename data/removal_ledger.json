@@ -4211,9 +4211,9 @@
     "via": "email"
   },
   "lob_com": {
-    "status": "submitted",
+    "status": "confirmed",
     "changed": "2026-12-22",
-    "via": "web",
+    "via": "email",
     "supplemented": true
   },
   "local_crime_news": {

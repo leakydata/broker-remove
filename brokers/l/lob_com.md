@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- Note: 2026-12-22: deletion request submitted and email verified ('Your deletion request will now be processed'). Their email says a separate opt-out request is what adds a person to the suppression list, but the portal shows no opt-out choice for this state, so suppression was requested by reply in the same thread.
+- Current: `confirmed` (updated 2026-12-22)
+- Note: 2026-12-22: Lob emailed that it completed the deletion request, about six minutes after it was filed and right after the email check. It did not say whether anything had matched. A separate request to be put on its suppression list is open in the same thread.
 
 ## Steps
 
@@ -29,7 +29,7 @@
 
 ## Verification
 
-The page says "Identity Verified. Your deletion request will now be processed." Wait for an email saying the suppression is in place.
+The page says "Identity Verified", and an email saying the request is completed can follow within minutes. It does not say whether anything matched. Wait for a separate answer about the suppression list.
 
 ## Who they are, and how to reach them
 
