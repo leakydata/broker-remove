@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: No working site on two readings some hours apart. Cloudflare reports the server behind it as down (error 521).
 
 ## Steps
 

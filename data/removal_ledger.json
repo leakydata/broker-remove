@@ -9,6 +9,11 @@
     "changed": "2026-12-22",
     "via": "web"
   },
+  "1who_net": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "33_mile_radius": {
     "status": "submitted",
     "changed": "2026-08-15",
@@ -1322,6 +1327,11 @@
     "changed": "2026-10-16",
     "via": "email"
   },
+  "cityzor": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "civic_element": {
     "status": "submitted",
     "changed": "2026-12-18",
@@ -1469,6 +1479,11 @@
     "status": "submitted",
     "changed": "2026-08-25",
     "via": null
+  },
+  "commercial_list": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "commercial_real_estate_exchange": {
     "status": "covered_by_sibling",
@@ -2010,6 +2025,11 @@
     "changed": "2026-08-17",
     "via": "email"
   },
+  "deepdy": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "deeptrace": {
     "status": "suppressed",
     "changed": "2026-11-16",
@@ -2160,6 +2180,11 @@
     "status": "manual_required",
     "changed": "2026-09-15",
     "via": "email"
+  },
+  "docplayer": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "doctorsatlas": {
     "status": "unreachable",
@@ -2531,6 +2556,11 @@
     "status": "submitted",
     "changed": "2026-11-16",
     "via": "reply"
+  },
+  "fandom": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "faraday": {
     "status": "submitted",
@@ -2905,6 +2935,11 @@
     "changed": "2026-12-20",
     "via": "email"
   },
+  "geekadelphia": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "genealogic_review": {
     "status": "submitted",
     "changed": "2026-10-04",
@@ -3204,6 +3239,11 @@
     "via": "reply",
     "supplemented": true
   },
+  "hiremyfriend_io": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "hireright": {
     "status": "acknowledged",
     "changed": "2026-09-02",
@@ -3392,6 +3432,11 @@
   },
   "illumin": {
     "status": "replied",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
+  "image_maps_com": {
+    "status": "not_found",
     "changed": "2026-12-22",
     "via": "web"
   },
@@ -3653,6 +3698,11 @@
     "changed": "2026-08-18",
     "via": "reply"
   },
+  "jailbase": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "jdm_list_services": {
     "status": "not_found",
     "changed": "2026-11-16",
@@ -3805,6 +3855,11 @@
     "status": "submitted",
     "changed": "2026-08-18",
     "via": "email"
+  },
+  "kona_equity": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "kontext_data": {
     "status": "submitted",
@@ -4076,6 +4131,11 @@
     "changed": "2026-11-16",
     "via": "email"
   },
+  "localchiros_com": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "locate_friend": {
     "status": "unreachable",
     "changed": "2026-09-15",
@@ -4239,6 +4299,11 @@
     "changed": "2026-09-15",
     "via": "email"
   },
+  "marrieddivorce": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "marriott_international": {
     "status": "submitted",
     "changed": "2026-08-29",
@@ -4344,6 +4409,11 @@
     "status": "submitted",
     "changed": "2026-12-20",
     "via": null
+  },
+  "medifind": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
   },
   "medpro_systems": {
     "status": "replied",
@@ -4601,6 +4671,11 @@
     "changed": "2026-09-16",
     "via": "email"
   },
+  "my_funny_profile": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "my_lead_hawk": {
     "status": "acknowledged",
     "changed": "2026-12-21",
@@ -4814,6 +4889,11 @@
     "status": "confirmed",
     "changed": "2026-11-25",
     "via": "reply"
+  },
+  "newyorkpublicrecords_org": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "nexsales": {
     "status": "manual_required",
@@ -5132,6 +5212,11 @@
     "changed": "2026-12-22",
     "via": "web"
   },
+  "opencorpdata": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "opencorporates": {
     "status": "replied",
     "changed": "2026-12-22",
@@ -5206,6 +5291,11 @@
     "status": "confirmed",
     "changed": "2026-11-25",
     "via": "reply"
+  },
+  "oregonpublicrecords_org": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "orgio": {
     "status": "covered_by_sibling",
@@ -5507,6 +5597,11 @@
   "phonebooks_com": {
     "status": "captcha_blocked",
     "changed": "2026-08-19",
+    "via": "web"
+  },
+  "phonecheck_pro": {
+    "status": "not_found",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "phonehistory_com": {
@@ -6304,6 +6399,12 @@
     "changed": "2026-09-03",
     "via": "email"
   },
+  "sagestream": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web",
+    "supplemented": true
+  },
   "saha_ventures": {
     "status": "unreachable",
     "changed": "2026-08-25",
@@ -6619,6 +6720,11 @@
     "changed": "2026-11-16",
     "via": "email"
   },
+  "slideplayer": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "sma_communications": {
     "status": "unreachable",
     "changed": "2026-08-29",
@@ -6816,10 +6922,20 @@
     "changed": "2026-11-16",
     "via": "reply"
   },
+  "stageresearch": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "staircase": {
     "status": "unreachable",
     "changed": "2026-08-20",
     "via": "email"
+  },
+  "stanatwork": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "start_io": {
     "status": "replied",
@@ -6971,6 +7087,11 @@
     "status": "not_found",
     "changed": "2026-12-16",
     "via": "reply"
+  },
+  "tagmydeals": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "tagx": {
     "status": "submitted",
@@ -7216,6 +7337,11 @@
     "changed": "2026-09-01",
     "via": "email"
   },
+  "top4backgroundchecks": {
+    "status": "not_found",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "topline_holdings": {
     "status": "replied",
     "changed": "2026-09-01",
@@ -7458,6 +7584,11 @@
   },
   "us_people_search": {
     "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
+  "us_phone_pro": {
+    "status": "unreachable",
     "changed": "2026-12-22",
     "via": "web"
   },
@@ -7819,6 +7950,11 @@
     "changed": "2026-12-22",
     "via": "email"
   },
+  "websiteoutlook": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
+  },
   "wednesday": {
     "status": "submitted",
     "changed": "2026-12-20",
@@ -7832,6 +7968,11 @@
   "wellborn_cabinet": {
     "status": "submitted",
     "changed": "2026-09-19",
+    "via": "email"
+  },
+  "wellness_com": {
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "email"
   },
   "west_publishing_corp": {
@@ -8030,6 +8171,11 @@
     "status": "confirmed",
     "changed": "2026-11-16",
     "via": "email"
+  },
+  "zaubee": {
+    "status": "unreachable",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "zeetogroup": {
     "status": "manual_required",

@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `unreachable` (updated 2026-12-22)
+- 2026-12-22: A bare 403 Forbidden, in a real browser as well as to scripts, on two readings. There is no site to search or opt out of from here.
 
 ## Steps
 

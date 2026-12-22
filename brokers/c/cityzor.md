@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `covered_by_sibling` (updated 2026-12-22)
+- 2026-12-22: City statistics only. Its maps are served from veripages.com addresses, so the Veripages request is the one that counts.
 
 ## Steps
 

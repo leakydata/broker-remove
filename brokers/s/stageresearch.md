@@ -6,7 +6,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-22)
+- 2026-12-22: Read in full: it has no records of people to search or remove. It is a guide to public-records laws and offices.
 
 ## Steps
 
