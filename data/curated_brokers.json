@@ -29301,6 +29301,50 @@
       "source": "discovered 2026-12-22",
       "optery_slug": null,
       "notes": "Sister product of SalesBlink. Its privacy policy says it keeps a lead database licensed from outside providers. Contact form, topic Privacy; no CAPTCHA and no account."
+    },
+    {
+      "id": "identiq",
+      "name": "Identiq",
+      "domain": "identiq.com",
+      "priority": 1,
+      "method": "email",
+      "optout_url": "https://identiq.com/privacy-policy/",
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "identiq",
+      "email_to": "policy@identiq.com",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
+      "notes": "The home page says Identiq is now part of Incode."
+    },
+    {
+      "id": "panjiva",
+      "name": "Panjiva Inc",
+      "domain": "panjiva.com",
+      "priority": 1,
+      "method": "email",
+      "optout_url": "https://www.spglobal.com/en/privacy/california-consumer-privacy-act",
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "panjiva-inc",
+      "email_to": "privacy@spglobal.com",
+      "parent": "s_p_global",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
+      "notes": "Trade-data product of S&P Global; its privacy links lead there."
+    },
+    {
+      "id": "valid_number",
+      "name": "Valid Number",
+      "domain": "validnumber.com",
+      "priority": 1,
+      "method": "web_form",
+      "optout_url": "https://validnumber.com/doc/privacy/",
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "valid-number",
+      "email_to": null,
+      "notes": "Look up the number, then use the Opt-Out link at the bottom of its page. The site publishes a list of recently looked-up numbers, and a lookup counts as agreeing to its terms."
     }
   ],
   "count": 1517

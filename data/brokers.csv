@@ -1448,7 +1448,7 @@ hunter,Hunter,hunter.io,1,email,,privacy@hunter.io,published,brokers/h/hunter.md
 hunter_web_services,Hunter Web Services Inc,,1,unknown,,,none,brokers/h/hunter_web_services.md
 huntmails,Huntmails,hunter.io,1,email,,privacy@hunter.io,published,brokers/h/huntmails.md
 ibegin,Ibegin,ibeginmarketing.com,1,unknown,,,none,brokers/i/ibegin.md
-identiq,Identiq,,1,unknown,,,none,
+identiq,Identiq,identiq.com,1,email,https://identiq.com/privacy-policy/,policy@identiq.com,published,brokers/i/identiq.md
 idnotify,Idnotify,idnotify.com,1,email,https://portal.idnotify.com/privacy-policy,memberservices@idnotify.com,none,brokers/i/idnotify.md
 iheartmedia,Iheartmedia Inc,iheartmedia.com,1,email,https://www.iheart.com/privacy/,privacy@iheartmedia.com,published,brokers/i/iheartmedia.md
 illinois_prison_talk,Illinois Prison Talk,illinoisprisontalk.org,1,unknown,https://illinoisprisontalk.org/remove-my-info.php,,none,brokers/i/illinois_prison_talk.md
@@ -1522,7 +1522,7 @@ orgio,Orgio Inc,,1,unknown,,,none,brokers/o/orgio.md
 owler,Owler Inc,owler.com,1,email,,support@owler.com,published,brokers/o/owler.md
 oxford_university_press,Oxford University Press,oup.com,1,email,,privacy@oup.com,published,brokers/o/oxford_university_press.md
 pages_jaunes_solutions_numeriques_et_medias_limitee,Pages Jaunes Solutions Numeriques Et Medias Limitee,yp.ca,1,email,,privacy@yp.ca,published,brokers/p/pages_jaunes_solutions_numeriques_et_medias_limitee.md
-panjiva,Panjiva Inc,,1,unknown,,,none,
+panjiva,Panjiva Inc,panjiva.com,1,email,https://www.spglobal.com/en/privacy/california-consumer-privacy-act,privacy@spglobal.com,published,brokers/p/panjiva.md
 parcellookup_com,Parcellookup Com,parcellookup.com,1,unknown,,,none,brokers/p/parcellookup_com.md
 peeplookup,Peeplookup,peeplookup.net,1,email,,info@virtivox.com,none,brokers/p/peeplookup.md
 peepslocator,PeepsLocator,peepslocator.com,1,email,,support@peepslocator.com,none,brokers/p/peepslocator.md
@@ -1639,7 +1639,7 @@ usaphonesbook,Usaphonesbook,usaphonesbook.com,1,unknown,,,none,brokers/u/usaphon
 usawhitepages,Usawhitepages,usawhitepages.com,1,unknown,,,none,brokers/u/usawhitepages.md
 user_searcher,User-Searcher,user-searcher.com,1,email,https://blog.user-searcher.com/policy,admin@user-searcher.com,none,brokers/u/user_searcher.md
 valassis_rrd,Valassis Rrd,rrd.com,1,unknown,https://privacyportal.onetrust.com/webform/45e4be25-919b-483f-9f95-12809576a2b3/6e633594-9a81-48bb-97ab-6fb29bf46019,DataPrivacy@rrd.com,published,brokers/v/valassis_rrd.md
-valid_number,Valid Number,,1,unknown,,,none,
+valid_number,Valid Number,validnumber.com,1,web_form,https://validnumber.com/doc/privacy/,,none,brokers/v/valid_number.md
 verif_com,Verif Com,verif.com,1,unknown,,,none,
 visual_listing_systems,Visual Listing Systems Inc,vlshomes.com,1,email,,support@vlshomes.com,published,brokers/v/visual_listing_systems.md
 visual_visitor,Visual Visitor,visualvisitor.com,1,unknown,https://www.visualvisitor.com/opt-out/,support@visualvisitor.com,published,brokers/v/visual_visitor.md

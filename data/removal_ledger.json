@@ -3330,6 +3330,11 @@
     "changed": "2026-08-25",
     "via": null
   },
+  "identiq": {
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "email"
+  },
   "idi": {
     "status": "submitted",
     "changed": "2026-11-16",
@@ -5268,6 +5273,11 @@
     "status": "submitted",
     "changed": "2026-09-18",
     "via": "email"
+  },
+  "panjiva": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "parade_pet": {
     "status": "submitted",
