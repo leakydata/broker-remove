@@ -29052,10 +29052,10 @@
    "needs_email_confirm": null,
    "source": "optery",
    "optery_slug": "identiq",
-   "email_to": "policy@identiq.com",
+   "email_to": "dataprotection@incode.com",
    "email_verified": true,
    "email_verified_by": "privacy_policy",
-   "notes": "The home page says Identiq is now part of Incode.",
+   "notes": "Now part of Incode. policy@identiq.com, still printed in its own policy, bounced on 2026-12-22 (550, no such address).",
    "route_evidence": "published"
   },
   {

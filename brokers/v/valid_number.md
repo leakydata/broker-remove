@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `pending` (updated 2026-12-22)
+- 2026-12-22: The real site is validnumber.com, a free phone lookup. Removal starts from the page of the number itself, through an Opt-Out link at the bottom. No lookup was run: the site says a lookup means agreeing to its terms, and it publishes a list of recently looked-up numbers. Left for the user to decide.
 
 ## Steps
 

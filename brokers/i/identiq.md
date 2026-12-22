@@ -9,6 +9,7 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-22)
+- 2026-12-22: policy@identiq.com bounced within a minute (550, no such address), although the privacy policy still prints it. The new owner, Incode, publishes dataprotection@incode.com; the request went there and covers both companies.
 - 2026-12-22: First request to the address in its privacy policy. It runs an identity-check network between companies and says it is now part of Incode, so the letter asks for the request to be passed on, and asks how a person can be left out of the network if only the member companies hold data.
 
 ## Steps
