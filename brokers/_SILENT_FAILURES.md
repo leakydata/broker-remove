@@ -28296,7 +28296,8 @@ to decide it.** The captured excerpt reads:
 The third town is the subject's own city, which is what tripped the locality
 test. Bradford Maine is not, and earlier analysis of the same-named cluster on
 Radaris identified a Bradford ME man of the same name [same age] and a Shermans
-Dale PA one (deceased) as **not** the subject. Age separates nothing — the subject [AGE]. §409 exists precisely because a name and a town were once enough to record a
+Dale PA one (deceased) as **not** the subject. Age separates nothing — the subject's is
+close to it. §409 exists precisely because a name and a town were once enough to record a
 listing that was not there, and the same restraint applies in the other
 direction.
 
@@ -37696,14 +37697,14 @@ multiplication again, in a different coat: not one-per-identifier this time but
 
 Typing the subject's number as plain digits — the ten digits with no `+1` — produced:
 
-> **[PHONE]**
+> **+81 followed by the other eight digits, regrouped**
 
-The widget read the leading `81` as Japan's country code and silently
+The widget read the first two digits as Japan's country code and silently
 reformatted the rest. It looked like a filled field. It would have submitted a
 **nonexistent Japanese number** as the verification contact for a US consumer,
 and nothing on screen would have said so.
 
-Typing `+1 [PHONE]` gives the right answer. The fix is trivial; the trap
+Typing `+1` and then the ten digits gives the right answer. The fix is trivial; the trap
 is not, because **the failure mode is a confident-looking wrong value rather
 than an error.** The handoff note for the two remaining Crexi submissions now
 says this in capitals.

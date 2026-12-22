@@ -63,7 +63,10 @@ def _terms():
     for n in list(out):
         d = re.sub(r"\D", "", n)
         if len(d) == 10:
-            out += [d, f"({d[:3]}) {d[3:6]}-{d[6:]}", f"{d[:3]}.{d[3:6]}.{d[6:]}"]
+            x, y, z = d[:3], d[3:6], d[6:]
+            out += [d, f"({x}) {y}-{z}", f"{x}.{y}.{z}", f"{x} {y} {z}",
+                    f"{x}-{y}-{z}", f"({x}){y}-{z}", f"({x}) {y} {z}",
+                    f"{x} {y}-{z}", f"{x}-{y} {z}"]
 
     # Local-parts of emails leak on their own ("jsmith42", "abc123").
     for e in list(out):
