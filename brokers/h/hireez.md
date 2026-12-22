@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-10-11)
+- Current: `confirmed` (updated 2026-12-21)
+- 2026-12-21: Read in full: their reply of 2026-09-17 says "we have completed your request. We no longer possess any information about you" and names three suppliers: Alpha Data Labs, Xverum and People Data Labs.
 - Note: VERIFICATION INCOMPLETE, AND SAYING SO RATHER THAN CLEARING THE FLAG. A reply does exist -- 2026-09-17 from datarequests@hireez.com -- so this row is not in the no-evidence category. But what is visible of it is a DISCLOSURE, not a deletion confirmation: 'Thank you for your inquiry about hireEZ's data collection. hireEZ is a recruiting software tool, based in Mountain View, California. WE COLLECT THE FOLLOWING INFORMATION FROM THIRD PARTIES:' and then it runs on. The message is roughly 300 KB, far larger than any other reply in this project, which suggests enclosed tables or images rather than prose. I have NOT read it in full this pass and will not claim it confirms a deletion on the strength of an opening paragraph -- that is exactly the inference 465 warns about. LEAVING THE STATUS AT confirmed rather than regressing, because unlike freephonetracer there IS a substantive answer here; regressing on an unread reply would be as unevidenced as the adoption was. QUEUED FOR A CAREFUL READ. What to look for: whether deletion is confirmed at all, or only collection described; the THIRD-PARTY SOURCES it names, which is the provenance answer this project asks everywhere and almost never gets; and whether a recruiting-software framing is being used to claim a processor role for data they in fact assembled themselves.
 
 ## Steps

@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-17)
+- Current: `not_found` (updated 2026-12-21)
+- 2026-12-21: In a real browser the Cloudflare page clears by itself after about 20 seconds; only scripts are refused. The opt-out form needs the URL of your record, so search first. The full name returned "No Records Found". Use the site search box: opening a /name/ address directly gives a 404 even when the search itself works, so a 404 there is not a result. The middle-initial form was not checked for that reason.
 - Note: 2026-11-17 `discover_contacts.py` re-checked the domain for a published privacy/contact email; still none found (same bot-protected result as the 2026-11-01 attempt). Email is not a viable route for this one. The only route on record is the web opt-out form above, which needs a human with a real browser session -- no email fallback could be confirmed, and no email route should be guessed per the standing no-guessing rule.
 
 ## Steps

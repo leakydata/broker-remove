@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-08-19)
+- Current: `manual_required` (updated 2026-12-21)
+- 2026-12-21: The form now works in a browser. Order: Right to Delete, Member of the public, The subject of the request, then name and email. The Cloudflare check passed on its own. Filled up to the certification box, which the person must tick. After Submit they email a link to the real deletion form, valid 24 hours, and say removal takes 3 days. Nothing submitted yet.
 - Note: Email refused: 'In order to process your privacy request, please fill out the appropriate form at the link below. We do not accept privacy requests via email.' The form is a cascade of custom dropdowns and it is better designed than most: the rights list is explicit (Do Not Sell/Opt-out, Delete, Know/Access, Correct) and the capacity list includes MEMBER OF THE PUBLIC alongside PropertyReach Customer - the option Nielsen's form lacked entirely. Two structural notes: the rights selector is SINGLE-SELECT so deletion and opt-out need separate runs, and Cloudflare gates the page for about ten seconds before it paints. Could not drive it to completion under automation - the widgets are not real selects, and clicking an option's text label navigated to their Property API marketing page rather than choosing the option. Mapped the full path and handed off. Company is Property Reach, LP, 1915 21st St, Sacramento CA.
 
 ## Steps

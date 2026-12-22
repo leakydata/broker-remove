@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-08-29)
+- Current: `manual_required` (updated 2026-12-21)
+- 2026-12-21: Named in the Unearth Campaigns form, which is filled and waiting on the person to sign the declaration.
 - Note: 2026-08-29 COVERED BY CANONICAL (SILENT_FAILURES 177). duplicate_of=unearth_campaigns, and both rows carry the identical address privacy@unearthcampaigns.com -- so the canonical row 'unearth_campaigns' hit the same obstacle at this same address. Not a separate send: the mailbox has the request, and whether the company files it under one brand name or the other is internal to them. Status set here so the queue stops offering a second letter to an address that already has one. NOT marked confirmed -- no confirmation was received for this row.
 
 ## Steps

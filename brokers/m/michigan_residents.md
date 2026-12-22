@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-17)
+- Current: `not_found` (updated 2026-12-21)
+- 2026-12-21: In a real browser the Cloudflare page clears by itself after about 20 seconds; only scripts are refused. The opt-out form needs the URL of your record, so search first. The site is a voter roll listing full middle names. The bare name returned 69 people, none of the first page matching; the name with middle name, and with middle initial, returned "no match". The opt-out form has a small question to answer.
 - Note: 2026-11-17 `discover_contacts.py` re-checked the domain for a published privacy/contact email; still none found (same bot-protected result as the 2026-11-01 attempt). Email is not a viable route for this one. The only route on record is the web opt-out form above, which needs a human with a real browser session -- no email fallback could be confirmed, and no email route should be guessed per the standing no-guessing rule.
 
 ## Steps

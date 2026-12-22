@@ -9,7 +9,8 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-10-10)
+- Current: `confirmed` (updated 2026-12-21)
+- 2026-12-21: The first question is "what state you live in", and the address list is then limited to that state. Earlier addresses in other states can therefore only be entered by giving a false answer, so they were left out. The main opt-out stands.
 - Note: CORRECTING MY OWN RECORD FROM FIVE HOURS AGO. I set this row to manual_required and wrote it up as an unexplained stall (484), having failed four times to get past the state screen with Pennsylvania selected. THE MAIN OPT-OUT WAS ALREADY DONE AND CONFIRMED, and the queue entry for this very broker said so: 5 names, 15 Pennsylvania addresses, all 12 phones, all 12 emails, reported by them as 'blocked from future sharing'. THE STALL IS ALSO EXPLAINED THERE: 'Re-entering the flow immediately afterwards would not advance past the state screen - probably a ONE-COMPLETION-PER-SESSION GUARD.' That is exactly what I hit. It was not Pennsylvania-specific and it was not a quirk of driving the control -- both of which I listed as possibilities while correctly declining to assert either. The one attempt that DID advance had been the first of the session; every later attempt was blocked by the guard. I had the explanation available and did not look. WHAT IS ACTUALLY OUTSTANDING is narrow: the address modal locks its state selector to the state chosen on the first screen, so two out-of-state addresses were never included -- [PERSONAL] Apt 2, [TOWN], and [PERSONAL], [TOWN]. Optional, and only for address-keyed records at those two addresses; everything keyed to name, phone or email is already covered. Each needs a FRESH SESSION or private window. Queue entry merged and rewritten to say all of this so the next person does not repeat the four attempts.
 
 ## Steps
