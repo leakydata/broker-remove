@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Direct-mail / shared-mail advertising. Tailored letter: in this business the record is keyed to the ADDRESS, not the person, so a name-keyed deletion leaves the substance intact. Asked for household records, the mover/homeowner/income/life-stage propensity labels that are the actual product, hashed email, and the address-to-name linkage. THE CENTRAL ASK is a permanent ADDRESS-LEVEL do-not-mail suppression, and the letter asks explicitly whether suppression is keyed to the address, the name, or the pair -- because a pair-keyed suppression fails the moment a client uploads a variant spelling at the same address. Requested suppression of ALL prior addresses too, since mailing files carry old addresses for years and forwarding still delivers.
 
 ## Steps

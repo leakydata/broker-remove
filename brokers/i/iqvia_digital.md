@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
+- Current: `acknowledged` (updated 2026-12-21)
+- 2026-12-21: Their data protection office wrote on 2026-12-04 that the request is being processed.
 - Note: 2026-08-29 COVERED BY CANONICAL (SILENT_FAILURES 177). duplicate_of=iqvia, and both rows carry the identical address privacyofficer@iqvia.com -- so a letter was sent to this exact address for the canonical row 'iqvia' (submitted). Not a separate send: the mailbox has the request, and whether the company files it under one brand name or the other is internal to them. Status set here so the queue stops offering a second letter to an address that already has one. NOT marked confirmed -- no confirmation was received for this row.
 
 ## Steps

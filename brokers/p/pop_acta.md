@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Political and advocacy media targeting. Named the sensitive political attributes individually rather than relying on a general phrase - party affiliation and registration, primary participation, modelled partisanship and turnout scores, issue-position scores, donor history and modelled donor capacity, religion, ethnicity, union membership, firearms interest, and segment memberships defined by any of them. These are held as scores and segment memberships rather than fields, are usually INFERRED rather than collected so nobody thinks of them as the subject's data, and are the attributes that do lasting harm when wrong. Conceded the voter file is public and drew the line where it belongs: the modelling, scoring, enrichment and matching to emails, devices and browsing performed on top of it is not public and is theirs. Suppression matters more than usual here because voter files refresh on a fixed cycle, so deletion without suppression is undone as routine.
 
 ## Steps

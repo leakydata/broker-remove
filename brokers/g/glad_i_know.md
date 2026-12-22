@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. The California-registry address jeff@ does not exist (550 5.1.1); privacy@ did not bounce.
 - Note: People-search. Every former address and disconnected number; relatives-and-associates listings; suppression vs one-time; upstream sources; and a request to name any sibling property sharing the index. Pre-empted the profile-URL, account and ID demands.
 
 ## Steps

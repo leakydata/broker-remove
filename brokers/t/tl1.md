@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. The CEO address answered only with a joke out-of-office message.
 - Note: Sent 2026-08-20 06:46 UTC to privacy@tl1mkt.com (registry had data@; verify_emails replaced it from their site). Audience segments - '35,000+ audience segments, 90% US Hispanic market coverage', activated on CTV, digital, mobile, social, radio, OOH. Central argument: the SEGMENTS are the personal information, and in particular any inferred ethnicity, national origin, language preference or acculturation score. Put the ethnicity point carefully and without alleging impropriety - a business built to reach a demographic necessarily infers who belongs to it - but named the three reasons it matters: sensitive-category status under modern statutes, frequently wrong at the individual level even when the model is accurate in aggregate, and not correctable by the subject the way an address is. Asked them to delete it whether or not accurate, since inaccuracy is a second independent reason. Plus hashes, suppression, and downstream activation to DSPs and social platforms.
 
 ## Steps

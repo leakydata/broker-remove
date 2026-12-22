@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Recovered from the committed playbook brokers/x/xome.md, because the ledger carries no notes and this row's status had no evidence behind it: Emailed privacy@xome.com. Real-estate marketplace/auction platform holding property ownership, listing and sale-history records. Letter modeled on the vehicle-history/property-lookup pattern: name-to-property linkage, prior-address search.
 
 ## Steps

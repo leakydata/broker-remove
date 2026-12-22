@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-12-21)
+- Current: `acknowledged` (updated 2026-12-21)
+- 2026-12-21: Austin Tea Party confirmed request 4NV662 on 2026-12-21; answer due by 2027-02-03.
 - Note: 2026-12-21: hello@atxteaparty.com's automated system sent a confirmation email (not a bounce -- the address works) with reference 4NV662, requiring a click on https://atxteaparty.com/privacy-request/... to proceed. Link expires 14 days from send (2026-12-20 04:16 CT, so ~2027-01-03) and explicitly promises no ID/SSN/photo will ever be requested. They commit to answering by 2027-02-03 (45 days). No browser in this session to click it; queued as a handoff.
 - Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md.
 

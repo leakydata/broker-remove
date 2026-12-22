@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-04)
+- Current: `acknowledged` (updated 2026-12-21)
+- 2026-12-21: Their data protection office wrote on 2026-12-04 that the request is being processed.
 - Note: 2026-12-04: the EU Data Protection Officer (Barbara Bressolles,
   EU.DPO@iqvia.com) acknowledged receipt and says the request "is being
   processed" — will respond "with the details of what information we hold on

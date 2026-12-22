@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
+- Current: `acknowledged` (updated 2026-12-21)
+- 2026-12-21: Answered within seconds of the follow-up. The opt-out of sale and sharing is IN EFFECT with no verification (PRV-YJA57N7V5P). Deletion needed one click on an emailed link, valid 7 days, with no ID; confirmed the same evening (PRV-FM4MC1QHDD). They promise completion by 2027-02-04 and an email when done. The legal@ address, or a fresh email, reached an automated system that the August letter to privacy@ did not.
 - Note: Private-company financial intelligence holding executive, founder, owner and investor profiles. Same disclosure-before-deletion argument as pitchbook, sharpened: much of a profile here is ESTIMATED - ownership stakes, equity, compensation - and an inaccurate financial profile circulating to subscribers does more harm than an accurate one, cannot be corrected once deleted unseen, and cannot be seen without asking. Also pre-empted the business-contact carve-out and asked whether subscriber terms compel downstream deletion of exported copies, inviting them to say plainly if those copies are permanent.
 
 ## Steps

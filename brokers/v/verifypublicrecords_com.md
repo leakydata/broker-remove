@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-16)
+- Current: `acknowledged` (updated 2026-12-21)
+- 2026-12-21: Follow-up to VerifyRecords, which operates this site, opened ticket 134233, "being reviewed".
 - Reference: `gmail:1a00c87e171c486d`
 - Note: Covered by ONE consolidated letter naming all 4 verifyrecords properties. Arrest/warrant data: also asked them to disclose any entry attributed to the subject and its source, so an inaccurate record can be corrected rather than only suppressed.
 

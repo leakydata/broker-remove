@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
+- Current: `acknowledged` (updated 2026-12-21)
+- 2026-12-21: Answered the follow-up: "Your data request is being processed and added to our suppression file." No statement yet that it is finished.
 - Note: List compilation/rental. Suppression-first, plus source and date of acquisition, plus sensitive/modelled attributes to be DELETED rather than suppressed from mailing.
 
 ## Steps

@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Lead-gen/affiliate variant: asked for the acquisition source (publisher, affiliate, list, date), the clients it was sold to, permanent suppression rather than one-time deletion, and a search of hashed identifier forms.
 
 ## Steps

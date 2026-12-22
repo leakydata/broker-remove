@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `unreachable` (updated 2026-12-21)
+- 2026-12-21: Both published addresses bounce: privacy@ (August) and the registry contact kyberccpa@ (550 5.1.10, today). The registered business is Kyber Health Data LLC, and its opt-out page now redirects to the TD Securities home page. Its filing limits the data to healthcare providers and pharmacists, so it is unlikely to hold an ordinary consumer. The filing also gives a phone line, 800-648-1158.
 - Note: Recovered from the committed playbook brokers/t/td_cowen.md, because the ledger carries no notes and this row's status had no evidence behind it: Emailed privacy@cowen.com. TD Cowen is an investment bank's brand, not a consumer data broker in any ordinary sense — this entry is almost certainly a false positive on the source list it was scraped from.
 
 ## Steps

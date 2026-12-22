@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Skip-tracing. Two tailored points: skip-traced contact details are NOT public record, so asked them to delete the appended data and the linkage and name the vendor that supplied it; and address history IS the product, so a search on the current address would miss most of the file. Pre-empted the FCRA deflection by asking them to apply the request to everything outside regulated-report scope and state which parts they consider exempt and why.
 
 ## Steps

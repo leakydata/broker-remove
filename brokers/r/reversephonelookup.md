@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
+- Current: `suppressed` (updated 2026-12-21)
+- 2026-12-21: Record corrected from the mail: Intelius completed a suppression on 2026-08-18 in answer to a letter naming this site, and said on 2026-10-19 that suppressions apply across its corporate family. Suppressed, not deleted.
 - Note: Covered by ONE consolidated letter to support@mailer.intelius.com, which all five sites publish as their privacy contact. Letter names all five explicitly and asks which of them held a record, whether the action is suppression or one-time removal, and whether an opt-out of sale was applied separately from removal from display.
 
 ## Steps

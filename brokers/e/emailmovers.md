@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: UK list broker. Pre-empted the jurisdictional deflection explicitly: stated that no UK/EU data-subject status is being claimed, and that the question is simply whether they will action a deletion request from the US person whose data they hold, as law or as policy - because a jurisdictional answer does not say whether the data was deleted. Also asked for hashed-form search, permanent suppression, recipients and source.
 
 ## Steps

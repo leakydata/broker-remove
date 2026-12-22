@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Political donor/fundraising data. Asked for DELETION rather than contact-suppression of political affiliation, partisanship, ideology, issue interests, giving capacity, wealth estimate, propensity and contribution history - an attribute of that kind survives on a record that is merely no longer contacted, where it stays available to sell. Pre-empted the public-source deflection: not asking them to alter a public filing, but to delete their compiled record, derived scores and the association of filings with other identifiers. Plus client distribution and standalone suppression entries.
 
 ## Steps

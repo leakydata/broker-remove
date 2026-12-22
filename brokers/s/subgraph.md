@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-08-31)
+- Current: `confirmed` (updated 2026-12-21)
+- 2026-12-21: The confirmation link from 2026-08-31 still worked in December. After the click the page read "your personal information has been deleted". Nothing had happened until then: the request is void until the link is opened AND its Confirm button is pressed.
 - Note: DOUBLE OPT-IN. team@subgraph.tech sent a confirmation link 2026-08-31 11:01: 'We received a request to delete the personal information associated with [the reply address]. To confirm, open this link... If you did not make this request, you can safely ignore this email -- nothing will be deleted.' The deletion DOES NOT HAPPEN unless the link is opened, so this row is email_pending rather than submitted, and it will silently expire if nobody acts. Queued for handoff with the link. Not clicked from here: it is a one-click irreversible confirmation and the token sits in the user's own mailbox where they can open it directly. The design is GOOD and worth noting -- it verifies control of the address without asking for an account or an ID document, and it fails closed rather than open.
 
 ## Steps

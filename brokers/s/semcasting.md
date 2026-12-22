@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: IP-address and household-level identity resolution for ad targeting. Tailored letter: IP-to-household association and the LINKAGE, device/MAID/cookie/CTV identifiers, hashed email in MD5/SHA-1/SHA-256, segments and scores, and explicitly THE EDGES between identifiers -- in an identity business the graph is the product and a name-keyed deletion leaves a record that reassembles on the next match. Asked which identifier types they matched on, whether the association is keyed to the ADDRESS rather than to the person, and which parts they hold as processor vs controller.
 
 ## Steps

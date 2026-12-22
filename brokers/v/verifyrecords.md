@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the old ticket (127490) opened a new one, 134233, "being reviewed".
 - Reference: `gmail:1a00c87e171c486d`
 - Note: Ticket 127490: support forwarded the request to their privacy team. Their signature block volunteers that VerifyRecords LLC and subsidiaries are NOT a consumer reporting agency under FCRA - which forecloses the FCRA-exemption deflection before it is raised. Disclosure-and-source question still unanswered.
 

@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Sales-intelligence/B2B contact data. Asked them to search PROFESSIONAL identifiers (work and .edu addresses, direct dials, employer, title, profile URLs) since a home address will not reach a B2B contact record; plus hashed forms and enriched fields (seniority, tenure, buying intent). Asked which customers the record was exported to, since a contact in a customer CRM is a copy their deletion does not reach.
 
 ## Steps

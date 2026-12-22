@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
+- Current: `replied` (updated 2026-12-21)
+- 2026-12-21: privacy@ now sends everyone to the form at support.illumin.com/privacyrequest. Choosing Delete makes cookie or advertising ID screenshots MANDATORY; "General Privacy Request" does not, so the request went in that way (PRIV-20261222-385206). They then asked for identifier screenshots anyway. Declined, and asked them to search and suppress by plain and hashed email, or to say they hold nothing keyed to name or email. Their stated deadline to answer is 2027-02-04.
 - Note: DSP/advertising platform. Asked for hashed emails, device and CTV identifiers, IP-derived household associations and the GRAPH EDGES. Distinctive ask: their product tracks progress through an advertising sequence, so they hold not only who but WHERE IN A JOURNEY - that state is personal data and is easily omitted from a deletion framed around identifiers. Also made them state plainly whether a deletion or a cookie-based IBA opt-out was applied.
 
 ## Steps

@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Form filled up to the user steps: it wants an email verification and a 6-character image CAPTCHA. Nothing submitted yet.
 - Note: RE-ROUTED 2026-08-29 to sales@multimedialists.com, the only other published mailbox, after compliance@ hard-bounced. The letter leads with the defect rather than the request: their published designated privacy contact does not exist, the domain is fine, and every consumer following their policy gets a bounce that reads like a hiccup. Told them plainly that I have no interest in making anything of it and that it is cheap to fix and expensive to leave. Then carried the full request, quoting their own suppression language back approvingly -- 'The opt-out action effectively removes all information from our files, and places your information on a suppression list. We will only retain enough to ensure your information is not reintroduced' -- which is the correct deletion-vs-suppression resolution and exactly what I am asking for. Four questions: the RX/health-adjacent lists with the sensitive-PI limit-use right asked separately; the PROTECTED-CLASS INFERENCES their own category table admits to holding; list management vs ownership with the forward-not-alter ask; and the identity graph, where their policy concedes they hash email addresses for ad targeting -- so asked them to hash the twelve addresses themselves. Offered to re-submit through the PrivacyPillar form if that is easier, while asking that the mailbox be fixed for the next person regardless.
 
 ## Steps

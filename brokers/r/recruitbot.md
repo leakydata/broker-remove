@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. privacy@therecruitbot.com, named in the 2020-2023 registry filing, does not exist (550 5.1.1); privacy@recruitbot.com did not bounce.
 - Note: Recruiting/candidate database - a category where the subject has usually never heard of the company, which the letter says outright. Disclosure-before-deletion, on the reasoning that a candidate profile is an assembled biography (titles, tenure, education, inferred skills, seniority and compensation guesses), that much of it is INFERRED rather than sourced, and that an inaccurate profile circulating to recruiters does more harm than an accurate one and cannot be corrected once deleted unseen. Two automated-decision asks: are scores, match ratings, seniority estimates and likelihood-to-move predictions DELETED rather than merely detached from the name, and has data about the subject trained or evaluated a ranking model. Plus the legal question that matters in this category: where a tool ranks or screens candidates, some jurisdictions treat the output as an automated employment decision with notice and audit duties, and some treat the provider as a consumer reporting agency under FCRA - asked which, if either, applies, since both carry separate access and dispute rights. Pointed them at the .edu and old webmail addresses as the likely keys.
 
 ## Steps

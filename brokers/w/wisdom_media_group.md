@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. The 2024 registry contact, a Gmail address, does not exist (550 5.1.1); contact@ did not bounce.
 - Note: Recovered from the committed playbook brokers/w/wisdom_media_group.md, because the ledger carries no notes and this row's status had no evidence behind it: Emailed contact@wisdommediagroupllc.com. Cleveland-based digital-marketing agency (lead generation, email marketing, social media marketing) per its own site — likely holds purchased/rented leads rather than a compiled profile. Lead-generation category letter sent.
 
 ## Steps

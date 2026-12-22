@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `submitted` (updated 2026-12-21)
+- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Sent 2026-08-20 05:36 UTC to Info@SDIntelligence.com. Address found only on strategicdataintelligence.com/contact-us/ - the sibling domain; sdintelligence.com, the domain they actually trade under, publishes no contact address at all and merely links out. Opened with that as a fault report: anyone exercising a privacy right against the operating domain has nothing to write to. Standard delete/suppress/name-the-source triad, with the unqualified-negative exit offered.
 
 ## Steps

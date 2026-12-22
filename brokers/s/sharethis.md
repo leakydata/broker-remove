@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `acknowledged` (updated 2026-12-21)
+- 2026-12-21: Follow-up to privacy@sharethis.com and privacy@predactiv.com opened ticket 1287520. CORRECTION to the earlier "lapsed registrant" note: it did not lapse. It files in California as Predactiv, trading as ShareThis, in 2025 and 2026.
 - Note: Publisher-embedded sharing and audience-data infrastructure. Tailored letter: I have no relationship with them and have likely never visited their site, so anything held was collected while reading somebody else's. Asked for cookie/device/MAID/CTV identifiers, IP-household association, hashed email in three algorithms, and specifically the BROWSING AND PAGE-VIEW RECORDS -- the substance of the profile in this business, which a deletion scoped to contact data leaves wholly intact -- plus segments and THE EDGES between identifiers. Key ask: collection here is continuous and passive, so a deletion today is undone by tomorrow's page view unless there is a standing do-not-collect entry; asked what that entry is keyed to. Pre-empted the browser opt-out cookie as an answer.
 
 ## Steps

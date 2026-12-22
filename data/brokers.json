@@ -10790,10 +10790,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "glad-i-know",
-   "email_to": "jeff@gladiknow.com",
+   "email_to": "privacy@gladiknow.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@gladiknow.com",
+   "email_verified_by": "no_bounce_only",
    "registry_years": [
     "2020-2023",
     "2024"
@@ -10801,7 +10800,7 @@
    "category": "people_search",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "glasshouse",
@@ -12042,15 +12041,15 @@
    "name": "Illumin",
    "domain": "illumin.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "web_form",
+   "optout_url": "https://support.illumin.com/privacyrequest?id=privacy_request_intake",
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "illumin",
-   "email_to": "itops@illumin.com",
+   "email_to": "privacy@illumin.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@illumin.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "itops@illumin.com",
    "registry_years": [
     "2020-2023",
     "2026"
@@ -12058,7 +12057,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "imprint_analytics",
@@ -13861,17 +13860,16 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "leadsmarket-com",
-   "email_to": "legal@leadsmarket.com",
+   "email_to": "compliance@leadsmarket.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "compliance@leadsmarket.com",
+   "email_verified_by": "no_bounce_only",
    "registry_years": [
     "2020-2023",
     "2024",
     "2025"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "leadspace",
@@ -20337,15 +20335,15 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "recruitbot",
-   "email_to": "accounting@therecruitbot.com",
+   "email_to": "privacy@recruitbot.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@recruitbot.com",
+   "email_verified_by": "no_bounce_only",
+   "email_alt": "accounting@therecruitbot.com",
    "registry_years": [
     "2020-2023"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "redbird_direct",
@@ -22703,8 +22701,8 @@
    "name": "Spycloud",
    "domain": "spycloud.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "web_form",
+   "optout_url": "https://spycloud.com/legal/dsar/",
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "spycloud",
@@ -23430,15 +23428,15 @@
    "source": "optery_scrape",
    "optery_slug": "td-cowen",
    "email_to": "kyberccpa@cowen.com",
-   "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified": false,
+   "email_verified_by": "bounced",
    "email_alt": "privacy@cowen.com",
    "registry_years": [
     "2020-2023",
     "2024"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "none"
   },
   {
    "id": "telefi",
@@ -26102,10 +26100,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "wisdom-media-group",
-   "email_to": "wisdommediagroupllc.com@gmail.com",
+   "email_to": "contact@wisdommediagroupllc.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "contact@wisdommediagroupllc.com",
+   "email_verified_by": "no_bounce_only",
    "registry_years": [
     "2020-2023",
     "2024"
@@ -26113,7 +26110,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "wodwo",

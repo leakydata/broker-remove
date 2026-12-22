@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-27)
+- Current: `confirmed` (updated 2026-12-21)
+- 2026-12-21: Record corrected from the mail: AcademixDirect wrote "Your data has been removed" and that the opt-out is completed on 2026-08-16, 08-25 and 08-27, the last after the letter naming Ace Agents.
 - Reference: `gmail:1a040af3bd84a3b7`
 - Note: 2026-08-26: named by name in the supplementary letter to tp-compliance@academixdirect.com. Ace Agents registers its privacy contact at admin@academixdirect.com - AcademixDirect's OWN domain, not a shared vendor - so this is one company with two mailboxes rather than two companies. Wrote once and named both, and asked them to say so if they are in fact separate controllers.
 
