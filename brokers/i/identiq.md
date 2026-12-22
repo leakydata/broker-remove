@@ -1,7 +1,7 @@
 # Identiq
 
 - **Opt-out:** https://identiq.com/privacy-policy/
-- **Email:** [named individual]@identiq.com (verified)
+- **Email:** dataprotection@incode.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** identiq.com
 - **Priority: 1.**
