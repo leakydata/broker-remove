@@ -3583,6 +3583,12 @@ before recording anything. The cost is one browser tab; the cost of the
 alternative is a request that silently never existed, discovered months later
 when the listing is still there.
 
+**The address alone proves nothing either (2026-12-22).** During a OneTrust outage
+two links moved to `.../verify/verifySuccess/...` in a real browser, showed a
+spinner for over a minute, and then said "An Error Occurred. Portal is temporarily
+unavailable". Wait for the confirmation text. If there is none, record
+`email_pending` and open the link again later.
+
 **Tell for this shape:** the fetched page has a title but effectively no body,
 or the body is a bare product name. Any OneTrust, Ketch, DataGrail or similar
 `my.<vendor>.com` portal path is a candidate.

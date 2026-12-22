@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-11-16)
-- Note: 2026-11-16: sweep of August-October verification mail found CB Insights' 'final verification attempt' of 2026-09-02 never clicked; its DataGrail link now says 'Verification Link Expired. You must submit a new request.' So the September request never ran. Re-filed at preferences.cbinsights.com (US / Pennsylvania accepted, Deletion Request, relationship Other, comment naming the other addresses) up to the review page, which carries an hCaptcha. Handed to the user; the verification email that follows must be clicked within 7 days.
+- Current: `submitted` (updated 2026-12-22)
+- Note: 2026-12-22: new deletion request submitted and the email address verified the same day. Page says: Your deletion request will now be processed. This replaces the September request that never ran.
 
 ## Steps
 

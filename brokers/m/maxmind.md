@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-10-11)
-- Reference: `48266647871`
-- Note: DELETION FORM DRIVEN AND FULLY STAGED 2026-10-11; A reCAPTCHA IS ALL THAT BLOCKS IT. Filled every field at /en/data-deletion-and-verification: jurisdiction United States, state OTHER (their list offers only California, Virginia and Other -- Pennsylvania is not there, which is consistent with PA having no comprehensive privacy statute, so Other is the honest answer), request made on behalf of MYSELF, [PERSONAL], [EMAIL], and both certification checkboxes ticked. Pressed submit; nothing happened, and a find located a reCAPTCHA widget on the page. Not touched. THREE THINGS WORTH KEEPING FROM THEIR FORM. (1) ONE EMAIL PER SUBMISSION, STATED OUTRIGHT: 'MaxMind will process this deletion request with respect to the email address you provide below. If you use multiple email addresses you will need to complete this form for each email address you would like to make a deletion request for.' So this is the That's Them shape again -- twelve submissions for twelve addresses -- but here the company says so plainly instead of leaving the consumer to infer it. (2) THE IP FIELD IS OPTIONAL AND THE TRADE IS DISCLOSED HONESTLY: 'If you do not provide an IP address we will not be able to process your deletion request with respect to personal data that we have associated with an IP address but not an email address.' LEFT BLANK, as the standing rule requires and as the queue entry demanded -- handing a geolocation company a fresh dated link between a network address and a named person is the record the whole exercise exists to prevent. We accept the stated limitation knowingly. CREDIT WHERE DUE: stating the consequence of withholding, rather than demanding the identifier or silently doing less, is better practice than most forms in this project manage. (3) Their Do Not Sell form at /en/opt-out is for IP ADDRESSES ONLY and should not be used at all.
+- Current: `submitted` (updated 2026-12-22)
+- Reference: `2026-12-22 deletion`
+- Note: 2026-12-22: deletion form submitted for one email address, confirmation link clicked, and MaxMind accepted the request. It says it will process it within 30 days. IP address left out on purpose, so data tied only to an IP address is not covered.
 
 ## Steps
 

@@ -1267,8 +1267,8 @@
     "via": "email"
   },
   "cb_insights": {
-    "status": "captcha_blocked",
-    "changed": "2026-11-16",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "cdk": {
@@ -2252,8 +2252,8 @@
     "via": "web"
   },
   "domainiq": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-12",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web",
     "supplemented": true
   },
@@ -2464,8 +2464,8 @@
     "via": "reply"
   },
   "epsilon": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-11",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web",
     "supplemented": true
   },
@@ -4009,9 +4009,9 @@
     "via": "reply"
   },
   "lead_me_media": {
-    "status": "manual_required",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "submitted",
+    "changed": "2026-12-22",
+    "via": "web"
   },
   "leadar": {
     "status": "not_found",
@@ -4280,8 +4280,8 @@
     "via": "reply"
   },
   "lotame": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-11",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "louisiana_arrests": {
@@ -4450,8 +4450,8 @@
     "via": "email"
   },
   "maxmind": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-11",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "mch": {
@@ -4782,9 +4782,9 @@
     "via": "web"
   },
   "my_lead_hawk": {
-    "status": "acknowledged",
-    "changed": "2026-12-21",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "my_renter_checker": {
     "status": "submitted",
@@ -5826,9 +5826,9 @@
     "via": "email"
   },
   "poshmark": {
-    "status": "submitted",
+    "status": "replied",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "reply"
   },
   "possiblenow": {
     "status": "submitted",
@@ -7996,8 +7996,8 @@
     "via": "email"
   },
   "viant": {
-    "status": "captcha_blocked",
-    "changed": "2026-11-16",
+    "status": "submitted",
+    "changed": "2026-12-22",
     "via": "web"
   },
   "victory_waves": {
@@ -8368,9 +8368,9 @@
     "via": "email"
   },
   "zeil": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-22",
+    "via": "reply"
   },
   "zeotap": {
     "status": "submitted",

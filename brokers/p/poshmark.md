@@ -8,22 +8,19 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- 2026-12-22: First request to the address in the privacy policy, as someone who knows of no account there. It asks to be told before any account is closed.
+- Current: `replied` (updated 2026-12-22)
+- Note: 2026-12-22: standard answer telling the person to log in and delete the account. Replied that no account is known, and asked them to check the listed addresses, delete non-account data and opt out of sale.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Email privacy@poshmark.com.** A person answered the same day and gave a case number.
+2. **If you have an account,** delete it yourself at https://poshmark.com/account/delete . They send a code to the email address on file. Pending sales or a balance block the deletion.
+3. **If you have no account,** say so again in the same thread and ask them to search your email addresses.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The first answer is a standard account-deletion text.** It ignores data held about people without an account, and it does not mention opting out of sale.
+- **It says identity must be verified,** but that only means the emailed code. No ID was asked for.
 
 ## Verification
 

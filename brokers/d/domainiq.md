@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-08-20)
-- Note: WHOIS-intelligence cluster (SF 220). Route discovery failed: no published email; /contact form only. Queued for handoff with the substance from the whoisxmlapi letter -- historical WHOIS is unredacted and carries a full registrant contact block, the four defunct-service addresses matter most, and the request should ASK what they hold rather than run a reverse-WHOIS, because searching hands them the identifiers and can create a query record. Status moved off 'pending' because a staged handoff is a decision, not an untouched row.
+- Current: `submitted` (updated 2026-12-22)
+- Note: 2026-12-22: removal form sent for the two name report pages. The page says every request is reviewed by hand and answered by email, usually within a few business days.
 
 ## Steps
 

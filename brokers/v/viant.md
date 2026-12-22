@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-11-16)
-- Note: 2026-11-15: filled the OneTrust deletion form. It ends with a reCAPTCHA checkbox and a perjury attestation, so it is now in the handoff queue. Not submitted.
+- Current: `email_pending` (updated 2026-12-22)
+- Reference: `8TC7CF67H3`
+- Note: 2026-12-22 CORRECTION: the email link is not confirmed yet. The request was submitted, but the OneTrust confirmation page showed an error (Portal is temporarily unavailable) and a retry timed out on their server. Open the link again until a confirmation text appears.
 
 ## Steps
 

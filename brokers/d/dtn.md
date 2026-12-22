@@ -1,7 +1,7 @@
 # Dtn
 
-- **Email:** privacy@dtn.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.dtn.com/do-not-sell-my-information-form/
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** dtn.com
 - **Priority: 2.**
 
@@ -20,7 +20,8 @@ consumer request sent there is destroyed. Use the form.
 2. Fill first name, last name, email, telephone, ZIP.
 3. **Tick every right you want.** They are checkboxes, not a single-select, so one
    submission covers all of them.
-4. Answer the arithmetic anti-bot dropdown, tick the attestation, submit.
+4. Answer the arithmetic anti-bot dropdown, which sits above the checkboxes, and tick the attestation.
+5. Submit. **No Submit button?** It was hidden while the sum was unanswered (2026-12-22). Scroll back up and answer it.
 
 Phone alternative: **1-800-485-4000**, ask for the Legal Team of DTN's Data
 Protection Officer. Postal address in section 23 of their Privacy Statement.

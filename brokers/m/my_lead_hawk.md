@@ -8,22 +8,17 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: sent statutory delete/opt-out/suppress request.
+- Current: `suppressed` (updated 2026-12-22)
+- Note: 2026-12-22: address excluded from the Meadley Bros mailing lists and the exclusion checked. Asked which kind of address it was and whether any record was held.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Email support@meadleybrothers.com.** Meadley Bros. is a trade name of My Lead Hawk.
+2. **Wait for two answers.** The first came within two hours, and the second a day later said the exclusion was done and checked.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They exclude, and do not mention deletion.** Ask whether they held a record and whether the exclusion covers your postal address, your email address or both.
 
 ## Verification
 

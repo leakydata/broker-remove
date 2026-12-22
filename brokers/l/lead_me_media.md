@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-16)
-- Note: AUDIT 2026-11-15, auto-reply from 2026-08-22 never recorded: requests must go through the Privacy Portal at https://policy.leadmemedia.com/States/privacyrequestform.html, and email is not actioned. Driving the form 11-15.
+- Current: `submitted` (updated 2026-12-22)
+- Note: 2026-12-22: portal form submitted in a normal browser, but the result page showed only a server error (undefined key score, which looks like a failed reCAPTCHA check) and no confirmation. Reported the error by email the same day and asked them to say whether the request arrived.
 
 ## Steps
 
@@ -21,6 +21,7 @@
 ## Gotchas
 
 - **Email is not acted on.** The privacy portal is the only route.
+- **The portal may fail without saying so (2026-12-22).** Submitted by a person in a normal browser, it returned a blank page with `PHP Warning: Undefined array key "score"` and no confirmation. That looks like a failed reCAPTCHA check. Keep a note of the time and report it to californiaregistry@leadmemedia.com.
 
 ## Verification
 
