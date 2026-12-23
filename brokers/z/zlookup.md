@@ -1,9 +1,9 @@
 # ZLookup
 
-- **Opt-out:** —
+- **Opt-out:** https://www.zlookup.com/opt_out
 - **Email:** hello@zlookup.com (CONFIRMED — note the registry had it capitalised;
   the published form is lowercase)
-- **Method:** email
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** zlookup.com
 - **Priority: 2.**
 
@@ -20,6 +20,8 @@
    request is not primarily about a profile page.
 
 ## Gotchas
+
+- **The form takes one phone number** and ends in a CAPTCHA. Repeat it for each number. Decline the pop-up asking to send notifications.
 
 **A profile deletion and a lookup suppression are different things, and they
 look identical from outside.** The page can be gone while the number still

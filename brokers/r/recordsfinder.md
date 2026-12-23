@@ -1,7 +1,7 @@
 # Recordsfinder
 
-- **Opt-out:** https://recordsfinder.com/optout/
-- **Email:** privacy@recordsfinder.com — **unverified, may bounce**
+- **Opt-out:** https://recordsfinder.com/do-not-sell-share-my-personal-information/
+- **Email:** privacy@recordsfinder.com (from its privacy policy)
 - **Method:** web_form — Web form.
 - **Domain:** recordsfinder.com
 - **Priority: 2.**
@@ -18,6 +18,8 @@
 2. Standard people-search asks — and **cite the precedent** below.
 
 ## Gotchas
+
+- **The do-not-sell page is a search tool.** Enter a name, state and city, tick your own records in the results, then request removal. The list stops at 99 rows and the site blocks you with "Too many requests" after about two searches, so search with a city first. With a common name, email the address above and give enough detail to be told apart.
 
 **Cite a peer that did it the better way.** This letter asked, in the
 every-matching-record ask:

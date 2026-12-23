@@ -20,6 +20,8 @@
 
 ## Gotchas
 
+- **It refused deletion outright,** saying it only holds public property records.
+
 - **Email is a dead route.** They answer the same day that emailed requests are
   not processed and must be sent again through the form.
 - **Expect a partial result.** Their page says property records are public

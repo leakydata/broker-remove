@@ -56,7 +56,7 @@ allareacodes,AllAreaCodes,allareacodes.com,3,web_form,https://www.allareacodes.c
 alpha_data_labs,Alpha Data Labs,alphadatalabs.com,3,email,,privacy@alphadatalabs.com,published,brokers/a/alpha_data_labs.md
 analyticsiq,AnalyticsIQ,analytics-iq.com,3,web_form,https://analytics-iq.com/opt-out-statistics/,privacy@analyticsiq.com,filed,brokers/a/analyticsiq.md
 anywho,AnyWho,anywho.com,3,web_form,https://www.anywho.com/optout,,none,brokers/a/anywho.md
-arounddeal,AroundDeal,arounddeal.com,3,web_form,https://www.arounddeal.com/remove-profile,,none,brokers/a/arounddeal.md
+arounddeal,AroundDeal,arounddeal.com,3,web_form,https://www.arounddeal.com/remove-profile,support@arounddeal.com,published,brokers/a/arounddeal.md
 backgroundcheck_run,BackgroundCheck.run,backgroundcheck.run,3,web_form,https://backgroundcheck.run/optout,,none,brokers/b/backgroundcheck_run.md
 bombora,Bombora,bombora.com,3,web_form,https://bombora.com/privacy-philosophy/,legal@bombora.com,filed,brokers/b/bombora.md
 checkpeople,CheckPeople,checkpeople.com,3,web_form,https://checkpeople.com/opt-out,compliance@checkpeople.com,filed,brokers/c/checkpeople.md
@@ -199,7 +199,7 @@ audience_acuity,Audience Acuity,audienceacuity.com,2,email,,privacy@audienceacui
 audiencefirst_media,AudienceFirst Media,simiocloud.com,2,email,,privacy@simiocloud.com,published,brokers/a/audiencefirst_media.md
 audiencemix,AudienceMix,audiencemix.net,2,email,,privacy@audiencemix.net,filed,brokers/a/audiencemix.md
 audiencepoint,AudiencePoint Inc.,audiencepoint.com,2,email,,privacy@audiencepoint.com,published,brokers/a/audiencepoint.md
-audiencerate,Audiencerate,audiencerate.com,2,web_form,https://www.audiencerate.com/optout,admin@audiencerate.com,filed,brokers/a/audiencerate.md
+audiencerate,Audiencerate,audiencerate.com,2,email,,privacy@audiencerate.com,published,brokers/a/audiencerate.md
 audiense,Audiense,audiense.com,2,web_form,https://www.audiense.com/legal/privacy-opt-out/,,none,brokers/a/audiense.md
 audigent,Audigent,audigent.com,2,email,,optout@experian.com,none,brokers/a/audigent.md
 austin_consolidated,"Austin Consolidated Holdings, Inc.",equifax.com,2,email,,usprivacy@equifax.com,filed,brokers/a/austin_consolidated.md
@@ -324,7 +324,7 @@ commerce_signals,"Commerce Signals, Inc.",commercesignals.com,2,email,,info@comm
 common_room,"Common Room, Inc.",commonroom.io,2,email,,compliance@commonroom.io,filed,brokers/c/common_room.md
 community_impact_printing,Community Impact Printing,ciprinting.com,2,email,https://ciprinting.com/privacy/,dludwick@communityimpact.com,published,brokers/c/community_impact_printing.md
 compact_information_systems,Compact Information Systems,compactlists.com,2,email,,privacy.compliance@compactlists.com,filed,brokers/c/compact_information_systems.md
-compile,Compile,compile.com,2,web_form,https://www.compile.com/hcp-opt-out/,rahul.b@compile.com,filed,brokers/c/compile.md
+compile,Compile,compile.com,2,email,,privacy@mckesson.com,published,brokers/c/compile.md
 complementics,Complementics,complementics.com,2,email,,akatavic@econtext.ai,filed,brokers/c/complementics.md
 complete_mailing_lists,Complete Mailing Lists LLC,completemailinglists.com,2,email,,ewoolf@completemailinglists.com,filed,brokers/c/complete_mailing_lists.md
 confidentialphonelookup,Confidentialphonelookup,gmail.com,2,email,,confidentialphonelookup@gmail.com,delivered,brokers/c/confidentialphonelookup.md
@@ -996,7 +996,7 @@ reallygreatrate,Reallygreatrate,rgrmarketing.com,2,web_form_captcha,https://priv
 realpeoplesearch,Realpeoplesearch,realpeoplesearch.com,2,web_form,https://realpeoplesearch.com/about/remove-my-info,support@realpeoplesearch.com,none,brokers/r/realpeoplesearch.md
 realsource_data,Realsource Data,realsourcedata.com,2,web_form,https://www.realsourcedata.com/do-not-sell-my-personal-information,privacy@realsourcedata.com,published,brokers/r/realsource_data.md
 realtyhop_com,Realtyhop Com,realtyhop.com,2,web_form,https://www.realtyhop.com/resources/realtyhop-redaction-request-system/,privacy-realtyhop@renthop.com,none,brokers/r/realtyhop_com.md
-recordsfinder,Recordsfinder,recordsfinder.com,2,web_form,https://recordsfinder.com/optout/,aregsakanyan@gmail.com,filed,brokers/r/recordsfinder.md
+recordsfinder,Recordsfinder,recordsfinder.com,2,web_form,https://recordsfinder.com/do-not-sell-share-my-personal-information/,privacy@recordsfinder.com,published,brokers/r/recordsfinder.md
 recordspage,Recordspage,recordspage.org,2,web_form,https://www.truthfinder.com/opt-out/v2/submit/,,none,brokers/r/recordspage.md
 recordsquarry,Recordsquarry,recordsquarry.com,2,web_form,https://www.truthfinder.com/opt-out/v2/submit/,help@truthfinder.com,none,brokers/r/recordsquarry.md
 recruitbot,Recruitbot,recruitbot.com,2,email,,privacy@recruitbot.com,published,brokers/r/recruitbot.md
@@ -1019,7 +1019,7 @@ retention_com_rb2b,RETENTION.COM; RB2B,retention.com,2,email,,support@retention.
 rev,Rev,getrev.ai,2,email,,privacy@getrev.ai,replied,brokers/r/rev.md
 revcontent,"RevContent, LLC",revcontent.com,2,email,,privacy@revcontent.com,filed,brokers/r/revcontent.md
 reveal_mobile,"Reveal Mobile, Inc.",revealmobile.com,2,email,,info@revealmobile.com,filed,brokers/r/reveal_mobile.md
-reveal_phone_owner,Reveal Phone Owner,revealphoneowner.com,2,web_form,https://www.revealphoneowner.com/data-removal/,support@revealphoneowner.com,none,brokers/r/reveal_phone_owner.md
+reveal_phone_owner,Reveal Phone Owner,revealphoneowner.com,2,email,,support@revealphoneowner.com,none,brokers/r/reveal_phone_owner.md
 revelio_labs,Revelio Labs,reveliolabs.com,2,email,,hannah@reveliolabs.com,filed,brokers/r/revelio_labs.md
 revenue_roll,Revenue Roll Inc.,revenueroll.com,2,email,,info@revenueroll.com,filed,brokers/r/revenue_roll.md
 revenuebase,RevenueBase,revenuebase.ai,2,email,,privacy@revenuebase.ai,filed,brokers/r/revenuebase.md
@@ -1301,7 +1301,7 @@ zeotap,Zeotap GmbH,zeotap.com,2,email,,team.legal@zeotap.com,filed,brokers/z/zeo
 zerotoone_ai,ZeroToOne.AI Inc.,zerotoone.ai,2,email,,legal@zerotoone.ai,filed,brokers/z/zerotoone_ai.md
 ziff_davis,Ziff Davis LLC,ziffdavis.com,2,email,,legal@ziffdavis.com,filed,brokers/z/ziff_davis.md
 zipstorm,Zipstorm LLC,seekout.io,2,email,,privacy@seekout.io,filed,brokers/z/zipstorm.md
-zlookup,Zlookup,zlookup.com,2,web_form,https://www.zlookup.com/opt_out,hello@ZLOOKUP.com,published,brokers/z/zlookup.md
+zlookup,Zlookup,zlookup.com,2,web_form_captcha,https://www.zlookup.com/opt_out,hello@ZLOOKUP.com,published,brokers/z/zlookup.md
 zoom_communications,"Zoom Communications, Inc.",zoom.com,2,web_form,https://privacyportal.onetrust.com/webform/65962359-ef0d-4399-9db4-572d06de08aa/f277f9f7-bfee-4233-815e-80e290139bc2,privacy@zoom.us,published,brokers/z/zoom_communications.md
 zs_associates,"ZS Associates, Inc.",zs.com,2,email,,dataprivacy@zs.com,filed,brokers/z/zs_associates.md
 1called_com,1called Com,1called.com,1,unknown,,,none,brokers/0-9/1called_com.md

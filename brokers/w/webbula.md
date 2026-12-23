@@ -21,6 +21,8 @@
 
 ## Gotchas
 
+- **It confirms each request with a ticket number** and quotes five days.
+
 - **It matches on name plus address,** so an opt-out for one address does not cover another. Submit again for each former address. The form ends in a CAPTCHA and it quotes about five days.
 
 **Concede the legitimate retention up front.** A hygiene or suppression product

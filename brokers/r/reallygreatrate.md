@@ -24,6 +24,8 @@
 
 ## Gotchas
 
+- **The form accepts every state, then refuses where no state privacy law applies.** A do-not-call and do-not-email request does not depend on state law, so make that by reply.
+
 - **One request type per form:** choosing "do not sell" clears "deletion". Deletion needs a further confirmation button, a postal address and an emailed link. The form ends in a CAPTCHA.
 
 ## Verification

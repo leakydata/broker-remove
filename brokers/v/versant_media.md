@@ -25,6 +25,8 @@
 
 ## Gotchas
 
+- **One request becomes one per brand.** Each brand then gets its own reference and closes separately. Read the deletion warning first: accounts, purchases and credits at its brands can be lost.
+
 
 
 **This is a spin-off, not a rebrand — old letters to the parent bounce logically

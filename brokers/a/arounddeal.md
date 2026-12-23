@@ -1,6 +1,7 @@
 # AroundDeal
 
 - **Opt-out:** https://www.arounddeal.com/remove-profile
+- **Email:** support@arounddeal.com (from its privacy policy)
 - **Method:** web_form — Web form.
 - **Domain:** arounddeal.com
 - **Priority: 3.**
@@ -21,13 +22,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The removal form needs the address of your profile and a company name.** If you cannot find a profile, email and ask them to search and to add you to the opt-out list.
 
 ## Verification
 

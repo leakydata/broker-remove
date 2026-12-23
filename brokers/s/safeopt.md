@@ -24,6 +24,8 @@
 
 ## Gotchas
 
+- **Deletion is on the preferences page.** Enter your email, pass the CAPTCHA, open the emailed link, then choose to delete your data. The page confirms it at once.
+
 - **The old address is dead.** `privacy@addshoppers.com` is still quoted in guides
   but bounced as "address not found" in December 2026.
 - **One company, three names.** AddShoppers runs SafeOpt and now presents itself

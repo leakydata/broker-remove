@@ -19,6 +19,8 @@
 
 ## Gotchas
 
+- **A "deleted" message may only mean nothing was found.** Ask whether a profile matched before counting it as a removal.
+
 **A letter to the registry's contact address went unanswered for four months.**
 That mailbox is a technical one. Use the privacy address or the form.
 

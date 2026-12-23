@@ -1,8 +1,7 @@
 # Reveal Phone Owner
 
-- **Opt-out:** https://www.revealphoneowner.com/data-removal/
 - **Email:** support@revealphoneowner.com — **unverified, may bounce**
-- **Method:** web_form — Web form.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** revealphoneowner.com
 - **Priority: 2.**
 
@@ -17,6 +16,8 @@
 2. Standard reverse-lookup asks — and **cite the precedents**.
 
 ## Gotchas
+
+- **The removal page is blank, and the do-not-sell button is offered to California residents.** Write by email.
 
 Standard number-keyed shape: every prior number, both directions, carrier and
 line-type and portability and location enrichment, related-person appearances on

@@ -19,6 +19,8 @@
 
 ## Gotchas
 
+- **Two steps.** The CAPTCHA page only emails you a link. The link opens the real form and works for 24 hours, so finish it the same day.
+
 Email is refused by auto-reply, and the record is likely keyed to an employer or an
 institutional email rather than a home address. Below.
 

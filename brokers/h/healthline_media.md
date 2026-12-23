@@ -46,6 +46,8 @@
 
 ## Gotchas
 
+- **The form is marked complete within seconds,** too fast to show that anything was searched. Ask what was done and for which sites.
+
 - **This form is an opt-out of sale and targeted ads only, not a deletion.** Ask for deletion by email.
 
 - **The registry's imported contact address was wrong.** Optery's domain

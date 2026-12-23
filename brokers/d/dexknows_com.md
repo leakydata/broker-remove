@@ -22,6 +22,8 @@
 
 ## Gotchas
 
+- **Requests from a state without a privacy law were refused,** although the form accepts them. Ask support to suppress the listing voluntarily.
+
 - **Thryv runs this form for DexKnows, YellowPages.com and SuperPages.** Choose Myself, Consumer, "not a registered user", then Delete Data. It ends in a picture code.
 
 Two things distinguish a directory from a people-search site.

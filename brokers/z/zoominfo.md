@@ -25,13 +25,8 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Do not rely on email.** The privacy mailbox replies that it is not actively monitored and points to a web form. Letters sent there earlier had received no answer at all, not even that notice.
+- **There are two forms.** The short opt-out form takes one email address at a time, sends a receipt within minutes, and shows a "press and hold" human check after a few tries. The fuller one at https://www.zoominfo.com/trust-center/privacy-request accepts every state, offers removal or do-not-sell, and has a description box for your other addresses. It ends with two confirmation boxes.
 
 ## Verification
 

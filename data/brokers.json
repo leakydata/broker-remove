@@ -987,7 +987,7 @@
    "method": "web_form",
    "optout_url": "https://privacyrequest.zoominfo.com/remove/verify",
    "needs_email_confirm": true,
-   "notes": "Dedicated removal+verify endpoint. B2B data; requires email verification of the address on file.",
+   "notes": "2026-12: this short form takes one email address at a time and opts it out. For full deletion use https://www.zoominfo.com/trust-center/privacy-request . The privacy@ mailbox answers that it is not monitored, so do not rely on email.",
    "email_to": "privacy@zoominfo.com",
    "email_verified": true,
    "email_verified_by": "privacy_policy",
@@ -1135,12 +1135,13 @@
    "needs_email_confirm": null,
    "category": "b2b_contact",
    "source": "privacyinsightsolutions",
-   "email_verified": false,
-   "email_verified_by": "no_address_published",
+   "email_verified": true,
+   "email_verified_by": "privacy_policy",
    "category_source": " | normalised from 'b2b' 2026-09-01",
    "listing_basis": "third_party_directory",
+   "email_to": "support@arounddeal.com",
    "optery_slug": "arounddeal",
-   "route_evidence": "none"
+   "route_evidence": "published"
   },
   {
    "id": "backgroundcheck_run",
@@ -3990,15 +3991,15 @@
    "name": "Audiencerate",
    "domain": "audiencerate.com",
    "priority": 2,
-   "method": "web_form",
-   "optout_url": "https://www.audiencerate.com/optout",
+   "method": "email",
+   "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "audiencerate",
-   "email_to": "admin@audiencerate.com",
+   "email_to": "privacy@audiencerate.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@audiencerate.com",
+   "email_verified_by": "privacy_policy",
+   "email_alt": "dpo@audiencerate.com",
    "registry_years": [
     "2020-2023",
     "2024"
@@ -4006,7 +4007,8 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "notes": "2026-12: the opt-out page returns \"page not found\", so write by email.",
+   "route_evidence": "published"
   },
   {
    "id": "audiense",
@@ -6598,15 +6600,14 @@
    "name": "Compile",
    "domain": "compile.com",
    "priority": 2,
-   "method": "web_form",
-   "optout_url": "https://www.compile.com/hcp-opt-out/",
+   "method": "email",
+   "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "compile",
-   "email_to": "rahul.b@compile.com",
+   "email_to": "privacy@mckesson.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@compile.com",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2020-2023",
     "2024"
@@ -6614,7 +6615,8 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "notes": "2026-12: now McKesson Compile (mckessoncompile.com). The old opt-out page is gone; its privacy notice gives this address for deletion.",
+   "route_evidence": "published"
   },
   {
    "id": "complementics",
@@ -20349,21 +20351,20 @@
    "domain": "recordsfinder.com",
    "priority": 2,
    "method": "web_form",
-   "optout_url": "https://recordsfinder.com/optout/",
+   "optout_url": "https://recordsfinder.com/do-not-sell-share-my-personal-information/",
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "recordsfinder",
-   "email_to": "aregsakanyan@gmail.com",
+   "email_to": "privacy@recordsfinder.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@recordsfinder.com",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
    "category": "people_search",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "recordspage",
@@ -20837,8 +20838,8 @@
    "name": "Reveal Phone Owner",
    "domain": "revealphoneowner.com",
    "priority": 2,
-   "method": "web_form",
-   "optout_url": "https://www.revealphoneowner.com/data-removal/",
+   "method": "email",
+   "optout_url": "",
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "reveal-phone-owner",
@@ -20848,6 +20849,7 @@
    "category": "people_search",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "third_party_directory",
+   "notes": "2026-12: the data removal page is blank and the do-not-sell page addresses California residents only, so write by email.",
    "route_evidence": "none"
   },
   {
@@ -26658,7 +26660,7 @@
    "name": "Zlookup",
    "domain": "zlookup.com",
    "priority": 2,
-   "method": "web_form",
+   "method": "web_form_captcha",
    "optout_url": "https://www.zlookup.com/opt_out",
    "needs_email_confirm": null,
    "source": "optery_scrape",

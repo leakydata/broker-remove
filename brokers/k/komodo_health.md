@@ -22,6 +22,8 @@
 
 ## Gotchas
 
+- **The form accepts every state, then closes the request where no state privacy law applies.** Reply asking for voluntary suppression.
+
 - **One request type per form.** Choose "Other Individual" if you are not a health professional, then deletion. The form ends in a CAPTCHA.
 
 **The de-identification answer is coming, so ask a question it does not answer.**

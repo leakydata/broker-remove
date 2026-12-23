@@ -26,11 +26,16 @@ Within the uncorroborated set it orders by what a reply would settle:
                  RE-ROUTED rather than chased, which is better than a second
                  letter down a channel that already produced nothing.
 
-A third group is listed separately: ANSWERED ONCE, THEN SILENT. A row still at
-`acknowledged` or `replied` past the window is corroborated, so the rule above
+A third group is listed separately: ANSWERED ONCE, THEN SILENT. An open row that
+got a ticket, an autoreply or a first answer is corroborated, so the rule above
 skips it, but nothing final was recorded. On 2026-12-22 a mailbox search of 96
 `replied` rows found more than 20 outcomes nobody had logged. Search the mailbox
 first; follow up only if there is no answer in it.
+
+Until 2026-12-23 this group held only `acknowledged` and `replied` rows. A broker
+that sent nothing but an autoreply usually stays at `submitted`, so more than 100
+requests sat in neither group for up to four months. The status is shown on each
+line; `submitted` ones are the most likely never to have been followed up.
 
 A row whose last entry is inside the window is left out: it was written to
 recently and is waiting. Rows whose note mentions a reply without saying whose
@@ -64,6 +69,8 @@ def corroboration_classifier():
 
 OPEN = {"submitted", "manual_required", "captcha_blocked", "failed",
         "replied", "acknowledged", "email_pending"}
+# Open statuses a broker can be left in after an autoreply or a first answer.
+ANSWERED_OPEN = {"submitted", "acknowledged", "replied", "email_pending"}
 WINDOW = datetime.timedelta(days=45)
 
 
@@ -115,8 +122,9 @@ def main():
         if datetime.date.fromisoformat(last) + WINDOW > today:
             continue
         if bucket not in ("uncorroborated", "attributed", "weak"):
-            if v.get("status") in ("acknowledged", "replied"):
-                promised.append((last, k, bi.get(k, {}).get("email_to") or "-"))
+            if v.get("status") in ANSWERED_OPEN:
+                promised.append((last, k, v["status"],
+                                 bi.get(k, {}).get("email_to") or "-"))
             continue
         b = bi.get(k, {})
         alt = bool(b.get("email_alt")) or k in usable_form
@@ -128,8 +136,10 @@ def main():
     if promised:
         print(f"{len(promised)} answered once, then silent past 45 days "
               "(search the mailbox first)")
-        for last, k, em in promised[:a.limit]:
-            print(f"  last {last}  {k:32} {em}")
+        for last, k, st, em in promised[:a.limit]:
+            print(f"  last {last}  {k:32} {st:14} {em}")
+        if len(promised) > a.limit:
+            print(f"  ... and {len(promised)-a.limit} more (use --limit)")
         print()
     print(f"as of {today}: {len(rows)} uncorroborated rows past 45 days\n")
     if not rows:

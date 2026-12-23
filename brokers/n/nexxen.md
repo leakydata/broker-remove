@@ -28,6 +28,8 @@
 
 ## Gotchas
 
+- **The form lists every state, then refuses.** Requests from a state without a privacy law were closed soon after they were verified. Reply asking for voluntary suppression.
+
 - **The page passes your browser's cookie ID into the form.** The form is embedded with that ID in its
   address. To avoid sending it, open the embedded OneTrust form in its own tab without the
   `cookies=` part.

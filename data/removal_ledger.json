@@ -89,8 +89,8 @@
     "via": "reply"
   },
   "absolute_people_search": {
-    "status": "captcha_blocked",
-    "changed": "2026-11-16",
+    "status": "submitted",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "academixdirect": {
@@ -585,9 +585,9 @@
     "via": "email"
   },
   "archives_com": {
-    "status": "captcha_blocked",
+    "status": "not_found",
     "changed": "2026-12-23",
-    "via": "web"
+    "via": "reply"
   },
   "areacode_lookup": {
     "status": "unreachable",
@@ -627,7 +627,7 @@
   "arounddeal": {
     "status": "submitted",
     "changed": "2026-09-02",
-    "via": null
+    "via": "reply"
   },
   "arrakis_technologies": {
     "status": "not_found",
@@ -727,7 +727,7 @@
   "audiencerate": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": "email"
+    "via": "reply"
   },
   "audiense": {
     "status": "submitted",
@@ -2091,7 +2091,7 @@
     "via": "reply"
   },
   "definitive_healthcare": {
-    "status": "captcha_blocked",
+    "status": "acknowledged",
     "changed": "2026-12-23",
     "via": "web"
   },
@@ -2157,9 +2157,9 @@
     "via": "reply"
   },
   "dexknows_com": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "diablomedia": {
     "status": "confirmed",
@@ -2212,8 +2212,8 @@
     "via": "email"
   },
   "disqus": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-16",
+    "status": "submitted",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "distribution_processing_center": {
@@ -2333,9 +2333,9 @@
     "via": "reply"
   },
   "e_republic": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "reply"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "eab": {
     "status": "captcha_blocked",
@@ -2490,7 +2490,7 @@
     "via": "email"
   },
   "equimine_propstream": {
-    "status": "captcha_blocked",
+    "status": "failed",
     "changed": "2026-12-23",
     "via": "web"
   },
@@ -2835,9 +2835,9 @@
     "via": "reply"
   },
   "fmadata": {
-    "status": "submitted",
-    "changed": "2026-11-17",
-    "via": "reply"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "focus_usa": {
     "status": "submitted",
@@ -2960,7 +2960,7 @@
     "via": "email"
   },
   "fullcontact": {
-    "status": "manual_required",
+    "status": "confirmed",
     "changed": "2026-12-23",
     "via": "web"
   },
@@ -3269,8 +3269,8 @@
     "via": "email"
   },
   "healthline_media": {
-    "status": "manual_required",
-    "changed": "2026-11-21",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "healthlink_dimensions": {
@@ -3289,7 +3289,7 @@
     "via": "email"
   },
   "hearst_communications": {
-    "status": "captcha_blocked",
+    "status": "submitted",
     "changed": "2026-12-23",
     "via": "web"
   },
@@ -3781,7 +3781,7 @@
   "j_d_power": {
     "status": "confirmed",
     "changed": "2026-12-22",
-    "via": "web"
+    "via": "reply"
   },
   "jailbase": {
     "status": "unreachable",
@@ -3942,9 +3942,9 @@
     "supplemented": true
   },
   "komodo_health": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "kona_equity": {
     "status": "submitted",
@@ -4460,8 +4460,8 @@
     "via": "web"
   },
   "mch": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-12",
+    "status": "submitted",
+    "changed": "2026-12-23",
     "via": "web",
     "supplemented": true
   },
@@ -4574,9 +4574,9 @@
     "via": "email"
   },
   "migrate_mate": {
-    "status": "submitted",
-    "changed": "2026-12-21",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "milestone_marketing_solutions": {
     "status": "acknowledged",
@@ -5027,9 +5027,9 @@
     "via": "web"
   },
   "nexxen": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-12",
-    "via": "web",
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "nfocus": {
@@ -5378,8 +5378,8 @@
     "via": "email"
   },
   "optimal": {
-    "status": "captcha_blocked",
-    "changed": "2026-09-05",
+    "status": "submitted",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "optimal_fusion": {
@@ -5805,7 +5805,7 @@
     "via": "reply"
   },
   "pmg_worldwide": {
-    "status": "captcha_blocked",
+    "status": "submitted",
     "changed": "2026-12-23",
     "via": "web",
     "supplemented": true
@@ -5846,9 +5846,9 @@
     "via": "email"
   },
   "postie": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "postpilot": {
     "status": "confirmed",
@@ -6234,9 +6234,9 @@
     "via": "web"
   },
   "reallygreatrate": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "realpeoplesearch": {
     "status": "submitted",
@@ -6560,8 +6560,8 @@
     "via": "email"
   },
   "safeopt": {
-    "status": "submitted",
-    "changed": "2026-09-03",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "sagestream": {
@@ -6581,9 +6581,9 @@
     "via": "reply"
   },
   "salesassistiq": {
-    "status": "submitted",
-    "changed": "2026-08-28",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "salesblink": {
     "status": "replied",
@@ -7743,7 +7743,7 @@
     "via": "email"
   },
   "uplead": {
-    "status": "captcha_blocked",
+    "status": "not_found",
     "changed": "2026-12-23",
     "via": "web"
   },
@@ -7981,14 +7981,14 @@
     "via": "reply"
   },
   "versant_media": {
-    "status": "captcha_blocked",
+    "status": "acknowledged",
     "changed": "2026-12-23",
     "via": "web"
   },
   "versium": {
-    "status": "submitted",
-    "changed": "2026-10-21",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "versium_analytics": {
     "status": "covered_by_sibling",
@@ -8131,9 +8131,9 @@
     "via": "email"
   },
   "webbula": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "webmd": {
     "status": "submitted",
