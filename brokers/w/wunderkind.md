@@ -21,6 +21,8 @@
 
 ## Gotchas
 
+- **Silence means done.** Its automatic reply says to assume a deletion or opt-out was completed unless it writes again.
+
 None yet — no reply received.
 
 ## Verification

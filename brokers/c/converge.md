@@ -1,6 +1,6 @@
 # Converge
 
-- **Email:** info@convergemarketing.com (verified)
+- **Email:** privacy@convergemarketing.com — **bounces (December 2026)**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** convergemarketing.com
 - **Priority: 2.**
@@ -20,13 +20,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Both published addresses reject mail** (December 2026): the privacy address in its privacy policy ("not found") and the contact address in its site footer ("access denied"). That leaves its phone number, +1 212-213-0111, or the contact form on its site.
 
 ## Verification
 

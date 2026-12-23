@@ -218,7 +218,7 @@ baron_app,"Baron App, Inc.",cameo.com,2,email,,safety@cameo.com,filed,brokers/b/
 batchleads,BatchLeads,batchleads.io,2,email,,ops@equimine.com,filed,brokers/b/batchleads.md
 bb_direct,BB Direct Inc,bbdirect.com,2,email,,melodyrongstad@bbdirect.com,filed,brokers/b/bb_direct.md
 bdex,"BDEX, LLC",bdex.com,2,email,,privacy@bdex.com,filed,brokers/b/bdex.md
-bdo,Bdo,bdo.com,2,web_form,https://www.bdo.com/consumer-request-form,privacy@bdo-gci.com,published,brokers/b/bdo.md
+bdo,Bdo,bdo.com,2,web_form,https://form.bdo.com/,,none,brokers/b/bdo.md
 beacon_territory,Beacon Territory Group LLC,beaconterritory.com,2,email,https://www.beaconterritory.com/texas-privacy-rights/,david@beaconterritory.com,published,brokers/b/beacon_territory.md
 becausal,"BECAUSAL, INC.",becausal.com,2,email,,privacy@becausal.com,filed,brokers/b/becausal.md
 beenverified_inc_and_its_subsidiaries_and_affiliates,"BeenVerified, Inc. and its subsidiaries and affiliates",moneybot5000.com,2,email,,privacy@moneybot5000.com,filed,brokers/b/beenverified_inc_and_its_subsidiaries_and_affiliates.md
@@ -302,7 +302,7 @@ city_data_com,City Data Com,city-data.com,2,web_form,https://www.city-data.com/d
 citydata,Citydata,citydata.ai,2,web_form,https://citydata.ai/privacy/do_not_sell_personal_information/,business@citydata.ai,published,brokers/c/citydata.md
 civic_element,Civic Element LLC,civicelement.com,2,email,https://www.civicelement.com/privacy-policy,ops@civicelement.com,published,brokers/c/civic_element.md
 civis,Civis,civisanalytics.com,2,web_form,https://docs.google.com/forms/d/e/1FAIpQLSfvUYww9wEK9Y4F6VY3nQtm0bBS8QTdcDthet6WAKDYqnnwHA/viewform,dataprotectionmail@civisanalytics.com,filed,brokers/c/civis.md
-claritas,Claritas,claritas.com,2,web_form,https://privacyportal.onetrust.com/webform/68582716-6ce4-4f6e-bf08-78371b5f3292/6c7dc52d-0e2b-481f-9256-0755179e3783.html,rhonda.rich@claritas.com,filed,brokers/c/claritas.md
+claritas,Claritas,claritas.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/68582716-6ce4-4f6e-bf08-78371b5f3292/6c7dc52d-0e2b-481f-9256-0755179e3783,privacyinfo@claritas.com,published,brokers/c/claritas.md
 clarivate,Clarivate,clarivate.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/b3bd01ea-3d43-4c9a-9df2-835147557d8b,,none,brokers/c/clarivate.md
 classmates_com,Classmates Com,classmates.com,2,web_form,https://www.classmates.com/about/privacy#p-8,privacy@classmates.com,delivered,brokers/c/classmates_com.md
 clearco,ClearCo,clearcompany.com,2,email,,privacy@clearcompany.com,filed,brokers/c/clearco.md
@@ -340,7 +340,7 @@ consider,Consider,consider.com,2,email,,support@consider.com,delivered,brokers/c
 contacts411,Contacts411,contacts411.com,2,email,,,none,brokers/c/contacts411.md
 contentgine,Contentgine Inc.,contentgine.com,2,email,,privacy@pharosiq.com,published,brokers/c/contentgine.md
 contractorscalifornia_org,Contractorscalifornia Org,contractorscalifornia.org,2,web_form,http://www.contractorscalifornia.org/about#contact,contact@licensedata.org,delivered,brokers/c/contractorscalifornia_org.md
-converge,Converge,convergemarketing.com,2,email,,privacy@convergemarketing.com,filed,brokers/c/converge.md
+converge,Converge,convergemarketing.com,2,email,,privacy@convergemarketing.com,none,brokers/c/converge.md
 convex,Convex,convexlabs.io,2,email,,support@convexlabs.io,delivered,brokers/c/convex.md
 corporationwiki,Corporationwiki,corporationwiki.com,2,unknown,,,none,brokers/c/corporationwiki.md
 costar_realty_information,"CoStar Realty Information, Inc.",costar.com,2,web_form,https://privacy.costar.com/DSAR-submission,globalprivacyinbox@costar.com,filed,brokers/c/costar_realty_information.md
@@ -384,7 +384,7 @@ datarade,Datarade,datarade.ai,2,web_form,https://datarade.ai/company/privacy-pol
 datarate,DATARATE LLC,datarate.ai,2,email,https://datarate.ai/my-privacy-choices,privacy@datarate.ai,published,brokers/d/datarate.md
 datashark,DataShark,countshark.net,2,email,https://www.countshark.net/grid_privacy/,monica@datashark.net,published,brokers/d/datashark.md
 dataskip,Dataskip,dataskip.io,2,email,,support@dataskip.io,filed,brokers/d/dataskip.md
-datasys,Datasys,datasys.com,2,email,,seth.lubin@datasys.com,filed,brokers/d/datasys.md
+datasys,Datasys,datasys.com,2,web_form,https://privacy.datasys.com/,privacyrequest@datasys.com,replied,brokers/d/datasys.md
 datavant,Datavant,datavant.com,2,web_form,https://privacyportal.onetrust.com/webform/07d6019b-f88c-4017-8f18-eaa75ca95588/3721d5ad-eb82-4533-bc3e-86d9222e7c3b,,none,brokers/d/datavant.md
 datax,"DataX, Ltd.",consumers.dataxltd.com,2,email,,usprivacy@equifax.com,filed,brokers/d/datax.md
 date_detective,Date Detective Inc,date-detective.app,2,email,,support@date-detective.app,none,brokers/d/date_detective.md
@@ -649,7 +649,7 @@ kansas_arrests,Kansas Arrests,kansasarrests.org,2,web_form,https://infotracer.co
 kansascourtrecords_us,Kansascourtrecords Us,kansascourtrecords.us,2,web_form,https://kansascourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/k/kansascourtrecords_us.md
 kargo_global,Kargo Global LLC,kargo.com,2,email,,ccparequest@kargo.com,filed,brokers/k/kargo_global.md
 kaspr_io,Kaspr Io,kaspr.io,2,web_form,https://kaspr.privacy.saymine.io/kaspr,privacy@kaspr.io,published,brokers/k/kaspr_io.md
-kb_synergy,Kb Synergy,kbsynergy.com,2,email,,info@kbsynergy.com,filed,brokers/k/kb_synergy.md
+kb_synergy,Kb Synergy,kbsynergy.com,2,email,,Compliance@KBSynergy.com,published,brokers/k/kb_synergy.md
 kentucky_arrests,Kentucky Arrests,kentuckyarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/k/kentucky_arrests.md
 kentuckycourtrecords_us,Kentuckycourtrecords Us,kentuckycourtrecords.us,2,web_form,https://kentuckycourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/k/kentuckycourtrecords_us.md
 key_marketing_advantage,Key Marketing Advantage,keymarketingadvantage.com,2,email,,lbridson@keymarketingadvantage.com,filed,brokers/k/key_marketing_advantage.md
@@ -952,7 +952,7 @@ propbot,Propbot LLC,propbotusa.com,2,email,https://propbotusa.com/consumer-right
 propensity,Propensity,propensity.com,2,email,,infosec@propensity.com,filed,brokers/p/propensity.md
 propertychecker,Propertychecker,propertychecker.com,2,web_form,https://propertychecker.com/optout,privacy@propertychecker.com,none,brokers/p/propertychecker.md
 propertyiq,Propertyiq,propertyiq.com,2,web_form,https://www.propertyiq.com/opt-out/address-search,support@propertyiq.com,published,brokers/p/propertyiq.md
-propertyradar,Propertyradar,propertyradar.com,2,email,,privacy@propertyradar.com,none,brokers/p/propertyradar.md
+propertyradar,Propertyradar,propertyradar.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/c3eb779a-028a-4045-aefc-ac78be730689/6f6c2bef-b565-4753-adc6-95585d7a9486,privacy@propertyradar.com,none,brokers/p/propertyradar.md
 propertyreach,Propertyreach,propertyreach.com,2,web_form,https://www.propertyreach.com/privacy-rights,compliance@propertyreach.com,filed,brokers/p/propertyreach.md
 propertyrecord_com,Propertyrecord Com,propertyrecord.com,2,web_form,https://dashboard.propertyrecord.com/opt-out,support@propertyrecord.com,published,brokers/p/propertyrecord_com.md
 propertyrecs,Propertyrecs,propertyrecs.com,2,web_form,https://dashboard.propertyrecs.com/opt-out,privacy@propertyrecs.com,none,brokers/p/propertyrecs.md
@@ -1071,7 +1071,7 @@ semasio,Semasio,semasio.com,2,email,,info@semasio.com,filed,brokers/s/semasio.md
 semcasting,Semcasting,semcasting.com,2,email,,privacychoice@semcasting.com,replied,brokers/s/semcasting.md
 senioroi,"SenioROI, LLC",senioroi.com,2,email,,jack.marks@senioroi.com,filed,brokers/s/senioroi.md
 sentilink,Sentilink,sentilink.com,2,email,,privacy@sentilink.com,published,brokers/s/sentilink.md
-sg360,Sg360,sg360.com,2,email,,charlesg@sg360.com,filed,brokers/s/sg360.md
+sg360,Sg360,sg360.com,2,web_form,https://submit-irm.trustarc.com/services/validation/7fd92316-e710-4faa-9a3f-12a2f33b0e13,dataprivacy@sg360.com,published,brokers/s/sg360.md
 share_local_media,Share Local Media,sharelocalmedia.com,2,web_form,https://privacy.sharelocalmedia.com/,privacy-team@sharelocalmedia.com,filed,brokers/s/share_local_media.md
 sharethis,Sharethis,sharethis.com,2,web_form,https://sharethis.com/do-not-sell-my-data-page/,privacy@predactiv.com,filed,brokers/s/sharethis.md
 sharethrough,Sharethrough,sharethrough.com,2,email,,dataprotection@sharethrough.com,filed,brokers/s/sharethrough.md
@@ -1477,7 +1477,7 @@ localchiros_com,Localchiros Com,localchiros.com,1,unknown,,,none,brokers/l/local
 locatefamily_com,Locatefamily Com,locatefamily.com,1,web_form,https://www.locatefamily.com/removal.html,,none,brokers/l/locatefamily_com.md
 locatepeople_org,Locatepeople Org,locatepeople.org,1,unknown,,,none,brokers/l/locatepeople_org.md
 lookify,Lookify,lookify.com,1,unknown,,,none,brokers/l/lookify.md
-mansionquest_com,Mansionquest Com,mansionquest.com,1,email,,contact@mansionquest.com,published,brokers/m/mansionquest_com.md
+mansionquest_com,Mansionquest Com,mansionquest.com,1,email,,contact@mansionquest.com,none,brokers/m/mansionquest_com.md
 mapquest,Mapquest Inc,mapquest.com,1,email,,help@mapquest.com,published,brokers/m/mapquest.md
 marrieddivorce,Marrieddivorce,marrieddivorce.com,1,unknown,,,none,brokers/m/marrieddivorce.md
 massachusetts_people_records,Massachusetts People Records,massachusettspeoplerecords.org,1,unknown,,,none,brokers/m/massachusetts_people_records.md

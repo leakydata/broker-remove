@@ -21,9 +21,9 @@
     "supplemented": true
   },
   "33across": {
-    "status": "submitted",
-    "changed": "2026-08-15",
-    "via": "reply",
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email",
     "supplemented": true
   },
   "360_media_direct": {
@@ -152,8 +152,8 @@
     "supplemented": true
   },
   "ad_direct": {
-    "status": "submitted",
-    "changed": "2026-08-16",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "adadapted": {
@@ -265,7 +265,7 @@
   "affinity_solutions": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": null
+    "via": "reply"
   },
   "affluense_ai": {
     "status": "submitted",
@@ -283,8 +283,8 @@
     "via": null
   },
   "aged_solar_leads": {
-    "status": "submitted",
-    "changed": "2026-09-02",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "aggknowledge": {
@@ -298,9 +298,9 @@
     "via": null
   },
   "agr_marketing_solutions": {
-    "status": "submitted",
-    "changed": "2026-08-16",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "ai_lounge": {
     "status": "submitted",
@@ -313,9 +313,9 @@
     "via": "reply"
   },
   "airlines_reporting": {
-    "status": "submitted",
-    "changed": "2026-08-24",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "alabama_arrests": {
     "status": "covered_by_sibling",
@@ -432,9 +432,9 @@
     "via": null
   },
   "altrata": {
-    "status": "replied",
-    "changed": "2026-12-22",
-    "via": "reply",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "email",
     "supplemented": true
   },
   "always_on_data": {
@@ -512,7 +512,7 @@
   "ancestry_com_uk": {
     "status": "replied",
     "changed": "2026-12-23",
-    "via": "reply"
+    "via": "email"
   },
   "anchor": {
     "status": "submitted",
@@ -555,8 +555,8 @@
     "via": "web"
   },
   "apollo_interactive": {
-    "status": "submitted",
-    "changed": "2026-10-21",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "apollo_io": {
@@ -722,7 +722,7 @@
   "audiencepoint": {
     "status": "submitted",
     "changed": "2026-08-24",
-    "via": "email"
+    "via": "reply"
   },
   "audiencerate": {
     "status": "submitted",
@@ -737,7 +737,7 @@
   "audigent": {
     "status": "submitted",
     "changed": "2026-08-24",
-    "via": null
+    "via": "reply"
   },
   "austin_consolidated": {
     "status": "submitted",
@@ -783,7 +783,7 @@
   "b2bhint": {
     "status": "submitted",
     "changed": "2026-09-02",
-    "via": null
+    "via": "reply"
   },
   "b_i_science_2009": {
     "status": "replied",
@@ -857,9 +857,9 @@
     "via": null
   },
   "bdo": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": null
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "beacon_territory": {
     "status": "submitted",
@@ -883,14 +883,14 @@
     "via": "reply"
   },
   "beenverified_llc_and_its_subsidiaries_and_affiliates": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "beeswax": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "belardi_wong": {
     "status": "submitted",
@@ -999,14 +999,14 @@
     "via": "email"
   },
   "boardex": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "boardroom_insiders": {
-    "status": "submitted",
-    "changed": "2026-08-26",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "bombora": {
     "status": "submitted",
@@ -1067,7 +1067,7 @@
   "buildertrend": {
     "status": "submitted",
     "changed": "2026-10-09",
-    "via": "web"
+    "via": "reply"
   },
   "buildertrend_solutions": {
     "status": "covered_by_sibling",
@@ -1133,7 +1133,7 @@
   "cadent": {
     "status": "submitted",
     "changed": "2026-10-12",
-    "via": "web"
+    "via": "email"
   },
   "california_arrests": {
     "status": "submitted",
@@ -1279,7 +1279,7 @@
   "cdk": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "reply"
   },
   "censai_analytics": {
     "status": "acknowledged",
@@ -1307,9 +1307,9 @@
     "via": "email"
   },
   "chartboost_loopme": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "checkpeople": {
     "status": "confirmed",
@@ -1388,9 +1388,9 @@
     "via": "email"
   },
   "claritas": {
-    "status": "manual_required",
-    "changed": "2026-09-15",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "clarivate": {
     "status": "submitted",
@@ -1413,9 +1413,9 @@
     "via": "reply"
   },
   "clearco": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "clearout_io": {
     "status": "confirmed",
@@ -1456,7 +1456,7 @@
   "cloudlead": {
     "status": "submitted",
     "changed": "2026-08-24",
-    "via": null
+    "via": "reply"
   },
   "clustrmaps": {
     "status": "unreachable",
@@ -1566,8 +1566,8 @@
     "via": "email"
   },
   "complete_mailing_lists": {
-    "status": "submitted",
-    "changed": "2026-08-25",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "completed_com": {
@@ -1586,9 +1586,9 @@
     "via": "email"
   },
   "connatix_native_exchange": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "connect_computer": {
     "status": "unreachable",
@@ -1627,8 +1627,8 @@
     "via": "email"
   },
   "consider": {
-    "status": "submitted",
-    "changed": "2026-08-17",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "contactout": {
@@ -1652,8 +1652,8 @@
     "via": "reply"
   },
   "converge": {
-    "status": "submitted",
-    "changed": "2026-08-17",
+    "status": "unreachable",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "convex": {
@@ -1693,9 +1693,9 @@
     "via": "reply"
   },
   "courtcasefinder": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "courtrec_com": {
     "status": "confirmed",
@@ -1995,9 +1995,9 @@
     "via": "email"
   },
   "datasys": {
-    "status": "submitted",
-    "changed": "2026-08-28",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "datavant": {
     "status": "failed",
@@ -2137,19 +2137,19 @@
     "via": "email"
   },
   "demandbase": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "demandscience": {
-    "status": "submitted",
-    "changed": "2026-09-02",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "demyst_data": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "reply"
   },
   "dentistscalifornia_org": {
     "status": "not_found",
@@ -2328,9 +2328,9 @@
     "via": "none"
   },
   "dynata": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "e_republic": {
     "status": "acknowledged",
@@ -2349,9 +2349,9 @@
     "via": "web"
   },
   "economic_modeling_rhetorik": {
-    "status": "submitted",
-    "changed": "2026-09-04",
-    "via": "web"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "edgein": {
     "status": "unreachable",
@@ -2391,7 +2391,7 @@
   "email_industries": {
     "status": "submitted",
     "changed": "2026-08-18",
-    "via": "email"
+    "via": "reply"
   },
   "email_marketing_services": {
     "status": "confirmed",
@@ -2454,8 +2454,8 @@
     "via": null
   },
   "entitycheck": {
-    "status": "submitted",
-    "changed": "2026-08-26",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "epieos": {
@@ -2480,8 +2480,8 @@
     "via": "reply"
   },
   "equifax_workforce_solutions": {
-    "status": "submitted",
-    "changed": "2026-08-26",
+    "status": "suppressed",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "equilar": {
@@ -2587,8 +2587,8 @@
     "via": "web"
   },
   "factori": {
-    "status": "submitted",
-    "changed": "2026-08-18",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "family_me": {
@@ -2686,7 +2686,7 @@
   "finalsite": {
     "status": "submitted",
     "changed": "2026-09-01",
-    "via": "email"
+    "via": "reply"
   },
   "find_us_local": {
     "status": "submitted",
@@ -2840,9 +2840,9 @@
     "via": "web"
   },
   "focus_usa": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "reply"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "fog_data_science": {
     "status": "not_found",
@@ -2895,9 +2895,9 @@
     "via": "email"
   },
   "foursquare": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "reply"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "fourthwall": {
     "status": "confirmed",
@@ -2945,8 +2945,8 @@
     "via": "reply"
   },
   "freephonetracer": {
-    "status": "submitted",
-    "changed": "2026-10-21",
+    "status": "suppressed",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "freesalesleads": {
@@ -2955,9 +2955,9 @@
     "via": "web"
   },
   "freewheel": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "fullcontact": {
     "status": "confirmed",
@@ -3097,8 +3097,8 @@
     "via": "email"
   },
   "goodcar": {
-    "status": "submitted",
-    "changed": "2026-08-26",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "governmentregistry_org": {
@@ -3309,9 +3309,9 @@
     "via": "reply"
   },
   "hexasoft_development_sdn_bhd": {
-    "status": "submitted",
-    "changed": "2026-08-27",
-    "via": null
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "hightouch": {
     "status": "submitted",
@@ -3411,9 +3411,9 @@
     "via": "email"
   },
   "i360": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "ibegin": {
     "status": "manual_required",
@@ -3476,8 +3476,8 @@
     "via": "email"
   },
   "idnotify": {
-    "status": "submitted",
-    "changed": "2026-09-15",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "idology": {
@@ -3642,9 +3642,9 @@
     "via": "email"
   },
   "innovative_database_solutions": {
-    "status": "submitted",
-    "changed": "2026-08-28",
-    "via": null
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "instantcheckmate": {
     "status": "confirmed",
@@ -3835,8 +3835,8 @@
     "via": "reply"
   },
   "kalibrate": {
-    "status": "submitted",
-    "changed": "2026-08-28",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "kansas_arrests": {
@@ -3908,7 +3908,7 @@
   "kind_skiptracing": {
     "status": "submitted",
     "changed": "2026-08-28",
-    "via": "email"
+    "via": "reply"
   },
   "kindsight": {
     "status": "submitted",
@@ -3957,9 +3957,9 @@
     "via": "email"
   },
   "kyc_data": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "l2": {
     "status": "covered_by_sibling",
@@ -4004,8 +4004,8 @@
     "via": "web"
   },
   "lead411": {
-    "status": "submitted",
-    "changed": "2026-08-18",
+    "status": "replied",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "lead_enhance": {
@@ -4365,8 +4365,8 @@
     "via": "email"
   },
   "mansionquest_com": {
-    "status": "submitted",
-    "changed": "2026-09-01",
+    "status": "unreachable",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "mapquest": {
@@ -4390,8 +4390,8 @@
     "via": "reply"
   },
   "marketing_architects": {
-    "status": "submitted",
-    "changed": "2026-08-29",
+    "status": "replied",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "marketops": {
@@ -4473,7 +4473,7 @@
   "media_net": {
     "status": "submitted",
     "changed": "2026-08-29",
-    "via": "email"
+    "via": "reply"
   },
   "media_resource": {
     "status": "suppressed",
@@ -4684,7 +4684,7 @@
   "modfx_labs": {
     "status": "submitted",
     "changed": "2026-08-29",
-    "via": "email"
+    "via": "reply"
   },
   "modigie": {
     "status": "submitted",
@@ -5068,9 +5068,9 @@
     "via": "email"
   },
   "noon_ai": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "nordic_data_resources_as": {
     "status": "confirmed",
@@ -5080,7 +5080,7 @@
   "north_american_media": {
     "status": "submitted",
     "changed": "2026-08-29",
-    "via": "email"
+    "via": "reply"
   },
   "north_carolina_arrests": {
     "status": "covered_by_sibling",
@@ -5174,8 +5174,8 @@
     "via": null
   },
   "numlookup": {
-    "status": "submitted",
-    "changed": "2026-08-19",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "nuwber": {
@@ -5315,7 +5315,7 @@
   "onpoint_data_strategy": {
     "status": "submitted",
     "changed": "2026-08-29",
-    "via": "email"
+    "via": "reply"
   },
   "onspot_data": {
     "status": "acknowledged",
@@ -5368,9 +5368,9 @@
     "via": "reply"
   },
   "openx_technologies": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "reply"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "optable": {
     "status": "confirmed",
@@ -5591,9 +5591,9 @@
     "via": "reply"
   },
   "peopleconnect": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "reply"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "peoplefastfind": {
     "status": "unreachable",
@@ -5624,7 +5624,7 @@
   "peoplefindersdaas": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "email"
+    "via": "reply"
   },
   "peoplelooker": {
     "status": "suppressed",
@@ -5747,7 +5747,7 @@
   "phonenumbers_org": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "email"
+    "via": "reply"
   },
   "phoneowner": {
     "status": "not_found",
@@ -5956,8 +5956,8 @@
     "via": "reply"
   },
   "propertychecker": {
-    "status": "submitted",
-    "changed": "2026-08-19",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "propertychecker_com": {
@@ -5971,9 +5971,9 @@
     "via": "email"
   },
   "propertyradar": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "propertyreach": {
     "status": "not_found",
@@ -5996,8 +5996,8 @@
     "via": "reply"
   },
   "prospectbase_uk": {
-    "status": "submitted",
-    "changed": "2026-08-28",
+    "status": "replied",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "prospeo": {
@@ -6018,7 +6018,7 @@
   "public_information_services": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "email"
+    "via": "reply"
   },
   "public_libraries": {
     "status": "covered_by_sibling",
@@ -6028,7 +6028,7 @@
   "public_record_reports": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "email"
+    "via": "reply"
   },
   "publicinfoservices_family": {
     "status": "submitted",
@@ -6127,13 +6127,13 @@
     "via": "email"
   },
   "qualfon": {
-    "status": "submitted",
-    "changed": "2026-08-19",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "quantcast": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "replied",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "quick_people_trace": {
@@ -6142,9 +6142,9 @@
     "via": "reply"
   },
   "quick_public_records": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "reply"
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "quientelefono": {
     "status": "replied",
@@ -6264,8 +6264,8 @@
     "via": "web"
   },
   "recordsfinder": {
-    "status": "submitted",
-    "changed": "2026-08-19",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "recordspage": {
@@ -6329,13 +6329,13 @@
     "via": "web"
   },
   "relationship_science": {
-    "status": "submitted",
-    "changed": "2026-08-26",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "relpro": {
-    "status": "submitted",
-    "changed": "2026-08-26",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "remodeling_com": {
@@ -6512,7 +6512,7 @@
   "roc_advertising": {
     "status": "submitted",
     "changed": "2026-08-20",
-    "via": "email"
+    "via": "reply"
   },
   "rocketreach": {
     "status": "replied",
@@ -6530,9 +6530,9 @@
     "via": "email"
   },
   "ror_partners": {
-    "status": "submitted",
-    "changed": "2026-09-02",
-    "via": null
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "round_sky": {
     "status": "not_found",
@@ -6651,8 +6651,8 @@
     "via": null
   },
   "sbfe": {
-    "status": "submitted",
-    "changed": "2026-08-27",
+    "status": "replied",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "scanbuy": {
@@ -6796,14 +6796,14 @@
     "via": "email"
   },
   "sentinex": {
-    "status": "submitted",
-    "changed": "2026-08-26",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "sg360": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": null
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "shadow": {
     "status": "unreachable",
@@ -6826,9 +6826,9 @@
     "via": "email"
   },
   "sheerid": {
-    "status": "submitted",
-    "changed": "2026-08-30",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "sheriffsdepartment_net": {
     "status": "covered_by_sibling",
@@ -6977,8 +6977,8 @@
     "via": "email"
   },
   "sourceit_technologies": {
-    "status": "submitted",
-    "changed": "2026-09-01",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "south_carolina_arrests": {
@@ -7133,23 +7133,23 @@
     "via": "web"
   },
   "statecourts": {
-    "status": "submitted",
-    "changed": "2026-08-20",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "staterecords": {
-    "status": "submitted",
-    "changed": "2026-08-26",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "staterecords_courtrecords": {
-    "status": "submitted",
-    "changed": "2026-08-30",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "staterecords_org": {
-    "status": "submitted",
-    "changed": "2026-08-20",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "statsocial": {
@@ -7160,7 +7160,7 @@
   "step2success_marketing": {
     "status": "submitted",
     "changed": "2026-08-20",
-    "via": "email"
+    "via": "reply"
   },
   "steppingblocks": {
     "status": "submitted",
@@ -7183,9 +7183,9 @@
     "via": null
   },
   "stirista_123push_lbdigital_media_source_solutions_customer_p": {
-    "status": "submitted",
-    "changed": "2026-08-30",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "strata": {
     "status": "submitted",
@@ -7301,7 +7301,7 @@
   "tauxbe_data": {
     "status": "submitted",
     "changed": "2026-09-02",
-    "via": null
+    "via": "reply"
   },
   "tcc_information_private": {
     "status": "submitted",
@@ -7390,8 +7390,8 @@
     "supplemented": true
   },
   "the_autominer_trupayments_purecars": {
-    "status": "submitted",
-    "changed": "2026-09-11",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "the_blue_book_building_and_construction_network": {
@@ -7466,8 +7466,8 @@
     "via": "email"
   },
   "thepublicindex": {
-    "status": "submitted",
-    "changed": "2026-08-26",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "email",
     "supplemented": true
   },
@@ -7484,7 +7484,7 @@
   "thisnumber_com": {
     "status": "submitted",
     "changed": "2026-09-02",
-    "via": null
+    "via": "reply"
   },
   "thomson_reuters": {
     "status": "replied",
@@ -7889,9 +7889,9 @@
     "via": "reply"
   },
   "valassis_rrd": {
-    "status": "manual_required",
-    "changed": "2026-09-19",
-    "via": null,
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "email",
     "supplemented": true
   },
   "vanguard_ai": {
@@ -7935,9 +7935,9 @@
     "via": "email"
   },
   "veraset": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "reply"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "verifypublicrecords_com": {
     "status": "acknowledged",
@@ -7963,7 +7963,7 @@
   "verisk_marketing_solutions": {
     "status": "submitted",
     "changed": "2026-08-28",
-    "via": null
+    "via": "reply"
   },
   "vermont_arrests": {
     "status": "suppressed",
@@ -8016,8 +8016,8 @@
     "via": "email"
   },
   "videoamp": {
-    "status": "submitted",
-    "changed": "2026-08-30",
+    "status": "replied",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "viewdns": {
@@ -8091,8 +8091,8 @@
     "via": "email"
   },
   "warmly": {
-    "status": "submitted",
-    "changed": "2026-08-20",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "washington_arrests": {
@@ -8111,14 +8111,14 @@
     "via": "reply"
   },
   "wealth_x": {
-    "status": "submitted",
-    "changed": "2026-08-26",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "wealthengine": {
-    "status": "submitted",
-    "changed": "2026-08-26",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "wealthfeed": {
     "status": "submitted",
@@ -8272,9 +8272,9 @@
     "via": null
   },
   "wunderkind": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": null
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "wurl": {
     "status": "acknowledged",

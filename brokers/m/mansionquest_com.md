@@ -1,6 +1,6 @@
 # Mansionquest Com
 
-- **Email:** contact@mansionquest.com (verified)
+- **Email:** contact@mansionquest.com — **bounces (mailbox disabled, December 2026)**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** mansionquest.com
 - **Priority: 1.**

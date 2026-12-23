@@ -1,6 +1,6 @@
 # Kb Synergy
 
-- **Email:** Compliance@KBSynergy.com — **unverified, may bounce**
+- **Email:** Compliance@KBSynergy.com (from its privacy policy)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** kbsynergy.com
 - **Priority: 2.**
@@ -16,6 +16,8 @@
 2. Little public information on the specific business model — treat the reply as the primary source for what they hold and adjust the follow-up accordingly.
 
 ## Gotchas
+
+- **The form's only button says "I Agree".** The same page accepts requests at its compliance address, so email avoids agreeing to terms.
 
 - Business model unclear from public sources at send time — flag for the next person to fill in once a reply clarifies what data they hold and how it's used.
 

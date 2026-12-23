@@ -1,8 +1,8 @@
 # Claritas
 
-- **Opt-out:** https://privacyportal.onetrust.com/webform/68582716-6ce4-4f6e-bf08-78371b5f3292/6c7dc52d-0e2b-481f-9256-0755179e3783.html
-- **Email:** privacyinfo@claritas.com (verified)
-- **Method:** web_form — Web form.
+- **Opt-out:** https://privacyportal.onetrust.com/webform/68582716-6ce4-4f6e-bf08-78371b5f3292/6c7dc52d-0e2b-481f-9256-0755179e3783
+- **Email:** privacyinfo@claritas.com (from its privacy policy)
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** claritas.com
 - **Priority: 2.**
 
@@ -28,6 +28,8 @@
 6. Submit and watch for a confirmation carrying a request ID.
 
 ## Gotchas
+
+- **It honors requests from any US resident.** The form takes one request type at a time and ends in a CAPTCHA. Click the emailed verification link promptly, because unverified requests expire.
 
 - **The email support desk appears to run on a keyword macro, not a read of
   the message.** Three follow-ups asking a specific question ("look up this

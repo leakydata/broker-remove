@@ -1,7 +1,6 @@
 # Bdo
 
-- **Opt-out:** https://www.bdo.com/consumer-request-form
-- **Email:** privacy@bdo.com (verified)
+- **Opt-out:** https://form.bdo.com/
 - **Method:** web_form — Web form.
 - **Domain:** bdo.com
 - **Priority: 2.**
@@ -15,22 +14,15 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.bdo.com/consumer-request-form
+1. **Open the request form:** https://form.bdo.com/ and choose deletion. Use the form: requests sent by email are turned away.
 2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
 3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacy@bdo-gci.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The old mailbox is closed to new requests.** It answers with the address of the web form. The form lists every state and takes one request type at a time.
 
 ## Verification
 

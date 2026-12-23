@@ -20,13 +20,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Email is refused and the form depends on your state.** The privacy mailbox says it only accepts its web form or a call to (844) 954-1754. Where no state privacy law applies, the form page shows "There are no rights available in the location you are currently in". Call, or reply saying so.
 
 ## Verification
 
