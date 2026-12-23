@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-16)
-- Note: Adopted from the shared ledger: another agent recorded 'replied' on 2026-09-14. No detail is carried across — re-read the broker's own reply before relying on this.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: Reply of 2026-09-15, recorded 2026-12-22: data for the number supplied was deleted. Only one number was mentioned.
 
 ## Steps
 
@@ -20,6 +20,8 @@
    NON-USER, which is the case that matters here.
 
 ## Gotchas
+
+- **Non-users can be removed too.** They answered in three days but mentioned only one number, so ask about each number you listed.
 
 - **The user table is the wrong place to look.** A caller-ID directory is
   assembled from the address books of people who install the app, so a non-user

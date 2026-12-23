@@ -6,9 +6,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-18)
-- Note: 2026-09-18: five days after the intake ticket, a human (Anna, Customer Service Manager) replied that they "have not been able to authenticate you based on our records" and asked for name plus the address/property report the request concerns, to verify identity -- a proportionate ask (no government ID, no account), just under-informed: both were already in the original letter. Replied re-stating name and the full address list (current + all priors, since PropertyShark's records are address-keyed). Awaiting their substantive answer.
-- Note: support@propertyshark.com auto-acknowledged in FOURTEEN SECONDS, 2026-09-12 12:14:46 UTC: 'Your request (3039716) has been received and is being reviewed by our support team.' Zendesk intake. Receipt only -- unlike the Greenhouse pattern (443) this one does not claim completion, which is the correct behaviour for an automated acknowledgement.
+- Current: `not_found` (updated 2026-12-23)
+- Reference: `3039716`
+- Note: Reply of 2026-09-18, recorded 2026-12-22: checked the current and earlier addresses. Two properties are on file and neither report names the subject.
 
 ## Steps
 
@@ -20,13 +20,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They search by property address.** The answer lists the owners named in each report, so read it for your own name.
 
 ## Verification
 

@@ -6,14 +6,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-18)
-- Note: 2026-09-18 PARTIAL, IGNORED THE MAIN ASK. Reply: "We've deleted the contact information with [one of the four email addresses]. The contact information with the other mentioned emails is not in our database." The letter explicitly said email was the least likely key to match for this product and led with name variants and phone numbers instead -- the reply answered only the email search and said nothing about phone/name, the pattern-generated-address question, or the customer-export question. Replied re-asking those three specifically. Do not read the "not in our database" line as a clean nil; it only covers emails.
-- Note: Emailed support@closelyhq.com 2026-09-17. LinkedIn-based sales
-  prospecting tool — used the B2B contact-enrichment variant, and additionally
-  flagged that the product may connect to a customer's own LinkedIn account
-  and capture data about people a customer viewed or messaged (not only the
-  customer's own contacts); asked that store to be searched separately from
-  any supplier feed. No reply yet.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: Replies of 2026-09-17 and 09-18, recorded 2026-12-22: one record deleted by email address. Name and phone numbers matched nothing and were added to the suppression list.
 
 ## Steps
 
@@ -24,6 +18,8 @@
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **Ask them to search names and phone numbers too.** The first search covers email addresses only. They ran the wider one within an hour of being asked.
 
 - A LinkedIn-automation tool's "prospect list" data may originate entirely
   from a customer's browsing activity rather than any data feed — a supplier-

@@ -8,56 +8,8 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-10-14)
-- Note: **A request did go in after all** — by 2026-10-12 Minerva's privacy
-  desk had a Deletion request on file for the subject's contact address (likely
-  through the `preferences.minerva.io` webform, not email; no corresponding
-  outbound letter exists in this mailbox's Sent folder). Their first reply
-  was a content-free "results" notice: "We have taken action per your
-  request" with no statement of what was found. A sharp five-question
-  follow-up went out the same day (did anything match and on which key;
-  which suppliers feed the record; which inferred attributes — their policy
-  advertises estimated income/net worth — were held and deleted; is the
-  suppression forward-looking; were downstream recipients directed to
-  delete). **None of the five was answered.** Instead, `privacy@minerva.io`
-  sent a generic clarification: that mailbox handles general policy
-  questions only, a rights request needs the webform, **but offers an email
-  alternative for accessibility or technical-difficulty cases** — contact
-  `Security@minerva.io`, cc `justin@minerva.io`.
-- **2026-10-14: used that alternative**, since this project has no browser
-  to complete the webform. Wrote to Security@minerva.io (cc justin@) citing
-  the accessibility/technical-difficulty basis explicitly, re-asking all
-  five unanswered questions, and re-supplying the four email addresses, DOB,
-  phone and address in case it's easier to re-run the search from that
-  mailbox than retrieve the original ticket. Awaiting reply.
-- **2026-10-21 bounce triage: `Security@minerva.io` is a restricted Google
-  Group, not an open mailbox.** The delivery failure arrived the same minute:
-  "the group you tried to contact (security) may not exist, or you may not
-  have permission to post messages to the group" — the restricted-group
-  signature from CONTRIBUTING.md's bounce-class list, not a dead address.
-  Google's bounce is per-recipient, and the cc'd `justin@minerva.io` is a
-  separate address on the same send — nothing in this mailbox indicates that
-  copy also failed, so the five re-asked questions likely did land, just not
-  through the alias their own reply pointed to. Not re-sending: justin@ is
-  the already-verified registry contact and a second copy of an
-  already-delivered letter is not a new attempt. If the five questions are
-  still unanswered at the next follow-up, address it to justin@ only and say
-  plainly that Security@ rejected the earlier copy.
-- Prior (2026-08-29), on why no statutory email letter was ever sent here:
-  the published policy designates the webform `preferences.minerva.io` and a
-  toll-free line as the only methods for access, correction, deletion and
-  opt-out, and states that requests sent to other channels **including
-  email** get an automatic redirect; `privacy@minerva.io` is for general
-  inquiries only. That is still true — the 2026-10-14 email route exists
-  only because Minerva's own reply carved out an explicit exception, not
-  because the general policy changed. Their front page advertises 270
-  million records, 1,000+ attributes, daily updates since 2010, a "B2B2C"
-  consumer graph; the policy's own use-list includes inferring estimated
-  income/net worth and "compiling and selling personal information to third
-  parties." Also unusually specific on process: acknowledge within 10
-  business days, respond in 45 with one 45-day extension, opt-outs in 15
-  business days, records kept 24 months including outcome and reason for
-  denial — worth citing if the Security@ reply is thin.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: Notice of 2026-10-12, recorded 2026-12-22: action taken on the deletion request. They did not say what matched, and a later question went unanswered.
 
 ## Steps
 
@@ -72,13 +24,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The privacy form sends a link to confirm your email address.** The notice that follows says action was taken but not what was found, and later questions went unanswered.
 
 ## Verification
 

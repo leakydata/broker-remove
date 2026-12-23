@@ -8,9 +8,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED: 75 days of silence since the 2 September connected-account question. Sent a one-line chase restating the single question (do they ingest contacts from a connected mailbox, and if so has it been searched/suppressed).
-- Earlier: SUPPLEMENT SENT 2026-09-02 -- the connected-account store (SILENT_FAILURES 267). Their source-by-source disclosure stands and is not reopened. THE ARGUMENT MADE HERE IS SPECIFIC TO WHY THEIR ANSWER WAS GOOD: their disclosure was ORGANISED BY SUPPLIER -- every field had a named upstream (RampedUp for email and phone, MixRank/Online Media Group for name, employer, job title). Data ingested from a customer's connected mailbox HAS NO SUPPLIER, so it would not appear in a source-keyed disclosure at all -- not because anything was withheld, but because the disclosure's organising principle has no row for it. Asked: does the store exist; search it for name and addresses as contact/sender/recipient; extend suppression so a future sync cannot reintroduce me through someone else's contacts; and if they do not ingest contacts at all, say so, since a clean no is complete and I want to know who draws the line where.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: Reply of 2026-09-09, recorded 2026-12-22: record deleted, the customer that had received it was told of the opt-out, and a suppression entry kept. RampedUp was named as the source of the email addresses and phone number.
 
 ## Steps
 
@@ -25,13 +24,9 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They name their sources if you ask.** RampedUp and MixRank were named, so write to both as well.
+- **Check the profile link in their answer.** Records of two people with the same name can be merged.
+- **They keep a suppression entry after deleting.**
 
 ## Verification
 

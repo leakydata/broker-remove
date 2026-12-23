@@ -26,11 +26,11 @@ Within the uncorroborated set it orders by what a reply would settle:
                  RE-ROUTED rather than chased, which is better than a second
                  letter down a channel that already produced nothing.
 
-A third group is listed separately: PROMISED, THEN SILENT. A row still at
-`acknowledged` past the window is corroborated, so the rule above skips it, but
-the company said an answer was coming and none was recorded. On 2026-12-22, nine
-such rows held four answers nobody had logged. Search the mailbox first; follow
-up only if there is no answer in it.
+A third group is listed separately: ANSWERED ONCE, THEN SILENT. A row still at
+`acknowledged` or `replied` past the window is corroborated, so the rule above
+skips it, but nothing final was recorded. On 2026-12-22 a mailbox search of 96
+`replied` rows found more than 20 outcomes nobody had logged. Search the mailbox
+first; follow up only if there is no answer in it.
 
 Usage:  chase_queue.py [--as-of YYYY-MM-DD] [--limit N]
 
@@ -105,7 +105,7 @@ def main():
         bucket, _ = classify(v)
         if bucket != "uncorroborated":
             last = max([(h.get("at") or "")[:10] for h in hist] or [first])
-            if (v.get("status") == "acknowledged"
+            if (v.get("status") in ("acknowledged", "replied")
                     and datetime.date.fromisoformat(last) + WINDOW <= today):
                 promised.append((last, k, bi.get(k, {}).get("email_to") or "-"))
             continue
@@ -117,7 +117,7 @@ def main():
     rows.sort()
     promised.sort()
     if promised:
-        print(f"{len(promised)} promised an answer, then silent past 45 days "
+        print(f"{len(promised)} answered once, then silent past 45 days "
               "(search the mailbox first)")
         for last, k, em in promised[:a.limit]:
             print(f"  last {last}  {k:32} {em}")

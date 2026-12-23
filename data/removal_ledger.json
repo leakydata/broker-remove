@@ -695,8 +695,8 @@
     "via": "email"
   },
   "attribits": {
-    "status": "replied",
-    "changed": "2026-09-08",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "audience_acuity": {
@@ -802,9 +802,9 @@
     "via": "web"
   },
   "background_hawk": {
-    "status": "replied",
-    "changed": "2026-09-07",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "backgroundcheck_run": {
     "status": "manual_required",
@@ -1177,8 +1177,8 @@
     "via": "reply"
   },
   "callapp_software": {
-    "status": "replied",
-    "changed": "2026-09-14",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "caller_name": {
@@ -1444,8 +1444,8 @@
     "via": "email"
   },
   "closely": {
-    "status": "replied",
-    "changed": "2026-09-18",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "cloudlead": {
@@ -2116,9 +2116,9 @@
     "via": "email"
   },
   "deloitte_consulting": {
-    "status": "replied",
-    "changed": "2026-10-12",
-    "via": "email",
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "deloitte_financial_advisory_services": {
@@ -2265,7 +2265,7 @@
   "donorbase": {
     "status": "replied",
     "changed": "2026-09-04",
-    "via": "reply"
+    "via": "email"
   },
   "donorbureau": {
     "status": "confirmed",
@@ -2794,8 +2794,8 @@
     "via": "email"
   },
   "flexera": {
-    "status": "replied",
-    "changed": "2026-09-07",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "florida_arrests": {
@@ -3137,9 +3137,9 @@
     "via": "email"
   },
   "gravy_analytics": {
-    "status": "replied",
-    "changed": "2026-09-02",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "grayhair": {
     "status": "submitted",
@@ -3561,9 +3561,9 @@
     "via": "web"
   },
   "infocore": {
-    "status": "replied",
-    "changed": "2026-09-03",
-    "via": "email"
+    "status": "failed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "infofree": {
     "status": "submitted",
@@ -3673,15 +3673,15 @@
     "via": null
   },
   "intelius": {
-    "status": "replied",
-    "changed": "2026-10-19",
+    "status": "suppressed",
+    "changed": "2026-12-23",
     "via": "reply",
     "supplemented": true
   },
   "intelius_us_search_us_search_pro": {
-    "status": "replied",
-    "changed": "2026-09-03",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "intent_iq": {
     "status": "confirmed",
@@ -3709,9 +3709,9 @@
     "via": "reply"
   },
   "intranet_quorum": {
-    "status": "replied",
-    "changed": "2026-09-11",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "iowa_arrests": {
     "status": "covered_by_sibling",
@@ -4070,9 +4070,9 @@
     "via": "email"
   },
   "leidos_digital_solutions": {
-    "status": "replied",
-    "changed": "2026-09-11",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "lemlist": {
     "status": "suppressed",
@@ -4305,9 +4305,9 @@
     "via": null
   },
   "lusha": {
-    "status": "replied",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "lusha_systems": {
     "status": "confirmed",
@@ -4589,8 +4589,8 @@
     "via": "email"
   },
   "minerva_bi": {
-    "status": "email_pending",
-    "changed": "2026-10-14",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "reply",
     "supplemented": true
   },
@@ -4759,7 +4759,7 @@
   "muck_rack": {
     "status": "replied",
     "changed": "2026-09-18",
-    "via": "reply"
+    "via": "email"
   },
   "mugshotlook": {
     "status": "confirmed",
@@ -4931,9 +4931,9 @@
     "via": "web"
   },
   "new_mexico_data_insights": {
-    "status": "replied",
-    "changed": "2026-09-05",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "new_work_se": {
     "status": "not_found",
@@ -5547,7 +5547,7 @@
   "penlink": {
     "status": "replied",
     "changed": "2026-09-16",
-    "via": "reply"
+    "via": "email"
   },
   "pennsylvania_arrests": {
     "status": "covered_by_sibling",
@@ -5986,9 +5986,9 @@
     "via": "reply"
   },
   "propertyshark": {
-    "status": "replied",
-    "changed": "2026-09-18",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "prospectbase_uk": {
     "status": "submitted",
@@ -6016,9 +6016,9 @@
     "via": "email"
   },
   "public_libraries": {
-    "status": "replied",
-    "changed": "2026-09-07",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "public_record_reports": {
     "status": "submitted",
@@ -6174,9 +6174,9 @@
     "supplemented": true
   },
   "rampedup": {
-    "status": "unreachable",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "raptive_cafemedia": {
     "status": "submitted",
@@ -6264,14 +6264,14 @@
     "via": "email"
   },
   "recordspage": {
-    "status": "replied",
-    "changed": "2026-09-07",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "recordsquarry": {
-    "status": "replied",
-    "changed": "2026-09-07",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "recruitbot": {
     "status": "submitted",
@@ -6681,8 +6681,8 @@
     "via": "web"
   },
   "seamless": {
-    "status": "replied",
-    "changed": "2026-11-16",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "seamless_ai": {
@@ -6696,9 +6696,9 @@
     "via": "web"
   },
   "searchbug": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": null
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "searchmobilenumber_com": {
     "status": "submitted",
@@ -6826,9 +6826,9 @@
     "via": "reply"
   },
   "sheriffsdepartment_net": {
-    "status": "replied",
-    "changed": "2026-09-07",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "shopify": {
     "status": "submitted",
@@ -6997,9 +6997,9 @@
     "via": "reply"
   },
   "southcarolinapublicrecords_com": {
-    "status": "replied",
-    "changed": "2026-09-07",
-    "via": "email"
+    "status": "unreachable",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "southdakotaarrests_org": {
     "status": "submitted",
@@ -7400,8 +7400,8 @@
     "via": "web"
   },
   "the_bump": {
-    "status": "replied",
-    "changed": "2026-10-10",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "the_data": {
@@ -7425,8 +7425,8 @@
     "via": "email"
   },
   "the_knot_worldwide": {
-    "status": "replied",
-    "changed": "2026-10-10",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "the_national_directory_of_registered_tax_return_preparers_professionals": {
@@ -7702,9 +7702,9 @@
     "supplemented": true
   },
   "unacast": {
-    "status": "replied",
-    "changed": "2026-09-02",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "unearth_campaigns": {
     "status": "confirmed",
@@ -7712,8 +7712,8 @@
     "via": "web"
   },
   "unify_ai_business": {
-    "status": "submitted",
-    "changed": "2026-12-20",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "unitedstatesphonebook_com": {
@@ -7788,9 +7788,9 @@
     "via": "web"
   },
   "usadata": {
-    "status": "replied",
-    "changed": "2026-09-02",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "usaphonesbook": {
     "status": "covered_by_sibling",
@@ -7910,9 +7910,9 @@
     "via": "reply"
   },
   "venntel": {
-    "status": "replied",
-    "changed": "2026-09-03",
-    "via": null
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "venpath": {
     "status": "unreachable",
@@ -8038,7 +8038,7 @@
   "visitiq": {
     "status": "replied",
     "changed": "2026-10-19",
-    "via": "reply"
+    "via": "email"
   },
   "vistar_media": {
     "status": "failed",
@@ -8212,9 +8212,9 @@
     "via": "email"
   },
   "wiland": {
-    "status": "replied",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "windfall": {
     "status": "manual_required",
@@ -8338,9 +8338,9 @@
     "via": "reply"
   },
   "yobi_ai": {
-    "status": "replied",
-    "changed": "2026-11-06",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "yobi_ventures": {
     "status": "submitted",

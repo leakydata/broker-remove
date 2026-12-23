@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-08-27)
-- Note: SAME REPLY, SAME HOUR, SAME TEMPLATE as unacast -- and the Unacast copy's own mailto link points at privacy@gravyanalytics.com, which is the clearest possible evidence the two are answered from one desk. Treating the Unacast response as covering this row rather than writing twice; the follow-up on the Unacast thread says so explicitly and invites correction if wrong. See the unacast note for the substance and the outstanding asks.
+- Current: `not_found` (updated 2026-12-23)
+- Note: Reply of 2026-09-02, recorded 2026-12-22: could not find the details supplied and says it processes no data linked to them. A later question went unanswered.
 
 ## Steps
 

@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-03)
-- Note: FINAL ROUND SENT 2026-09-03 -- and the reply restated rather than answered. Intelius confirmed the FOUR addresses suppressed in the previous round ([EMAIL], [EMAIL], [EMAIL], [EMAIL]) and added a general sourcing description. IT DID NOT ANSWER THE QUESTION ASKED, which was about the FOUR STILL ABSENT -- [PERSONAL]@, [EMAIL], [EMAIL], [EMAIL] -- and whether they are IN THE SUPPRESSION KEY SET or merely un-matched. A restatement of what was done reads like an answer and is not one. Sent a final short message putting it as a yes/no with both branches spelled out, and said it is the last on this thread whatever the reply. THE ARGUMENT, which turns on their own architecture: they stated reports are COMPILED IN REAL TIME FROM LIVE CALLS TO DATA PROVIDERS and not retained -- so if nothing is stored, THE KEY SET IS THE WHOLE OF THE PROTECTION. There is no deleted record, only a list of things to check when the next report is built. Provider files change, an address returning nothing this week can return a record next quarter from a source not called today, and if those four are not in the key set that report displays -- with the failure visible only when somebody runs the search. Four rows, covering the case where data arrives later. DROPPED, explicitly and for good: the provider-categories ask and the Classmates routing question, neither worth a fourth round. Credited the real movement: two rounds took the key set from six identifiers to nineteen. NOTE FOR THE FCRA FILE: their standard disclaimer states 'Intelius does not provide consumer reports and is not a consumer reporting agency' -- which forecloses the FCRA-exemption deflection before it can be raised, the same shape as VerifyRecords.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: recorded 2026-12-22: covered by the Intelius suppression, which they say applies across the public-records search sites in the same corporate family.
 
 ## Steps
 

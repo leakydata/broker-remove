@@ -6,12 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed hello@muckrack.com 2026-09-17. Journalist/media-contact
-  database — used the B2B contact-enrichment variant, noting the subject is
-  not a journalist by trade and any record would likely come from bylined
-  writing, commentary or a public-record association rather than a
-  submission. No reply yet.
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-22: Followed up. The profile link they asked for in September got no answer.
 
 ## Steps
 

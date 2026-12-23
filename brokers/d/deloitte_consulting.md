@@ -7,32 +7,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-10-14)
-- Note (2026-11-22): checked against a DSR15268 ticket acknowledgement in the
-  inbox before writing anything here — that ticket belongs to the **sibling
-  row** `deloitte_financial_advisory_services` (same contact address,
-  already `submitted`, see that playbook), not to this row. This row's own
-  PIRF-form fault and phone fallback below are still the open items; no new
-  information arrived for `deloitte_consulting` specifically this pass.
-- Note: **A SECOND, INDEPENDENT FORM FAULT FOUND, 2026-10-12.** A fresh email
-  to `DataSubjectRequest@deloitte.com` reported that their Personal
-  Information Request Form (PIRF, at `datasubject.deloitte.com`) redirects to
-  a generic `/error` page the instant the email field is filled in — other
-  fields (name, phone, city, state, zip) accept input fine. Reported as
-  observed with programmatic entry, with that caveat stated plainly rather
-  than overclaiming it also happens to a person typing by hand. Deloitte's
-  reply didn't acknowledge the email-field bug specifically; it gave generic
-  browser troubleshooting (refresh, clear cookies/cache, disable "privacy
-  browser extension" — framed around their reCAPTCHA) and a **phone
-  fallback: 1-844-919-0711**. Both remedies assume a browser or a phone call,
-  neither of which this project can do. **Needs a human**: either to try the
-  form in a real browser (the bug may not reproduce for a human typist, same
-  pattern as other reCAPTCHA-adjacent faults in this registry) or to call
-  the toll-free number. Also asked, and not yet answered: which part of
-  Deloitte's business required the data-broker registration in the first
-  place, and whether records are held on him at all (he has no known
-  commercial relationship with Deloitte).
-- Prior (2026-09-11): REVERTED to manual_required, COMPLETING A CORRECTION I SAID WAS FINISHED AND WAS NOT. An adoption on 2026-08-28 overwrote a deliberate downgrade and set this row to submitted, where it has read ever since as though a request went in. It did not -- the company refused the email route, which is why the downgrade was made. _SILENT_FAILURES 434 recorded this for seventeen rows and claimed all seventeen were corrected; only seven were, and this is one of the ten that was left reading 'submitted' for another hour. THE EVIDENCE THE ADOPTION ERASED, from 2026-08-26: form redirect that IGNORED the registration question, plus two structural problems worth recording. (1) THE FORM HAS NO BOX FOR ME - their intake asks for 'your relationship with Deloitte' and every option is a customer, employee or counterparty (job applicant, Tax client, subscriber, MyDeloitte accountholder, event registrant, Business Chemistry participant, alumnus, Other). But data broker registration 
+- Current: `not_found` (updated 2026-12-23)
+- Reference: `DSR15268`
+- Note: Notice of 2026-11-24, recorded 2026-12-22: opted out of sale, and no records found.
 
 ## Steps
 
@@ -44,13 +21,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Their web form gave the answer in a week,** with a request number and a clear "no records" result.
 
 ## Verification
 

@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-08)
+- Current: `confirmed` (updated 2026-12-23)
 - Reference: `4x identical macro 00:05:17-20; attritbits.com still unregistered`
-- Note: Route metadata for the entry above: their reply arrived by email reply, and my answer went by email reply to info@attribits.com. Recording --via separately because the substantive entry omitted it.
+- Note: Reply of 2026-09-09, recorded 2026-12-22: completed as requested, sent from an unmonitored mailbox. No detail of what was found.
 
 ## Steps
 
@@ -25,13 +25,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The final answer comes from an unmonitored mailbox** and says only that the request is complete.
 
 ## Verification
 

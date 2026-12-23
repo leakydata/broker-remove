@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
-- Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-22: the opt-out from sale is confirmed. The deletion request is still being processed.
 
 ## Steps
 
