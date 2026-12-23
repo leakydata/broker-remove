@@ -1,50 +1,40 @@
 # Nexsales
 
-- **Email:** info@rightleads.io — **unverified, may bounce**
+- **Email:** privacy@nexsales.com (verified, answers with templates)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** rightleads.io
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: Asked for ID by the same canned reply on 08-21 and 09-18. Declined; asked again 2026-12-22 to act on the details already supplied.
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-23: dropped the ID demand and asked instead for employers, job titles and a work address. Sent name variants, LinkedIn profile, an old institutional address, phone and locations, and asked them to list possible matches with company and title rather than be told the employer.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@nexsales.com` or `info@rightleads.io`** — both reach the
-   same desk; name both brands explicitly and ask whether they are one
-   controller or two.
-2. **Expect a boilerplate acknowledgement asking for a government ID.**
-   Decline it. Cite CPRA's necessary-and-proportionate standard
-   (Cal. Civ. Code § 1798.140(ad)) and point out that the original letter
-   already supplied name, DOB, current + prior addresses, current + prior
-   phones, and a dozen email addresses — far more than needed to locate a
-   B2B contact record.
-3. **Do not expect the autoresponder to notice your reply.** It repeated
-   the exact same templated text on a second round, unchanged by the
-   substantive answer given in between. Escalate outside email (phone,
-   or a state AG complaint per the ladder below) rather than replying a
-   third time.
+1. **Email `privacy@nexsales.com`** and name both brands, Nexsales and RightLeads.
+2. **Decline the ID request.** The first two answers are the same template, which asks for
+   a government ID and any mail they sent you. Say no in the same thread and point to the
+   details you already gave.
+3. **Answer the third message.** It drops the ID and asks for past names, a work address,
+   employers and job titles. It says you should share only what is relevant.
+4. **You can hold back the employer.** Give your LinkedIn profile, an old institutional
+   address, phone and locations, and ask them to send you the company and title on any
+   possible match so you can say which are yours.
 
 ## Gotchas
 
-- **This is not a person reading replies — it's a mail-merge that fires on
-  anything landing in the mailbox.** Confirmed by an exact, word-for-word
-  repeat of the same "DSR received" template sent 28 days apart, the second
-  time ignoring a substantive reply sent in between.
-- Do not confuse this row with **MarketOps** (`marketops.md`,
-  privacy@marketops.com) — a different B2B data company that *does* have a
-  responsive named Chief Privacy Officer. An earlier version of this file
-  had MarketOps's steps and verification pasted in under the NexSales
-  heading; that mix-up is fixed here. If you're looking for the
-  CPO-clarified-a-templated-nil story, that's MarketOps, not this one.
+- **Keep replying after the template repeats.** An earlier version of this page said the
+  mailbox was automatic and not worth a third message. The third message is the one that
+  got a different answer, the same night. That answer can arrive twice; the second copy is
+  not a new question.
+- Do not confuse this row with **MarketOps** (`marketops.md`), another B2B data company.
 
 ## Verification
 
-No confirmation received. No consumer-facing lookup to independently check.
+They promise to report the outcome by email. There is no public lookup to check.
 
 ## If they ignore you
 

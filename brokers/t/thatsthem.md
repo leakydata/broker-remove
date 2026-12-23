@@ -1,33 +1,32 @@
 # ThatsThem
 
 - **Opt-out:** https://thatsthem.com/optout
-- **Method:** web_form, no CAPTCHA. Fully automatable.
+- **Method:** web_form with a Cloudflare check that usually passes by itself.
 
 ## Status
 
-- Current: `confirmed` (updated 2026-10-20)
-- Note: Spokeo's own registration discloses a carve-out — its self-service
-  opt-out and (per the filing) its Customer Care route both exclude
-  Thatsthem.com, which requires its own separate request. A letter to
-  `legal@spokeo.com` naming the carve-out and asking for Thatsthem coverage
-  got forwarded internally: ThatsThem support (`support@thatsthem.zendesk.com`,
-  agent Nik, ticket visible via Zendesk) replied on the same thread 2026-10-19:
-  *"I was able to successfully remove the listings associated with the
-  specific information provided. Please allow 24-72 hours to see this reflect
-  on our site."* That is a broker-issued removal confirmation, so `confirmed`
-  is earned — but note it came through Spokeo's internal routing, not through
-  ThatsThem's own `/optout` form or `optout@thatsthem.com` address. If working
-  this broker fresh (not via a Spokeo escalation), use the form below first;
-  only fall back to Spokeo's legal address if ThatsThem's own channel goes
-  unanswered.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: 2026-12-23: the listings were removed on 2026-10-19. The remaining email addresses were sent through the opt-out form tonight, one submission each, and each showed 'Request Submitted!'. One closed mailbox was left out because it could not receive the confirmation.
 
 ## Steps
 Single page form, all fields required:
 Full Name / Street Address / City / State (select, 2-letter) / ZIP / Email / Phone
 → "Submit Opt-Out Request". Success renders inline: "Request Submitted!"
 
+**Send it once per email address you have used.** The form takes one address at a time,
+and old addresses are the ones most likely to be listed. Reload the page between them.
+
 ## Gotchas
-- No search step and no CAPTCHA — one of the easiest. Good first target.
+- No search step. Wait for the Cloudflare box to show "Success!" before pressing Submit,
+  then stay on the page about 8 seconds until "Request Submitted!" appears.
+- After several quick submissions the box can turn into a checkbox. In October it did on
+  the fifth. In December seven went through at about 30 seconds apart.
+- **If the form goes unanswered:** Spokeo's registration says its own opt-out does not cover
+  ThatsThem. A letter to `legal@spokeo.com` asking for ThatsThem coverage was passed on, and
+  ThatsThem support confirmed the removal in the same thread.
+- **Checking your listing:** a name search opens the results in a new tab and turns the
+  first tab into a Spokeo advert. Read the new tab. One entry can merge many people of the
+  same name, so match on middle name, birth month and past addresses before opting out.
 - State field is a `<select>` keyed on the 2-letter code.
 - Confirmation email within 72h; processing stated at 72h.
 

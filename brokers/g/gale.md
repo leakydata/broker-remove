@@ -1,7 +1,8 @@
 # Gale
 
-- **Email:** privacy@cengage.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Email:** privacy@cengage.com (answers, but only the do-not-sell part)
+- **Deletion form:** https://cengage.my.site.com/s/rtbf (reCAPTCHA)
+- **Method:** email for do-not-sell, web form for deletion.
 - **Domain:** cengage.com
 - **Priority: 2.**
 
@@ -34,6 +35,11 @@
    marketing and prospect data, and published or archival products.
 3. Flag the `.edu` address explicitly.
 4. Ask whether deletion covers derived and inferred data.
+5. For deletion, use the form at `cengage.my.site.com/s/rtbf`. It takes one right per
+   submission, so choose "Right to delete personal information". It has a reCAPTCHA box
+   above Submit. The phone route is 800-354-9706.
+6. The form asks for a User Type. "Other" works for someone with no account.
+7. Deleting may close a Cengage or MindTap login held under the same email address.
 
 ## Gotchas
 
