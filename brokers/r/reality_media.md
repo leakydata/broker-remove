@@ -1,26 +1,27 @@
 # Reality Media, Inc.
 
 - **Email:** [named individual]@realitymediainc.com — **hard-bounced repeatedly; realitymediainc.com has no MX record at all.** Do not resend to this domain.
-- **Web form:** https://realitydebtsolutions.com/do-not-sell-my-personal-information/
-- **Method:** web_form — the dedicated do-not-sell form on their actual working domain.
+- **Opt-out page (no form):** https://realitydebtsolutions.com/do-not-sell-my-personal-information/
+- **Method:** phone — the do-not-sell page has no form, only the dead address and a voicemail line.
 - **Domain:** realitydebtsolutions.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `unreachable` (updated 2026-08-29)
-- Note: HARD BOUNCE AFTER A THREE-DAY RETRY. [named individual]@realitymediainc.com -- the address on their own published materials -- accepted the connection for 48+ hours of Gmail retries (two 'Delivery incomplete' delays on 30 and 31 Aug) before failing permanently on 1 Sep: 'The recipient server did not accept our requests to connect.' WORTH DISTINGUISHING FROM AN ORDINARY 550. A hard bounce at first attempt says the mailbox does not exist and is discoverable immediately. THIS SHAPE -- repeated temporary failures resolving to a permanent one after three days -- means the receiving server is unreachable rather than the address being wrong, and a sender who does not read the delay notices will believe the letter was delivered for three days before learning otherwise. Same family as SF 237: the failure is invisible to the operator, and slow enough to be invisible to the sender too. Row marked unreachable at this address. Reality Media Inc / Reality Debt Solutions had two published routes pointing in different directions, which the original letter noted; the other route should be tried before the row is closed.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: 2026-12-23: the do-not-sell page has no form, only the dead mailbox and a voicemail line. An optional call is queued.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://realitydebtsolutions.com/do-not-sell-my-personal-information/
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `[named individual]@realitymediainc.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Call 1-888-526-0249** and leave a message. The page asks for your name, phone number,
+   email address, city, state and zip code.
+2. Do not use the email address on the page. Its mail server does not answer.
+3. The page is written for California residents. Ask for the opt-out anyway, and do not
+   claim to live there.
+4. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
+5. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
 

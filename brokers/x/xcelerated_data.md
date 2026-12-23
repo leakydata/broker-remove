@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `acknowledged` (updated 2026-12-23)
+- Reference: `XP-20261223_040804-735922`
+- Note: 2026-12-23: automatic receipt after the follow-up. Opt-out within 15 business days, deletion within 45 days of 2026-12-23. They may ask to verify identity first.
 
 ## Steps
 

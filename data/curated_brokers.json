@@ -9501,7 +9501,7 @@
       "email_verified": false,
       "email_verified_by": null,
       "email_alt": "support@freebackgroundcheck.org",
-      "notes": "Both published addresses hard-bounce (550): support@ from the home page and privacy@ from the privacy policy. Every actionable link in that policy points at web.archive.org snapshots, and the live optout URL redirects back to the policy. No working removal route exists. Google MX resolves, which routes mail but says nothing about whether a mailbox exists.",
+      "notes": "Both published addresses hard-bounce (550): support@ from the home page and privacy@ from the privacy policy. Every actionable link in that policy points at web.archive.org snapshots, and the live optout URL redirects back to the policy. In 2026-12 the removeMyData page returned a 404 error. No working removal route exists. Google MX resolves, which routes mail but says nothing about whether a mailbox exists.",
       "email_verified_was": "privacy_policy",
       "category": "people_search",
       "category_source": "site_classifier 2026-08-31",
@@ -19346,7 +19346,9 @@
       ],
       "legal_name": null,
       "email_note": "THREE PUBLISHED CONTACTS, ONE DEAD. Consumer Privacy Policy gives info@quantummedica.co.uk -- domain has NO MX and does not resolve, so the policy a consumer would read first has no working route. CCPA page gives alexyaybar@ohomail.com (live, Zoho MX). Smart TV policy and the CA register both give alex.de.aybar@outlook.com (live). Written to the two live ones together on 2026-08-29, leading with the dead one. NOTE the registry flags that looked bad and were not: lapsed filing (2024 only), domain mismatch (personal outlook.com) and a person-shaped address -- but the business is live and substantial. See _SILENT_FAILURES 168.",
-      "listing_basis": "state_register"
+      "listing_basis": "state_register",
+      "email_alt": "privacypolicyqmventures@gmail.com",
+      "notes": "2026-12: The opt-out page on its site asks for a password, so email is the only route. It also trades as QM Ventures. Its policies each name a different contact, so write to both addresses listed here together."
     },
     {
       "id": "public_data_check",
@@ -20035,7 +20037,7 @@
       "name": "Reality Media, Inc.",
       "domain": "realitydebtsolutions.com",
       "priority": 2,
-      "method": "web_form",
+      "method": "phone",
       "optout_url": "https://realitydebtsolutions.com/do-not-sell-my-personal-information/",
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
@@ -20049,7 +20051,8 @@
       "legal_name": null,
       "listing_basis": "state_register",
       "email_verified_was": "ca_data_broker_registry",
-      "email_note": "|| 2026-09-01: cform@realitymediainc.com failed permanently after 3 days of retries -- 'the recipient server did not accept our requests to connect'. Server unreachable rather than address unknown, so the failure took three days to surface. || 2026-09-03: cform@realitymediainc.com bounced repeatedly; that domain has no working mail server at all. realitydebtsolutions.com (the registry's actual domain) DOES have working mail (Google Workspace) but is a WordPress site with a contact-form-only page -- no visible email anywhere (checked /contact/, /privacy-policy/, /ccpaprivacy/, homepage footer). This dedicated do-not-sell form is the real route. Needs a human to submit -- queued to handoff."
+      "email_note": "|| 2026-09-01: cform@realitymediainc.com failed permanently after 3 days of retries -- 'the recipient server did not accept our requests to connect'. Server unreachable rather than address unknown, so the failure took three days to surface. || 2026-09-03: cform@realitymediainc.com bounced repeatedly; that domain has no working mail server at all. realitydebtsolutions.com (the registry's actual domain) DOES have working mail (Google Workspace) but is a WordPress site with a contact-form-only page -- no visible email anywhere (checked /contact/, /privacy-policy/, /ccpaprivacy/, homepage footer). This dedicated do-not-sell form is the real route. Needs a human to submit -- queued to handoff.",
+      "notes": "2026-12: The do-not-sell page has no form. It gives an email address whose server is down, and a voicemail line, 1-888-526-0249."
     },
     {
       "id": "reallygreatrate",

@@ -8,10 +8,7 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-23: the address used until now, sales@wealthminder.com, is the wrong domain — the company's real domain is wealthminder.co (.co, not .com), not just a cosmetic typo. `verify_emails.py` found a dedicated privacy@wealthminder.co published on the real site. Sent the full statutory request there; superseding the sales@wealthminder.com thread, which should not be chased further.
-- Earlier: 2026-11-16 The chase copy to the second address in the thread was blocked by WealthMinder's mail policy (5.7.1); the sales@ copy did not bounce.
-- Earlier: 2026-11-16 CHASED in-thread: over 60 days with no reply; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
-- Earlier: Recovered from the committed playbook brokers/w/wealthminder.md, because the ledger carries no notes and this row's status had no evidence behind it: 2026-09-02: Sent. Wealthminder is a financial-advisor-matching platform -- landed in this registry via a directory scrape (Optery cohort) with route_evidence: none, no direct attestation of broker status. Used the general sales@ mailbox (only address published). Letter asked directly whether they hold data beyond registered users/advisors before making the standard asks.
+- Note: 2026-12-23: the right domain is wealthminder.co, not .com. Full request sent to privacy@wealthminder.co, the address on its own site. Do not chase the old sales thread.
 
 ## Steps
 

@@ -7,27 +7,24 @@
 
 ## Status
 
-- Current: `failed` (updated 2026-11-15)
-- Note: AUDIT 2026-11-15, reply of 2026-09-17 never recorded: Company Check (Creditsafe, ticket 5337309) will not delete data it collects from third-party sources, citing legitimate interest, unless it harms the individual's rights and freedoms. It offers search-engine removal if he sends the profile URLs, and says a home address on a Companies House record can be hidden via form CH01 for directors. It does not say whether a record on him exists. Not pursued: UK company-registry data under legitimate interest. The subject has no UK directorship.
-- Earlier: Emailed [named individual]@outlook.com AND [named individual]@ohomail.com together 2026-08-29 (CA registry 2024 only). THE 163 CHECK FIRED THREE FLAGS AND ALL THREE WERE MISLEADING: lapsed filing, domain mismatch, person-shaped address -- and the business turns out to be live, substantial and handling some of the most sensitive categories this project has met. THE CONTACT PROBLEM FIRST: three published privacy policies give three different addresses, and the one on the CONSUMER PRIVACY POLICY -- info@quantummedica.co.uk -- is undeliverable, because that domain has no MX record at all and its site does not resolve. So the policy most people would read first has no working route. Established by DNS rather than by bounce, and told to them plainly as something cheap to fix and expensive to leave, with the observation that until it is fixed the only requests reaching them are from people persistent enough to try a second address. THE SUBSTANCE: their own copy describes a data and analytics agency focused on PHARMACEUTICAL, HEALTH-WELLNESS, LUXURY AND CANNABIS markets, built on 'over 2,000 deterministic data points covering Transactional - Demographic - Behavioral - Psychographic attributes' and a 'multi-relational view of the Individual', operating registration portals including HCP, PATIENT, CANNABIS and SMART TV. Six asks: health/patient attributes with the 1798.121 limit-use right exercised; the cannabis attribute with the full New Frontier argument -- employment screening, firearm eligibility, licensing, immigration, family proceedings, benefits, none of which depend on the inference being correct; the Smart TV portal, which has its own privacy policy and therefore implies a separate collection (viewing or content-recognition data, device IDs, household mapping, retention, joinability to a name); the 2,000 data points enumerated with PSYCHOGRAPHIC ones called out specifically as inferences about personality never stated, unverifiable and uncorrectable; the registration portals as the collection point, with the point that if a record came from a third party then any consent recorded against it is not the subject's; and recipient categories. Plus the entity question the three addresses raise: which entity holds the data, which holds the CA registration, given a UK domain appears in one policy.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: CORRECTION. The November 'failed' entry was another company's reply (see company_check). Proxima never answered the August letter. Follow-up sent in the same thread, adding the mailbox from its GDPR policy. Its opt-out page asks for a password.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `[named individual]@outlook.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Email the registered address and `privacypolicyqmventures@gmail.com` together.** Every privacy policy on their site names a different contact, so write to more than one. Ask for deletion, opt-out of sale and sharing, and a block on adding you again.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The "Opt out page" on their site asks for a password.** You cannot use it.
+- The address in their consumer policy is on a domain that no longer exists. Skip it.
+- They also trade as QM Ventures, and the policies use that name.
+- They sell to pharmaceutical and cannabis marketers. Ask by name about health, patient,
+  cannabis and Smart TV data.
 
 ## Verification
 

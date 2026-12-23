@@ -6006,9 +6006,9 @@
     "via": "reply"
   },
   "proxima_platform": {
-    "status": "failed",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "submitted",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "public_data_check": {
     "status": "submitted",
@@ -6229,9 +6229,9 @@
     "via": "reply"
   },
   "reality_media": {
-    "status": "unreachable",
-    "changed": "2026-09-02",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "reallygreatrate": {
     "status": "submitted",
@@ -8302,9 +8302,9 @@
     "via": "email"
   },
   "xcelerated_data": {
-    "status": "submitted",
-    "changed": "2026-08-31",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "xome": {
     "status": "submitted",
