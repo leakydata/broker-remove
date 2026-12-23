@@ -8,7 +8,7 @@
 ## Status
 
 - Current: `suppressed` (updated 2026-12-23)
-- Note: 2026-12-23: PhoneLookup.com support replied that the number is already unpublished, so no name, address or carrier is shown for it. Asked whether the data is deleted or only hidden, and whether the name is on any other number.
+- Note: 2026-12-23: Second reply says the number is not in the PhoneLookup.com database and nothing matches the name in the subject's town. The first reply had said it was already unpublished. Either way nothing is shown.
 
 ## Steps
 
@@ -23,6 +23,8 @@
 
 - **Their word is "unpublished".** That means the listing is hidden. It does not say the data was
   deleted, so ask.
+- Their first answer can be a template. Asked again, they checked the database and said the number
+  was not in it at all.
 - They answer about the number only. If you also asked about your name on other numbers, check
   that they answered that part.
 - The site shows a public list of live searches, so do not look your own number up first.

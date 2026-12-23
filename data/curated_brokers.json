@@ -16413,8 +16413,8 @@
       "name": "Nexxen Inc",
       "domain": "nexxen.com",
       "priority": 2,
-      "method": "email",
-      "optout_url": "",
+      "method": "web_form_captcha",
+      "optout_url": "https://nexxen.com/privacy-data-subject-rights-request/",
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
@@ -16430,7 +16430,8 @@
       "legal_name": null,
       "category": "adtech",
       "category_source": "site_classifier 2026-08-31",
-      "listing_basis": "state_register"
+      "listing_basis": "state_register",
+      "notes": "Requests go through a OneTrust form with a reCAPTCHA; the email address only points to it. One form per right (deletion, do not sell). Takes up to ten email addresses at once. The page passes a browser cookie ID into the embedded form."
     },
     {
       "id": "nfocus",
@@ -18441,7 +18442,7 @@
       "email_to": "support@phonebooks.com",
       "email_verified": false,
       "email_verified_by": "no_address_published",
-      "notes": "support@ replies that they DO NOT process privacy requests by email. Three web routes: /opt-out (the only one that does anything), /do-not-sell, and /privacy-rights - which is a funnel with no submit button that ends in an essay explaining why they will not delete. Opt-out is CAPTCHA-gated then email-verified, link expires in 24h, 3 days to take effect. They claim results are retrieved live from third-party providers rather than stored.",
+      "notes": "2026-12-23: the whole site, opt-out pages included, now redirects to spydialer.com. Use the SpyDialer entry. Before that: support@ replies that they DO NOT process privacy requests by email. Three web routes: /opt-out (the only one that does anything), /do-not-sell, and /privacy-rights - which is a funnel with no submit button that ends in an essay explaining why they will not delete. Opt-out is CAPTCHA-gated then email-verified, link expires in 24h, 3 days to take effect. They claim results are retrieved live from third-party providers rather than stored.",
       "email_verified_was": "broker_reply",
       "listing_basis": "third_party_directory"
     },
@@ -22817,7 +22818,7 @@
       "domain": "spydialer.com",
       "priority": 3,
       "method": "web_form",
-      "optout_url": "https://www.spydialer.com/optout.aspx",
+      "optout_url": "https://privacy.spydialer.com/optout",
       "needs_email_confirm": true,
       "optery_slug": "spydialer",
       "email_to": "info@spydialer.com",
@@ -22830,7 +22831,8 @@
       ],
       "category": "people_search",
       "category_source": "site_classifier 2026-08-31",
-      "listing_basis": "state_register"
+      "listing_basis": "state_register",
+      "notes": "The opt-out moved to privacy.spydialer.com and says it is for residents of states with a comprehensive privacy law. The mailbox refuses privacy requests. For everyone else the published phone line, 866-834-2579, is what remains. phonebooks.com now redirects here."
     },
     {
       "id": "spyfly",
@@ -27266,7 +27268,7 @@
       "email_verified": false,
       "email_verified_by": "no_address_published",
       "listing_basis": "unknown",
-      "notes": "contact@whoseno.com is published in the privacy policy (Section 8) but only as Cloudflare-obfuscated markup -- decoded out of the page, it hard-bounces 550 5.1.1 User doesn't exist. The site publishes no other email anywhere. || 2026-10-17: The /contact-us form is NOT CAPTCHA-gated and works -- submission relays by email from smtp@whoseno.com to a human at a personal Gmail address, who replied same-day. First reply said the submitted phone numbers weren't found; replied asking whether the name+DOB combination was also searched and requesting a forward-looking suppression on the current number only. Awaiting that reply.",
+      "notes": "contact@whoseno.com is published in the privacy policy (Section 8) but only as Cloudflare-obfuscated markup -- decoded out of the page, it hard-bounces 550 5.1.1 User doesn't exist. The site publishes no other email anywhere. || 2026-10-17: The /contact-us form is NOT CAPTCHA-gated and works -- submission relays by email from smtp@whoseno.com to a human at a personal Gmail address, who replied same-day. First reply said the submitted phone numbers weren't found; replied asking whether the name+DOB combination was also searched and requesting a forward-looking suppression on the current number only. 2026-12-23: answered. The name was searched, nothing matched, and the current number is suppressed for good.",
       "email_verified_was": "privacy_policy"
     },
     {

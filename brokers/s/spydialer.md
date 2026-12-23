@@ -1,6 +1,6 @@
 # SpyDialer
 
-- **Opt-out:** https://www.spydialer.com/optout.aspx
+- **Opt-out:** https://privacy.spydialer.com/optout
 - **Email:** info@spydialer.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** spydialer.com
@@ -8,33 +8,32 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-09-03)
-- Note: 2026-09-03 (§313): CAPTCHA AT STEP ONE, AND THE SITE IS OVER ITS CAPTCHA QUOTA. The opt-out wizard at spydialer.com/consumers/wizards.aspx asks for state, then a reCAPTCHA, before any identifier is entered. Not solved -- standing rule. The widget carries a Google notice on a clean load: 'This site is exceeding reCAPTCHA Enterprise free quota.' A site over quota can have verification degrade or fail, and if it fails the consumer is simply stopped with no way to tell whether the site or their own browser is at fault. SECOND ROUTE FOUND that avoids it entirely: their Do Not Sell notice offers PHONE (866) 834-2579 alongside the form -- queued for handoff, since a call is not something I can make. THIRD AND MOST IMPORTANT, their own notice states the opt-out DECAYS: 'we regularly receive new public records so even if you opt out, your publicly available information may appear in our data products again in the future. We recommend you periodically refresh your opt-out request.' That is deletion-without-suppression admitted in writing by the company, with the burden of repeating it placed on the consumer. They also frame honouring it for public-record data as done 'as a courtesy' under the publicly-available exemption -- the _DEFLECTIONS 3 shape, but unusually candid.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: 2026-12-23: The opt-out moved to privacy.spydialer.com and is offered only to residents of states with a comprehensive privacy law. The mailbox refuses privacy requests. The phone line 866-834-2579 is the only route left; optional call queued.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.spydialer.com/optout.aspx
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `info@spydialer.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **If your state has a comprehensive privacy law**, use the form:
+   <https://privacy.spydialer.com/optout>. It asks for your name, email and state.
+2. **If it does not**, the form says it is not meant for you. Never pick a state you do not live in.
+   Call the published line instead: 866-834-2579. Ask for an opt-out of your current phone number and
+   name as a courtesy.
+3. Do not email. The mailbox answers that it does not take privacy requests and points to the form.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The old addresses (`/optout.aspx`, `/consumers/wizards.aspx`) now redirect to the new form. The
+  reCAPTCHA that came first on the old one is gone.
+- **phonebooks.com is now SpyDialer.** Every page there redirects here, so there is one opt-out, not two.
+- Their own notice says a removed listing can come back when new public records arrive. Check again
+  in a few months.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Ask on the call when the listing goes away. The site is a public lookup, so checking your own number
+means searching for it there.
 
 ## Who they are, and how to reach them
 

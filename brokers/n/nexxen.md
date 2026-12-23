@@ -1,36 +1,42 @@
 # Nexxen Inc
 
 - **Email:** compliance@nexxen.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://nexxen.com/privacy-data-subject-rights-request/
+- **Method:** web_form_captcha — OneTrust form with a reCAPTCHA. The mailbox only points to it.
 - **Domain:** nexxen.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-11)
-- Note: REVERTED 2026-09-11 to manual_required, COMPLETING A CORRECTION I SAID WAS FINISHED AND WAS NOT. An adoption on 2026-08-30 overwrote a deliberate downgrade and set this row to submitted, where it has read ever since as though a request went in. It did not -- the company refused the email route, which is why the downgrade was made. _SILENT_FAILURES 434 recorded this for seventeen rows and claimed all seventeen were corrected; only seven were, and this is one of the ten that was left reading 'submitted' for another hour. A handoff item is open under this same id [form]. THE EVIDENCE THE ADOPTION ERASED, from 2026-08-30: 2026-08-30 PORTAL-GATED, and the reply contained the sharpest criticism of this project's own method that anyone has made. Nexxen's compliance specialist redirected to their DSR portal AND added: 'your initial request may have included personal data that we do not hold including name, address, email, date of birth, phone numbers, etc. Please do not send us personal data which we do not collect or process.' That is co
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: Two OneTrust forms filled in (deletion, do not sell), no cookie or device ID given. Waiting for the person to answer the affirmation and tick the reCAPTCHA.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `compliance@nexxen.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open the form: <https://nexxen.com/privacy-data-subject-rights-request/>. Pick your country and
+   state. States without a privacy law are accepted.
+2. Choose "Customer", then **one** request. They want a separate form for each, so send at least two:
+   "Delete your personal information" and "Do Not Sell/Share your personal information".
+3. Choose "Yourself". For Cookie Source choose "Enter cookie values manually" and leave the cookie
+   box empty. It is not marked as required.
+4. Put up to ten email addresses in the "Emails" box, separated by semicolons. Include old ones.
+   Leave the device ID box empty.
+5. Read the statement above "I affirm" (it includes a promise to cover their costs if the data is not
+   yours), answer it yourself, tick the reCAPTCHA and submit.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The page passes your browser's cookie ID into the form.** The form is embedded with that ID in its
+  address. To avoid sending it, open the embedded OneTrust form in its own tab without the
+  `cookies=` part.
+- Television viewing data is matched by the device ID of a Hisense TV. Nothing else finds it.
+- Emailing them does not work. The reply only points to this form.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Keep the OneTrust request number shown after you submit, and watch for a confirmation email.
 
 ## Who they are, and how to reach them
 

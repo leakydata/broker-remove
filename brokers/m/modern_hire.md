@@ -9,7 +9,7 @@
 
 - Current: `not_found` (updated 2026-12-23)
 - Reference: `990953`
-- Note: 2026-12-23: HireVue searched both platforms by five email addresses and the phone number, found no interview, assessment or applicant record, and closed the ticket. Older addresses sent for one more search the same morning.
+- Note: 2026-12-23: HireVue searched six older email addresses as well and again found no interview, assessment or applicant record. Ticket closed; nothing left to ask.
 
 ## Steps
 

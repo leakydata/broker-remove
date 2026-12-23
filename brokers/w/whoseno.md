@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-22: followed up in the same thread. Two questions from October were still open: whether the name was searched too, and whether they can keep a suppression entry.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: WhoseNo searched the name as well and found nothing linked to the subject. The current number is now suppressed, including after later data updates, and an empty October entry for it was blocked too. Older numbers left alone as asked.
 
 ## Steps
 
@@ -25,8 +25,11 @@
 - **Obfuscated contact addresses are unverified until tested.** This is now a recurring pattern across people-search sites (see `_SILENT_FAILURES.md` §627–§629): decoding a Cloudflare-protected email out of a privacy policy recovers a string someone once entered into a template, not a working route. Always send to it and check for a bounce before recording it as a real contact.
 - **CAPTCHA:** none — the `/contact-us` form submits cleanly.
 - **Commit-then-continue / controlled inputs:** none observed; a single message field is all the form has.
-- **A "not found" reply may only mean they searched the bare number.** Don't take a negative at face value until you've confirmed whether the name + DOB combination was also searched — ask explicitly.
+- **A "not found" reply may only mean they searched the bare number.** Don't take a negative at face value until you've confirmed whether the name + DOB combination was also searched — ask explicitly. They did run the name when asked, but they store no birth dates, so that
+  cannot be searched.
 
 ## Verification
 
-Re-run a search on whoseno.com for the subject's current and prior phone numbers after submitting the form, per their stated timeframe (not yet known — ask in the message).
+The reply is the check. Ask two things: was the name searched too, and is your number suppressed
+against later data updates. They confirmed both. Do not search your own number on the site: a lookup
+can create an empty entry for it, and they found one here.

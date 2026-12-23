@@ -8,10 +8,13 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-08-19)
-- Note: Two-step: support@ refuses privacy requests by email and issues a 24-hour single-use link to the opt-out form. Form fully staged; reCAPTCHA + Submit left for the human.
+- Current: `unreachable` (updated 2026-12-23)
+- Note: 2026-12-23: The site is gone. Every page, including the opt-out and the removal form, redirects to spydialer.com. Nothing left to submit here; SpyDialer is tracked on its own.
 
 ## Steps
+
+> **Retired.** Since at least 2026-12-23 the whole site redirects to spydialer.com. Use the
+> [SpyDialer playbook](../s/spydialer.md). What follows describes the old site.
 
 1. **Do not email.** `support@` replies: *"This email address
    is dedicated to customer service inquiries and is not intended for

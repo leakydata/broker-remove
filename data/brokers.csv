@@ -87,7 +87,7 @@ publicrecordsnow,PublicRecordsNow,publicrecordsnow.com,3,web_form,https://www.pu
 quantcast,Quantcast,quantcast.com,3,web_form,https://www.quantcast.com/privacy-choices/,dpo@quantcast.com,published,brokers/q/quantcast.md
 rehold,ReHold,rehold.com,3,unknown,,,none,brokers/r/rehold.md
 snov_io,Snov.io,snov.io,3,web_form,https://snov.io/do-not-sell-my-personal-information,v.budkevych@snov.io,filed,brokers/s/snov_io.md
-spydialer,SpyDialer,spydialer.com,3,web_form,https://www.spydialer.com/optout.aspx,info@spydialer.com,filed,brokers/s/spydialer.md
+spydialer,SpyDialer,spydialer.com,3,web_form,https://privacy.spydialer.com/optout,info@spydialer.com,filed,brokers/s/spydialer.md
 teads,Teads,privacy-policy.teads.com,3,web_form,https://privacy-policy.teads.com,dpo@teads.com,filed,brokers/t/teads.md
 uplead,UpLead,uplead.com,3,web_form_captcha,https://www.uplead.com/opt-out/,privacy@uplead.com,published,brokers/u/uplead.md
 ussearch,US Search,ussearch.com,3,web_form,https://www.ussearch.com/opt-out/,support@ussearch.com,none,brokers/u/ussearch.md
@@ -827,7 +827,7 @@ newyorkcourtrecords_us,Newyorkcourtrecords Us,newyorkcourtrecords.us,2,web_form,
 nexsales,Nexsales,rightleads.io,2,email,,privacy@nexsales.com,filed,brokers/n/nexsales.md
 nextroll,Nextroll,nextroll.com,2,web_form,https://app.adroll.com/optout,legal@nextroll.com,filed,brokers/n/nextroll.md
 nexxa,Nexxa,nexxagroup.com,2,email,,consumerchoice@nexxagroup.com,none,brokers/n/nexxa.md
-nexxen,Nexxen Inc,nexxen.com,2,email,,compliance@nexxen.com,filed,brokers/n/nexxen.md
+nexxen,Nexxen Inc,nexxen.com,2,web_form_captcha,https://nexxen.com/privacy-data-subject-rights-request/,compliance@nexxen.com,filed,brokers/n/nexxen.md
 nfocus,Nfocus,n-focus.com,2,email,,consumer@n-focus.com,published,brokers/n/nfocus.md
 nielsen,Nielsen,nielsen.com,2,web_form,https://sites.nielsen.com/legal/privacy-statement/exelate-privacy-policy/opt-in-opt-out/,privacy.department@nielsen.com,none,brokers/n/nielsen.md
 nimbus_ads,Nimbus (Ads by Nimbus),adsbynimbus.com,2,email,,privacy@nimbus.co,published,brokers/n/nimbus_ads.md

@@ -3162,8 +3162,8 @@
     "via": "reply"
   },
   "greenhouse_software": {
-    "status": "manual_required",
-    "changed": "2026-10-21",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "email",
     "supplemented": true
   },
@@ -5725,8 +5725,8 @@
     "via": "email"
   },
   "phonebooks_com": {
-    "status": "captcha_blocked",
-    "changed": "2026-08-19",
+    "status": "unreachable",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "phonecheck_pro": {
@@ -7078,8 +7078,8 @@
     "via": "web"
   },
   "spydialer": {
-    "status": "captcha_blocked",
-    "changed": "2026-09-03",
+    "status": "manual_required",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "spyfly": {
@@ -8207,8 +8207,8 @@
     "via": "reply"
   },
   "whoseno": {
-    "status": "acknowledged",
-    "changed": "2026-10-17",
+    "status": "suppressed",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "whoxy": {
