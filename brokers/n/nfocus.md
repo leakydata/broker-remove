@@ -21,10 +21,10 @@
 
 ## Gotchas
 
-**They decline on Pennsylvania grounds, and then act anyway.** The
+**They decline on [STATE] grounds, and then act anyway.** The
 reply opens with a clean statutory refusal:
 
-> *"the state of Pennsylvania does not yet have consumer privacy legislation in
+> *"the state of [STATE] does not yet have consumer privacy legislation in
 > place... We invite you to reach back out to us once the legislation has been
 > officially enacted."*
 
@@ -47,14 +47,14 @@ subject line. Re-check by writing to the same address and quoting it.
 
 ## The finding: a prior out-of-state address got the request honoured
 
-The paragraph that matters, immediately after the Pennsylvania refusal:
+The paragraph that matters, immediately after the [STATE] refusal:
 
-> *"As for your Maryland address: Based on the information you provided, we were
+> *"As for your [other state] address: Based on the information you provided, we were
 > unable to locate a matching record in our database. However, we have added your
 > name and address to our suppression list to help ensure your information is not
 > sold in the future."*
 
-**They refused the request as a Pennsylvania matter and granted it as a Maryland
+**They refused the request as a [STATE] matter and granted it as another state's
 one**, because a prior address in the letter put the request inside a state whose
 privacy law they recognise.
 
@@ -67,12 +67,12 @@ against old details get found. That is the stated reason and it is a good one.
 
 **This reply shows a second effect that was never designed for: the list can
 change which legal regime a broker applies.** N-Focus looked at an address in
-Maryland, decided it was a Maryland request, and acted.
+another state, decided it was that state's request, and acted.
 
 **State the observation carefully.** Coverage under these statutes turns on
 residency, not on address history, and a broker choosing to treat a former
 address as conferring rights is *their* decision rather than an entitlement to
-claim. So this is not a technique to assert — writing "I have rights in Maryland
+claim. So this is not a technique to assert — writing "I have rights in [other state]
 because I lived there" would be an overreach, and a false one if pressed.
 
 What it is: a reason to **keep listing every prior address in full**, including
@@ -90,10 +90,10 @@ it as a matter of course.
 
 ### What was not obtained
 
-The Pennsylvania-scoped part of the request — the full identifier set, hashed
+The [STATE]-scoped part of the request — the full identifier set, hashed
 forms, source and date of acquisition, categories of recipient — was declined
 along with the state. That refusal is legitimate and was accepted. The
-`not_found` status reflects the Maryland answer, which is a real negative plus a
+`not_found` status reflects the other-state answer, which is a real negative plus a
 real suppression, not a fob-off.
 
 ## Who they are, and how to reach them

@@ -36,7 +36,7 @@
    email fallback (see Gotchas).
 2. Go to `preferences.seamless.ai` — a **DataGrail** Privacy Request Center.
 3. Pick country **United States**, then state. The state picker defaults to
-   *Virginia*; change it. Pennsylvania is accepted and does not reduce the options.
+   *Virginia*; change it. [STATE] is accepted and does not reduce the options.
 4. Choose **Start Delete My Information/Opt-Out of the Sale or Sharing** — the
    broadest card.
 5. Fill first name, last name, email, phone. A phone number is required: *"please
@@ -52,10 +52,10 @@
 ## Gotchas
 
 - **The state picker silently defaults to Virginia.** Change it before anything
-  else; the choice is carried in the URL as `locationCode=US-PA` and shapes what
+  else; the choice is carried in the URL as `locationCode=<state>` and shapes what
   the form will accept.
-- **Pennsylvania is accepted here**, and all five request types remain available —
-  worth noting, because PA is the usual trigger for a jurisdiction refusal.
+- **[STATE] is accepted here**, and all five request types remain available —
+  worth noting, because [STATE] is the usual trigger for a jurisdiction refusal.
 - **Do not misstate the relationship to satisfy the dropdown.** "Other" is honest
   for a compiled record; "Business Contact" or "Customer" implies a relationship
   that does not exist.

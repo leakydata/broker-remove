@@ -23,7 +23,7 @@
 - Note: Backfilled - this playbook was missing despite the request having
   gone out (`validate.py` caught it as acted-on with no playbook). AmOne
   traced to its parent, QuinStreet Inc: QuinStreet's own web opt-out forms
-  exclude Pennsylvania from the state-of-residence dropdown, so a
+  exclude [STATE] from the state-of-residence dropdown, so a
   delete/opt-out/suppression request was emailed instead, to QuinStreet's
   privacy and appeals address, subject "Privacy request: delete, opt out of
   sale/sharing, and suppress - [FIRST LAST] (AmOne and all QuinStreet
@@ -46,7 +46,7 @@
 ## Gotchas
 
 - **The state-of-residence dropdown on AmOne's own opt-out form excludes
-  Pennsylvania** (and likely other states) - check the form before relying
+  [STATE]** (and likely other states) - check the form before relying
   on it; if your state isn't listed, go straight to the email route above.
 - **QuinStreet's compliance mailbox does not action email requests itself.**
   It replies with a "Confirmation of Delete Request" that reads like an

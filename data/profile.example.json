@@ -7,6 +7,7 @@
   "address": "",
   "city": "",
   "state": "",
+  "mask_state": false,
   "zip_code": "",
   "country_code": "",
   "unsubscribe_all": true,

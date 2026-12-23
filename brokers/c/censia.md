@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
-- Note: Statutory delete/opt-out request emailed, tailored to the broker's data category; awaiting reply.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-08-21: only a how-did-we-do survey for request 651703 arrived, so the ticket was closed, with no statement of the outcome.
 
 ## Steps
 

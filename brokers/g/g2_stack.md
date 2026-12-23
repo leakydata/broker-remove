@@ -9,7 +9,7 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: Filed "Delete my data" at legal.g2.com/privacy-request. It accepts Pennsylvania and its Turnstile check passed without interaction. The page returns to its menu with no success message; the proof is the verification email from request@datasubject.com. Clicked it: "We've verified your email", request sent to their privacy team.
+- Note: 2026-12-21: Filed "Delete my data" at legal.g2.com/privacy-request. It accepts [STATE] and its Turnstile check passed without interaction. The page returns to its menu with no success message; the proof is the verification email from request@datasubject.com. Clicked it: "We've verified your email", request sent to their privacy team.
 - Earlier: 2026-12-07: queued a handoff for the self-service form at legal.g2.com/privacy-request rather than sending a third identical email -- two tries at privacy@g2.com, 86 days apart, both got the same canned acknowledgement with no individual reply, so the mailbox reads as unmonitored rather than slow. Needs a human with a browser.
 - Note: 2026-11-23: the 2026-11-17 chase got the IDENTICAL auto-acknowledgement sent on the original 2026-08-23 letter, verbatim -- no individual reply either time, 86 days apart. Looks like an unmonitored mailbox (same pattern as Sharethrough's dataprotection+canned.response@); the self-service form at legal.g2.com/privacy-request is the fallback if a third email also goes unanswered.
 - Earlier: 2026-11-17 G2 privacy auto-acknowledged the 45-day chase (review pending; points to its self-service privacy portal).

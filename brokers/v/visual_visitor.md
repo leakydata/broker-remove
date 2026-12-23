@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-19)
-- Note: 2026-09-19, first contact. This product resolves anonymous website visitors from IP address to a company (and in some tiers a named individual). Letter adds a paragraph asking that any such inferred/resolved identification be treated as in scope even though it was never directly collected from me. Address sourced from an Optery-directory import; `email_verified_by` had been set to `"optery_directory"`, which only means a commercial directory listed the company, not that the mailbox was ever confirmed to accept mail -- three addresses from the same 2026-09-18 batch hard-bounced (see ct_company_directory.md, ibegin.md, native_american_netroots.md). Watch for a bounce on the next pass before treating this as delivered.
+- Current: `acknowledged` (updated 2026-12-23)
+- Reference: `218459`
+- Note: 2026-12-22 automatic receipt, ticket 218459. No outcome yet.
 
 ## Steps
 

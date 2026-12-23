@@ -67,7 +67,7 @@ the refresh is undone automatically. The letter asks for that confirmation
 explicitly rather than accepting a general "removed".
 
 **Multiple records are likely.** Several prior addresses sit in different
-Pennsylvania counties, which routinely produces unreconciled duplicates in voter
+[STATE] counties, which routinely produces unreconciled duplicates in voter
 files. The letter asks how many matched.
 
 ## Who they are, and how to reach them

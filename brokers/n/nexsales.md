@@ -7,21 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-20)
-- Note: Contact published is info@rightleads.io - a DIFFERENT BRAND from NexSales, which is itself a family signal. Asked that the request cover NexSales, RightLeads and any other entity the mailbox serves, and that they name the entities if separate controllers. B2B framing: professional record is still personal information, and the file is keyed to an employer rather than a home.
-- 2026-08-21: privacy@nexsales.com sent a boilerplate DSR-acknowledgement
-  asking for a government ID and any prior NexSales correspondence (there
-  was none — the letter went to RightLeads). Replied declining the ID
-  (CPRA proportionality) and asking whether NexSales/RightLeads are one
-  controller or two.
-- 2026-09-18: privacy@nexsales.com sent the **identical** boilerplate text
-  again, verbatim, character-for-character, including the same "please
-  share any prior NexSales correspondence" line — as if the 2026-08-21
-  reply had never been read. This reads as a canned autoresponder that
-  fires on any inbound message to the mailbox, not a person triaging
-  replies. Do not expect a third reply to land any better; a human
-  chasing this by phone or the state AG route (see below) is more likely
-  to work than another email round.
+- Current: `submitted` (updated 2026-12-23)
+- Note: Asked for ID by the same canned reply on 08-21 and 09-18. Declined; asked again 2026-12-22 to act on the details already supplied.
 
 ## Steps
 

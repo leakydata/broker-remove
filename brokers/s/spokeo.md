@@ -6,22 +6,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-20)
-- Note: Spokeo's own CA/filing discloses that the self-service opt-out
-  excludes Thatsthem.com, and separately states that its Customer Care route
-  (`legal@spokeo.com` or the methods at spokeo.com/contact) "will gladly
-  assist consumers with completing an opt out request for all of Spokeo's
-  public websites" — i.e. the filing itself claims the Customer Care route
-  reaches Thatsthem too. A 2026-10-11 letter to `legal@spokeo.com` asked
-  Spokeo to (1) say which of its six named properties the opt-out was
-  applied to, (2) confirm whether Thatsthem was actually included or
-  whether the carve-out survives even through Customer Care, and (3) say
-  what the suppression keys on. Only (2) has been answered so far, and not
-  by Spokeo: ThatsThem's own support desk (`support@thatsthem.zendesk.com`)
-  picked up the thread and removed the Thatsthem listing directly — see
-  `brokers/t/thatsthem.md`. Spokeo/legal@spokeo.com has not yet answered (1)
-  or (3) directly. Keep this open rather than assuming the rest of the
-  letter was absorbed into the Thatsthem reply.
+- Current: `suppressed` (updated 2026-12-23)
+- Reference: `gmail:1a0428106eea5212`
+- Note: 2026-09-01 written reply: the information was removed from display on Spokeo.com. Asked on 2026-12-22 (ticket 6649339) whether AnyWho, FreePeopleDirectory, PeopleWin and Family.me were cleared as well.
 
 ## Steps
 1. Spokeo needs a *profile URL*, not a name. Search first:
@@ -40,7 +27,7 @@
 - reCAPTCHA is on the submit step and cannot be automated. Pre-fill the form and hand off.
 - Spokeo states data may reappear as new public records are ingested — re-check quarterly.
 - Prior addresses in the result listing are a good identity signal: match them against
-  the phone area code (814 = central PA) rather than trusting the name alone.
+  the phone area code (the right region) rather than trusting the name alone.
 
 ## Who they are, and how to reach them
 

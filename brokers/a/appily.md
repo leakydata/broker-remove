@@ -15,7 +15,7 @@
 Covered by the EAB request — same privacy contact, same OneTrust forms. See
 **`eab.md`**, which carries the whole story.
 
-The short version: **the form cannot be completed from Pennsylvania.** Its State of
+The short version: **the form cannot be completed from [STATE].** Its State of
 Residence dropdown lists only states with comprehensive privacy statutes, and the
 type-ahead silently substitutes a different state rather than refusing. Do not
 submit it. Use the email thread and ask them to honour the request as company

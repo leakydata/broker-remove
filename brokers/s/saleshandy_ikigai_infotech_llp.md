@@ -6,12 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed privacy@saleshandy.com 2026-09-17. Cold-email sequencing tool
-  — used the B2B contact-enrichment variant, and flagged the mailbox/CRM
-  integration angle specifically (search a customer's connected mailbox for
-  the subject appearing as a saved contact or message recipient, separately
-  from any supplier feed). No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: no reply to the September or October letter, so a follow-up went out in the same thread.
 
 ## Steps
 

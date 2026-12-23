@@ -8,7 +8,7 @@
 ## Status
 
 - Current: `not_found` (updated 2026-08-19)
-- Note: Settled at the SOURCE rather than with the broker, because this site republishes exactly one dataset and nothing else: 'The provider information displayed on this site comes entirely from the official NPPES public data release published by CMS under the Freedom of Information Act.' NPPES is the federal NPI registry and it has a free public API, so the question of whether they hold anything is answerable without writing to them at all. Queried it across PA, MD and AL for the subject's name: five people, none of them him - different middle names, different cities, no address overlap. No NPPES record means no NPI Profile record. Recorded not_found on that basis, with the caveat that it holds only as long as their claim to republish nothing else is true. Two things NOT done, deliberately: their opt-out is keyed to a 10-digit NPI number, and there is a similarly-named provider in [TOWN], a city the subject has a prior address in - guessing that number would have removed a stranger's listing to no benefit.
+- Note: Settled at the SOURCE rather than with the broker, because this site republishes exactly one dataset and nothing else: 'The provider information displayed on this site comes entirely from the official NPPES public data release published by CMS under the Freedom of Information Act.' NPPES is the federal NPI registry and it has a free public API, so the question of whether they hold anything is answerable without writing to them at all. Queried it across [three states] for the subject's name: five people, none of them him - different middle names, different cities, no address overlap. No NPPES record means no NPI Profile record. Recorded not_found on that basis, with the caveat that it holds only as long as their claim to republish nothing else is true. Two things NOT done, deliberately: their opt-out is keyed to a 10-digit NPI number, and there is a similarly-named provider in [TOWN], a city the subject has a prior address in - guessing that number would have removed a stranger's listing to no benefit.
 
 ## Steps
 
@@ -24,7 +24,7 @@ A site that republishes exactly one dataset and nothing else has a checkable
 claim. NPPES is the federal NPI registry, it is public, and **it has a free API
 with no key**:
 
-    https://npiregistry.cms.hhs.gov/api/?version=2.1&first_name=X&last_name=Y&state=PA
+    https://npiregistry.cms.hhs.gov/api/?version=2.1&first_name=X&last_name=Y&state=[STATE]
 
 If the subject has no NPPES record, the republisher cannot hold one either. That
 is a stronger negative than anything the broker could send back, because it comes

@@ -8,15 +8,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-18)
-- Note: 2026-09-18 REPLY CONFIRMS THE PREDICTED GOTCHA. Lenso.ai's DPO replied that "searching by your name, surname or email address would not allow us to identify any images associated with you" -- the Face Search index is not keyed to those identifiers at all, only to a photograph. They explicitly do NOT require an account or a government ID, only "a clear photograph of you," submitted either via their opt-out form (https://lenso.ai/opt-out) or by replying with one. Declined to submit a photo through this automated pass -- a biometric submission is a bigger decision than the rest of the request and belongs to the subject to make deliberately, not by default. Replied saying so and closing the thread for now. **This needs the subject himself**: if he wants this pursued further, he has to decide whether to send a photo (via the opt-out form, not email, to avoid a plaintext image sitting in a mail thread) and is the only one who can make that call.
-- Note: Emailed contact@lenso.ai 2026-09-17 (they also publish a dedicated
-  opt-out page — see below, worth using directly on a re-check or follow-up).
-  Reverse image/facial search; asked about any indexed image or biometric
-  template rather than sending a photo, and cited CPRA 1798.121 (biometric as
-  sensitive personal information) alongside GDPR. Deliberately did NOT supply
-  a photograph to test the search — that would be handing over more than the
-  request requires. No reply yet.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: 2026-09-18 reply: it is a face-search index with no names. Only a photo could find a match, so this is the user's decision.
 
 ## Steps
 

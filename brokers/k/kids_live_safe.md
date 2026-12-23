@@ -27,7 +27,7 @@ No public listing to check. Awaiting reply as of 2026-08-18.
 ## A confirmation that names the record back
 
 > *"This email is to confirm that we have removed the public record information for
-> &lt;NAME&gt; of &lt;CITY&gt;, PA, age &lt;AGE&gt; from the search results of
+> &lt;NAME&gt; of &lt;CITY&gt;, [STATE], age &lt;AGE&gt; from the search results of
 > KidsLiveSafe.com."*
 
 Two things make this a strong artifact rather than a polite noise.

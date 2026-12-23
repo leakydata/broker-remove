@@ -38,8 +38,8 @@
   portable copy of the profile it built partly from Xverum data, surfacing
   two match keys worth sending on: the closed university `[EMAIL]` mailbox
   (present in the hireEZ-held profile despite being unusable for years), and
-  "Mechanicsburg, PA" as a recorded location distinct from the current
-  `[TOWN]`, PA address given in the original letter — a nil against the
+  a nearby town as a recorded location distinct from the current
+  `[TOWN]`, [STATE] address given in the original letter — a nil against the
   current town alone would not rule out a record keyed to Mechanicsburg.
 - 2026-10-12 reply, from an external DPO handling Xverum's privacy mail
   (tani@myedpo.com, cc privacy@xverum.us): confirmed Xverum "processes

@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-10-05)
-- Note: Statutory deletion/opt-out letter sent 2026-10-05 to support@adapt.io (on-domain, privacy_policy verified). Added B2B-specific asks: mailbox/CRM ingestion scope question, do-not-contribute-at-ingest, and a note that no work-pattern email exists to supply (former [PUBLIC ROLE], no other employer).
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: no reply to the September or October letter, so a follow-up went out in the same thread.
 
 ## Steps
 

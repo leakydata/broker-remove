@@ -1,29 +1,27 @@
 # UpLead
 
-- **Opt-out:** https://www.uplead.com/privacy/
-- **Email:** techteam@uplead.com (verified)
-- **Method:** web_form — Web form.
+- **Opt-out:** https://www.uplead.com/opt-out/
+- **Email:** privacy@uplead.com (from their privacy policy)
+- **Method:** web_form_captcha — short form with a reCAPTCHA box.
 - **Domain:** uplead.com
 - **Priority: 3.**
 
 ## Status
 
-- Current: `replied` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED: 72 days of silence since the metrics-unit question below. Sent a one-line chase restating it briefly and offering 'we don't break that number down' as a complete, closing answer.
-- Earlier: 2026-09-05 (§325): ASKED WHAT UNIT THEIR PUBLISHED METRIC IS IN. UpLead's 2024 CCPA table reports 4,063,777 deletion requests received, all complied with, 0 denied, median 15 days -- and ZERO for access, zero for sold/shared disclosure, zero for opt-out, zero for limit-sensitive. Four million individual consumers did not write to them. Offered the three readings (individual requests / records deleted / automated bulk signals counted per record) and pointed at Snov.io, which publishes the same table and resolves the ambiguity with one word: 'We also received 1,504,362 AUTOMATED deletion requests under Section 1798.105.' Made the point that §999.317 exists so the public can COMPARE businesses, which only works if the numbers share a unit -- as published, a reader comparing 4,063,777 with another broker's 213 access requests is comparing an ingested feed with letters people wrote. Also asked about the zeros: either those request types genuinely received nothing, or they arrive through a channel the table does not count, in which case the zeros understate what consumers asked for. Explicitly not an accusation -- publishing at all puts them ahead of most brokers and an inherited count is an ordinary reporting artefact. Exit offered: 'we do not break that number down' closes it.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-22 follow-up emailed in the existing thread; opt-out form also filled in and waiting on a robot box.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Open the opt-out page:** https://www.uplead.com/privacy/
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `[named individual]@uplead.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open the opt-out page, fill in name and email, tick the robot box, submit.
+2. Also write to `privacy@uplead.com` asking for deletion and suppression, and
+   list every email, phone and employer they may have filed you under.
 
 ## Gotchas
+
+**A letter to the registry's contact address went unanswered for four months.**
+That mailbox is a technical one. Use the privacy address or the form.
+
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

@@ -8,7 +8,7 @@
 ## Status
 
 - Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-22: followed up in the same thread. They confirmed receipt in September and promised to say when it was done, but had not written since. Asked whether it is finished and whether anything was found.
+- Note: 2026-12-22 reply: the deletion request is being processed and they will write when it is complete.
 
 ## Steps
 

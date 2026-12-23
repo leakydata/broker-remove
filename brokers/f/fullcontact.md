@@ -1,22 +1,28 @@
 # Fullcontact
 
-- **Email:** privacy@fullcontact.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://app.fullcontact.com/your-privacy-choices
+- **Email:** privacy@fullcontact.com (answers by pointing to the portal)
+- **Method:** web_form — emailed code per address.
 - **Domain:** fullcontact.com
 - **Priority: 1.**
 
 ## Status
 
-- Current: `submitted`
-- Note: Ticket 401647 opened 2026-08-31 01:38 via support@fullcontact.com autoresponder: 'Someone from our team will get back to you.' Receipt only, no outcome.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: Their reply sends every request to app.fullcontact.com/your-privacy-choices, open to all individuals. It emails a code to each address. Email typed in 2026-12-22, code not requested.
 
 ## Steps
 
-1. Email `info@namesandfacts.com` with name, DOB, phone, address and all email
-   aliases. **Do not go find your own listing URL for them first** — pushing back
-   on the URL precondition worked; they searched and removed on identifiers alone.
+1. Open the opt-out address. It is offered to all individuals, not only to
+   residents of certain states.
+2. Choose **Delete My Data**, then the country, then type an email address.
+3. Enter the code they email to that address. Repeat for each address you own:
+   records are keyed to the address verified.
+4. Do the same under **Do Not Sell or Share My Data**.
 
 ## Gotchas
+
+
 
 **Asks for the profile URL as a precondition to acting, rather than searching identifiers first.** This shifts the burden onto the requester to locate their own listing before the broker will remove it — worth pushing back on rather than complying by default, since providing the URL means visiting and cataloguing the exposure in more detail than a straightforward opt-out should require.
 

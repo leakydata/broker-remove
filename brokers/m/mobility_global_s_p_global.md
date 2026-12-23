@@ -7,35 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-22)
-- Reference: `gmail:1a0c4179b9fad43b`
-- Note: 9/22 (second round). They answered the direct-email ask with the
-  comment's content: "On September 10th, we requested a government issued ID
-  to verify your identity. On September 21st, we informed you that your
-  request has been closed because we did not receive your ID... To action your
-  request, you will need to resubmit the request into our webform and provide
-  a government issued ID." They also stated OneTrust needs no portal login to
-  read comments — contradicting the earlier read that a login was required;
-  the actual gate is the closed/ID-required status, not portal access. Replied
-  9/22 declining the government ID (per this project's hard rule) and pushing
-  back on proportionality specifically: this is a phone/email/address removal,
-  not a sensitive-data request, and CCPA/CPRA verification is supposed to scale
-  to the sensitivity and risk of the data, not default to the highest tier.
-  Offered a one-time email code or a knowledge-based check instead, and asked
-  them to confirm in writing if a government ID is genuinely their only
-  verification tier for a request of this kind. Awaiting reply; if they hold
-  firm, record as a genuine gov-ID-required refusal (not a portal/CAPTCHA
-  block) and close out at `failed` rather than keep escalating — per project
-  rules, never upload a government-issued ID.
-- Prior (9/21): OneTrust notice: "A comment has been added to your request
-  (Request ID: AV6KDQ7SS4)," link-only, portal login required to read the
-  comment content — the request itself (the detailed DPPA-fork letter below)
-  had gone unacknowledged since 8/29 until this. Rather than opening the
-  portal, emailed privacy@mobilityglobal.com directly 9/22 asking them to
-  state the comment's content by email, since this project does not use
-  browser/portal logins, and repeating the core ask (delete/opt-out/direct
-  third-parties/suppress) and the four email addresses for reference.
-- Prior (2026-08-29): Emailed privacy@mobilityglobal.com 2026-08-29 (CA registry 2026 only -- a new registrant, consistent with the rename). Automotive intelligence; the site states S&P Global Mobility is now Mobility Global. FIRST USE OF THE DPPA FORK IN A LETTER OF THIS KIND. (1) Asked whether any data held, received or derived originated -- directly or through an intermediary -- in STATE MOTOR VEHICLE RECORDS (title, registration, lienholder, driver licence). If it did, the Driver's Privacy Protection Act, 18 U.S.C. 2721 et seq., governs, and two things follow: which enumerated permissible use they rely on, and -- the valuable one -- SECTION 2721(c) REQUIRES A RESELLER OR REDISCLOSER TO KEEP FOR FIVE YEARS RECORDS IDENTIFYING EACH RECIPIENT AND THE PERMITTED PURPOSE, so asked for those records as they relate to me: who received it, when, for what purpose, with a named exemption required if they decline. That is an access-log ask with a federal statutory hook rather than a request for goodwill. If NOT from motor vehicle records, asked where instead -- dealer management systems, service and repair, warranty registrations, telematics, finance and lease, or purchased marketing files. (2) THE VEHICLE IS THE KEY, NOT THE NAME: files of this type are indexed by VIN and by the registrant's details AT THE TIME OF EACH TRANSACTION, which means old addresses; asked them to search all sixteen and to treat as in scope any record where I appear as registered owner, co-owner, lessee, service customer, warranty registrant or PRIOR owner, with the 154 scope limit stated. (3) THE RENAME GAP: asked for confirmation the request reaches records under the former name, predecessor entities in the same lineage including the historic vehicle-registration data business, and any copy retained by S&P Global post-separation -- and said if a copy sits with a company that is no longer theirs, just say so and I will write to them. (4) Derived attributes: in-market and purchase-intent scores, loyalty and defection propensity, estimated income and household composition, segment membership. NO VIN AND NO DRIVER'S LICENCE NUMBER SUPPLIED, with an offer to reconsider the VIN if genuinely necessary.
+- Current: `failed` (updated 2026-12-23)
+- Note: 2026-09-22 reply: closed the request because no government ID was sent. An ID is never sent; the request to reconsider on 2026-09-23 was not answered.
 
 ## Steps
 

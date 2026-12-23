@@ -18,7 +18,7 @@ Every point answered:
 (3) STANDING SUPPRESSION re-applied on subsequent ingestion, not a one-time removal, with the honest caveat that they cannot warrant capturing a record introduced under an identifier they do not currently hold.
 (4) RELATIVES AND ASSOCIATES ARE NOT REACHED -- stated plainly. Such entries are indexed under the OTHER person and processed independently; the entry carries only the name as it appears in the underlying public record. This is the exact question SearchQuarry left unanswered and that was re-asked of them today; InfoPay answered it directly and in the negative.
 (5) FCRA reconciled: not a consumer reporting agency, no product is a consumer report, nothing declined on that basis.
-(6) RESIDENCY STATED: Pennsylvania has no consumer privacy statute compelling this, and the cited CCPA provisions apply to California residents -- so they actioned it as a matter of published privacy policy and said so. That is exactly what the letter asked for: not the outcome alone but the BASIS.
+(6) RESIDENCY STATED: [STATE] has no consumer privacy statute compelling this, and the cited CCPA provisions apply to California residents -- so they actioned it as a matter of published privacy policy and said so. That is exactly what the letter asked for: not the outcome alone but the BASIS.
 (7) Opt-out recorded against the identifiers; any page carrying the name found in a future ingest will be removed and noindex applied.
 
 Recorded not_found on an unqualified nil return WITH forward suppression, which is the strongest form of it.

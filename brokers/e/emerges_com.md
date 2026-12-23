@@ -34,9 +34,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-05)
+- Current: `suppressed` (updated 2026-12-23)
 - Reference: `gmail:1a041c369d5cdf43`
-- Note: ANSWERED SUBSTANTIVELY 2026-09-05 by the proprietor, personally, twice. The question put to them was the one their cessation notice does not address: ceasing to SELL lists is not ceasing to HOLD them -- destroyed, retained, or transferred? The answer: 'because data could be relevant during a possible discovery process we are not permitted to destroy anything that could be considered evidence - our 25 years is secured in a vault so to speak.' That is RETAINED UNDER LITIGATION HOLD. First time in this project that a preservation obligation has been given as the reason data cannot be deleted, and it is a legitimate one: a duty to preserve evidence generally overrides a deletion request, so this is not a refusal and must not be recorded as one. Asked only that the vault stay a vault -- not queried, licensed, sampled or sold as part of the wind-down -- and did not ask them to breach the hold. They also revised their public cessation notice after the first exchange and are now asking directories to drop them. SEPARATE AND MORE IMPORTANT: they found the project's PUBLIC GITHUB REPO (the share.google link in their reply resolves to github.com/[PERSONAL]/broker-remove) and asked whether the one-person framing was true. Answered straight -- it is one person's project, the identity details are deliberately kept out and a gate enforces that before each commit. This is the first known case of a broker reading the repository. Flagged to the user.
+- Note: 2026-09-05 reply: it has stopped selling lists and keeps old records only under a legal hold.
 
 ## Steps
 

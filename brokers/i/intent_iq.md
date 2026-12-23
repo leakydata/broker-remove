@@ -17,7 +17,7 @@
   we have used the email addresses you provided below to hash them and delete
   them from our systems. Anyone to whom we have previously sold data will have
   that data replaced automatically in short order." Two things worth recording.
-  **First, the deflection-then-comply pattern**: they state plainly that PA has
+  **First, the deflection-then-comply pattern**: they state plainly that [STATE] has
   no applicable law and the request is not legally required, then do it anyway
   "to meet your request" — i.e. as a matter of policy. This is close to the
   ideal version of the fallback clause working: a company can assert the

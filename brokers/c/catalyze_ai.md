@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
-- Note: Statutory delete/opt-out request emailed, tailored to the broker's data category; awaiting reply.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: the follow-up bounced because the mailbox is full, which is temporary. Their state filing names a 'Do Not Sell My Info' button at the bottom of the website as the other route; try that next.
 
 ## Steps
 
@@ -19,6 +19,9 @@
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **2026-12-22: the privacy mailbox was full and bounced a follow-up.** Their state
+  filing names a "Do Not Sell My Info" button at the bottom of the website instead.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

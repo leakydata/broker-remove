@@ -158,7 +158,7 @@ Terms worth trying: `/data_privacy_center`, `/privacy-rights`, `/privacy-center`
 
 Aged Lead Store refuses email and directs consumers to six web forms. Their Data
 Deletion form has a **required** State field with a fixed 20-state dropdown.
-Pennsylvania is absent — so a PA resident **cannot submit it at all**.
+[STATE] is absent — so a [STATE] resident **cannot submit it at all**.
 
 Combined with the email refusal, a resident of roughly thirty states has no working
 self-service route. Their own page also contradicts itself: the prose lists 24
@@ -621,7 +621,7 @@ materially different thing to hold in writing than a disagreement about
 jurisdiction — and a much better piece of evidence if it ever goes to a regulator.
 
 The same shape works for the domestic version — *"your state has no comprehensive
-privacy law"* — which is true of Pennsylvania and equally beside the point. Ask
+privacy law"* — which is true of [STATE] and equally beside the point. Ask
 them to honour it as company policy and to state which basis they applied. See §3.
 
 ## 21. "We only process this on behalf of our clients"
@@ -704,7 +704,7 @@ One large advertising company's **only** published privacy contact is:
 
     FW_California_Consumers_CCPA_Data_Requests@...
 
-A consumer in Pennsylvania reading that address has been told, without anyone
+A consumer in [STATE] reading that address has been told, without anyone
 having to say it or defend it, that this channel is not for them. Most will not
 write. No refusal was issued, no position was taken, and nothing exists to
 complain about — which makes it more effective than an actual refusal and
@@ -876,7 +876,7 @@ They offer an appeal, and then close it off again:
 > may not receive a response."*
 
 **This is the hardest deflection in the project to argue with, because it is very
-probably correct.** Pennsylvania has no comprehensive consumer privacy statute. An
+probably correct.** [STATE] has no comprehensive consumer privacy statute. An
 appeal asking you to *"identify the specific law you believe applies"* is an
 invitation to lose on the merits, and losing formally is worse than not filing --
 it converts an open question into a documented refusal.
@@ -1560,7 +1560,7 @@ comprehensive privacy law, that instinct is exactly wrong.
 
 Here the voluntary route delivers sale, targeted advertising, profiling *and*
 database removal, to anyone. The statutory route delivers deletion to residents of
-covered states — which, for Pennsylvania, is nobody.
+covered states — which, for [STATE], is nobody.
 
 **Two practical consequences:**
 
@@ -1990,7 +1990,7 @@ AdeptID answered an emailed request by routing it to a form:
 > out the following form."*
 
 Opening the prefilled link produced a page that detected the requester's
-jurisdiction as "Pennsylvania, US" and then displayed one sentence and nothing
+jurisdiction as "[STATE], US" and then displayed one sentence and nothing
 else:
 
 > *"We have detected that you are attempting to submit a request from a
@@ -2028,7 +2028,7 @@ Say so in the reply rather than silently declining, because naming it is what
 turns a design flaw into something the company can fix:
 
 > The detected jurisdiction is a dropdown. I could set it to California and the
-> form would presumably open. I am not doing that — I am a Pennsylvania resident,
+> form would presumably open. I am not doing that — I am a [STATE] resident,
 > saying otherwise would be a lie, and a request obtained that way would be
 > worthless to both of us.
 
@@ -2117,7 +2117,7 @@ stop.
 
 ### Do not solve it by misdescribing your state
 
-The forms are open; nothing stops a Pennsylvania resident typing a California
+The forms are open; nothing stops a [STATE] resident typing a California
 address. Do not. It is a false statement made while asserting a legal right, and
 it makes the resulting deletion worthless — see §45.
 
@@ -2145,11 +2145,11 @@ refusal.
 
 ## §47 "Your state has no privacy law" — and what to do when it is true
 
-Pennsylvania has no comprehensive consumer privacy statute. So this refusal is
+[STATE] has no comprehensive consumer privacy statute. So this refusal is
 not a dodge, and treating it as one is both wrong and counterproductive:
 
 > *"At this time, while many states do have consumer privacy laws, the state of
-> Pennsylvania does not yet have consumer privacy legislation in place... We
+> [STATE] does not yet have consumer privacy legislation in place... We
 > invite you to reach back out to us once the legislation has been officially
 > enacted."*
 > — N-Focus, The Data Agency
@@ -2172,12 +2172,12 @@ list rather than fifty, because maintaining per-state carve-outs is more work
 than honouring everyone.
 
 **2. List every prior address, including out-of-state ones.** N-Focus refused
-the Pennsylvania request and, in the next paragraph, honoured it as a Maryland
-one — because a former Maryland address in the identifier list gave them a state
+the [STATE] request and, in the next paragraph, honoured it as another state's
+— because a former out-of-state address in the identifier list gave them a state
 they recognised, and they suppressed on that basis.
 
 **Do not assert this as an entitlement.** Coverage turns on residency, not
-address history, and "I have rights in Maryland because I used to live there"
+address history, and "I have rights in a state because I used to live there"
 would be an overreach that collapses the moment anyone pushes. The reusable
 lesson is narrower and purely practical: **never trim the address list for
 brevity.** A broker looking for a basis to act may find one in it. Most will
@@ -2856,13 +2856,13 @@ underneath is what makes it complete.
 ### While you are there: volunteer the weak fact
 
 Their fallback asks for **state of residence**, and the honest answer is often
-unhelpful — Pennsylvania has no comprehensive consumer privacy statute.
+unhelpful — [STATE] has no comprehensive consumer privacy statute.
 
 Say so first, plainly, rather than letting it surface later as a reason to
 decline:
 
-> *"Pennsylvania has no comprehensive consumer privacy statute. I am therefore not
-> claiming a Pennsylvania statutory right, and I will not pretend otherwise. I am
+> *"[STATE] has no comprehensive consumer privacy statute. I am therefore not
+> claiming a [STATE] statutory right, and I will not pretend otherwise. I am
 > asking you to honour this under the CCPA as amended to the extent it applies to
 > records you hold about me; and failing that, as a matter of your own published
 > privacy policy, which is not conditioned on my state of residence."*
@@ -3750,8 +3750,8 @@ CinqDI replied to a deletion request:
 > an error, please provide us with additional information confirming your state of
 > residency."
 
-The letter had given the current address in full, **Pennsylvania** included. Nothing
-about residency was unclear, and Pennsylvania genuinely has no comprehensive
+The letter had given the current address in full, **[STATE]** included. Nothing
+about residency was unclear, and [STATE] genuinely has no comprehensive
 consumer privacy statute — **their conclusion is correct**.
 
 So do not argue the law. Arguing it is the trap: it is a fight you lose on the

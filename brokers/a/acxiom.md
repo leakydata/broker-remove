@@ -35,7 +35,7 @@
   four outstanding asks (confirm the additional identifiers were searched,
   name what matched, confirm forward-looking suppression, confirm scope
   across product lines beyond the mailing-list product Ad Direct named
-  Acxiom as the source for), and added the fallback clause in case PA
+  Acxiom as the source for), and added the fallback clause in case [STATE]
   residency is contested. Still awaiting any reply at all.
 
 - **Opt-out:** https://www.acxiom.com/optout/  (isapps.acxiom.com/optout/optout.aspx redirects here)

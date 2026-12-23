@@ -89,7 +89,8 @@ A submitted form is `submitted`, never `confirmed`. Record with
 This is a public repository. Playbooks describe what a broker did, never who the
 user is: no names, addresses, towns, phone numbers, emails, birth date or age,
 employer, school or job title. Put anything the scanner cannot know (employer,
-school, role) in `sensitive_terms` in the profile.
+school, role) in `sensitive_terms` in the profile. Set `"mask_state": true` to
+have your home state masked in playbooks as well.
 
 ```bash
 bash scripts/gate.sh && git add -A && git commit

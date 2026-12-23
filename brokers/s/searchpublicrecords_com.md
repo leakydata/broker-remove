@@ -43,7 +43,7 @@ opt-out confirmation reads:
 record: a full name, a town, a state and an age.)
 
 The age was correct. **Bradford, Maine is not an address the subject has ever
-had** — not among sixteen prior addresses across PA, MD and AL. Either they
+had** — not among sixteen prior addresses across [three states]. Either they
 matched on name-plus-age and suppressed a different person of the same age with the same
 name, or their source data carries a wrong locality for the subject.
 

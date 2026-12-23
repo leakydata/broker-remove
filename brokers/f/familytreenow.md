@@ -51,7 +51,7 @@ Confirms at `privacy/privacyrightsconfirmation?success=True`.
 
 ## Refused on jurisdiction; the opt-out route is a different door
 
-The statutory "Right to Know" was refused because Pennsylvania has no comprehensive
+The statutory "Right to Know" was refused because [STATE] has no comprehensive
 consumer privacy law -- see `_DEFLECTIONS.md` §27 for the wording and for why
 appealing that is a bad trade. The refusal arrived in the same minute, in the same
 words, from TruePeopleSearch, FamilyTreeNow and PeopleSearchNow, which is the family
@@ -64,7 +64,7 @@ go. Submitting only the first step achieves nothing while looking like progress.
 
 ## The self-service door worked where the statutory one was refused
 
-The Right to Know submission was refused on jurisdiction -- Pennsylvania has no
+The Right to Know submission was refused on jurisdiction -- [STATE] has no
 comprehensive consumer privacy law (see `_DEFLECTIONS.md` §27). The self-service
 opt-out, which never asks what state you live in, went through the same afternoon.
 

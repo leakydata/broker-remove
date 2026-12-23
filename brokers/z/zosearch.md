@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-12)
-- Note: DELIVERED 2026-09-12, no bounce and no acknowledgement within the first hour. support@zosearch.com was Optery-published and accepted the message, which is the useful fact -- silence from a working address is a different state from a dead one. Nothing to chase yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: no reply to the September or October letter, so a follow-up went out in the same thread.
 
 ## Steps
 

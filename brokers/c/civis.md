@@ -83,7 +83,7 @@ resident of any other state the form is a dead end.
 
 Unlike some exclusions this one is legally coherent rather than careless: those
 sixteen states have comprehensive consumer privacy statutes and the others do not.
-But the practical effect is that a resident of, say, Pennsylvania has no form route
+But the practical effect is that a resident of, say, [STATE] has no form route
 at all, and the company will not process an emailed request without the form.
 
 **What to do:** do not misstate your residency to get past the gate. Keep the

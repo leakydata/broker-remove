@@ -7,41 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-14)
-- Reference: `gmail:1a0bb20784b3eba2`, `gmail:1a1c910a19c30e56`
-- 2026-11-13/14: PESI's reply to the "which of the four did you search"
-  question (below) was a new demand, not an answer: "To process each
-  request, please reply directly to this email from each of the email
-  addresses... This is necessary to protect against unauthorized or
-  erroneous requests." That's a real verification concern, but it can't be
-  completed from this channel — only one of the four addresses on the
-  original letter is reachable here; the other three belong to the same
-  person but aren't mailboxes this channel can send from. Replied explaining
-  that limitation, asserting ownership of all four addresses in one written
-  request, and offering an alternative (e.g. a one-time confirmation link to
-  each address) if they won't accept the assertion alone. **If PESI insists
-  on a literal reply-from-each-mailbox and won't take the alternative, the
-  only way to finish this one is for the account holder to send a one-line
-  reply to this thread from each of the other three addresses himself** —
-  flagged as a handoff rather than guessed at.
-- 2026-11-11: PESI's Data Protection Team (`dataprotectionteam@pesi.com` — confirms the PESI-parent-company theory below) replied on a separate thread, subject "Therapist.com Data Request": "We have completed our review and found no personally identifiable information (PII) associated with the subject of your request in our systems. If you have multiple email addresses, we do require you to submit a deletion request from each email address that you wish to have removed." The original 9/19 letter already listed all four addresses, so this reply's "no PII" almost certainly only covers whichever single address it searched — not a real `not_found`, since the search wasn't run on the keys actually supplied. Replied quoting the original letter and all four addresses, asking them to confirm which were searched and to check the other three rather than requiring four separate tickets. Awaiting that answer before treating this as resolved either way.
-- Note: 9/22 (third round): after the clarification that no account exists and this is a standalone privacy request, they acknowledged it correctly this time — "We are in receipt of your request, and will process your request as soon as possible... We will maintain a copy of your request as may be required by law." No completion yet; this is a bare acknowledgment, not a `confirmed`. Watch for the actual deletion/suppression answer on the next pass.
-- Prior (9/21), two identical auto-replies from
-  support@therapistdirectory.zendesk.com (subject prefixed `[PESI]` — the
-  parent company/CE-training platform behind Therapist.com). Both reframed
-  the request as **closing a customer account**: offered account deletion
-  (with a warning about losing purchase/attendance/certificate history),
-  removal from the promotional mailing list, or merging duplicate accounts —
-  none of which is a CCPA-style data deletion, and none acknowledged a
-  privacy-statute basis at all. This is the "delete your account" deflection,
-  distinct from the identity-verification and no-email-route deflections in
-  `_DEFLECTIONS.md` but the same shape: answer a narrower, easier request than
-  the one that was made. Replied 9/22 clarifying there is no account to close,
-  this is a statutory/policy privacy request independent of any account, and
-  asking them to process it as such. The underlying mailbox lands on Zendesk
-  (ticket ref `2Z2G9D-33GKR`), so expect a support-desk turnaround rather than
-  a dedicated privacy team.
-- Older note (9/19), for the letter that produced this reply: first contact. Standard consumer deletion/opt-out/suppression letter. Address sourced from an Optery-directory import; `email_verified_by` had been set to `"optery_directory"`, which only means a commercial directory listed the company, not that the mailbox was ever confirmed to accept mail -- three addresses from the same 2026-09-18 batch hard-bounced (see ct_company_directory.md, ibegin.md, native_american_netroots.md). Watch for a bounce on the next pass before treating this as delivered.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-09-22 reply: received and will be processed as soon as possible (inquiry 446524). Nothing since.
 
 ## Steps
 

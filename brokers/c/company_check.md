@@ -6,14 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed dpo@companycheck.co.uk 2026-09-17. UK company/director data
-  aggregator. The subject has no known UK directorship — the letter says so,
-  concedes that bare Companies House officer data is a public register and
-  not disputed, and scopes the actual ask to any personal detail added
-  *beyond* the bare register record (personal address vs. registered office,
-  phone number, or a data-matched profile linking him to unrelated entities).
-  Cited UK GDPR / DPA 2018 given the .co.uk domain. No reply yet.
+- Current: `failed` (updated 2026-12-23)
+- Note: 2026-09-17 reply (5337309): it does not delete UK company-register data and only hides a profile from search engines when given the page address. No such page is known.
 
 ## Steps
 

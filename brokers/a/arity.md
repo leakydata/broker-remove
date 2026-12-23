@@ -68,7 +68,7 @@ and read alone it means less than it appears to.
 
 ## The state field will lie to you
 
-See `_SILENT_FAILURES.md` §24. Pennsylvania **is** in their list. Setting the field
+See `_SILENT_FAILURES.md` §24. [STATE] **is** in their list. Setting the field
 programmatically produced "Arkansas" on submit. Click the option out of the
 dropdown and re-read the field before submitting.
 

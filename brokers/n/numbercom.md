@@ -6,8 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-12)
-- Note: Letter to privacy@TheNumber.com 2026-09-12. Phone-keyed service, so the eleven prior numbers are the request rather than context. Stated the reassignment limit explicitly: suppress the ASSOCIATION between a number and the subject, keyed to name and DOB, never the bare number -- whoever holds a reassigned number now did not ask for anything.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-19: follow-up sent in the same thread after no reply to the September letter.
 
 ## Steps
 

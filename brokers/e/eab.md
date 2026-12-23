@@ -13,7 +13,7 @@
   explicitly explained that the web form is CAPTCHA-gated and unusable) with
   a new OneTrust webform link and no acknowledgement of the accessibility
   point. This is the same shape already documented below (residency dropdown
-  silently resolving "Pennsylvania" to "Colorado", etc.) — a different link,
+  silently resolving "[STATE]" to "Colorado", etc.) — a different link,
   same CAPTCHA-gated form, same unaddressed objection. Not replying again
   immediately; the email thread already contains a complete, detailed
   statutory request and the accessibility objection on the record. If this
@@ -60,24 +60,24 @@ No public listing. Ask which properties held a record, whether the action is
 suppression against re-listing or one-time deletion, and what the acquisition
 source was.
 
-## Their form cannot be completed from Pennsylvania — and picks a state for you
+## Their form cannot be completed from [STATE] — and picks a state for you
 
 `Privacy@eab.com` replies with two OneTrust links, unlabelled. The first is branded
 **Appily** and carries a required **State of Residence** dropdown.
 
-**Pennsylvania is not in it.** The options are the states with comprehensive
+**[STATE] is not in it.** The options are the states with comprehensive
 consumer privacy statutes; the list runs Oregon straight to Rhode Island. There is
-nothing a Pennsylvania resident can honestly select, so the form cannot be
+nothing a [STATE] resident can honestly select, so the form cannot be
 submitted at all. That is the residency gate as a control rather than an argument —
 no reply to push back on, no position to quote, just a dropdown that has no row for
 you.
 
 **The part that turns an obstacle into a hazard:** the field is a type-ahead, and
-typing "Pennsylvania" **silently resolved to "Colorado"** and left it in the box. It
+typing "[STATE]" **silently resolved to "Colorado"** and left it in the box. It
 did not reject the entry. It did not say the state was unavailable.
 
 Somebody filling this at normal speed types their state, sees the box accept
-something, and submits — recording a Pennsylvania resident as a Colorado resident,
+something, and submits — recording a [STATE] resident as a Colorado resident,
 on a privacy request, under a notice saying the information is used to verify
 identity, where residence decides which statute applies. Nobody intended it and
 nobody would notice. Written up as `_SILENT_FAILURES.md` §20.
@@ -95,7 +95,7 @@ make that ask harder to refuse:
 - **Their own form carries a non-discrimination notice.** Declining a deletion
   request solely because of the state someone lives in sits oddly beside it, and
   quoting it back costs one sentence.
-- **Concede the statutory point first.** Pennsylvania has no comprehensive privacy
+- **Concede the statutory point first.** [STATE] has no comprehensive privacy
   law and pretending otherwise invites a correction rather than an answer. Ask for
   policy, not law, and ask them to say which they applied — see `_DEFLECTIONS.md`
   §20 and §23 for why a documented refusal beats an unanswered request.

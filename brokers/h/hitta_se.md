@@ -7,12 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed kundservice@hitta.se 2026-09-17. Swedish directory; sent the
-  standard letter but flagged up front that the subject is a US resident and
-  this may be an aggregation rather than a genuine local listing, asking for
-  removal under GDPR if applicable or as a matter of published policy
-  otherwise. No reply yet.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-09-17: automatic receipt only. It is a Swedish directory, so a listing is unlikely.
 
 ## Steps
 

@@ -14,7 +14,7 @@
   a set of media properties (including TeamUnify) as **Versant Media**, and
   named `privacy@versantmedia.com` as the request channel for CA/CO residents
   (or their authorized agents), with a portal for everyone else. Re-sent 9/22
-  to `privacy@versantmedia.com`, disclosing PA residency and invoking the
+  to `privacy@versantmedia.com`, disclosing [STATE] residency and invoking the
   fallback clause since the stated route is scoped to CA/CO. **This request is
   now tracked under `versant_media`** (see that file) — treat this row as
   closed/superseded rather than continuing to write to NBCUniversal.

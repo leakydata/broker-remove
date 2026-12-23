@@ -32,6 +32,12 @@ skips it, but nothing final was recorded. On 2026-12-22 a mailbox search of 96
 `replied` rows found more than 20 outcomes nobody had logged. Search the mailbox
 first; follow up only if there is no answer in it.
 
+A row whose last entry is inside the window is left out: it was written to
+recently and is waiting. Rows whose note mentions a reply without saying whose
+are included, because on 2026-12-22 most of those turned out to be our own words.
+Search the mailbox for the broker's domain before sending anything: of 138
+silent-looking rows that day, about 20 had an answer nobody had logged.
+
 Usage:  chase_queue.py [--as-of YYYY-MM-DD] [--limit N]
 
 It writes nothing and sends nothing. It prints a worklist.
@@ -102,11 +108,14 @@ def main():
             continue
         if due > today:
             continue
-        bucket, _ = classify(v)
-        if bucket != "uncorroborated":
-            last = max([(h.get("at") or "")[:10] for h in hist] or [first])
-            if (v.get("status") in ("acknowledged", "replied")
-                    and datetime.date.fromisoformat(last) + WINDOW <= today):
+        bucket, _ = classify(v, k)
+        last = max([(h.get("at") or "")[:10] for h in hist] or [first])
+        # Written to or updated inside the window: it is waiting, not silent.
+        # Without this a broker chased today is listed again tomorrow.
+        if datetime.date.fromisoformat(last) + WINDOW > today:
+            continue
+        if bucket not in ("uncorroborated", "attributed", "weak"):
+            if v.get("status") in ("acknowledged", "replied"):
                 promised.append((last, k, bi.get(k, {}).get("email_to") or "-"))
             continue
         b = bi.get(k, {})

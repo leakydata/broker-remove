@@ -89,7 +89,7 @@ rehold,ReHold,rehold.com,3,unknown,,,none,brokers/r/rehold.md
 snov_io,Snov.io,snov.io,3,web_form,https://snov.io/do-not-sell-my-personal-information,v.budkevych@snov.io,filed,brokers/s/snov_io.md
 spydialer,SpyDialer,spydialer.com,3,web_form,https://www.spydialer.com/optout.aspx,info@spydialer.com,filed,brokers/s/spydialer.md
 teads,Teads,privacy-policy.teads.com,3,web_form,https://privacy-policy.teads.com,dpo@teads.com,filed,brokers/t/teads.md
-uplead,UpLead,uplead.com,3,web_form,https://www.uplead.com/privacy/,techteam@uplead.com,filed,brokers/u/uplead.md
+uplead,UpLead,uplead.com,3,web_form_captcha,https://www.uplead.com/opt-out/,privacy@uplead.com,published,brokers/u/uplead.md
 ussearch,US Search,ussearch.com,3,web_form,https://www.ussearch.com/opt-out/,support@ussearch.com,none,brokers/u/ussearch.md
 veripages,Veripages,veripages.com,3,web_form,https://veripages.com/optout,support@veripages.com,delivered,brokers/v/veripages.md
 xverum,Xverum (Operia),xverum.com,3,web_form,https://www.xverum.com/dontusemydata/,privacy@xverum.us,published,brokers/x/xverum.md
@@ -388,7 +388,7 @@ datavant,Datavant,datavant.com,2,web_form,https://privacyportal.onetrust.com/web
 datax,"DataX, Ltd.",consumers.dataxltd.com,2,email,,usprivacy@equifax.com,filed,brokers/d/datax.md
 date_detective,Date Detective Inc,date-detective.app,2,email,,support@date-detective.app,none,brokers/d/date_detective.md
 datonics,Datonics LLC,datonics.com,2,email,,accounting@datonics.com,filed,brokers/d/datonics.md
-dealerx,Dealerx,dealerx.com,2,email,,privacy@dealerx.com,delivered,brokers/d/dealerx.md
+dealerx,Dealerx,dealerx.com,2,web_form_captcha,https://dealerx.com/privacy-options/,privacy@dealerx.com,delivered,brokers/d/dealerx.md
 dealfront_finland_oy,Dealfront Finland Oy,leadfeeder.com,2,email,,dpo@leadfeeder.com,filed,brokers/d/dealfront_finland_oy.md
 dealmachine,DealMachine,dealmachine.com,2,web_form,https://privacyrequest.dealmachine.com/remove,support@dealmachine.com,filed,brokers/d/dealmachine.md
 decide,Decide,decide.co,2,email,,privacy@decide.co,delivered,brokers/d/decide.md
@@ -397,7 +397,7 @@ deep_root,Deep Root,tunnldata.com,2,web_form,https://privacy.deeprootanalytics.c
 deep_root_analytics,"Deep Root Analytics, LLC",deeprootanalytics.com,2,email,,notice@deeprootanalytics.com,filed,brokers/d/deep_root_analytics.md
 deep_sync,Deep Sync,deepsync.com,2,web_form,https://privacy.deepsync.com/,legal@deepsync.com,filed,brokers/d/deep_sync.md
 deeptrace,Deeptrace Inc.,coresignal.com,2,email,,privacy@coresignal.com,filed,brokers/d/deeptrace.md
-definitive_healthcare,Definitive Healthcare,definitivehc.com,2,email,,populidrop@definitivehc.com,filed,brokers/d/definitive_healthcare.md
+definitive_healthcare,Definitive Healthcare,definitivehc.com,2,web_form_captcha,https://preferences.definitivehc.com/privacy,populidrop@definitivehc.com,filed,brokers/d/definitive_healthcare.md
 deimos_signals_pte,Deimos Signals Pte. Ltd.,deimos-signals.com,2,email,https://www.deimos-signals.com/privacy-center,legal@deimos-signals.com,published,brokers/d/deimos_signals_pte.md
 delaware_arrests,Delaware Arrests,dewarrants.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/d/delaware_arrests.md
 delawarearrests_org,Delaware Arrests,delawarearrests.org,2,unknown,,,none,brokers/d/delawarearrests_org.md
@@ -1233,7 +1233,7 @@ verisk_marketing_solutions,Verisk Marketing Solutions,marketing.verisk.com,2,ema
 vermont_arrests,Vermont Arrests,vtarrests.org,2,web_form,https://members.infotracer.com/removeMyData,privacy@infotracer.com,published,brokers/v/vermont_arrests.md
 vermontarrests_org,Vermont Arrests,vermontarrests.org,2,unknown,,,none,brokers/v/vermontarrests_org.md
 vermontcourtrecords_us,Vermontcourtrecords Us,vermontcourtrecords.us,2,web_form,https://vermontcourtrecords.us/optout/,privacy@courtrecords.us,none,brokers/v/vermontcourtrecords_us.md
-versant_media,Versant Media,versantmedia.com,2,email,,privacy@versantmedia.com,replied,brokers/v/versant_media.md
+versant_media,Versant Media,versantmedia.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/941b48f1-4637-4ecd-b01d-629494daf8b2/6d056e9f-08d3-433f-a209-afb06bb411c6,privacy@versantmedia.com,replied,brokers/v/versant_media.md
 versium,Versium,versium.com,2,web_form,https://versium.com/ccpa-opt-out,privacy@versium.com,filed,brokers/v/versium.md
 versium_analytics,"Versium Analytics, Inc.",versium.com,2,email,,privacy@versium.com,filed,brokers/v/versium_analytics.md
 verve_for_advertisers,Verve for Advertisers,jungroup.com,2,email,http://www.jungroup.com/ccpa,ccpa@jungroup.com,filed,brokers/v/verve_for_advertisers.md
@@ -1420,7 +1420,7 @@ flexera,Flexera,flexera.com,1,email,,dataprotectionteam@flexera.com,published,br
 foller_me,Foller Me,foller.me,1,unknown,,,none,brokers/f/foller_me.md
 freepeoplesearch_com,Freepeoplesearch Com,freepeoplesearch.com,1,unknown,,,none,brokers/f/freepeoplesearch_com.md
 freepeoplesearch_io,Freepeoplesearch Io,freepeoplesearch.io,1,email,,contact@freepeoplesearch.com,published,brokers/f/freepeoplesearch_io.md
-fullcontact,Fullcontact,fullcontact.com,1,email,,privacy@fullcontact.com,published,brokers/f/fullcontact.md
+fullcontact,Fullcontact,fullcontact.com,1,web_form,https://app.fullcontact.com/your-privacy-choices,privacy@fullcontact.com,published,brokers/f/fullcontact.md
 fullenrich,Fullenrich,fullenrich.com,1,email,,support@fullenrich.com,published,brokers/f/fullenrich.md
 furyforums_com,Furyforums Com,furyforums.com,1,email,,privacy@verticalscope.com,replied,brokers/f/furyforums_com.md
 geekadelphia,Geekadelphia,geekadelphia.com,1,unknown,,,none,brokers/g/geekadelphia.md

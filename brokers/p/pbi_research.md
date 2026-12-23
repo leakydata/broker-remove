@@ -80,7 +80,7 @@ delete them. The letter had already refused an SSN for exactly this reason.
 of: California"*, with the CCPA framing throughout — *"Consumer requests under the
 California Consumer Privacy Act are only available to California residents."*
 There is a dropdown for other states, but the request is built around a statute
-that does not reach a Pennsylvania resident.
+that does not reach a [STATE] resident.
 
 **There is no email route at all.** `CCPARequests@pbinfo.com` auto-replies:
 *"this email address cannot accept consumer privacy rights requests."* An address

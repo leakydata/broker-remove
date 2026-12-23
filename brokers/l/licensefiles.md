@@ -9,7 +9,7 @@
 ## Status
 
 - Current: `not_found` (updated 2026-08-18)
-- Note: Push-back worked: they went from 'send us a link' to actually running the search and attaching screenshots. 'The search on our website by your name and state (PA) does not reflect any records for [four name variants], [PERSONAL], PA.' SCOPED negative - their website, name+state only. Recorded as not_found WITH the scope attached, not as a blanket negative. Asked two narrow follow-ups: whether the website is the whole of what they hold or there is a licensed/bulk copy, and whether anything is keyed to a licence number, issuing board or business address rather than a name.
+- Note: Push-back worked: they went from 'send us a link' to actually running the search and attaching screenshots. 'The search on our website by your name and state ([STATE]) does not reflect any records for [four name variants], [PERSONAL], [STATE].' SCOPED negative - their website, name+state only. Recorded as not_found WITH the scope attached, not as a blanket negative. Asked two narrow follow-ups: whether the website is the whole of what they hold or there is a licensed/bulk copy, and whether anything is keyed to a licence number, issuing board or business address rather than a name.
 
 ## Steps
 

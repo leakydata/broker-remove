@@ -38,7 +38,7 @@ FamilyTreeNow's, and `/privacy-rights` presents the same form. Everything in
 
 - Select **"Right to Know"**, not "Right to Delete" — Delete renders no form.
 - Context: *"I have no direct relationship with the company"*.
-- The state dropdown lists **all 50 states including Pennsylvania**, despite the
+- The state dropdown lists **all 50 states including [STATE]**, despite the
   preamble implying only "covered" states qualify.
 
 Known family members so far: **TruePeopleSearch, FamilyTreeNow, PeopleSearchNow**.
@@ -63,7 +63,7 @@ chained sequence reported success on every step here while the form silently res
 
 ## Refused on jurisdiction; the opt-out route is a different door
 
-The statutory "Right to Know" was refused because Pennsylvania has no comprehensive
+The statutory "Right to Know" was refused because [STATE] has no comprehensive
 consumer privacy law -- see `_DEFLECTIONS.md` §27 for the wording and for why
 appealing that is a bad trade. The refusal arrived in the same minute, in the same
 words, from TruePeopleSearch, FamilyTreeNow and PeopleSearchNow, which is the family

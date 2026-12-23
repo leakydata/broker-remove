@@ -39,7 +39,7 @@ Success page: `privacyrightsconfirmation?success=True`.
 
 ## Gotchas
 - **An appeal is read by a person but uses the same rule.** Refused on 2026-10-16, about 13 hours after filing: they act only for residents of states whose privacy law covers their data.
-- Their state dropdown lists **all 50 states including Pennsylvania**, even though
+- Their state dropdown lists **all 50 states including [STATE]**, even though
   their email implies only "states with a consumer privacy law" qualify. Fill it in
   regardless of state.
 - They claim data "is not stored by us... retrieved from third-party data providers
@@ -96,7 +96,7 @@ the cost of the error is writing off a working route for three days.
 
 ## The self-service door worked where the statutory one was refused
 
-The Right to Know submission was refused on jurisdiction -- Pennsylvania has no
+The Right to Know submission was refused on jurisdiction -- [STATE] has no
 comprehensive consumer privacy law (see `_DEFLECTIONS.md` §27). The self-service
 opt-out, which never asks what state you live in, went through the same afternoon.
 

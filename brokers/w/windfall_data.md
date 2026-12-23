@@ -8,7 +8,7 @@
 ## Status
 
 - Current: `manual_required` (updated 2026-12-21)
-- Note: 2026-12-21: The webform in their policy (my.datasubject.com/AkrxLuYOww/60579) refuses Pennsylvania: "a jurisdiction that does not currently support privacy rights". The mailbox is declared unmonitored, so the toll-free line (800) 946-6710 is the only route left.
+- Note: 2026-12-21: The webform in their policy (my.datasubject.com/AkrxLuYOww/60579) refuses [STATE]: "a jurisdiction that does not currently support privacy rights". The mailbox is declared unmonitored, so the toll-free line (800) 946-6710 is the only route left.
 - Earlier: DECLARED_UNMONITORED, second instance after PureCars (SF 205). privacy@windfall.com replied 2026-08-31: 'Unfortunately, this email address is not being monitored to process consumer requests. If you want to exercise your consumer rights please visit our webform or try calling us at (800) 946-...'. Note the address I wrote to was privacy@windfalldata.com and the reply came from privacy@windfall.com -- so the mail was routed, read enough to autorespond, and the answering address disclaims monitoring. Queued for the webform, with the phone number as the alternative. Same shape as PureCars: the mailbox works and answers, and the company states nobody reads it.
 
 ## Steps

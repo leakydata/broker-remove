@@ -23,7 +23,7 @@
 **A `ccpa@` mailbox is a scope claim.** It tells a consumer outside California,
 without anyone having to say it or defend it, that the channel is not for them —
 and most will not write. See `_DEFLECTIONS.md` §23 and `freewheel.md`, where the
-same arrangement produced an accepted request from a Pennsylvania resident once it
+same arrangement produced an accepted request from a [STATE] resident once it
 was simply challenged in the opening paragraph.
 
 The move costs a paragraph: write anyway, say you are aware of the name, ask them

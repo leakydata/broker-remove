@@ -23,7 +23,12 @@ from paths import ROOT, state  # noqa: E402
 # things that only exist if the company produced them
 TICKET = re.compile(
     r"\b(?:ticket|case|ref(?:erence)?|request|confirmation|rma|sr|inc)\s*"
-    r"(?:number|no\.?|id|#)?\s*[:#]?\s*[A-Z0-9][A-Z0-9-]{4,}\b", re.I)
+    r"(?:number|no\.?|id|#)?\s*[:#]?\s*"
+    # The reference must contain a digit and must not be a date. Without this,
+    # "request emailed", "request arrived" and "including" all counted as ticket
+    # numbers, and our own outgoing letters scored as the company's reply. That
+    # kept silent brokers off the chase list (found 2026-12-22).
+    r"(?!20\d\d-\d\d)(?=[A-Z-]*\d)[A-Z0-9][A-Z0-9-]{4,}\b", re.I)
 # A REPLY THE COMPANY DEMONSTRABLY SENT. Every alternative here names the
 # other party or quotes them speaking, so none of it can match a note about
 # something WE did.
@@ -91,8 +96,15 @@ def _reply_evidence():
     return _EVIDENCE
 
 
+# Our own boilerplate that contains the word "reply" without anybody having
+# replied: the ledger-adoption note and "awaiting reply".
+OUR_WORDS = re.compile(
+    r"Adopted from the shared ledger:.*?relying on this\.|"
+    r"\bawait\w* (?:a |the |their )?reply\b|\bno reply\b", re.I | re.S)
+
+
 def classify(rec, bid=None):
-    note = rec.get("note") or ""
+    note = OUR_WORDS.sub(" ", rec.get("note") or "")
     refs = rec.get("refs") or rec.get("confirmation_ref") or ""
     hist = rec.get("history") or []
 

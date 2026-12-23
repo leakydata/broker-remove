@@ -122,10 +122,57 @@ def _derived_terms(p):
     return out
 
 
+_STATES = dict(zip(
+    "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO "
+    "MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split(),
+    "Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|"
+    "Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|"
+    "Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|"
+    "Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|"
+    "New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|"
+    "Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|"
+    "Virginia|Washington|West Virginia|Wisconsin|Wyoming".split("|")))
+_STATE_PATTERNS = None
+
+
+def _state_patterns():
+    """Patterns for the home state, or [] unless the profile asks for it.
+
+    Off by default: a Californian's playbooks have to say "California" on every
+    line about the CCPA. With "mask_state": true, "a <state> resident" and "the
+    form omits <state>" become [STATE], because hundreds of such asides add up
+    to where the person lives.
+    """
+    global _STATE_PATTERNS
+    if _STATE_PATTERNS is None:
+        _STATE_PATTERNS = []
+        p = json.loads(PROFILE.read_text()) if PROFILE.exists() else {}
+        name = _STATES.get(str(p.get("state") or "").strip().upper())
+        abbr = str(p.get("state") or "").strip().upper()
+        if p.get("mask_state") and name:
+            _STATE_PATTERNS = [
+                re.compile(rf"(?<!University of )\b{name}(?:ns?)?\b"
+                           rf"(?!,? *\d{{5}}| (?:Ave|State))"),
+                # Not "City, XX": that is a company's address.
+                re.compile(rf"(?<![A-Za-z.], )(?<![\w@.]){abbr}\b(?!,? *\d{{5}}|[/@]|\.\w)"),
+            ]
+    return _STATE_PATTERNS
+
+
+def mask_state(line):
+    """Mask the home state in one line of prose; leave company addresses alone."""
+    if "Registered address" in line:
+        return line
+    for pat in _state_patterns():
+        line = pat.sub("[STATE]", line)
+    return line
+
+
 def redact(text: str) -> str:
     """Replace every profile-derived literal with a typed placeholder."""
     if not text:
         return text
+    text = "\n".join(mask_state(x) for x in text.split("\n"))
     for t in _terms():
         if not t:
             continue
@@ -389,6 +436,15 @@ def scan_tracked():
                         continue
                     hits.append((f, i, t))
                     break
+    if _state_patterns():
+        for f in files:
+            if not (f.startswith("brokers/") and f.endswith(".md")):
+                continue
+            mine = None if own is None or f in new_files else own.get(f, set())
+            for i, line in enumerate(
+                    (ROOT / f).read_text(errors="replace").splitlines(), 1):
+                if (mine is None or i in mine) and mask_state(line) != line:
+                    hits.append((f, i, "home state"))
     return hits, scan_people(files, skip)
 
 

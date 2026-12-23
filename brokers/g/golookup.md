@@ -52,7 +52,7 @@ contact, not a business one, and will give the same answer every time.
   business.** Lucky2Media LLC (the former operator, per the court filing) may
   still run other people-search brands under other domains — this was not
   checked, because Daniel's Law is a New Jersey covered-persons statute and
-  this project does not invoke it on a PA resident's behalf (see CONTRIBUTING).
+  this project does not invoke it on a [STATE] resident's behalf (see CONTRIBUTING).
   If a near-identical site turns up later under a new domain with the same
   page structure, it's worth fingerprinting (per `_FAMILIES.md`'s
   shared-infrastructure method) before assuming it's unrelated.

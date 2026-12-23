@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-10)
-- Note: AUTO-REPLY FROM privacy@simiocloud.com, 2026-10-10, three minutes after the follow-up. Two things worth separating. FIRST, A CORRECTION TO THIS ROW'S OWN PLAYBOOK: the address was recorded here as 'unverified, may bounce'. It does not bounce -- it answers, instantly and automatically. SECOND, AND THE REASON TO KEEP THIS: the template contains a clear written commitment that is quotable for anyone else working from this playbook. 'Consumers, REGARDLESS OF THEIR STATE OF RESIDENCE, may opt-out of SimioCloud's database at any time and at no cost via our website', and doing so 'will prevent SimioCloud from selling your personal information, processing your personal information for targeted advertising or profiling, and will result in the REMOVAL of your personal information from SimioCloud's database'. That is an opt-out, a sale/sharing stop, a targeted-advertising stop, a profiling stop and a database removal, promised in one sentence to residents of every state -- exactly what a Pennsylvania resident cannot get from the deletion form, and it confirms the three-form reading recorded yesterday. WHAT IT DOES NOT DO is answer the follow-up. The template says the request 'was not submitted in the manner required', which misreads the email: the opt-out was already filed through the correct form and acknowledged, and the email asked about its SCOPE -- whether it reaches AudienceFirst Media and the inbound RMI Direct lists. An auto-responder cannot tell a question about a filed request from a misfiled request. The same template does end 'If you are emailing SimioCloud for other purposes, SimioCloud will review your email and respond as soon as reasonably possible', so the scope question is not necessarily lost. Treat as awaiting a human; do not re-file, and do not read the auto-reply as a refusal.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-10-09: opt-out form confirmed received. Its policy opens the opt-out to every state and removes the person from the database.
 
 ## Steps
 
@@ -59,7 +59,7 @@ everyone, not only residents of covered states.
 > **When a broker offers both a statutory route and a voluntary one, read the
 > voluntary one before assuming it is weaker.** Statutory forms are gated on
 > residency and scoped to the statute; a company-wide opt-out can be broader and
-> available to people the statute does not cover. For a Pennsylvania resident this
+> available to people the statute does not cover. For a [STATE] resident this
 > one is strictly better.
 
 Keep the autoreply — it is where that commitment is recorded.

@@ -683,19 +683,19 @@ function, which is precisely what a regulator complaint needs.
 
 An education-data company's privacy request form has a required **State of
 Residence** dropdown. Its options are only the states with comprehensive consumer
-privacy statutes: the list runs Oregon straight to Rhode Island. A Pennsylvania
+privacy statutes: the list runs Oregon straight to Rhode Island. A [STATE]
 resident has nothing to select, so the form cannot be submitted at all.
 
 That much is the residency gate in its most concrete form — not a policy argued in
 a reply, but a control that will not accept you (`_DEFLECTIONS.md` §3, §23).
 
-**The second half is worse.** The field is a type-ahead. Typing "Pennsylvania" did
+**The second half is worse.** The field is a type-ahead. Typing "[STATE]" did
 not reject the entry and did not say the state was unavailable. It silently
 resolved to **"Colorado"** and left that sitting in the box.
 
 Follow what that does to somebody filling the form at normal speed: they type their
 state, the box accepts *something*, they move on, they submit. The form now records
-a Pennsylvania resident as a Colorado resident — on a privacy request, under a
+a [STATE] resident as a Colorado resident — on a privacy request, under a
 notice saying the information is used to verify identity, where state of residence
 decides which statute is applied. Nobody intended it and nobody would notice.
 
@@ -918,7 +918,7 @@ perfectly on every ordinary text input -- puts the right text on screen and leav
 the widget's internal selection unset.
 
 The failure is not a blank field, which would be caught. On submit the widget
-**resolves to a different entry entirely**. Typing "Pennsylvania" into Arity's form
+**resolves to a different entry entirely**. Typing "[STATE]" into Arity's form
 this way produced **"Arkansas"** after submission. An earlier form produced
 "Colorado" from the same input. The substituted value is not adjacent
 alphabetically, not a prefix match, and not predictable -- it is whatever the
@@ -934,9 +934,9 @@ two characters to filter, screenshot, click the row, then screenshot again and r
 the field. Never `form_input` it, and never trust the value you see before submit.
 
 Note the diagnosis matters as much as the fix. The first time this happened it
-looked like "Pennsylvania is not in their list", which would have been a finding
-about the broker -- PA has no comprehensive privacy law, so it is entirely plausible
-a form would omit it. It was not that. Typing a single "P" showed Pennsylvania
+looked like "[STATE] is not in their list", which would have been a finding
+about the broker -- [STATE] has no comprehensive privacy law, so it is entirely plausible
+a form would omit it. It was not that. Typing a single "P" showed [STATE]
 present alongside Mississippi and New Hampshire. **A tool failure had been about to
 be recorded as a fact about the world.**
 
@@ -5790,7 +5790,7 @@ deflection is an answer: *we only honour requests from covered states.* It can b
 argued with, escalated, or pre-empted (ask them to honour it as company policy and
 to say in writing which basis they used). It is a position someone holds.
 
-A missing row is not a position. Nobody decided that a Pennsylvanian may not opt
+A missing row is not a position. Nobody decided that a [STATE] may not opt
 out of NewHomeownerListsUSA. Someone built pages for the states that generate legal
 exposure and stopped. The absence is invisible from the operator's side — no form
 arrives, no complaint arrives, no bounce arrives — and it is invisible from the
@@ -8829,8 +8829,8 @@ probably the most consequential disclosure this project has recorded:
 > **CA, CO, CT, DE, IA, IN, KY, MD, MT, NE, NH, NJ, OR, TN, TX, UT, VA, VT**"*
 
 Eighteen states. They correspond closely to the states that have enacted
-comprehensive consumer privacy legislation. **Pennsylvania is not among them**,
-because Pennsylvania has no such statute.
+comprehensive consumer privacy legislation. **[STATE] is not among them**,
+because [STATE] has no such statute.
 
 So this is not a company that complies with the state privacy laws. It is a company
 that has **withdrawn from the states that have them and carried on trading in the
@@ -8852,7 +8852,7 @@ overlap: 13 of 14
 ```
 
 That is the same line drawn twice by people looking at the same statute book. **The
-industry knows exactly where the borders are**, and both lists put Pennsylvania
+industry knows exactly where the borders are**, and both lists put [STATE]
 outside.
 
 ### What this actually means for a request from an unregulated state
@@ -8879,7 +8879,7 @@ not — it tells you who the company is.
 The response to a patchwork of state laws, for at least one broker, has been to
 **concentrate the trade in the people the laws do not cover.** A resident of a
 regulated state gets removed from ListMatch's dataset by geography. A resident of
-Pennsylvania stays in it, and is now marginally more valuable for being one of the
+[STATE] stays in it, and is now marginally more valuable for being one of the
 remaining ones.
 
 That is not a failure mode this file can fix, and it is not a criticism of the
@@ -9411,7 +9411,7 @@ need to guess.
 
 The portal is a **DataGrail** Privacy Request Center, which the repo has already
 run end to end at `brokers/s/seamless_ai.md`: state picker defaults to Virginia,
-Pennsylvania is accepted, and the flow terminates at an hCaptcha. So the handoff
+[STATE] is accepted, and the flow terminates at an hCaptcha. So the handoff
 note is precise rather than exploratory.
 
 One thing worth keeping from the reconnaissance, since the form will ask nothing
@@ -9674,7 +9674,7 @@ One more thing worth noting: the reply splits rights across two policies — a
 Product-and-Services policy for the CTV campaigns and a Website-and-Business
 Representative policy for people who deal with the agency — and conditions
 compliance on the requester being *"a California resident"*. The subject is a
-Pennsylvania resident. Another map drawn without him in it (§151).
+[STATE] resident. Another map drawn without him in it (§151).
 
 Related: §150, §151, §154.
 
@@ -14534,7 +14534,7 @@ Three separate things happen there, and the ordinary failure collapses all three
 one:
 
 **They declined a specific right on a stated ground.** Not "your request cannot be
-processed" — the *right to know*, on residency. I am a Pennsylvania resident with no
+processed" — the *right to know*, on residency. I am a [STATE] resident with no
 comprehensive state statute behind me, and I said so in my own letter. That reading is
 correct and I am not going to argue it.
 
@@ -15247,7 +15247,7 @@ these matched, or were only these used as suppression keys?*
 The second response adds:
 
     four more email addresses
-    six prior addresses  -- two PO boxes, and an address in Alabama from a long time ago
+    six prior addresses  -- two PO boxes, and an out-of-state address from a long time ago
     three prior telephone numbers
 
 **Those are exactly the identifiers a people-search lookup actually runs on.** Nobody
@@ -18758,7 +18758,7 @@ for the wrong shape of thing.
 Their two positions, stated across the exchange:
 
 - **On disclosure, strict.** *"Your question would be a component of a right to know request, which
-  we cannot provide where there's not an applicable legal obligation."* I am a Pennsylvania
+  we cannot provide where there's not an applicable legal obligation."* I am a [STATE]
   resident with no comprehensive state statute behind me. That is a correct reading and I am not
   going to argue a right I do not have.
 - **On action, generous.** *"MaxMind has historically provided deletion and opt-out rights to
@@ -19165,7 +19165,7 @@ list that could be misread as an error.
 Two cautions are compiled into the output rather than left to memory, because getting either wrong
 would mean accusing companies of breaches they have not committed:
 
-- **The subject is a Pennsylvania resident and PA has no comprehensive statute.** The 45-day period
+- **The subject is a [STATE] resident and [STATE] has no comprehensive statute.** The 45-day period
   is not a deadline this requester can enforce — it is the period the company would apply to a
   Californian, and which many have said in writing they apply to everyone. The tool says *"past the
   period"* and never *"in breach"*.
@@ -21051,7 +21051,7 @@ entries:
 > Island, Tennessee, Texas, Utah, Virginia, Washington (Health Data)
 
 Those are the states with comprehensive consumer privacy statutes. **The subject lives in
-Pennsylvania, which is not on the list**, and there is no "other" and no free-text field. Submitting
+[STATE], which is not on the list**, and there is no "other" and no free-text field. Submitting
 returns *"State or Province field is required."*
 
 The request cannot be **filed** — which is different from being declined, and worse, because a
@@ -21060,7 +21060,7 @@ decline is a decision someone made and can be argued with.
 ### The restriction attaches to access specifically
 
 Opt-out and deletion requests went through this same portal and were accepted. Only access asks for
-a state. That is coherent from Epsilon's side: Pennsylvania grants no access right, so none is owed.
+a state. That is coherent from Epsilon's side: [STATE] grants no access right, so none is owed.
 I am not disputing the law.
 
 But look at what it produces. **Access is the only request type that reports on content.** §304
@@ -21071,7 +21071,7 @@ can.
 
 So the dropdown's effect is precise and, I think, unintended:
 
-> **A Pennsylvania resident may direct Epsilon to act on their data, and may never learn what it
+> **A [STATE] resident may direct Epsilon to act on their data, and may never learn what it
 > was.**
 
 Every right that tells the company to *do* something is open. The single right that would tell the
@@ -21099,9 +21099,9 @@ convert a silent dead end into a stated one, and a stated no is a thing a person
 Lightcast's request centre and Epsilon's are both OneTrust-powered, both ask for a US state, and they
 do opposite things with it.
 
-- **Epsilon** (§314): 23 states offered, Pennsylvania absent, field required. The access request
+- **Epsilon** (§314): 23 states offered, [STATE] absent, field required. The access request
   cannot be filed.
-- **Lightcast**: a free-text autocomplete. Type "Penn" and Pennsylvania appears. The request proceeds
+- **Lightcast**: a free-text autocomplete. Type "Penn" and [STATE] appears. The request proceeds
   normally.
 
 Same vendor, same field, same country. **The exclusion in §314 is a configuration choice, not a
@@ -22063,21 +22063,21 @@ reason this entry exists at all.
 ## §333 — a form that offers one right, and takes only the identifiers least likely to match
 
 InfutorData's privacy centre is Securiti-powered and, unlike Epsilon's (§314), **accepts
-Pennsylvania.** The request went through and the email verification confirmed:
+[STATE].** The request went through and the email verification confirmed:
 *"Your request is being processed."*
 
 Two things about it are worth recording anyway.
 
 ### One right on offer
 
-Having selected United States and Pennsylvania, the Request Type control showed **exactly one
+Having selected United States and [STATE], the Request Type control showed **exactly one
 option**: *Do not Sell or Share (Opt-out)*. No deletion. No access.
 
 That is §314's shape rotated ninety degrees. There, a right existed and the state list excluded the
 consumer. Here the state is accepted and **the right itself is absent from the menu.**
 
 I put it to them as a question rather than a finding, because from outside the two explanations are
-indistinguishable: the form may vary by state, showing a Pennsylvania resident only the right the
+indistinguishable: the form may vary by state, showing a [STATE] resident only the right the
 state guarantees; or opt-out may be the only right offered through that channel to anyone.
 
 Either way the effect on the consumer is the same and is worth naming: **a single button and no
@@ -22280,7 +22280,7 @@ InfutorData, replying to the follow-up §333 sent by email:
 They then name what the proper channels handle: *"right to be deleted, right to opt-out, right to
 access."*
 
-Set that against §333. Their online form, with Pennsylvania selected, offered **exactly one** request
+Set that against §333. Their online form, with [STATE] selected, offered **exactly one** request
 type: *Do not Sell or Share*. No deletion. No access.
 
 So the position is:
@@ -22355,7 +22355,7 @@ needed for that, because I am not asking to see what comes back** — only that 
 ## §340 — a form that completes and never transmits
 
 Datasys' Privacy Rights Center is a four-step wizard, and it is well built for three of them:
-request type, relationship to the data subject, then a full identity panel with **Pennsylvania in the
+request type, relationship to the data subject, then a full identity panel with **[STATE] in the
 state list**.
 
 Step 4 of 4 shows a button labelled **Next**.
@@ -22407,7 +22407,7 @@ Reported to their published contact with the full request attached, since the fo
 After twenty-odd portals this week, Lob's is the one worth describing as a model.
 
 **It pre-selects the state.** Country of residence and State of residence arrive already set to United
-States / Pennsylvania. Compare §314, where a Pennsylvania resident hunts a 23-entry dropdown for a
+States / [STATE]. Compare §314, where a [STATE] resident hunts a 23-entry dropdown for a
 state that is not in it, and §333, where the state is accepted but only one right is on offer.
 
 **All four rights are offered to that resident** — Access, Deletion, Transfer, Update Inaccuracies.
@@ -22500,7 +22500,7 @@ iLeads' request form opens:
 > *"If you are a resident of **California** and you would like to exercise your rights under the
 > California Consumer Privacy Act…"*
 
-The State dropdown underneath carries **all fifty states**, and accepted Pennsylvania without
+The State dropdown underneath carries **all fifty states**, and accepted [STATE] without
 complaint. The request went through and returned *"Thank you for your message. It has been sent."*
 
 That is §314 turned inside out. There, the prose was neutral and **the dropdown excluded the
@@ -22512,7 +22512,7 @@ statute sees "if you are a resident of California", concludes the form is not fo
 scrolls to discover that their state is in the list and the form will take it.
 
 **The heading is the gate.** No validation rejected me; the only thing standing between a
-Pennsylvania resident and this form is a sentence that says, inaccurately, that it is for someone
+[STATE] resident and this form is a sentence that says, inaccurately, that it is for someone
 else.
 
 ### And it takes all four rights at once
@@ -22566,7 +22566,7 @@ Then, before committing, I read the tracker row.
   was our note to California before we pulled out."*
 
 Every question I had just staged was **already answered**, and the answers were better than my
-questions. The eighteen-state list I was about to ask him to confirm as evidence that Pennsylvania
+questions. The eighteen-state list I was about to ask him to confirm as evidence that [STATE]
 data is still traded is, in his words, a note written *to California* before they withdrew from it.
 My reading of it was wrong, and he had already told me so three days ago.
 
@@ -22862,7 +22862,7 @@ reCAPTCHA. Cookie banner rejected.
 
 ### And three admissions on that page are more candid than anything else this week
 
-**The residence gate is in the prose, and it is explicit.** Nineteen states are listed, Pennsylvania
+**The residence gate is in the prose, and it is explicit.** Nineteen states are listed, [STATE]
 is not one, and the page says the rights *"are only available to you if you are a resident of such
 jurisdictions."* No hidden dropdown, no silent rejection (§314, §343) — just a statement.
 
@@ -22902,8 +22902,8 @@ What it does right:
 - **It detects the jurisdiction and says so.** "We've automatically detected your
   jurisdiction. Since privacy rights differ based on where you live, please verify
   that this is accurate," with the detected value in a dropdown you can correct. It
-  offered Pennsylvania, US and then offered a Pennsylvania resident seven rights,
-  including deletion and opt-out. Pennsylvania has no comprehensive privacy statute.
+  offered [STATE], US and then offered a [STATE] resident seven rights,
+  including deletion and opt-out. [STATE] has no comprehensive privacy statute.
   Most portals ask for your state and then use the answer to decide how little to do
   (§137, §213). This one asks for your state and then does not use the answer to
   narrow anything.
@@ -23309,7 +23309,7 @@ changed today, so I ran the scaffolder. It builds each page from the tracker not
 The page it produced for AddressSearch contained this, in a file git was about to
 publish:
 
-> Addresses submitted: [PERSONAL] [PERSONAL] PA; <seven street addresses>
+> Addresses submitted: [PERSONAL] [PERSONAL] [STATE]; <seven street addresses>
 > [TOWN]; <one> [TOWN]; <two> [TOWN]; …
 
 The current address was redacted. **Thirteen prior street addresses were not.**
@@ -23497,8 +23497,8 @@ working it properly meant not sending to it.
   reverses the word order and pulls in unrelated Las Vegas municipal staff.
   Exactly one row is an exact-name match: a temporary events worker in NSHE
   Administration, $6,904, 2025.
-  The subject is a Pennsylvania resident whose entire address and employment
-  history is PA, MD and AL and who has never been a Nevada public employee. **That
+  The subject is a [STATE] resident whose entire address and employment
+  history is [three states] and who has never been a Nevada public employee. **That
   row is a stranger.**
 - **The route is off-domain and unverified.** `info@nevadapolicy.org` appears
   nowhere on `transparentnevada.com`, and the row's own note already warned to
@@ -25150,7 +25150,7 @@ they are not asking. It would answer honestly and change nothing.
 
 SECOND, THE SUBJECT'S OWN STATE SITE HAS NO PORTAL AT ALL.
 pennsylvaniaarrests.org is one of the twenty-seven 404s. The site publishing
-Pennsylvania arrest records offers a Pennsylvanian a privacy policy and nothing
+[STATE] arrest records offers a [STATE] a privacy policy and nothing
 else. Which state you live in determines whether the operator has bothered to
 deploy a form, and there is no pattern to it beyond that.
 
@@ -25657,7 +25657,7 @@ They were not unevidenced. Every one quotes the company's own words:
     "we have checked our systems and we have deleted all your data.
      Additionally, we have added your IDs to an exclusion list"
     "We have deleted any information we had about you. We agree not to..."
-    "we LOCATED TWO RECORDS associated with your name and prior Pennsylvania
+    "we LOCATED TWO RECORDS associated with your name and prior [STATE]
      addresses"
     four completion emails, two opt-out and two deletion, confirmed separately
 
@@ -25765,7 +25765,7 @@ statuses again surfaced two `not_found` rows scored as resting on a send and
 nothing else. Reading them showed something the instrument had no category for.
 
   - free_people_directory: their site was SEARCHED. The subject's name,
-    filtered to Pennsylvania, returns 54 reports; filtered to his own city it
+    filtered to [STATE], returns 54 reports; filtered to his own city it
     returns "No Result", and the same for every other city he has lived in.
   - npi_profile: the site republishes exactly one dataset, the federal NPPES
     release. So the question was settled AT THE SOURCE — the public API was
@@ -26080,7 +26080,7 @@ ONE THING WORTH COPYING FROM THEM: the portal publishes state-specific pages
 for nineteen states AND an "Other" page for everyone else. Most companies in
 this project either restrict to California or silently exclude non-covered
 states (§151, §312, and Civis's Google Form which lists sixteen states and
-strands a Pennsylvanian on page one). An explicit "Other" route is the right
+strands a [STATE] on page one). An explicit "Other" route is the right
 design. It is just wired to a form that cannot send.
 
 ## 407. Twenty-two items looked stale; three were
@@ -26457,7 +26457,7 @@ ONE THING WORTH KEEPING, from SpyDialer's page and better than most:
 
 Most of this file's residency findings run the other way — forms that restrict
 to California, dropdowns with sixteen states and no seventeenth, Civis's Google
-Form that strands a Pennsylvanian on page one (§151, §312). A company saying
+Form that strands a [STATE] on page one (§151, §312). A company saying
 plainly that it does not care which state you live in deserves the same
 attention as the ones that do.
 
@@ -26810,7 +26810,7 @@ information has successfully been removed" and no other verification exists.
 The re-check ran. Both lookups returned "no results" — which looked like
 success until the control.
 
-    surname SMITH, Pennsylvania      no results, 1406 chars
+    surname SMITH, [STATE]      no results, 1406 chars
     a nonsense surname               no results, 1408 chars
     the subject                      no results, 1425 chars
 
@@ -27494,13 +27494,13 @@ hold the cookie.
 **Three other things from the same two days, each short.**
 
 **CinqDI: an eligibility gate is a claim about obligation, not capability.**
-Refused on 26 August because Pennsylvania has no comprehensive privacy statute —
+Refused on 26 August because [STATE] has no comprehensive privacy statute —
 correct on the stated facts, and the reply said so rather than arguing. It
 invoked instead the clause the original letter had carried all along for exactly
 this answer: honour it as a matter of published policy, and *an explicit no is a
 complete answer*. Fifteen days later they searched and returned a nil, with no
 mention of residency. Reusable on every register-sourced broker that refuses a
-Pennsylvania resident on eligibility grounds. Rooftop Digital showed the same
+[STATE] resident on eligibility grounds. Rooftop Digital showed the same
 shape on the same day from a different starting point — an initial refusal on
 identity-verification grounds, then a nil **plus an unprompted suppression
 entry**: *"we have suppressed your email from future mailings."*
@@ -28300,12 +28300,12 @@ whose locations include the subject's own city.
 to decide it.** The captured excerpt reads:
 
 > *"[name] — Bradford, ME — [AGE] Years Old — Locations Include: Bradford, ME ·
-> [TOWN] · [subject's own city], PA · Lehi, U…"*
+> [TOWN] · [subject's own city], [STATE] · Lehi, U…"*
 
 The third town is the subject's own city, which is what tripped the locality
 test. Bradford Maine is not, and earlier analysis of the same-named cluster on
 Radaris identified a Bradford ME man of the same name [same age] and a Shermans
-Dale PA one (deceased) as **not** the subject. Age separates nothing — the subject's is
+Dale [STATE] one (deceased) as **not** the subject. Age separates nothing — the subject's is
 close to it. §409 exists precisely because a name and a town were once enough to record a
 listing that was not there, and the same restraint applies in the other
 direction.
@@ -28313,7 +28313,7 @@ direction.
 The page cannot be re-read: `truthfinder.com` now returns a Cloudflare *"Just a
 moment"* 403 to a scripted fetch. So it is queued with a test that actually
 decides it. **The subject's address history is the discriminator** — sixteen
-addresses, nearly all in one narrow band of Pennsylvania. Several of [TOWN],
+addresses, nearly all in one narrow band of [STATE]. Several of [TOWN],
 [TOWN], [TOWN], [TOWN], [TOWN], [TOWN],
 [TOWN] or [TOWN] means it is him. His own city plus [TOWN]
 amid Maine, Utah and Indiana means it is not.
@@ -28369,7 +28369,7 @@ the limitation travels with the output instead of living in my prose.
 same `/results/?firstName=…` shape as TruthFinder — and that path answers:
 
 > *"Verified Name Match — [name], [AGE] years old — Locations: Bradford, ME ·
-> [TOWN] · [subject's own city], PA · Lehi, U…"*
+> [TOWN] · [subject's own city], [STATE] · Lehi, U…"*
 
 The same cluster TruthFinder publishes. **A 404 reads as "no such page", so this
 row sat unverifiable while appearing merely absent** — the most comfortable of
@@ -28818,7 +28818,7 @@ Asked, with (a) *nothing anywhere* offered as a one-line close and (b) *nothing
 in our own database, client records not in scope* offered as equally acceptable.
 Raised FCRA §609 conditionally — a file disclosure would settle it definitively,
 and "no file exists" under FCRA is far stronger than a nil under a statute that
-may not cover a Pennsylvania resident at all — with an explicit invitation to
+may not cover a [STATE] resident at all — with an explicit invitation to
 disregard that paragraph if they are not a consumer reporting agency.
 
 **The result is mostly reassuring and that is worth saying.** One under-scoped
@@ -29321,7 +29321,7 @@ contents are the whole point.
 **B2B prospecting** needed the carve-out pre-empted rather than argued after the
 fact. The business-contact exemption **sunset on 1 January 2023** under the CPRA,
 and saying so up front stops a B2B classification being used as a conversation
-ender — while being explicit that a Pennsylvania resident claims no California
+ender — while being explicit that a [STATE] resident claims no California
 right personally, and inviting them to name the basis they apply if they conclude
 none obliges them. It then asks the four things only a prospecting business can
 answer, including the one with the sharpest everyday effect: **do you hold a
@@ -30213,7 +30213,7 @@ only facts that would make it work.
 **What went in instead.** The four asks, the non-customer framing — their "I am
 a(n)" dropdown assumes you are a customer, and "Other" is the only honest
 option for the people a data-broker registration actually concerns — the
-Pennsylvania disclosure, and an explicit request that they **email me to collect
+[STATE] disclosure, and an explicit request that they **email me to collect
 the identifiers**, with the CleanTalk rejection quoted to them as a defect
 report rather than a complaint. Submission confirmed: entry_id=1938911.
 
@@ -30301,7 +30301,7 @@ unattempted submit was a request not made, filed instead as a chore for someone
 else.
 
 **One thing the page also gave up for free.** SimioCloud runs three forms, and
-which one a Pennsylvania resident should use is not obvious. `/optout/` is
+which one a [STATE] resident should use is not obvious. `/optout/` is
 framed as removal from products and marketing lists and asks nothing about
 residency; `/access-form/` and `/deletion-form` are both framed as being for
 residents whose state has a consumer privacy law — the two most likely to be
@@ -30461,7 +30461,7 @@ using this playbook: consumers **regardless of their state of residence** may
 opt out at any time and at no cost, and doing so prevents selling, prevents
 targeted advertising, prevents profiling, and **removes** the personal
 information from the database. That is five outcomes promised in one sentence
-to residents of every state — including the ones a Pennsylvania resident is
+to residents of every state — including the ones a [STATE] resident is
 refused everywhere else, and it confirms yesterday's reading that the opt-out
 form, not the deletion form, is the right door here.
 
@@ -30509,7 +30509,7 @@ the accepted cost, and the row should say so rather than record a nil as
 evidence of absence.
 
 One thing in Arity's favour, recorded because the week has been full of the
-opposite: **Pennsylvania is in its list and the form proceeds.** No residency
+opposite: **[STATE] is in its list and the form proceeds.** No residency
 refusal.
 
 ### §459a — Correcting our own classification: DTN's arithmetic is bot-detection
@@ -30703,7 +30703,7 @@ had done rather than what had happened (§457 was the first). The correction is
 the same both times: the broker's own response is the evidence, not the act of
 sending.
 
-### §461a — The one right a Pennsylvania resident can use has no working route
+### §461a — The one right a [STATE] resident can use has no working route
 
 The autoreply lists four destinations. The second is the **opt-out of Adstra's
 disclosure of personal information to third parties for direct marketing**.
@@ -31819,7 +31819,7 @@ Flags: 49 → 44.
 
 ---
 
-## §478 — Infutor: email refused, the named form is not a link, and the portal gives Pennsylvania one right
+## §478 — Infutor: email refused, the named form is not a link, and the portal gives [STATE] one right
 
 §477b regressed this row off an autoresponder. Mapping the route end to end
 turns it into the most complete designated-method case in the file.
@@ -31842,8 +31842,8 @@ went to the wrong page; Infutor's goes nowhere at all, and the working route
 is findable only by ignoring the instruction. The toll-free number is not on
 that page either — the only number shown is a Chicago landline.
 
-**3. The portal is state-gated, and Pennsylvania gets one right.** Selecting
-United States / Pennsylvania produces a form whose **Request Type offers only
+**3. The portal is state-gated, and [STATE] gets one right.** Selecting
+United States / [STATE] produces a form whose **Request Type offers only
 "Do not Sell or Share (Opt-out)"**. No deletion. No access. The page confirms
 the phone line is for opt-out too.
 
@@ -31870,7 +31870,7 @@ rather than in another send.
 - **Adstra** (§461a): the link for the only unconditioned right redirects to
   the policy page. No form.
 - **Infutor** (here): the named form is not a link; the working portal offers
-  a Pennsylvania resident one right of three.
+  a [STATE] resident one right of three.
 - **Client Command** (§455 et seq.): a form with no request-type selector at
   all, then a refusal on residency.
 
@@ -32129,7 +32129,7 @@ The second lists know-categories, know-third-parties, and opt-out of sale or
 sharing with deletion. **It is linked only from inside the privacy policy**,
 under "Remove My Name/Opt-Out" — not from the site's own navigation.
 
-So a Pennsylvania resident following the obvious route lands on a page that
+So a [STATE] resident following the obvious route lands on a page that
 tells them, in its first line, that it is for Californians. Nothing on it says
 another page exists. Same shape as SimioCloud (§457a), where the right door
 for a non-covered-state resident was the one *without* "deletion" in the name:
@@ -32165,16 +32165,16 @@ And its per-state page, for a state with no statute: *"This state has no
 applicable data privacy law... **but you can still Opt-out your
 information.**"* Unconditioned, stated twice. The right is not in question.
 
-**The mechanics are.** Selecting Pennsylvania and pressing CONTINUE did not
+**The mechanics are.** Selecting [STATE] and pressing CONTINUE did not
 advance the page — four attempts, three methods: `form_input` then CONTINUE;
 the same after dismissing the cookie banner; and click-the-select, press `p`,
 Enter, CONTINUE from a freshly loaded page. Unchanged every time.
 
 **One attempt did advance — and it had landed on Puerto Rico**, because the
-keypress moved one option past Pennsylvania. That reached the per-state page
+keypress moved one option past [STATE]. That reached the per-state page
 quoted above.
 
-It is tempting to write that up as "the form is broken for Pennsylvania." It
+It is tempting to write that up as "the form is broken for [STATE]." It
 would make a better finding, and it is not supported. **The successful attempt
 differed from the failures in both the state selected and the exact
 interaction**, so the variable is not isolated. It could be a quirk of driving
@@ -32613,7 +32613,7 @@ footer address was a dead end by design — the lesson is not "trust redirects"
 but "the deflection is evidence too."
 
 The opt-out form is real and nearly drivable: full name fields, contact,
-address, state (Pennsylvania present), and a **Mobile Advertising ID field
+address, state ([STATE] present), and a **Mobile Advertising ID field
 that is not required** — so `N/A`, which is what the form's own instruction
 says to put in inapplicable fields. Company is a multi-select offering Buxton
 and Elevar. Press-Submit tested: filled completely, no movement, no validation
@@ -32664,12 +32664,12 @@ them. The care was right. The gap was not looking in the obvious place.
 > "Re-entering the flow immediately afterwards would not advance past the
 > state screen — probably a **one-completion-per-session guard**."
 
-That is exactly what I hit. Not Pennsylvania, not a quirk of driving the
+That is exactly what I hit. Not [STATE], not a quirk of driving the
 control — both of which §484 listed as candidates. The one attempt that *did*
 advance was the first of the session; every later attempt was blocked.
 
 **And the larger correction: the main opt-out was already done.** The same
-entry records it as confirmed — five names, fifteen Pennsylvania addresses,
+entry records it as confirmed — five names, fifteen [STATE] addresses,
 all twelve phones, all twelve emails, reported by the company as *"blocked
 from future sharing"*. My handoff implied the whole thing was undone.
 
@@ -33178,7 +33178,7 @@ exactly those fields. So §498 reopened it.
 
 XING's route needs a **XING account identifier**, and there is no reason to
 think one exists: it is a DACH-market platform and the subject is a
-Pennsylvania resident who has no evident reason ever to have registered.
+[STATE] resident who has no evident reason ever to have registered.
 Supplying more keys cannot help, because the architecture says a non-member has
 no record.
 
@@ -34544,7 +34544,7 @@ five took one tool call and reversed the conclusion.
 §518a argued the demonstrated nil is the strongest evidence available. Here is
 one, taken deliberately.
 
-MoneyBot5000's opt-out record search, driven on the name plus Pennsylvania.
+MoneyBot5000's opt-out record search, driven on the name plus [STATE].
 **Their own banner at the top of the results:**
 
 > "No exact match for [the subject's name]"
@@ -35070,14 +35070,14 @@ record "declined, limitation accepted" instead of pretending to completeness.
 The jurisdiction control offers, for the United States, exactly three options:
 **California, Virginia, Other.**
 
-Pennsylvania is "Other", and that is the honest answer — PA has no
+[STATE] is "Other", and that is the honest answer — [STATE] has no
 comprehensive consumer privacy statute. But the shape of the dropdown is the
 point: **the form is built around the two states whose laws the company
 considers binding, and everyone else is a residual category.**
 
 That is not misconduct; it is an accurate reflection of the legal landscape.
 It is worth recording because it makes visible, in a UI control, the thing this
-project keeps running into in prose — **that a Pennsylvania resident is asking
+project keeps running into in prose — **that a [STATE] resident is asking
 most companies for a favour rather than exercising a right**, and that the
 request succeeds on policy grounds or not at all.
 
@@ -35339,7 +35339,7 @@ in eight entries, it is attrition.
 
 LightBox's deflection of 28 August directed CCPA requests to a DSAR portal.
 Opened today, the portal geolocates the visitor, correctly identifies the
-jurisdiction — the selector reads **"Pennsylvania, US"** — and then displays:
+jurisdiction — the selector reads **"[STATE], US"** — and then displays:
 
 > "We have detected that you are attempting to submit a request **from a
 > jurisdiction that does not currently support privacy rights.**"
@@ -35358,7 +35358,7 @@ The reply concedes the thing that is actually true before objecting, because
 the objection is narrower than it first looks and overstating it would lose it:
 
 **Conceded:** LightBox is not obliged to honour a CCPA request from a
-Pennsylvania resident. PA has no comprehensive statute and the project has
+[STATE] resident. [STATE] has no comprehensive statute and the project has
 never pretended otherwise.
 
 **1. The designated method excludes the person it was given to.** Their own
@@ -35405,10 +35405,10 @@ inference** — which matters, because §314 was written from one observation an
 this session has had to withdraw three claims made that way.
 
 **On the access request type**, the required State list holds only the 23
-states with comprehensive privacy statutes. Pennsylvania is absent, there is no
+states with comprehensive privacy statutes. [STATE] is absent, there is no
 "other", and submitting returns *"State or Province field is required."*
 
-**On the delete request type, the same control offers Pennsylvania and accepts
+**On the delete request type, the same control offers [STATE] and accepts
 it.** Deletion is staged and blocked only by a reCAPTCHA.
 
 So the restriction attaches to **the access right specifically**, not to the
@@ -35418,10 +35418,10 @@ assuming.
 ### §533a — The same landscape, implemented three ways
 
 Every US data company faces the identical fact: a minority of states have
-comprehensive privacy statutes and Pennsylvania is not among them. Three
+comprehensive privacy statutes and [STATE] is not among them. Three
 companies have now been observed resolving it differently:
 
-| | implementation | effect on a PA resident |
+| | implementation | effect on a [STATE] resident |
 |---|---|---|
 | **MaxMind** (§527a) | state list is *California, Virginia, **Other*** | files normally |
 | **Epsilon** (here) | access gated to 23 states; delete open to all | **loses one right**, keeps the rest |
@@ -35712,9 +35712,9 @@ boxes it has.
 
 ### §537c — Two smaller findings from the same portal
 
-- **Pennsylvania is accepted in the state dropdown**, although the parent page
+- **[STATE] is accepted in the state dropdown**, although the parent page
   at `datasys.com/privacy/my-privacy-choices` lists sixteen states with privacy
-  laws and PA is not among them. **The door is open wider than the sign says**
+  laws and [STATE] is not among them. **The door is open wider than the sign says**
   — a reminder not to trust a published scope statement over the form's own
   behaviour, and the inverse of §476's geo-block, where the sign said yes and
   the door said no.
@@ -35727,7 +35727,7 @@ boxes it has.
 ## §538 — The form that answered the question the company would not
 
 Nexxen's DSR portal was staged to its reCAPTCHA with everything else complete:
-United States / Pennsylvania / Customer / **Delete your personal information**
+United States / [STATE] / Customer / **Delete your personal information**
 / Yourself / [the correspondence address] / affirmed. Only the tick and Submit
 remain.
 
@@ -35928,7 +35928,7 @@ the point every other company gets wrong:
 > rights, including those provided by the California Consumer Privacy Act."
 
 No state list, no residency gate, nothing to argue. Against Datasys and PMG,
-whose published scopes omit Pennsylvania, and §536's JMR, this is what it looks
+whose published scopes omit [STATE], and §536's JMR, this is what it looks
 like when a company decides the cheapest answer is to serve everyone.
 
 **And it still cannot reach the record most likely to exist.**
@@ -36195,7 +36195,7 @@ text:
 > accepts opt-out requests from residents of states covered by an applicable
 > privacy law.**"
 
-**Pennsylvania is on neither list.** The ACDR form offers 23 states; the
+**[STATE] is on neither list.** The ACDR form offers 23 states; the
 opt-out form offers the same 23 **plus Nevada** — a precise and correct
 distinction, since Nevada grants an opt-out but not access or deletion. Three
 states are listed with future effective dates. Someone maintaining these knows
@@ -36207,7 +36207,7 @@ on the form rather than letting a request vanish.
 
 This file is named for silent failures, and this one is the opposite. It
 belongs here anyway, because **the outcome is identical and the honesty
-changes only who is to blame.** A consumer in Pennsylvania reaches the same
+changes only who is to blame.** A consumer in [STATE] reaches the same
 place — no route — but reaches it in ten seconds with a reason, instead of
 after six weeks of silence. That is a genuinely better failure, and worth
 saying so.
@@ -36384,7 +36384,7 @@ accepts that explanation.
 ## §548 — A request centre with no opt-out, and a near-miss empty commit
 
 Minerva BI's DataGrail centre was driven to its review page and staged behind
-an hCaptcha: Pennsylvania / United States / Myself / "Other" / full comments,
+an hCaptcha: [STATE] / United States / Myself / "Other" / full comments,
 every value confirmed on screen.
 
 **There is no opt-out card.** The centre offers Access, Deletion, Transfer and
@@ -36399,7 +36399,7 @@ Two things it gets right. **"Other" is offered** as a relationship, so nobody
 has to misdescribe themselves — the second form in two passes to do this,
 after §546's GRIN, which makes OneTrust's missing "Consumer" (§544a) look less
 like an oversight and more like a default nobody revisits. And the state
-picker **defaulted correctly to Pennsylvania**, where the queue entry had
+picker **defaulted correctly to [STATE]**, where the queue entry had
 warned that DataGrail pickers default to Virginia. The warning stays for other
 tenants; it simply was not needed here, and checking cost nothing.
 
@@ -36654,7 +36654,7 @@ company has now demonstrated that the obvious thing is possible.
 Two more things it gets right. The flow is titled **"DSAR Eligibility
 Screening"** and asks for residence from a list introduced as *"one of these
 states"* — language that reads exactly like §545's Neptune Ops gate. **It is
-not one.** The list is all fifty states plus DC and Pennsylvania is accepted.
+not one.** The list is all fifty states plus DC and [STATE] is accepted.
 The same framing, the opposite substance; which is a caution against reading a
 heading as a finding.
 
@@ -36708,12 +36708,12 @@ what the platform adds to it on the way.**
 Inmar's form for OwnerIQ opens: *"This form is for Residents of California,
 Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota,
 Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee,
-Texas, Utah, or Virginia."* **Pennsylvania is not among them.**
+Texas, Utah, or Virginia."* **[STATE] is not among them.**
 
 That is the exact shape of §545's Neptune Ops exclusion. **Here it is not an
 exclusion at all.** The first question offers, as a first-class option,
 *"Consumer located **outside of** CA, CO, CT..."* — and the State dropdown
-lists Pennsylvania normally.
+lists [STATE] normally.
 
 So in two days, three forms have used near-identical "these states" framing to
 mean three different things:
@@ -36896,7 +36896,7 @@ strengthen.
 
 ### §555c — The town is wrong
 
-The profile records a **different Pennsylvania town** from the one every
+The profile records a **different [STATE] town** from the one every
 letter asserts as the current address.
 
 That matters for reading nils. A broker searching on the address in our
@@ -37107,7 +37107,7 @@ The explanation is printed directly beneath it, and it is honest:
 > "**Don't see a request type?** We currently only allow Correction and Access
 > requests from countries and states with active privacy laws."
 
-Pennsylvania has no comprehensive privacy statute, so **two of the four
+[STATE] has no comprehensive privacy statute, so **two of the four
 advertised rights are unavailable to this subject.** A parallel notice
 restricts requestor types the same way.
 
@@ -37261,7 +37261,7 @@ a reasonable response to it. It also explains the **image** CAPTCHA rather
 than a checkbox: the defence is against bulk filing, not against consumers.
 
 Worth holding beside §559. The same company that advertises four rights and
-offers a Pennsylvania resident two also writes the clearest account of its own
+offers a [STATE] resident two also writes the clearest account of its own
 verification step that this project has encountered. **Neither observation
 cancels the other**, and a file that recorded only the first would describe
 Blackbaud less accurately than one that records both.
@@ -37676,7 +37676,7 @@ abuse the system is defending against. **A verification regime that makes
 honest thoroughness look like an attack is misconfigured**, and the cheapest
 fix is always the same — let one person's identifiers travel together.
 
-## §569 — Crexi: a new vendor, an ungated Pennsylvania, and a phone box that thinks you are in Japan
+## §569 — Crexi: a new vendor, an ungated [STATE], and a phone box that thinks you are in Japan
 
 Crexi's deletion request is in and verified — **request ID 2605666032**, via a
 portal on `*.bigidprivacy.cloud`. **BigID Privacy** is a DSAR vendor this
@@ -37690,13 +37690,13 @@ content** (the SPA-200 pattern of §404), while `crexi.com/legal/privacy-policy`
 Only the footer link — *"Do not sell or share my personal information"* —
 actually works.
 
-### §569a — Pennsylvania got everything
+### §569a — [STATE] got everything
 
 The wizard asks country, then **state**, then *"I am a"* (Consumer / Current
 Employee / Customer / Former Employee / User). §545's taxonomy predicts this is
-where a Pennsylvanian gets filtered.
+where a [STATE] gets filtered.
 
-**Nothing was withheld.** A Pennsylvania consumer was offered all four actions:
+**Nothing was withheld.** A [STATE] consumer was offered all four actions:
 access report, correction, deletion, and opt-out of sale and sharing. That puts
 Crexi at the generous end alongside PureCars and People Data Labs, and against
 Neptune Ops (total block) and Blackbaud (two rights of four).
@@ -38427,7 +38427,7 @@ The second half is the problem.
 *"To the extent required by law"* reads as routine lawyerly caution. For **this
 subject** it may be the operative clause.
 
-He is a Pennsylvania resident, and **Pennsylvania has no comprehensive consumer
+He is a [STATE] resident, and **[STATE] has no comprehensive consumer
 privacy statute.** If the deletion was scoped to what a statute compels, and no
 statute compels anything in his case, then *"deleted to the extent required by
 law"* and *"deleted"* describe **very different outcomes that the sentence
@@ -38571,7 +38571,7 @@ Two further routes at the same company remain unworked — a separate *do not
 sell* page and an *access, delete, or correct* dropdown on the privacy page.
 Three doors, one company: the El Toro pattern.
 
-## §584 — Refused for living in Pennsylvania, five seconds after asking
+## §584 — Refused for living in [STATE], five seconds after asking
 
 TruePeopleSearch, 2026-10-16, ticket 16279556. Two emails:
 
@@ -38620,7 +38620,7 @@ change, and a change can be questioned.
 They offer an appeal and require it to *"identify the specific law you believe
 applies."*
 
-**It cannot honestly claim a Pennsylvania statute.** There is none, and the
+**It cannot honestly claim a [STATE] statute.** There is none, and the
 project has said so to every company it has written to. Inventing one to clear
 a filter would make every other letter in this file worth less.
 
@@ -38659,20 +38659,20 @@ submit trigger.
 and waiting on a CAPTCHA — **and the argument it makes is the point.**
 
 Their appeal form demands that the appellant *"identify the specific law you
-believe applies."* The honest answer for a Pennsylvania resident is **none**,
+believe applies."* The honest answer for a [STATE] resident is **none**,
 and the appeal says so in terms:
 
-> "I am NOT claiming that a Pennsylvania statute compels you to act, because
+> "I am NOT claiming that a [STATE] statute compels you to act, because
 > none does, and I would rather make an honest argument than a convenient one."
 
 That sentence costs nothing and protects everything. This project has told
-every company it has written to that PA has no comprehensive statute; inventing
+every company it has written to that [STATE] has no comprehensive statute; inventing
 one to clear a filter would retroactively devalue every other letter in the
 file. **An appeal that lies about the law is worth less than a refusal.**
 
 ### §585a — The argument that does work
 
-**First:** they removed a record for the same person, at the same Pennsylvania
+**First:** they removed a record for the same person, at the same [STATE]
 address, on **18 August 2026**. Eight weeks later the identical request drew an
 automated refusal. The facts have not changed, so the reason given cannot be
 the whole explanation — and the appeal invites them to say plainly whether
@@ -38790,7 +38790,7 @@ correctly identified, written down, and never taken.** The handoff hygiene of
 
 ### §587a — What the notice gave, read today rather than assumed
 
-The letter claims no Pennsylvania statute, and says so. Three grounds instead,
+The letter claims no [STATE] statute, and says so. Three grounds instead,
 all taken from Client Command's own published notice:
 
 **The capability argument, which is the strongest.** Their notice states they
@@ -38837,7 +38837,7 @@ true.
 
 Enformion's final answer, sent 2026-10-12 and **found unread four days later**:
 
-> "Our determination remains unchanged. Based on your Pennsylvania residency,
+> "Our determination remains unchanged. Based on your [STATE] residency,
 > we are unable to process your request under applicable state consumer
 > privacy laws.
 >
@@ -38871,7 +38871,7 @@ continuing to argue.
 ### §588a — The sentence that reaches every other row
 
 Strip the residency dispute away and one sentence remains, and it is not about
-Pennsylvania:
+[STATE]:
 
 > **The portal confirmations acknowledge receipt of a submission; they do not
 > guarantee eligibility or confirm that information has been deleted.**
@@ -39022,7 +39022,7 @@ match on the current city, the area code, or the age.** All three pointed the
 wrong way at lookups.io, where a profile carrying the right city and a
 plausible area code turned out to be a merge of several unrelated people.
 
-**Match on the former-address history.** Two particular Pennsylvania towns are
+**Match on the former-address history.** Two particular [STATE] towns are
 the signature; a candidate showing neither is probably a namesake, and claiming
 it would assert that a stranger's data belongs to the subject.
 
@@ -39422,7 +39422,7 @@ answer is yes, which is precisely why it works.
 
 Nothing further is owed to Xverum until they answer. Four questions remain
 open there, including the one the hireEZ export made concrete: their record
-places the subject in **a different Pennsylvania town** from the one he lives
+places the subject in **a different [STATE] town** from the one he lives
 in, so a nil searched against the right address may be true of the address and
 false of the person.
 
@@ -39971,7 +39971,7 @@ The usual fill sheet pre-fills known answers. Here the *question is unknown*,
 so the sheet instead carries a prepared answer for each thing PMG plausibly
 asked — identity verification, state of residence, which identifiers, or a
 nil — each with the standing limits already applied: no government ID, no
-SSN, no account; Pennsylvania has no comprehensive statute and no law is to be
+SSN, no account; [STATE] has no comprehensive statute and no law is to be
 claimed; search the obsolete identifiers; and if they hold nothing, ask only
 which identifiers were searched and take the free forward-looking suppression.
 
@@ -40176,7 +40176,7 @@ nothing was expected, which is reasoning a reader can check. The third answers
 Two things beyond the questions. §604's circular referral was **accepted as a
 defect rather than defended** — *"Thank you, I will have IT take a look at
 this"* — which is exactly what §605a's framing was for. And they declined the
-Pennsylvania exit unprompted:
+[STATE] exit unprompted:
 
 > "**We honor ALL opt out requests here, rather than just the ones that are
 > legally required.** Simpler to do that, and also a better practice in
@@ -40444,7 +40444,7 @@ had it not been, the form would have been handed over one answer short, with
 the fill sheet claiming it was complete.
 
 **The state typeahead lies in a specific direction.** Typed or scripted, the
-internal value reads `"Pennsylvania"` while the visible field stays empty and
+internal value reads `"[STATE]"` while the visible field stays empty and
 flags *"this field is required"*. §613c found it appends; here it reports
 success while committing nothing. It commits only when a **suggestion is
 clicked**.
@@ -40557,7 +40557,7 @@ appetite.
 
 **The state list is itself revealing.** It offers New York, California,
 Oregon, Montana, *"Other US State"*, then the EU member states. A
-Pennsylvanian is a residual category on a form that names four US states
+[STATE] is a residual category on a form that names four US states
 individually — a map of where the compliance pressure is, not of where people
 live.
 
@@ -40883,7 +40883,7 @@ neither should be quoted as a rate.
 > **for India**. Find leads for companies including name, position, email,
 > address, phone number and more."
 
-A nil from an India-focused B2B directory about a Pennsylvania consumer is
+A nil from an India-focused B2B directory about a [STATE] consumer is
 **exactly what you would expect whether or not it is the right company.**
 That is §622b's hazard in its quietest form — not a disclosure, but a
 *recorded negative that contains no information*.
@@ -41519,10 +41519,9 @@ pass turned.
 `floridavoterdirectory.com`, `michiganresidentdatabase.com`,
 `northcarolinaresidentdatabase.com`, `ohioresidentdatabase.com`.
 
-**The subject's entire address history is Pennsylvania, Maryland and
-Alabama.** Not one of those six states appears in it.
+**The subject's entire address history is [three states].** Not one of those six states appears in it.
 
-And the family has **no Pennsylvania member**:
+And the family has **no [STATE] member**:
 `pennsylvaniaresidentdirectory.com`, `pennsylvaniaresidentdatabase.com` and
 `pennsylvaniavoterdirectory.com` all return **no DNS at all**. The site that
 would matter does not exist.
@@ -41535,7 +41534,7 @@ doing if the files are state-partitioned — the architecture is the argument,
 not the name.
 
 So the six are **deprioritised, not closed**, behind every row whose subject
-matter actually touches PA, MD or AL. All six also have no MX (§629c), so
+matter actually touches [three states]. All six also have no MX (§629c), so
 there is no email route to settle the question with — which is itself a
 reason to stop spending on them.
 
@@ -41953,7 +41952,7 @@ v3 string alone produces a false positive.
 the rendered page. This extends the same rule to **identifying which one**:
 source markers are a hint, the screen is the fact.
 
-### §642c — A broker that removes the Pennsylvania obstacle unprompted
+### §642c — A broker that removes the [STATE] obstacle unprompted
 
 MCH Strategic Data's own form says:
 
@@ -41962,7 +41961,7 @@ MCH Strategic Data's own form says:
 > privacy rights, including those provided by the California Consumer
 > Privacy Act."
 
-Nearly every letter in this corpus has had to make that argument — Pennsylvania
+Nearly every letter in this corpus has had to make that argument — [STATE]
 has no comprehensive statute, so the standing approach is to assert no right
 and ask the company to apply its process anyway (§601, §607a, §628). **Here
 the company volunteers it before being asked.**
@@ -42012,7 +42011,7 @@ by default when the answer is willing.
 
 To save a round trip it pre-answers the four things usually asked at this
 stage — identity verification (anything short of a government ID, SSN or
-account), state of residence (Pennsylvania, no statute asserted, and a
+account), state of residence ([STATE], no statute asserted, and a
 refusal on that basis accepted in advance as a legitimate answer), which
 identifiers to search, and scope.
 

@@ -29,7 +29,7 @@
   advertising-identity brokers who refuse unverified addresses with no
   alternative path at all.
 - **Explicitly GDPR-governed, not state-law-gated**: an EEA-established
-  controller handles a Pennsylvania resident's request under GDPR and says
+  controller handles a [STATE] resident's request under GDPR and says
   so in writing — "not declining on the basis of your residence." A useful
   model reply to quote back at a US broker that tries a residence deflection.
 - **They distinguish "received or observed" data from "inferred or modeled"

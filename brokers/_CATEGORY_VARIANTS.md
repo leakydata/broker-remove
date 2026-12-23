@@ -2582,7 +2582,7 @@ Ocean.io (Denmark), Ogury (UK).
 
 A recurring and easily-missed shape: a company incorporated in Europe, registered as
 a data broker in California, selling audiences about Americans. The subject of this
-project is a Pennsylvania resident, and Pennsylvania has no comprehensive consumer
+project is a [STATE] resident, and [STATE] has no comprehensive consumer
 privacy statute — so the default answer such a company can give is "no statute
 applies to you."
 
@@ -2601,7 +2601,7 @@ Three things make this land rather than read as bluster:
    would genuinely rather be corrected than proceed on a mistaken premise."* The
    point is to get a reasoned answer, not to win an argument by assertion.
 2. **Ask which framework they are answering under**, and ask them specifically *not*
-   to decline solely because Pennsylvania has no statute — because that answer,
+   to decline solely because [STATE] has no statute — because that answer,
    standing alone, leaves a European-established company treating an American as
    having fewer rights than the law of its own establishment provides. Put that way
    it is a position most compliance functions will not want to adopt in writing.
@@ -2848,7 +2848,7 @@ comparable statutes do the same. A standard deletion demand walks straight into 
 gets a correct and complete refusal, and settles the broker as answered.
 
 **So concede it first, explicitly, and say you are conceding it.** The letter to L2
-states up front that the requester is a Pennsylvania voter, that party enrollment and
+states up front that the requester is a [STATE] voter, that party enrollment and
 turnout are public records held by the Commonwealth, that no deletion is being sought
 for that portion, and that nothing is being asked which touches the actual voter
 registration — which belongs to the state, is not the broker's to alter, and the
@@ -2862,7 +2862,7 @@ of the letter unavoidable.
 roll plus a large volume of appended and modeled attributes, and those are not public
 records — they did not exist until somebody computed them:
 
-  - **Modeled race, ethnicity, religion, national origin, ideology.** Pennsylvania
+  - **Modeled race, ethnicity, religion, national origin, ideology.** [STATE]
     collects none of these at registration, so any such value is *necessarily* an
     inference — commonly from surname, census-block composition, or a commercial
     append. These are sensitive-PI categories: exercise limit-use (§1798.121)

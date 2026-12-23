@@ -7,44 +7,8 @@
 
 ## Status
 
-- Current: `replied` — **closed, no further action planned** (updated 2026-11-05)
-- 2026-11-04 reply: answered the one open question. The registry-filed phone
-  line, (833) 931-1525, is **dead as an Ipsos contact point** — "I canceled
-  that 800 number when I removed our company from the data broker registry
-  back in 2023. While it might be a working number, it is not an Ipsos
-  number." So Ipsos's own CA data-broker-registry filing names a disconnected
-  number as a live consumer opt-out route, and has for at least part of the
-  time it has been relied on. Replied 2026-11-05 accepting this as the
-  complete, promised answer, closing the US side, and asking Ipsos to correct
-  or withdraw the stale registry filing — not chasing further per the plan
-  stated in the 2026-10-28 message (see below). **Anyone else writing to
-  Ipsos from a current CA registry listing: do not rely on the filed phone
-  number; email dpo.usa@ipsos.com directly.**
-- 2026-10-27 reply: still did not answer the one concrete question left on
-  the table (whether the registry-filed phone line can run a name/DOB/address
-  suppression without a project reference). Instead doubled down on the
-  structural position — "Ipsos is currently not an active Data Broker within
-  any state" (so the CA filing this project wrote to is now lapsed; worth
-  noting for anyone else writing to Ipsos from a current registry list) and
-  that searching all affiliate databases is "disproportionate effort" and
-  "unnecessary processing." Replied acknowledging that as their answer on the
-  affiliate-wide search, and narrowed to the single remaining question (the
-  phone line) with an explicit "if no, that's a complete answer too, and I'll
-  treat the US side as closed." This is close to the practical ceiling for
-  this contact — if the next reply still doesn't address the phone line,
-  record as a deliberate non-answer rather than chasing further.
-- 2026-10-08 reply: the agent (signing as "Matt, Agent 88") restated the same
-  position after being told plainly that no project reference exists —
-  "If you have nothing you can provide me, to help me help you, I can't
-  identify the research project." Replied 2026-10-09 naming the circularity
-  directly (see Gotchas), pointing to Ipsos's own CA data-broker-registry
-  filing as the counter-citation (email, phone, or the unsubscribe link —
-  no project reference listed for any of them), asking whether the phone
-  line specifically can register a name/DOB/address suppression without
-  one, and noting the 45-day CCPA deadline (from the 8/28 letter) has now
-  passed without an extension notice. Awaiting response.
-- 2026-09-21 reply: Ipsos DPO asked for the research-invitation email or consent form to verify a specific survey/panel relationship, since Ipsos runs many independent research projects. Replied 2026-09-22 explaining this is a general registry-driven privacy request with no known survey to point to. Awaiting their response.
-- Note: Emailed dpo.usa@ipsos.com 2026-08-28. Market-research/panel variant: asked whether panel PROFILING responses are retained against identity (recruitment questionnaires cover health, income, politics, religion -- asked these be treated as sensitive PI with use limited, not only deleted); pre-empted the de-identification answer by asking about the respondent/panellist TOKEN rather than the responses; flagged passive-measurement/audience-metering data as in scope and asked which identifier types were searched, since a name search will not reach device-keyed data; conceded processor-held client research data in advance and asked them to say so plainly and confirm whether they will forward.
+- Current: `failed` (updated 2026-12-23)
+- Note: 2026-10-27 and 2026-11-04 replies: it will not search without a research project reference and says it is no longer a data broker.
 
 ## Steps
 

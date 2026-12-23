@@ -1,14 +1,15 @@
 # Dealerx
 
 - **Email:** privacy@dealerx.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://dealerx.com/privacy-options/
+- **Method:** web_form_captcha — the published email address rejects outside mail.
 - **Domain:** dealerx.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
-- Note: Statutory delete/opt-out request emailed, tailored to the broker's data category; opens with a first-party declaration. Awaiting reply.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: 2026-12-22: the follow-up to privacy@dealerx.com was blocked by the company's mail policy (550 5.7.1), so the August letter may not have arrived either. The working route is the form at dealerx.com/privacy-options/, which has a CAPTCHA and an identity check. Not filled in yet.
 
 ## Steps
 
@@ -19,6 +20,10 @@
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **2026-12-22: privacy@dealerx.com rejects outside mail** (550 5.7.1, blocked by
+  company policy), although their privacy policy and state filing both name it.
+  Use the form at https://dealerx.com/privacy-options/ (CAPTCHA, identity check).
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

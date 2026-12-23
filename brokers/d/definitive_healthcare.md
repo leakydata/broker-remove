@@ -1,26 +1,31 @@
 # Definitive Healthcare
 
-- **Email:** populidrop@definitivehc.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://preferences.definitivehc.com/privacy
+- **Email:** refused; every email gets an automatic reply pointing to the form
+- **Method:** web_form_captcha — DataGrail form, hCaptcha on the review page.
 - **Domain:** definitivehc.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-10-02)
-- Note: 2026-08-25: emailed [named individual]@definitivehc.com. Healthcare commercial intelligence, split into two scopes. (1) Provider/prescriber/KOL data compiled ABOUT individuals rather than collected FROM them - NPI-linked records, affiliation history, referral-pattern metrics, influence and tier scores. (2) The careful one: much of this sector's raw material is claims data described as de-identified or as HIPAA Limited Data Sets. Rather than disputing that, asked the narrow answerable question - do you or any product you sell RE-LINK such data to identified individuals or identity-graph keys, by your own processing or a partner's? Pre-committed to accepting a plain no as complete. The reasoning given: 'it is de-identified' is a statement about a dataset rather than a guarantee about what is done with it downstream.
-- Note: 2026-08-29: a second, shorter letter was also sent to the same address (apparently by a separate session, unaware of the 8/25 letter — worth checking for a duplicate-send before mailing this address again).
-- Note: 2026-10-02: both the 8/25 and 8/29 emails got the identical auto-reply: they do not process privacy requests received by email at all, full stop, and route to two OneTrust-hosted web forms instead (see Gotchas). Downgraded from `submitted` to `manual_required` — the email was never actually accepted as a request, it was bounced to a form. Queued to `handoff.py` for a human to fill in and submit, since this project's channel is email-only.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: Refuses email. Deletion form at preferences.definitivehc.com accepts every state; filled in 2026-12-22 and waiting on a human check before Submit.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `[named individual]@definitivehc.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open the opt-out address and choose the deletion request. Every state is
+   offered, including ones with no privacy law.
+2. Fill in name, email and relationship ("Consumer" if you are not a
+   practitioner). Put other emails and phones in the comments, and say not to
+   match on name alone.
+3. Press **Review Request**. The hCaptcha appears only on this second page.
+4. Phone, if the form fails: 1-866-679-6461.
 
 ## Gotchas
+
+**2026-12-22:** the form was filled in end to end with a state that has no
+privacy law and was accepted up to the human check.
+
 
 - **Email is refused outright, not deflected.** The reply doesn't dispute
   scope or ask a verification question — it states flatly that requests

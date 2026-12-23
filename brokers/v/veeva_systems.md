@@ -9,7 +9,7 @@
 
 - Current: `submitted` (updated 2026-12-22)
 - 2026-12-22: U.S. residents opt-out form submitted after the person typed the picture code; confirmed by email. If the picture disappears and only the sound icon is left, no answer is accepted: open the form again in a new tab.
-- 2026-12-21: The general request form lists 22 states and not Pennsylvania, so it cannot be used from here. The SEPARATE form "Opt-Out Requests for U.S. Residents", linked from it, lists every state. Filled up to its image CAPTCHA; nothing submitted yet.
+- 2026-12-21: The general request form lists 22 states and not [STATE], so it cannot be used from here. The SEPARATE form "Opt-Out Requests for U.S. Residents", linked from it, lists every state. Filled up to its image CAPTCHA; nothing submitted yet.
 - Note: THEY ANSWERED THE RELATIONSHIP QUESTION, 2026-08-31 15:37, seven minutes after I asked: 'If you are not a healthcare professional and have not otherwise interacted with, or had a relationship with Veeva in the past, then the relevant field to complete in our privacy requests form is...' -- so the form DOES accommodate a person with no relationship, and SF 223's worry was unfounded for this company. Worth recording as such: I asked without accusation precisely so the answer could be 'there is an option', and it was. Queued for the form with the answer attached. The correction-vs-deletion question (1798.106 before .105, since a profile bearing this name in a prescriber database is more likely a misattribution) is still open and goes in the form's free text.
 
 ## Steps

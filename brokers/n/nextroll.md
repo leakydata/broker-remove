@@ -65,7 +65,7 @@ worth recording because the failure is silent until submission.
 
 - a **"Code ..." combobox** to its left, which must have the **three-digit area
   code selected from its list** — click it, type the digits into its search box,
-  then click the matching row (it shows as `(814) - Pennsylvania`);
+  then click the matching row (it shows as `(814) - [STATE]`);
 - a **text field** which takes the **last seven digits only**.
 
 Typing all ten digits into the text box leaves the code unset and the number

@@ -7,9 +7,8 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-09-22)
-- Note: 2026-09-22 reply (from privacy-team@leadfeeder.com, trading as Dealfront/Leadfeeder): "we do not have any email addresses from gmail.com in our database - the domain is deliberately blocked because it is used for private email addresses... As we operate with business data, we need a company name or a business e-mail address." A clean instance of the pattern documented in `CONTRIBUTING.md` — "A B2B letter that lists only consumer webmail cannot find anything": four Gmail addresses is not a search key here at all, by design, and a nil on those addresses means nothing. Replied supplying the two things that ARE searchable in a B2B index per that guidance: a former institutional email ([EMAIL], a closed university mailbox, marked explicitly as a search key only) and the public LinkedIn profile URL, offered as a *suppression key* rather than new information. Also asked them to generate likely name+institution email patterns themselves and search those, rather than requiring the subject to supply an address that was never theirs. Awaiting result; a 30-day window applies before they auto-close the ticket per their reply.
-- Prior (2026-08-25): emailed dpo@leadfeeder.com (registered as Dealfront Finland Oy). Two distinct products needing separate answers: B2B contact data including derived addresses, and WEBSITE VISITOR IDENTIFICATION. On the second I asked carefully rather than assumingly, because the honest answer may be company-level only: is any visitor record ever resolved to or linked with an INDIVIDUAL rather than only an organisation; are IP addresses retained and linked to any identifier of mine; and pre-committed to accepting a plain no as complete. Reasoning: company-level and individual-level resolution are described in very similar language, and the difference is the entire question of whether the product processes personal information. EU establishment, so framed as GDPR Arts 15/17/21 with an explicit ARTICLE 21 OBJECTION to legitimate-interest B2B prospecting, in the alternative to CCPA or their own policy.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: 2026-09-28 reply: found one business-contact record using the public profile link, deleted it, and put the profile on its suppression list.
 
 ## Steps
 

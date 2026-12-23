@@ -20,7 +20,7 @@
   name, postal address, phone or DOB at all — "those details have nothing to
   match against" — so the identity-resolution questions about those fields
   were moot, not refused. Pushed back once on jurisdiction ("the location
-  provided, [TOWN], PA, does not indicate residence in [California]") but
+  provided, [TOWN], [STATE], does not indicate residence in [California]") but
   processed the request anyway as a good-faith deletion/opt-out without
   conceding CCPA applies — a company volunteering the fallback-clause outcome
   without being asked twice.

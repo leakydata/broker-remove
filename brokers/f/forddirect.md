@@ -86,13 +86,13 @@ verifies you against **their** data rather than against a document.
 ## Their state list is complete, which is worth noting
 
 The form opens with a required **State / Province** selector, and unlike EAB's it
-lists **all** states: Pennsylvania is present and accepted. Same control, opposite
+lists **all** states: [STATE] is present and accepted. Same control, opposite
 design.
 
 Worth recording because it settles what the EAB case only suggested — a restricted
 state list is a **choice**, not a technical constraint of the platform or a
 necessity of privacy compliance. Two companies, the same field, one of which will
-serve a Pennsylvania resident and one of which cannot. See `eab.md`.
+serve a [STATE] resident and one of which cannot. See `eab.md`.
 
 ## The three systems, still unanswered
 

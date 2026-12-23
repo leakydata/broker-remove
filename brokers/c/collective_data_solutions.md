@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-09-29)
-- Note: 2026-08-25: emailed legal@collectivedata.io. Category unclear, so the two general-purpose asks (suppliers, inferred-vs-collected) plus the identifier-keyed fallback with the hash-it-yourself clause. 2026-09-28: reply arrived from privacyrequests@kochava.com — this entity trades under the Kochava name for its privacy correspondence — with a boilerplate response: the data (if any) is "automatically flagged" so it will not be processed going forward, and flagged data "will be deleted." That's a forward-looking promise, not an affirmative "we found and deleted your record," so this stays at `acknowledged` rather than `confirmed`.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: The automated 2026-09-28 reply names Collective Data Solutions among the companies the suppression covers.
 
 ## Steps
 

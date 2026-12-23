@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-09)
+- Current: `failed` (updated 2026-12-23)
 - Reference: `ZJ4XZGC3RC`
-- Note: SUBMITTED AND REFUSED ON RESIDENCY, 2026-10-09 21:40, request ID ZJ4XZGC3RC. CORRECTING MY OWN RECORD FIRST: I logged this row an hour earlier as 'captcha_blocked -- staged, reCAPTCHA is the only blocker' and did not click Submit. It submitted anyway. That is the SECOND time today I have called a form CAPTCHA-blocked and been wrong -- Enformion was the first (ticket 15417940) -- so 'blocked by a visible reCAPTCHA checkbox' is not a reliable read from the accessibility tree, and some of the five items on the handoff list may already be live. Each should be checked against the inbox before the subject is asked to solve anything. THE REFUSAL: 'Client Command only processes Privacy Rights requests for residents of states that have passed and effectuated comprehensive privacy regulations... As you are currently a resident of a non-regulated state, we respectfully reject your request as it is out-of-scope of Client Command's jurisdictional requirements.' Third residency refusal today after Enformion and its Tracers/EnformionGO sibling. Unlike Enformion's, this one is at least internally consistent so far: no portal has been found here offering the same removal to the general public, so there is no contradiction to put to them -- only the policy question. They invite contact at privacy@clientcommand.com 'if you believe this response is in error', which is a door worth using, and they publish a phone number (770.777.0122). NOTE THE IRONY FOR THE FORM ITSELF (see the previous note): the form has no request-type selector and no free-text box, so it could not carry the argument that would answer this refusal -- that where no statute applies they might honour it under their published notice. That has to go by email now, to the address they just named.
+- Note: 2026-10-09: refused on state of residence. A request to reconsider on 2026-10-16 was not answered.
 
 ## Steps
 

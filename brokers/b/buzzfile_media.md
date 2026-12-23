@@ -7,14 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed sales@buzzfile.com 2026-09-17 (a dedicated company-removal
-  form also exists — see below; unclear whether it covers a personal-data
-  removal or only a business listing, worth checking on a follow-up). Business
-  intelligence/lead directory — used the B2B contact-enrichment variant, and
-  cited the business-directory principle that a personal name, home address or
-  phone number inside a business record is personal information regardless of
-  the listing's label. No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: no reply to the September or October letter, so a follow-up went out in the same thread.
 
 ## Steps
 
