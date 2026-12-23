@@ -8,12 +8,21 @@
 ## Status
 
 - Current: `manual_required` (updated 2026-12-23)
-- Note: 2026-12-22: the company is now Arctiq. Its mail system blocked the request to privacy@arctiq.com and says to phone +1-844-790-3952. Its web opt-out is for California residents.
+- Note: 2026-12-22/23: the company is now Arctiq (verinext.com redirects to arctiq.com — Verinext was acquired). Its mail system blocked the request to privacy@arctiq.com outright (550 5.7.1, custom mail-flow rule, org policy) and says to phone +1-844-790-3952 instead — no alternate address was offered. `dpo@verinext.com` separately got a permanent bounce (FireEye cloud mail) on its own 09-03 re-send. Its web opt-out is for California residents. Do not keep re-sending email here; it will keep bouncing by design — this one needs a human to call.
+- Earlier: 2026-11-15: the 09-03 re-send to dpo@verinext.com got a permanent bounce from FireEye cloud mail. The 08-20 letter drew no reply. Verinext's site describes an IT consulting firm, so it was probably misclassified as a broker. Not chased.
+- Earlier: Recovered from the committed playbook brokers/v/verinext.md, because the ledger carries no notes and this row's status had no evidence behind it: Emailed dpo@verinext.com. Verinext's own site describes an IT consulting / digital-transformation firm (cloud, data protection, automation, security, AI implementation) — another likely false positive on the broker list it came from.
 
 ## Steps
 
-1. Call +1-844-790-3952. Verinext is now part of Arctiq.
-2. Ask them to delete any contact record they hold and not to sell or share it.
+1. **Call +1-844-790-3952.** Verinext is now part of Arctiq, and Arctiq's
+   mail flow rule blocks this category of request outright by email and
+   gives no alternate address, only this number. This is the one step that
+   needs the human — stage nothing else, just place the call and ask for
+   the privacy/data-subject-request desk.
+2. Use the "professional-services" short letter (see
+   `brokers/_CATEGORY_VARIANTS.md`) as the script for the call: say plainly a
+   "no records outside a business relationship" answer is complete, and
+   concede any retention obligation up front.
 
 ## Gotchas
 
@@ -25,6 +34,12 @@ Same pattern as `td_cowen.md` — an IT services vendor holding client and
 vendor contact data under a business relationship, not a data broker with a
 consumer-facing product. Don't escalate the ask; the honest answer here is
 very likely a negative.
+
+**Email is a dead end here, deliberately.** Arctiq's mail system rejects
+privacy@arctiq.com requests with a custom mail-flow rule (550 5.7.1,
+"rejected by organization policy") and tells the sender to call a phone
+number instead of offering a second address. That is not a misconfigured
+mailbox to route around — resending by email will keep bouncing.
 
 ## Verification
 

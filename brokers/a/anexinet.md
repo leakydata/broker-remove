@@ -9,6 +9,7 @@
 
 - Current: `covered_by_sibling` (updated 2026-09-12)
 - Note: Adopted from the shared ledger: another agent recorded 'covered_by_sibling' on 2026-09-03. No detail is carried across — re-read the broker's own reply before relying on this.
+- See `verinext.md`: Verinext (the sibling this entry is keyed to) was acquired and verinext.com now redirects to arctiq.com. privacy@arctiq.com rejects this kind of request by email with a custom mail-flow rule and directs callers to +1-844-790-3952 instead. If this entry is ever worked directly rather than left covered, start from that number, not from email.
 
 ## Steps
 
