@@ -685,8 +685,8 @@
     "via": "web"
   },
   "atozdatabases": {
-    "status": "failed",
-    "changed": "2026-09-03",
+    "status": "manual_required",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "attom_data_solutions": {
@@ -771,9 +771,9 @@
     "via": "web"
   },
   "azira": {
-    "status": "replied",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "b2bhint": {
     "status": "submitted",
@@ -3244,8 +3244,8 @@
     "via": "email"
   },
   "hdml": {
-    "status": "failed",
-    "changed": "2026-09-03",
+    "status": "manual_required",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "health_union": {
@@ -5358,8 +5358,8 @@
     "via": null
   },
   "opensend": {
-    "status": "replied",
-    "changed": "2026-10-22",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "openx_technologies": {
@@ -6346,8 +6346,8 @@
   },
   "researchusa": {
     "status": "manual_required",
-    "changed": "2026-09-15",
-    "via": "email"
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "resonate": {
     "status": "acknowledged",
@@ -6591,8 +6591,8 @@
     "via": null
   },
   "salesflower": {
-    "status": "failed",
-    "changed": "2026-09-03",
+    "status": "manual_required",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "salesforce": {
@@ -7874,9 +7874,9 @@
     "via": "email"
   },
   "valassis_communications_inc_an_rrd": {
-    "status": "replied",
-    "changed": "2026-10-21",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "valassis_rrd": {
     "status": "manual_required",

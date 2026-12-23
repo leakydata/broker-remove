@@ -9,33 +9,27 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-20)
+- Current: `manual_required` (updated 2026-12-23)
 - Reference: `550 x3: 2026-08-26, 2026-09-03, 2026-09-07`
-- 2026-09-20: relabeled from `unreachable` to `manual_required` -- the portal
-  route below is a live, working form, so this is not a dead end, it's a
-  form-only route that needs a human to click through. Also found: the CA
-  data broker registry filing (oag.ca.gov/data-broker/registration/186759)
-  separately lists a **second** CCPA opt-out form at
-  `https://ccpa-optout.com/rsusa/`, not yet tested. Use the
-  `privacycompliance.biz` link below first since it's already confirmed
-  live; treat the registry one as a fallback if that portal ever breaks.
-  Queued to `handoff.py` — it wasn't actually in the queue despite an
-  earlier note here saying so; the queue is gitignored and apparently
-  didn't survive between sessions.
-- Note: THREE SENDS, THREE HARD BOUNCES, TWELVE DAYS. privacy@researchusallc.com -- the address on their California register filing -- returns 550 'address not found' every time: the consumer request on 2026-08-26, the form defect report on 2026-09-03, and the escalation on 2026-09-07. THIS CORRECTS AN EARLIER NOTE OF MINE. The 3 September entry said the portal defect had been 'reported to the one sibling that does have an address (researchusa)'. It had not. The send happened; the delivery did not; the bounce was in the mailbox and went unread. So four days of apparent inaction on their part were four days of nobody knowing -- the same recording-the-send-not-the-receipt error that SILENT_FAILURES 393 catches in the ledger, made here by hand in a note. DIAGNOSIS: researchusallc.com has a live A record and live MX on Intermedia exch028 -- the same mail platform as databaseusa.com, infofree.com and privacycompliance.biz, which confirms one operation behind all four. The domain and its mail infrastructure are healthy. THE MAILBOX SIMPLY DOES NOT EXIST. Compare SILENT_FAILURES 88: a domain-level deliverability check would pass this address; only sending reveals it. WHAT THIS MEANS TOGETHER WITH 406: this family's designated WEB FORM cannot send mail on any page for any brand, and the register-listed EMAIL for this brand has never existed. A consumer following either published route reaches nothing, and neither route reports its own failure back to the company. TODAY'S LETTER DID LAND at the two CC'd addresses, info@databaseusa.com and info@infofree.com, neither of which has bounced -- the first time anything about this defect has reached anyone. Any further correspondence for this brand should go there, not to the register address.
+- Note: 2026-12-22: the privacycompliance.biz form that failed in September works again. Email address verified, opt-out and deletion form filled in. Submit is left to the user because pressing it certifies identity and residence under penalty of perjury.
 
 ## Steps
 
 **Use the portal, not email.** See `_PRIVACYCOMPLIANCE_FAMILY.md` for the full
 picture; the short version:
 
-1. Open `https://privacycompliance.biz/other-researchusallc/`. Enter email address and full name.
+1. Open `https://privacycompliance.biz/other-researchusallc/`. Enter email address, full name and state.
 2. Open the link emailed by `OptOut@privacycompliance.biz`. It expires.
 3. Enable **all three** toggles — opt-out of sale, delete, disclosure of categories.
    They are independent.
 4. Opt-out lands in 15 days, deletion in 45.
 
 ## Gotchas
+
+- **The web form works again (checked 2026-12-22).** It failed to send in September. Use https://privacycompliance.biz/other-researchusallc/, which is for people in every state.
+- **There are two steps.** Enter your email address, name and state, then open the emailed link within 24 hours and fill in the full form. It takes up to three earlier addresses.
+- **Submit is a legal statement.** Pressing it certifies, under penalty of perjury, that you are the person named and live in the state given. An agent should stop there.
+- **Each brand needs its own request.** The form is shared, but the link says which brand it is for.
 
 ResearchUSA is one of fourteen brands run through a single compliance portal by one
 operator in Omaha. A suppression recorded under one brand and not the others is not

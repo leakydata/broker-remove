@@ -25999,6 +25999,9 @@ name to make a ledger tidier is how a ledger stops being evidence.
 
 ## 406. Retested four days later: the same wall, a different brick
 
+**Update, 2026-12-22: fixed.** All four brand forms sent their verification emails
+within a minute. Retest a broken form after a few months.
+
 §312 recorded that the shared request form on privacycompliance.biz does not
 deliver, and that the defect was reported to the one sibling brand with a
 working address. Four days is long enough to be worth a retest, so today the

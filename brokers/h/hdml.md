@@ -7,22 +7,27 @@
 
 ## Status
 
-- Current: `failed` (updated 2026-09-07)
+- Current: `manual_required` (updated 2026-12-23)
 - Reference: `gmail:1a07c938add3710c`
-- Note: RETESTED IN A BROWSER 2026-09-07, FOUR DAYS AFTER THE DEFECT WAS REPORTED. STILL BROKEN, AND THE FAILURE HAS MOVED. On 3 September the form refused to submit at all -- 'Disabled! To enable, check the acceptance field', with no acceptance checkbox rendered anywhere on the page. Today the form ACCEPTS the click and attempts the send, and the send fails: 'There was an error trying to send your message. Please try again later.' Movement without progress: somebody touched the submit path, the outcome for the consumer is identical, and the orphaned 'Disabled!' string is still in the markup with still no checkbox to go with it. Filled with a real email, full name and PA selected from the state dropdown before pressing Send, so this is an observed failure rather than an inferred one. THE BLAST RADIUS: Contact Form 7 form id 705 is embedded on EVERY request page on privacycompliance.biz. The site menu lists AtoZdatabases, DatabaseUSA, DBUSA LLC, DBUSAgov, EmailUSA, Infofree, ResearchUSA, Salesflower, SalesLeads101, HDML, ListProGuru, AtoZacademics, NewBusinessListsUSA, NewHomeownerListsUSA, ReferenceGuru and FreeSalesLeads across roughly fifty state-specific pages covering nineteen states plus an 'Other' page. One mail misconfiguration stands between every consumer who reaches any of those pages and the request they came to make. SELF-CONCEALING: the page returns a POLITE ERROR inviting the consumer to try again later, so the natural response is to assume a transient glitch -- which produces no signal on the company's side either. From inside the business, a form that cannot send mail looks exactly like nobody asking. See SILENT_FAILURES 406. ESCALATED 2026-09-07 to privacy@researchusallc.com, copying info@databaseusa.com and info@infofree.com -- the register-listed addresses for three brands in the family, rather than the vendor -- with reproduction steps, the CF7 diagnosis (the error string is CF7's standard mail-send failure, so the plugin reaches the send step and the transport refuses it), and three fixes: check the mail configuration behind form 705; remove or restore the orphaned acceptance text; and point the other brands at the confirmation flow that demonstrably works on other-infofree and other-dbusa. No bad faith alleged and the letter says so. THE CONSUMER REQUEST WAS MADE IN THE SAME LETTER, since the designated route cannot carry it. CREDIT WHERE DUE: the portal publishes an explicit 'Other' page for residents of states with no statute, which is better design than most -- it is just wired to a form that cannot send.
+- Note: 2026-12-22: the privacycompliance.biz form that failed in September works again. Email address verified, opt-out and deletion form filled in. Submit is left to the user because pressing it certifies identity and residence under penalty of perjury.
 
 ## Steps
 
 **Use the portal, not email.** See `_PRIVACYCOMPLIANCE_FAMILY.md` for the full
 picture; the short version:
 
-1. Open `https://privacycompliance.biz/other-hdml/`. Enter email address and full name.
+1. Open `https://privacycompliance.biz/other-hdml/`. Enter email address, full name and state.
 2. Open the link emailed by `OptOut@privacycompliance.biz`. It expires.
 3. Enable **all three** toggles — opt-out of sale, delete, disclosure of categories.
    They are independent.
 4. Opt-out lands in 15 days, deletion in 45.
 
 ## Gotchas
+
+- **The web form works again (checked 2026-12-22).** It failed to send in September. Use https://privacycompliance.biz/other-hdml/, which is for people in every state.
+- **There are two steps.** Enter your email address, name and state, then open the emailed link within 24 hours and fill in the full form. It takes up to three earlier addresses.
+- **Submit is a legal statement.** Pressing it certifies, under penalty of perjury, that you are the person named and live in the state given. An agent should stop there.
+- **Each brand needs its own request.** The form is shared, but the link says which brand it is for.
 
 HDML is one of fourteen brands run through a single compliance portal by one
 operator in Omaha. A suppression recorded under one brand and not the others is not
