@@ -10,7 +10,7 @@
 
 - Current: `suppressed` (updated 2026-12-23)
 - Reference: `gmail:1a2a3b2d253ab323`
-- Note: 2026-12-23: used the new opt-out page. It showed 'You have been opted out successfully' for the one email address entered. The mobile ad ID option was not used.
+- Note: 2026-12-23: entered every other known email address on the opt-out page, one at a time. Each showed 'You have been opted out successfully'. The page asks you to wait for its anti-spam check before each submit.
 
 ## Steps
 

@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.occulytics.com/dnspd
 - **Email:** [named individual]@occulytics.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** occulytics.com
 - **Priority: 2.**
 
@@ -13,20 +13,16 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://www.occulytics.com/dnspd** and fill in every box.
+2. **Put N/A in "Street Address Line 2" if you have none.** The form will not send with it empty.
 
 ## Gotchas
 
-- categorization-question letter sent (unknown broker type; TX registry row).
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The page describes the right as one for California residents, but the form takes any state. Give your real one.
+- The form covers sale only. Ask for deletion by email.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page says "Your submission has been received". No reference number is given.

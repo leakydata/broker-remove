@@ -359,9 +359,9 @@
     "supplemented": true
   },
   "all_biz": {
-    "status": "submitted",
-    "changed": "2026-11-17",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "all_global_resources": {
     "status": "manual_required",
@@ -739,6 +739,11 @@
     "changed": "2026-08-24",
     "via": "reply"
   },
+  "ausibiz": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
+  },
   "austin_consolidated": {
     "status": "submitted",
     "changed": "2026-08-26",
@@ -943,9 +948,14 @@
     "via": "reply"
   },
   "bizarchive": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "web"
+  },
+  "bizireland": {
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "black_pearl": {
     "status": "suppressed",
@@ -1105,9 +1115,9 @@
     "via": "email"
   },
   "businessentitysearch_com": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "buxton": {
     "status": "suppressed",
@@ -1980,9 +1990,9 @@
     "via": "web"
   },
   "datarate": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "datashark": {
     "status": "submitted",
@@ -2658,9 +2668,9 @@
     "via": "web"
   },
   "fetcher": {
-    "status": "submitted",
-    "changed": "2026-11-17",
-    "via": "reply"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "fha_mortgage_finder": {
     "status": "submitted",
@@ -2702,6 +2712,11 @@
     "status": "confirmed",
     "changed": "2026-08-19",
     "via": "email"
+  },
+  "findglocal": {
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "findlaw": {
     "status": "submitted",
@@ -3008,7 +3023,7 @@
   "gateway_data": {
     "status": "submitted",
     "changed": "2026-12-20",
-    "via": "email"
+    "via": "web"
   },
   "gather_analytics": {
     "status": "confirmed",
@@ -3796,7 +3811,7 @@
   "jg_media": {
     "status": "submitted",
     "changed": "2026-12-20",
-    "via": null
+    "via": "email"
   },
   "jhonata_menezes_dos_santos_desenvolvimento": {
     "status": "submitted",
@@ -4193,7 +4208,7 @@
   "listsonline": {
     "status": "submitted",
     "changed": "2026-08-18",
-    "via": "reply"
+    "via": "web"
   },
   "live_data_technologies": {
     "status": "submitted",
@@ -4897,7 +4912,7 @@
   "networx_systems": {
     "status": "submitted",
     "changed": "2026-08-29",
-    "via": "email"
+    "via": "web"
   },
   "neustar": {
     "status": "submitted",
@@ -5207,7 +5222,7 @@
   "occulytics": {
     "status": "submitted",
     "changed": "2026-12-20",
-    "via": "email"
+    "via": "web"
   },
   "ocean_global": {
     "status": "submitted",
@@ -5438,9 +5453,9 @@
     "via": "reply"
   },
   "outkeep": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": null
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "outlogic": {
     "status": "failed",
@@ -5695,9 +5710,9 @@
     "via": "email"
   },
   "persistent_id": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "reply"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "personsearchers": {
     "status": "suppressed",
@@ -7549,9 +7564,9 @@
     "supplemented": true
   },
   "torus_voter_systems": {
-    "status": "submitted",
-    "changed": "2026-12-21",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "touchsuite": {
     "status": "submitted",
@@ -7570,8 +7585,8 @@
   },
   "traackr": {
     "status": "manual_required",
-    "changed": "2026-11-28",
-    "via": "reply"
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "tracerfy": {
     "status": "confirmed",
@@ -8257,9 +8272,9 @@
     "via": "email"
   },
   "wiza": {
-    "status": "submitted",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "wodwo": {
     "status": "confirmed",

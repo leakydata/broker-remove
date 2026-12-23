@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: SUBMITTED AND CONFIRMED on-page: 'Removal request success! Thank you! Your removal request has been sent!' The emailed route was dead - support@privatenumberchecker.com hard-bounces 'address not found' even though the domain publishes its own MX - but /removalrequest/ is a real form with NO CAPTCHA and, importantly, a free-text 'Removal reason' box that took the entire request: all 12 phone numbers, five name variants, the current address, and the asks for both-directions removal, carrier/line-type/location enrichment, related-person appearances on other numbers' pages, and standing suppression rather than one-time deletion. Two faults reported to them in that box. First the dead support address. Second: the phone field rejects hyphens with 'Phone Number must be numeric', and THE FAILED VALIDATION LEAVES THE SUBMIT BUTTON DISABLED - so correcting the field and pressing submit does nothing, and the only way through is to reload and start over. Anyone who types a phone number the normal way hits that and may well conclude the site is broken.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: tried to check whether the August removal worked. The site is down for every visitor: Cloudflare error 526, its own server certificate is not valid. Check again later.
 
 ## Steps
 

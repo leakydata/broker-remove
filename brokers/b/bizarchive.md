@@ -1,36 +1,37 @@
 # Bizarchive
 
+- **Opt-out:** https://www.bizarchive.com/removal
 - **Email:** webmaster@bizarchive.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** bizarchive.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: searched the site by name in current and former towns and across the whole country, reading every result page. No listing matched. Neither email was answered.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `webmaster@bizarchive.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search the site for yourself:** use the search box on bizarchive.com with your name or business name and each town you have lived or traded in. Compare the street address and phone number, not just the name.
+2. **No listing? There is nothing to remove.** The removal tool only works on a listing you can point to.
+3. **If you find one, open the removal tool:** https://www.bizarchive.com/removal
+4. **Enter your email address, tick the box saying you are authorized to remove the listing, and press "Continue to Business Search".** Find the listing and press "Remove".
+5. **Click the link in the email they send.** The site says removal can take up to 72 hours.
+6. **Repeat on the sister sites:** allbiz.com and bizarchive.com for the United States, bizireland.com for Ireland, ausibiz.com for Australia.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- "Do Not Sell My Personal Information" and "How do I opt-out?" both lead to the same listing removal tool. There is no form for a person with no listing.
+- A location the site does not recognise is ignored: it then shows matches from the whole country, and the distances shown are meaningless. That is a useful way to read every match.
+- A town name can resolve to the same name in another state. Check the heading above the results.
+- The published webmaster addresses did not answer letters or follow-ups.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Search the site again after 72 hours, using the same name and town.
 
 ## If they ignore you
 

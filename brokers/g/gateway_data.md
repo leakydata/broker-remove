@@ -1,8 +1,8 @@
 # Gateway Data
 
-- **Opt-out:** https://www.gatewaydata.io/privacy/privacy-policy
+- **Opt-out:** https://www.gatewaydata.io/opt-out
 - **Email:** [named individual]@gatewaydata.io (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** gatewaydata.io
 - **Priority: 2.**
 
@@ -13,20 +13,15 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://www.gatewaydata.io/opt-out** and enter your name and one email address. Press Submit.
+2. **Repeat for each email address you have used.** The form takes one at a time.
 
 ## Gotchas
 
-- categorization-question letter sent (unknown broker type; TX registry row, legal name Aluum LLC).
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The form asks only for a name and an email address, so it cannot find a record held under a postal address or phone number alone. Write by email for those.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page says the submission was received. No reference number is given.

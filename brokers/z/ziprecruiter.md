@@ -1,31 +1,31 @@
 # Ziprecruiter Inc
 
 - **Opt-out:** https://www.ziprecruiter.com/ccpa-opt-out
+- **Email:** dsars@ziprecruiter.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** ziprecruiter.com
 - **Priority: 1.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-06)
-- Note: OPT-OUT SUBMITTED 2026-09-06 via ziprecruiter.com/ccpa-opt-out. NOT BOT-WALLED AT ALL in a real browser -- the earlier 403 was a script-only block, the same false conclusion drawn about allpeople.biz. The page offers two routes and the distinction matters: 'Opt Out for Your Device' is per-browser and cookie-scoped, which the standing rule declines and which dies when cookies are cleared; 'Opt Out for Your Email' takes an address. Used the email route. Form: First Name, Last Name, Email, Country, State/Province -- no CAPTCHA. Submitted as [PERSONAL], [EMAIL], United States, [STATE]. Response: 'Request Submitted. Thank you! We've received your request. Certain requests require identity verification. For those requests, you will receive a second email with verification instructions. Please be sure to check your email. Where required, we will not be able to proceed without your timely verification.' NO REFERENCE NUMBER WAS ISSUED ON SCREEN, so the confirmation is a sentence rather than a receipt -- 355 says treat that with care -- but a verification email is promised and that will be the corroboration. WATCH FOR IT: the address given is the readable mailbox, so if the link arrives it can be clicked. SCOPE, recorded honestly: this is an opt-out from sale and sharing for targeted advertising, narrower than deletion. Their notice claims 'we do not monetize your personal information by selling it to third parties' while simultaneously providing a CCPA sale-and-sharing opt-out, which is the usual tension and not worth arguing. Their own text also warns that multiple accounts or multiple devices each need separate submissions.
+- Current: `submitted` (updated 2026-12-23)
+- Reference: `gmail:1a2a5337183c3911`
+- Note: 2026-12-23: no answer to the September opt-out. Used the opt-out form for four more email addresses; each showed 'Request Submitted' with 'Complete opt-out pending'. That form only stops sale and sharing. The privacy policy publishes dsars@ziprecruiter.com for deletion, so sent a deletion request there.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.ziprecruiter.com/ccpa-opt-out
-2. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Ask for deletion by email:** write to `dsars@ziprecruiter.com`, from the address on your account if you have one. List your other email addresses.
+2. **Stop the sale of your data:** open https://www.ziprecruiter.com/ccpa-opt-out and fill in the email form. It has no CAPTCHA.
+3. **Repeat the form for each email address.** After each one, reload the page to get an empty form.
+4. **If you have an account,** you can also delete it from your account settings.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The form covers sale, sharing and targeted advertising only. It does not delete anything.
+- "Opt Out for Your Device" is a browser cookie and is lost when cookies are cleared.
+- "Request Submitted" also shows "Complete opt-out pending". No email followed the first submission.
 
 ## Verification
 

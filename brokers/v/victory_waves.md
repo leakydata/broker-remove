@@ -1,7 +1,7 @@
 # Victory Waves Co.
 
 - **Opt-out:** https://www.victorywaves.com/legal/privacy-choices
-- **Email:** [named individual]@victorywaves.com (verified)
+- **Email:** info@victorywaves.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** victorywaves.com
 - **Priority: 2.**
@@ -13,20 +13,17 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Email info@victorywaves.com with "Privacy Request" in the subject.** This is the one route they publish.
+2. **Say which rights you are using, and give your full name, current and previous address, and the state where you are registered to vote.**
 
 ## Gotchas
 
-- categorization-question letter sent (unknown broker type; TX registry row).
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- They license voter files from L2 and TargetSmart, so ask those two as well.
+- They keep the public voter record but say they delete the bought attributes, scores and campaign records.
+- They do not detect Global Privacy Control, so a browser signal does nothing here.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They promise a receipt within 10 business days and an answer within 45 days.

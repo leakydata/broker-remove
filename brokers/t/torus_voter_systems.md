@@ -1,7 +1,8 @@
 # Torus Voter Systems, Inc.
 
+- **Opt-out:** https://optout.torusvotersystems.com/
 - **Email:** info@torusvotersystems.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** torusvotersystems.com
 - **Priority: 2.**
 
@@ -12,18 +13,15 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://optout.torusvotersystems.com/** and enter your name, the street address where you are registered to vote, your email address and phone number. The more you give, the more they can match.
+2. **Keep the reference number** shown after you press "Remove my information".
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- They sell voter files. They say they remove you from every file delivered from then on, and tell earlier recipients within 10 business days to remove you too. The public voter roll itself does not change.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page shows a reference beginning TVS- and says a confirmation email was sent.

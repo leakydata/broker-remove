@@ -1,8 +1,8 @@
 # BUSINESSENTITYSEARCH.COM, LLC
 
-- **Opt-out:** https://businessregistry.com/privacy-policy/
-- **Email:** support@businessregistry.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://businessregistry.com/opt-out/
+- **Email:** optout@businessregistry.com (verified)
+- **Method:** web_form — Web form.
 - **Domain:** businessregistry.com
 - **Priority: 2.**
 
@@ -13,18 +13,16 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://businessregistry.com/opt-out/** and enter your name, other spellings, email addresses, phone numbers and addresses, current and former.
+2. **Press "Submit opt-out request".** No account or payment is needed.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The first email box is only for their reply. An address you want suppressed must go in the "Email address" box as well.
+- This is suppression from what they give customers. Ask for deletion separately if you want it.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+An email with a request number arrives within a minute. They say opt-outs are honored within 15 business days.

@@ -1,8 +1,8 @@
 # DATARATE LLC
 
-- **Opt-out:** https://datarate.ai/my-privacy-choices
+- **Opt-out:** https://privacy.datarate.ai/request
 - **Email:** privacy@datarate.ai (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** datarate.ai
 - **Priority: 2.**
 
@@ -13,18 +13,17 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://privacy.datarate.ai/request** and choose "Delete My Data", then "Myself".
+2. **Enter your name, email address, phone and postal address.**
+3. **Read the seven statements, tick the box if you agree, and submit.**
+4. **Go through it again with "Opt Out of Sale or Sharing".**
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- One of the seven statements lets them link pseudonymous data such as cookies and device IDs to your identity in order to delete it. Decide whether you accept that.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They say they acknowledge within 10 business days and answer within 45 days.

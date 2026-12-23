@@ -1,8 +1,8 @@
 # Swipejobs LLC
 
 - **Opt-out:** https://www.swipejobs.com/privacy-center
-- **Email:** legal@swipejobs.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Email:** privacy@swipejobs.com (verified)
+- **Method:** web_form — Web form.
 - **Domain:** swipejobs.com
 - **Priority: 2.**
 
@@ -13,20 +13,18 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Email privacy@swipejobs.com** and ask to be removed from candidate search results and put on the suppression list, or use the form at the end of https://www.swipejobs.com/privacy-center.
+2. **Ask for deletion and opt-out of sale in the same message.**
+3. **On the form, choose the removal option** and give your name, email address and, if you have one, your LinkedIn address.
 
 ## Gotchas
 
-- categorization-question letter sent (staffing marketplace; unclear whether any data-broker-relevant record exists beyond a job-matching account).
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- They hold candidate profiles of people who never signed up.
+- They say anyone can ask, wherever they live, with no account, no identity check and no reason needed.
+- The form has a box confirming that the details are accurate. Tick it only if they are.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They say removal is permanent and that you are kept on a suppression list. Ask them to confirm it in writing.

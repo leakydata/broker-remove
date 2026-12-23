@@ -8,35 +8,31 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-17)
+- Current: `not_found` (updated 2026-12-23)
 - Reference: `gmail:1a01043ead76ac7b`
-- Note: 45-day chase sent 2026-11-17 in the original thread: no reply of any kind since the request, so asked one question, whether it arrived and whether any record was found, plus the usual fallback to their published privacy policy.
-- Earlier: Statutory deletion + opt-out emailed from [EMAIL]. Full identifier set: 8 emails, 10 prior addresses, 9 phones, DOB, aliases. Asks them to search hashed email forms and prior identifiers, and pre-empts the residency deflection. BUSINESS-DIRECTORY variant: pre-empts the 'it's a business listing' defence by noting a business record disclosing a personal name, home address or personal phone is still personal information about the individual.
+- Note: 2026-12-23: searched the site by name in current and former towns and across the whole country, reading every result page. No listing matched. Neither email was answered.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.allbiz.com/removal
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `webmaster@allbiz.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search the site for yourself:** use the search box on allbiz.com with your name or business name and each town you have lived or traded in. Compare the street address and phone number, not just the name.
+2. **No listing? There is nothing to remove.** The removal tool only works on a listing you can point to.
+3. **If you find one, open the removal tool:** https://www.allbiz.com/removal
+4. **Enter your email address, tick the box saying you are authorized to remove the listing, and press "Continue to Business Search".** Find the listing and press "Remove".
+5. **Click the link in the email they send.** The site says removal can take up to 72 hours.
+6. **Repeat on the sister sites:** allbiz.com and bizarchive.com for the United States, bizireland.com for Ireland, ausibiz.com for Australia.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- "Do Not Sell My Personal Information" and "How do I opt-out?" both lead to the same listing removal tool. There is no form for a person with no listing.
+- A location the site does not recognise is ignored: it then shows matches from the whole country, and the distances shown are meaningless. That is a useful way to read every match.
+- A town name can resolve to the same name in another state. Check the heading above the results.
+- The published webmaster addresses did not answer letters or follow-ups.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Search the site again after 72 hours, using the same name and town.
 
 ## If they ignore you
 

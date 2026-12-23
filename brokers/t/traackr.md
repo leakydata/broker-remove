@@ -1,7 +1,8 @@
 # Traackr, Inc.
 
+- **Opt-out:** https://www.traackr.com/legal/data-opt-out
 - **Email:** legal@traackr.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** traackr.com
 - **Priority: 2.**
 
@@ -26,25 +27,20 @@
 
 ## Steps
 
-1. `legal@traackr.com` rejects privacy requests outright (see Gotchas) — use
-   the web form at one of the two privacy-notice URLs below instead:
-   https://www.traackr.com/privacy-policy or, for an influencer/creator
-   record, https://www.traackr.com/infl-privacy-notice. No browser here, so
-   this is a handoff item.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://www.traackr.com/legal/data-opt-out** and choose the type of request.
+2. **Enter your name, your email address twice, and at least one Twitter, Instagram or Facebook address.** The form will not go without one.
+3. **Add blogs and other profiles** at the bottom, then submit.
 
 ## Gotchas
 
-- **`legal@traackr.com` does not accept privacy requests at all**, by their
-  own written policy — not a deflection worth arguing with, a stated
-  company policy. The reply names two alternate routes, both web forms:
-  the general privacy policy page and, if the record concerns an influencer
-  or content creator specifically, a separate influencer privacy notice.
-  Authorized agents are told to expect the same routing and may be asked for
-  proof of authorization.
+- Letters to legal@traackr.com are not accepted: the company answers that requests sent there cannot be processed.
+- They list creators and influencers by their social profiles. With no public profile there is little for them to hold, and no way through the form.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They say they contact you to verify your identity before acting.
 
 ## Who they are, and how to reach them
 

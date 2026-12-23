@@ -1,8 +1,8 @@
 # Beacon Territory Group LLC
 
-- **Opt-out:** https://www.beaconterritory.com/texas-privacy-rights/
-- **Email:** [named individual]@beaconterritory.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.beaconterritory.com/privacy-request/
+- **Email:** privacy@beaconterritory.com (verified)
+- **Method:** web_form — Web form.
 - **Domain:** beaconterritory.com
 - **Priority: 2.**
 
@@ -13,18 +13,17 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://www.beaconterritory.com/privacy-request/** and enter your name and property address exactly as the property records show them.
+2. **Add other properties you own or owned** in the last box.
+3. **Read the statement, tick it if it is true, and press "Opt out and delete my information".**
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Records are tied to property, so a renter may find nothing.
+- For a copy of the data, a correction or an appeal, they ask for an email to privacy@beaconterritory.com.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They email a confirmation.
