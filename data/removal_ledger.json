@@ -79,8 +79,8 @@
     "via": null
   },
   "aberdeen": {
-    "status": "replied",
-    "changed": "2026-10-22",
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "above_data": {
@@ -295,7 +295,7 @@
   "agile_education_marketing": {
     "status": "submitted",
     "changed": "2026-08-24",
-    "via": null
+    "via": "email"
   },
   "agr_marketing_solutions": {
     "status": "acknowledged",
@@ -595,9 +595,9 @@
     "via": "web"
   },
   "aristotle_international": {
-    "status": "submitted",
-    "changed": "2026-08-24",
-    "via": null
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "arity": {
     "status": "captcha_blocked",
@@ -705,8 +705,8 @@
     "via": "reply"
   },
   "audience_acuity": {
-    "status": "submitted",
-    "changed": "2026-08-17",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "audiencefirst_media": {
@@ -1408,9 +1408,9 @@
     "via": "reply"
   },
   "clearbit": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "clearco": {
     "status": "replied",
@@ -2071,9 +2071,9 @@
     "via": "web"
   },
   "deep_root_analytics": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "deep_sync": {
     "status": "submitted",
@@ -2399,9 +2399,9 @@
     "via": "email"
   },
   "emailmovers": {
-    "status": "replied",
+    "status": "not_found",
     "changed": "2026-12-23",
-    "via": "reply"
+    "via": "email"
   },
   "emailusa": {
     "status": "submitted",
@@ -2477,7 +2477,7 @@
   "equifax": {
     "status": "replied",
     "changed": "2026-12-22",
-    "via": "reply"
+    "via": "email"
   },
   "equifax_workforce_solutions": {
     "status": "suppressed",
@@ -2962,7 +2962,7 @@
   "fullcontact": {
     "status": "confirmed",
     "changed": "2026-12-23",
-    "via": "web"
+    "via": "email"
   },
   "fullenrich": {
     "status": "confirmed",
@@ -3819,9 +3819,9 @@
     "via": "email"
   },
   "jmr_media": {
-    "status": "replied",
-    "changed": "2026-10-11",
-    "via": "email",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web",
     "supplemented": true
   },
   "joblookup": {
@@ -5836,9 +5836,9 @@
     "via": "reply"
   },
   "possiblenow": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "postalytics": {
     "status": "acknowledged",
@@ -5871,8 +5871,8 @@
     "via": "web"
   },
   "precisely": {
-    "status": "submitted",
-    "changed": "2026-08-19",
+    "status": "acknowledged",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "precisely_software_placeiq": {
@@ -6117,8 +6117,8 @@
     "via": "email"
   },
   "quadrant_global_pte": {
-    "status": "submitted",
-    "changed": "2026-08-27",
+    "status": "replied",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "qualcomm": {
@@ -6334,9 +6334,9 @@
     "via": "reply"
   },
   "relpro": {
-    "status": "acknowledged",
+    "status": "not_found",
     "changed": "2026-12-23",
-    "via": "reply"
+    "via": "email"
   },
   "remodeling_com": {
     "status": "submitted",
@@ -7497,8 +7497,8 @@
     "via": "email"
   },
   "thryv_holdings": {
-    "status": "submitted",
-    "changed": "2026-09-01",
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "tie": {

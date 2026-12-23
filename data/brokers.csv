@@ -177,7 +177,7 @@ applovin,AppLovin Corporation,applovin.com,2,email,,datarequests@applovin.com,fi
 appscience,AppScience,appsci.io,2,email,,privacy@appsci.io,filed,brokers/a/appscience.md
 archives_com,Archives.com,archives.com,2,web_form_captcha,https://www.archives.com/optout,usprivacyrequests@ancestry.com,replied,brokers/a/archives_com.md
 areacode_lookup,Areacode Lookup,areacode-lookup.com,2,web_form,https://www.areacode-lookup.com/optout,,none,brokers/a/areacode_lookup.md
-aristotle_international,"Aristotle International, Inc.",aristotle.com,2,email,,dpo@aristotle.com,filed,brokers/a/aristotle_international.md
+aristotle_international,"Aristotle International, Inc.",aristotle.com,2,web_form,https://www.aristotle.com/privacy/do-not-sell-my-personal-info/,dpo@aristotle.com,filed,brokers/a/aristotle_international.md
 arity,Arity,arity.com,2,email,,privacy@arity.com,delivered,brokers/a/arity.md
 arizona_arrests,Arizona Arrests,arizonaarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/a/arizona_arrests.md
 arizonacourtrecords_us,Arizonacourtrecords Us,arizonacourtrecords.us,2,web_form,https://arizonacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/a/arizonacourtrecords_us.md
@@ -933,7 +933,7 @@ plunge_digital,Plunge Digital,plungedigital.com,2,email,,privacy@plungedigital.c
 pmg_worldwide,"PMG Worldwide, LLC",pmg.com,2,web_form_captcha,https://www.pmg.com/dsr-form,dataprivacy@pmg.com,filed,brokers/p/pmg_worldwide.md
 podscribe,Podscribe,podscribe.com,2,email,,privacy@podscribe.com,filed,brokers/p/podscribe.md
 pop_acta,Pop Acta,popacta.com,2,email,,legal@popacta.com,filed,brokers/p/pop_acta.md
-possiblenow,Possiblenow,possiblenow.com,2,email,https://www.possiblenow.com/do-not-sell-my-personal-information,californiadrop@possiblenowmarketing.com,filed,brokers/p/possiblenow.md
+possiblenow,Possiblenow,possiblenow.com,2,web_form,https://www.possiblenow.com/do-not-sell-my-personal-information,californiadrop@possiblenowmarketing.com,filed,brokers/p/possiblenow.md
 postalytics,"Postalytics, Inc.",postalytics.com,2,email,https://www.postalytics.com/legal/privacy-policy/,andyb@postalytics.com,published,brokers/p/postalytics.md
 postie,Postie,postie.com,2,web_form_captcha,https://optout.postie.com/,legal@postie.com,filed,brokers/p/postie.md
 postpilot,Postpilot,postpilot.com,2,email,,privacy@postpilot.com,replied,brokers/p/postpilot.md

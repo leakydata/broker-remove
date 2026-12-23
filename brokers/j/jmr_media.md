@@ -13,8 +13,8 @@
 ## Steps
 
 1. Open the form. It is linked in the site footer and lists all fifty states.
-2. File **Delete** first, then come back and file **Do Not Sell**. It takes one request
-   type at a time.
+2. Tick both **opt out of sale** and **delete**. The form takes several request types at
+   once and gives each its own request ID.
 3. Give your postal address. They run direct mail, so records may be matched on it.
 4. Keep the request ID shown after you submit.
 

@@ -20,7 +20,7 @@
 
 ## Gotchas
 
-- **The OneTrust form on record is for authorized agents only** and wants an authorization letter. Write by email for yourself.
+- **Opt-out by email, deletion by form or phone.** Its automatic reply says opt-out from sale is handled from the email itself, but deletion needs the form linked in its privacy notice or a call to 1-866-249-1670. The form routes you by country and state, and its state list leaves out states without a privacy law. A second form is for authorized agents only.
 
 ## Verification
 
