@@ -2696,8 +2696,8 @@
    "name": "Agile Education Marketing, LLC",
    "domain": "agile-ed.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "web_form",
+   "optout_url": "https://personalinforequest.agile-ed.com/",
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
@@ -2711,6 +2711,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
+   "notes": "2026-12: the form page also has a lookup by email address that answers at once whether they hold a record; try your school address first. Covers only current school and district staff. No CAPTCHA. Phone 866-783-0241 x222.",
    "route_evidence": "filed"
   },
   {
@@ -4535,7 +4536,7 @@
    "name": "Belardi Wong",
    "domain": "belardiwong.com",
    "priority": 2,
-   "method": "web_form",
+   "method": "web_form_captcha",
    "optout_url": "https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/400f54ed-fcbb-4749-ab5b-32f491c72390",
    "needs_email_confirm": null,
    "source": "optery_scrape",
@@ -4546,6 +4547,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "third_party_directory",
+   "notes": "2026-12: opt-out and deletion are separate OneTrust forms, both linked from its privacy policy. Each has a picture code at the end, then an emailed confirmation link.",
    "route_evidence": "delivered"
   },
   {

@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Reference: `FYFSSK3KGS`
-- Note: Email verification link clicked 2026-08-19; OneTrust returned verifySuccess. Request type: Delete My Data. Attested 'Yes' to being the consumer.
+- Current: `submitted` (updated 2026-12-23)
+- Reference: `WMWZ5YJWQF`
+- Note: 2026-12-23: opt-out form sent by the user and the emailed link opened; the portal said the request is confirmed and will be reviewed.
 
 ## Steps
 

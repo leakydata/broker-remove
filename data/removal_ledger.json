@@ -293,9 +293,9 @@
     "via": null
   },
   "agile_education_marketing": {
-    "status": "submitted",
-    "changed": "2026-08-24",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "agr_marketing_solutions": {
     "status": "acknowledged",
@@ -552,7 +552,7 @@
   "apartments_com": {
     "status": "covered_by_sibling",
     "changed": "2026-12-22",
-    "via": "web"
+    "via": "reply"
   },
   "apollo_interactive": {
     "status": "not_found",
@@ -595,7 +595,7 @@
     "via": "web"
   },
   "aristotle_international": {
-    "status": "manual_required",
+    "status": "submitted",
     "changed": "2026-12-23",
     "via": "web"
   },
@@ -755,9 +755,9 @@
     "via": "web"
   },
   "autoweb": {
-    "status": "manual_required",
-    "changed": "2026-10-14",
-    "via": "form",
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "aviato": {
@@ -1115,9 +1115,9 @@
     "via": "web"
   },
   "buyerlink": {
-    "status": "submitted",
-    "changed": "2026-10-12",
-    "via": "form",
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "buyersroad": {
@@ -3368,7 +3368,7 @@
   "homes_com": {
     "status": "covered_by_sibling",
     "changed": "2026-12-22",
-    "via": "web"
+    "via": "reply"
   },
   "homeyou": {
     "status": "submitted",
@@ -3617,9 +3617,9 @@
     "via": "email"
   },
   "infutordata": {
-    "status": "manual_required",
-    "changed": "2026-10-21",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "inmarket": {
     "status": "submitted",
@@ -5510,7 +5510,7 @@
     "via": "web"
   },
   "path2response": {
-    "status": "manual_required",
+    "status": "submitted",
     "changed": "2026-12-23",
     "via": "web"
   },

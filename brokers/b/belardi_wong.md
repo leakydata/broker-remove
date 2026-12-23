@@ -2,15 +2,15 @@
 
 - **Opt-out:** https://privacyportal.onetrust.com/webform/3d2d5e0c-bd98-46b8-906c-ede68a6f6a80/400f54ed-fcbb-4749-ab5b-32f491c72390
 - **Email:** privacy.officer@belardiwong.com (verified)
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — OneTrust form with a picture code at the end.
 - **Domain:** belardiwong.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
+- Current: `submitted` (updated 2026-12-23)
 - Reference: `OneTrust request ID on file`
-- Note: Deletion request submitted via OneTrust webform and the two-step email verification completed: 'Your request is confirmed!'. Broker-issued Request ID on file.
+- Note: 2026-12-23: past the 45-day period after the verified deletion form. Asked for the outcome by email, although the mailbox is not monitored regularly.
 
 ## Steps
 

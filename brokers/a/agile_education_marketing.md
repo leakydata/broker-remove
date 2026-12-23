@@ -1,22 +1,24 @@
 # Agile Education Marketing, LLC
 
 - **Email:** personal_data_opt_out@agile-ed.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://personalinforequest.agile-ed.com/
+- **Method:** web_form — Web form, no CAPTCHA.
 - **Domain:** agile-ed.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-24)
-- Note: 2026-08-24 reply: their autoreply discloses the file covers only people CURRENTLY employed at an educational institution, compiled from public sources, and does not use DOB. Since the subject has left, that likely puts them out of scope. Asked them to confirm 'no record, out of scope' as the close rather than 'unverifiable', declined to send more identifiers to prove an absence, and asked for a do-not-add entry because the file refreshes as people join institutions.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: its own lookup page answered at once that none of the email addresses tried is in its system.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `personal_data_opt_out@agile-ed.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Check first whether they hold anything.** On https://personalinforequest.agile-ed.com/ choose "Look up by email address". It answers on the page at once. Try your school address, then your personal ones. If none is there, you are done.
+2. **If a record exists, send the opt-out form on the same page**, or email `personal_data_opt_out@agile-ed.com` with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+3. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
+4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
 

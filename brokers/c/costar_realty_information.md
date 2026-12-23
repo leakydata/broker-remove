@@ -9,7 +9,7 @@
 
 - Current: `confirmed` (updated 2026-12-23)
 - Reference: `110088564`
-- Note: 2026-12-23: CoStar wrote that the web request is complete and the information covered was deleted or suppressed from its active systems. The answer took under a day after the form was submitted. It did not say whether a record was found, and it was filed under the CoStar brand only, so asked in the same thread whether the sister brands and older email addresses were covered.
+- Note: 2026-12-23: the older emailed request (separate case 110088504) was also answered: no records found that could be tied to me. The web request was already completed, so no further reply is needed.
 
 ## Steps
 

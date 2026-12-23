@@ -7,23 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-10-14)
-- Note: THE ONETRUST FORM WENT IN (request **45ZM2MG5YW**, 2026-10-12 20:53 UTC)
-  — the staged two-form handoff this row had been waiting on since September is
-  done. Both AutoWeb and its sibling Buyerlink (same OneTrust tenant, footer
-  "One Planet Group LLC") were filed 69 minutes apart; see `brokers/b/buyerlink.md`
-  for the parallel request. A reply arrived at 22:55 the same evening reporting
-  a nil with a recorded suppression preference — **but it names neither request
-  ID**, so it cannot be attributed to this brand specifically rather than to
-  Buyerlink or both. See Gotchas.
-  **NEW AND UNREAD, 2026-10-14 07:42 UTC:** a second OneTrust notification says
-  "a comment has been added to your request" for 45ZM2MG5YW. The comment body
-  is not in the email — reading it requires logging into the privacy portal,
-  which on this tenant family has gated other requests behind an access code
-  and an image CAPTCHA (see `brokers/b/babel_street.md`). **This step needs a
-  human with a browser**; it was not something this pass could resolve by
-  email. Queue it for the next manual session.
-- Prior (2026-09-11): REVERTED to manual_required, COMPLETING A CORRECTION I SAID WAS FINISHED AND WAS NOT. An adoption on 2026-08-28 overwrote a deliberate downgrade and set this row to submitted, where it has read ever since as though a request went in. It did not -- the company refused the email route, which is why the downgrade was made. _SILENT_FAILURES 434 recorded this for seventeen rows and claimed all seventeen were corrected; only seven were, and this is one of the ten that was left reading 'submitted' for another hour. THE EVIDENCE THE ADOPTION ERASED, from 2026-08-24: 2026-08-24: autoreply says email is not a designated method, and lists forms for TWO brands - AutoWeb (OneTrust webform) and Buyerlink (buyerlink.co/do-not-sell-or-share-my-personal-information) - which is how the corporate relationship surfaced. Both have toll-free numbers.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: status corrected. Two separate no-records answers came on 2026-10-12 and 10-13, one for each of the two requests open with this owner, and the opt-out preference was recorded.
 
 ## Steps
 
