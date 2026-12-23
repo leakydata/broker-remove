@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-18)
-- Note: 2026-09-18 sent the standard consumer deletion/opt-out/suppression letter to the registry contact address (part of the 2026-09-18 batch send). No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

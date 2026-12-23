@@ -8,14 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed [named individual]@aol.com 2026-09-17 (a dedicated remove-my-info
-  page also exists — see below, worth using directly next time instead of
-  email). Used the arrest/booking variant per `_CATEGORY_VARIANTS.md`: conceded
-  up front that we are not disputing accuracy or asking them to alter a public
-  record, and split the ask into de-indexing (findable by name search) versus
-  deletion, inviting a plain First Amendment/public-record refusal if that's
-  their position rather than silence. No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

@@ -6,13 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed callername@rumex.bh 2026-09-17. Reverse phone lookup / caller
-  ID; used the phone-first letter per `_CATEGORY_VARIANTS.md` — led with the
-  current and eleven prior phone numbers rather than the name, and asked
-  about user-submitted comments/ratings attached to a number as a separate
-  category from the bare caller-ID entry. Bahrain-domain contact (.bh); no
-  jurisdiction assumed either way. No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Lead generation; privacy contact is on the RGR Marketing domain, so one letter covers both brands and asks them to name every other lead-gen site they run - brands in this sector are numerous and short-lived, and a confirmation scoped to one is worthless. Provenance-first ordering with the sharpest version of the consent ask yet: not just 'when did I consent' but THE EXACT URL OF THE FORM AND THE WORDING SHOWN, including any 'marketing partners' list. In lead generation the consent record IS the legal basis, so producing it or failing to is the whole question. Then recipients with a direction to each to delete, then deletion, then do-not-RESELL suppression. Also asked separately for addition to any internal do-not-call list, which is a different thing from deletion.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

@@ -86,7 +86,7 @@
   "above_data": {
     "status": "confirmed",
     "changed": "2026-12-21",
-    "via": "email"
+    "via": "reply"
   },
   "absolute_people_search": {
     "status": "captcha_blocked",
@@ -194,7 +194,7 @@
   "adeptid": {
     "status": "submitted",
     "changed": "2026-08-24",
-    "via": null
+    "via": "email"
   },
   "adform": {
     "status": "submitted",
@@ -761,9 +761,9 @@
     "via": "email"
   },
   "awl": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": null
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "azerion": {
     "status": "suppressed",
@@ -910,7 +910,7 @@
   "big_village": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": null
+    "via": "email"
   },
   "bigdbm": {
     "status": "suppressed",
@@ -1052,7 +1052,7 @@
   "brightswipe": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": null
+    "via": "email"
   },
   "brooksim": {
     "status": "submitted",
@@ -1217,9 +1217,9 @@
     "via": "reply"
   },
   "captiv8": {
-    "status": "submitted",
-    "changed": "2026-08-28",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "car_market_solutions": {
     "status": "unreachable",
@@ -1229,7 +1229,7 @@
   "careerbuilder": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": null
+    "via": "email"
   },
   "carney_direct_marketing": {
     "status": "suppressed",
@@ -1254,7 +1254,7 @@
   "catalyze_ai": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": "email"
+    "via": "web"
   },
   "catchlight_insights": {
     "status": "submitted",
@@ -1390,7 +1390,7 @@
   "clarivate": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "email"
   },
   "classmates_com": {
     "status": "manual_required",
@@ -1518,7 +1518,7 @@
   "commerce_signals": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "email"
   },
   "commercial_list": {
     "status": "not_found",
@@ -1543,7 +1543,7 @@
   "compact_information_systems": {
     "status": "submitted",
     "changed": "2026-08-30",
-    "via": null
+    "via": "email"
   },
   "company_check": {
     "status": "failed",
@@ -1685,7 +1685,7 @@
   "costar_realty_information": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "web"
   },
   "courtcasefinder": {
     "status": "submitted",
@@ -1798,7 +1798,7 @@
   "cuebiq": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "email"
   },
   "cuit_online": {
     "status": "not_found",
@@ -1916,7 +1916,7 @@
   "datadojo_cdp": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "email"
   },
   "datafy": {
     "status": "not_found",
@@ -1987,7 +1987,7 @@
   "dataskip": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "email"
   },
   "datasys": {
     "status": "submitted",
@@ -2030,9 +2030,9 @@
     "via": "web"
   },
   "dealerx": {
-    "status": "manual_required",
+    "status": "submitted",
     "changed": "2026-12-23",
-    "via": "email"
+    "via": "web"
   },
   "dealfront": {
     "status": "confirmed",
@@ -2197,9 +2197,9 @@
     "via": "reply"
   },
   "disco_network": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "displaylogix": {
     "status": "submitted",
@@ -2280,7 +2280,7 @@
   "draup": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": null
+    "via": "email"
   },
   "dresden_direct": {
     "status": "submitted",
@@ -2855,9 +2855,9 @@
     "via": "reply"
   },
   "forddirect": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "reply"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "forewarn": {
     "status": "submitted",
@@ -3016,8 +3016,8 @@
     "via": "web"
   },
   "genealogic_review": {
-    "status": "submitted",
-    "changed": "2026-10-04",
+    "status": "unreachable",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "general_motors": {
@@ -3179,8 +3179,8 @@
     "via": "reply"
   },
   "growbots": {
-    "status": "submitted",
-    "changed": "2026-08-21",
+    "status": "email_pending",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "growing_libraries": {
@@ -3236,7 +3236,7 @@
   "hd_information": {
     "status": "submitted",
     "changed": "2026-08-27",
-    "via": null
+    "via": "email"
   },
   "hd_signals": {
     "status": "submitted",
@@ -3311,7 +3311,7 @@
   "hightouch": {
     "status": "submitted",
     "changed": "2026-08-27",
-    "via": null
+    "via": "email"
   },
   "hireez": {
     "status": "confirmed",
@@ -3619,7 +3619,7 @@
   "inmarket": {
     "status": "submitted",
     "changed": "2026-08-28",
-    "via": null
+    "via": "email"
   },
   "inmatessearcher": {
     "status": "confirmed",
@@ -4330,9 +4330,9 @@
     "via": "web"
   },
   "madison_logic": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "magnite": {
     "status": "not_found",
@@ -4405,9 +4405,9 @@
     "via": "email"
   },
   "martin_data": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "maryland_arrests": {
     "status": "covered_by_sibling",
@@ -4615,9 +4615,9 @@
     "via": "web"
   },
   "mississippi_people_records": {
-    "status": "submitted",
-    "changed": "2026-09-17",
-    "via": "email"
+    "status": "unreachable",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "mississippi_tornado_alley": {
     "status": "manual_required",
@@ -4672,9 +4672,9 @@
     "via": "reply"
   },
   "modern_hire": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "modfx_labs": {
     "status": "submitted",
@@ -4707,9 +4707,9 @@
     "via": "web"
   },
   "monocl": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "montana_arrests": {
     "status": "covered_by_sibling",
@@ -4800,7 +4800,7 @@
   "mypropertyrecs": {
     "status": "submitted",
     "changed": "2026-09-16",
-    "via": "web"
+    "via": "email"
   },
   "names_and_facts": {
     "status": "confirmed",
@@ -5480,9 +5480,9 @@
     "via": "reply"
   },
   "pages_jaunes_solutions_numeriques_et_medias_limitee": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "panjiva": {
     "status": "covered_by_sibling",
@@ -6306,7 +6306,7 @@
   "refinition": {
     "status": "submitted",
     "changed": "2026-08-30",
-    "via": null
+    "via": "email"
   },
   "rehold": {
     "status": "unreachable",
@@ -6908,7 +6908,7 @@
   "smarte": {
     "status": "submitted",
     "changed": "2026-08-30",
-    "via": "reply"
+    "via": "email"
   },
   "smartmove": {
     "status": "not_found",
@@ -7818,9 +7818,9 @@
     "via": "reply"
   },
   "usinfosearch_com": {
-    "status": "submitted",
-    "changed": "2026-08-30",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "usphonebook": {
     "status": "manual_required",
@@ -8267,9 +8267,9 @@
     "via": null
   },
   "wurl": {
-    "status": "submitted",
-    "changed": "2026-08-31",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "wyoming_arrests": {
     "status": "covered_by_sibling",

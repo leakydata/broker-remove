@@ -1,24 +1,26 @@
 # Growbots
 
-- **Email:** privacy@growbots.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://forms.gle/S7vW6zXPwgtnZ9ZF9
+- **Method:** web_form — Web form with an emailed confirmation link.
 - **Domain:** growbots.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-21)
-- Note: 2026-08-20: opt-out form was submitted on the institutional address but the confirmation went to that same mailbox, which is now closed - permanently unverifiable. Reopened by email to privacy@growbots.com asking them to honour it manually or re-issue the link. Still asking for opt-out not deletion, per their own warning that deletion destroys the opt-out record.
+- Current: `email_pending` (updated 2026-12-23)
+- Note: 2026-12-22: automatic reply named the opt-out form again. Submitted it with the contact address; waiting for the emailed confirmation link.
 
 ## Steps
 
-1. Email `privacy@growbots.com`.
+1. **Open the form:** https://forms.gle/S7vW6zXPwgtnZ9ZF9 . Ask for deletion, no sale or sharing, and suppression.
 2. Search professional identifiers and hashed forms.
 3. Ask for **campaign and engagement history**, not just the contact record.
 4. Ask which customers hold exported copies.
 5. Ask for a global suppression entry that survives the deletion.
 
 ## Gotchas
+
+- **2026-12-22:** Emailed requests get an automatic reply naming this form. It takes one email address and sends a confirmation link.
 
 **Ask for the engagement log, not just the contact.** An outbound platform holds
 more than an address: messages sent, opens, clicks, replies, bounce status. That

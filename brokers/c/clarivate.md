@@ -1,24 +1,26 @@
 # Clarivate
 
-- **Email:** drgdsr@clarivate.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/b3bd01ea-3d43-4c9a-9df2-835147557d8b
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** clarivate.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: 2026-08-25: emailed [named individual]@clarivate.com (the DRG / life-sciences DSR desk - asked them to forward if the academic products are handled elsewhere, since answering for only half the group is the obvious failure mode here). Two categories named explicitly because a general search will not reach them: (a) RESEARCHER/AUTHOR PROFILES assembled from publications, affiliations, co-authorship and citations, INCLUDING auto-generated profiles the subject never created and may never have seen; (b) HEALTHCARE-PROFESSIONAL / PRESCRIBER / KOL datasets, which are compiled ABOUT individuals rather than collected FROM them. Leaned hard on the closed [EMAIL] institutional address as a search key - an academic record is keyed to whatever affiliation was current when it was created, so searching current details misses it entirely. Asked for influence/impact/tier/ranking scores as inferences. Pre-empted B2B, professional-information and publicly-available exemptions.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: the filed address no longer exists. Clarivate replied that the data-broker business was sold to Insira on 2026-10-06 and named the contact for requests; the full request went to that contact the same evening.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `[named individual]@clarivate.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Open the form and use the contact address printed at the top of it** for the data-broker business, now owned by Insira: https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/b3bd01ea-3d43-4c9a-9df2-835147557d8b . Ask for deletion, no sale or sharing, and suppression.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **2026-12-22:** The filed address drgdsr@clarivate.com no longer exists. Clarivate says the registered data-broker business was sold to Insira on 2026-10-06. The contact address for requests about that business is printed at the top of this form; the form itself covers Clarivate only.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

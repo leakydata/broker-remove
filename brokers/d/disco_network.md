@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Ticket opened via discotechnology.zendesk.com - so disconetwork.com is operated under the Disco Technology name. Worth watching for other brands on the same Zendesk instance.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-22: asked for the outcome in the original thread; the support desk opened a ticket automatically and says it will follow up.
 
 ## Steps
 

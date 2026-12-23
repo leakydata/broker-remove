@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
-- Note: Emailed info@malvernmedia.com 2026-08-28 (CA registry 2020-2026). List/media variant: made the deletion-vs-suppression distinction explicit up front, asked for exclude-only confirmation, and put the two mid-chain questions -- which suppliers provided the record and which clients received it, categories accepted, citing that one company named seven suppliers unprompted this week including two absent from any state registry. Also asked whether suppression files pass back upstream. Carries the §154 scope paragraph.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

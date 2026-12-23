@@ -6,8 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-18)
-- Note: 2026-09-18 sent the standard consumer deletion/opt-out/suppression letter to the registry contact address (part of the 2026-09-18 batch send). No reply yet.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-22: asked for the outcome; automatic reply says the request was received and will be answered in 5 to 7 business days.
 
 ## Steps
 

@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: User completed the deletion webform and uploaded a utility bill, independently and after the email path had already succeeded. Asked FordDirect to delete the uploaded document (identity was verified by emailed link, so the bill served no purpose), to merge or consolidate the duplicate ticket rather than silently close one, and to confirm scope covers all prior identifiers.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-22: they confirmed the sale opt-out in August and the deletion form was completed the same day. No completion notice since, so asked for the outcome.
 
 ## Steps
 

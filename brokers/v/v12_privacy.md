@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
-- Note: 2026-08-29 sent to v12privacy@v12data.com (177 second-address doctrine). Porch Group Media already written to. This address was PROVISIONED SPECIFICALLY for V12 privacy requests and the Outlook tenant is still live -- someone made it for this purpose, which is the argument for using it. Letter built on the new-mover economics: a V12-shape consumer file is organised around life events and above all around moving house, because a person who has just moved buys everything again at once. The subject's sixteen prior addresses are the trail, so asked for new-mover/address-change records PER MOVE including historic ones, the source of each (COA feed, utility connect, deed, warranty card, survey, co-reg), who received them, what else is appended (household composition, presence of children, income/net worth, home value, credit proxies, health-adjacent), and whether the suppression is keyed to ME or merely to the CURRENT ADDRESS -- a suppression keyed to an address I am about to leave protects nobody.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

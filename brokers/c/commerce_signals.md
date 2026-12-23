@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: 2026-08-25: emailed info@commercesignals.com - generic registry contact, forward-this-internally opener, and asked which entity now controls the data since the company was acquired. Payment/transaction measurement, so conceded that transactions originate with financial institutions and merchants, then asked for the resolution layer Commerce Signals adds. Pre-emptively refused the card-number / last-4 verification ask WITH A REASON: it would require disclosing payment credentials in order to exercise a deletion right, which is more sensitive than the request concerns. Asked them to say plainly whether an alternative exists.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

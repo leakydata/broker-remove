@@ -206,7 +206,7 @@ autodata_solutions,"Autodata Solutions, Inc.",jdpower.com,2,email,,jdpowerprivac
 automotive_mastermind,automotive Mastermind,automotivemastermind.com,2,email,,info@automotivemastermind.com,filed,brokers/a/automotive_mastermind.md
 autoweb,"AutoWeb, Inc.",autoweb.com,2,email,,autolegal@autoweb.com,filed,brokers/a/autoweb.md
 aviato,Aviato,aviato.co,2,email,,contact@aviato.co,delivered,brokers/a/aviato.md
-awl,Awl,awl.com,2,web_form,https://dnc.allwebleads.com/Unsubscribe,onlineops@awl.com,delivered,brokers/a/awl.md
+awl,Awl,awl.com,2,web_form_captcha,https://dnc.allwebleads.com/Unsubscribe,onlineops@awl.com,delivered,brokers/a/awl.md
 azerion,Azerion US Inc.,azerion.com,2,email,,dpo_hybridtheory@azerion.com,filed,brokers/a/azerion.md
 azira,Azira. LLC,azira.com,2,email,,privacy@azira.com,filed,brokers/a/azira.md
 b_i_science_2009,B.I Science (2009) Ltd,biscience.com,2,email,,dpo@biscience.com,published,brokers/b/b_i_science_2009.md
@@ -302,7 +302,7 @@ citydata,Citydata,citydata.ai,2,web_form,https://citydata.ai/privacy/do_not_sell
 civic_element,Civic Element LLC,civicelement.com,2,email,https://www.civicelement.com/privacy-policy,ops@civicelement.com,published,brokers/c/civic_element.md
 civis,Civis,civisanalytics.com,2,web_form,https://docs.google.com/forms/d/e/1FAIpQLSfvUYww9wEK9Y4F6VY3nQtm0bBS8QTdcDthet6WAKDYqnnwHA/viewform,dataprotectionmail@civisanalytics.com,filed,brokers/c/civis.md
 claritas,Claritas,claritas.com,2,web_form,https://privacyportal.onetrust.com/webform/68582716-6ce4-4f6e-bf08-78371b5f3292/6c7dc52d-0e2b-481f-9256-0755179e3783.html,rhonda.rich@claritas.com,filed,brokers/c/claritas.md
-clarivate,Clarivate,clarivate.com,2,email,,drgdsr@clarivate.com,filed,brokers/c/clarivate.md
+clarivate,Clarivate,clarivate.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/b3bd01ea-3d43-4c9a-9df2-835147557d8b,,none,brokers/c/clarivate.md
 classmates_com,Classmates Com,classmates.com,2,web_form,https://www.classmates.com/about/privacy#p-8,privacy@classmates.com,delivered,brokers/c/classmates_com.md
 clearco,ClearCo,clearcompany.com,2,email,,privacy@clearcompany.com,filed,brokers/c/clearco.md
 clearview_ai,"Clearview AI, Inc.",clearview.ai,2,email,,privacy-requests@clearview.ai,filed,brokers/c/clearview_ai.md
@@ -342,7 +342,7 @@ contractorscalifornia_org,Contractorscalifornia Org,contractorscalifornia.org,2,
 converge,Converge,convergemarketing.com,2,email,,privacy@convergemarketing.com,filed,brokers/c/converge.md
 convex,Convex,convexlabs.io,2,email,,support@convexlabs.io,delivered,brokers/c/convex.md
 corporationwiki,Corporationwiki,corporationwiki.com,2,unknown,,,none,brokers/c/corporationwiki.md
-costar_realty_information,"CoStar Realty Information, Inc.",costar.com,2,email,,globalprivacyinbox@costar.com,filed,brokers/c/costar_realty_information.md
+costar_realty_information,"CoStar Realty Information, Inc.",costar.com,2,web_form,https://privacy.costar.com/DSAR-submission,globalprivacyinbox@costar.com,filed,brokers/c/costar_realty_information.md
 courtcasefinder,Courtcasefinder,courtcasefinder.com,2,web_form,https://courtcasefinder.com/optout,privacy@courtcasefinder.com,delivered,brokers/c/courtcasefinder.md
 courtrecords_us,Courtrecords Us,courtrecords.us,2,web_form,https://courtrecords.us/optout/,privacy@courtrecords.us,delivered,brokers/c/courtrecords_us.md
 cox_automotive,"Cox Automotive, Inc.",coxautoinc.com,2,email,,consumer-privacy-ops@coxautoinc.com,filed,brokers/c/cox_automotive.md
@@ -388,7 +388,7 @@ datavant,Datavant,datavant.com,2,web_form,https://privacyportal.onetrust.com/web
 datax,"DataX, Ltd.",consumers.dataxltd.com,2,email,,usprivacy@equifax.com,filed,brokers/d/datax.md
 date_detective,Date Detective Inc,date-detective.app,2,email,,support@date-detective.app,none,brokers/d/date_detective.md
 datonics,Datonics LLC,datonics.com,2,email,,accounting@datonics.com,filed,brokers/d/datonics.md
-dealerx,Dealerx,dealerx.com,2,web_form_captcha,https://dealerx.com/privacy-options/,privacy@dealerx.com,delivered,brokers/d/dealerx.md
+dealerx,Dealerx,dealerx.com,2,web_form,https://dealerx.com/privacy-options/,privacy@dealerx.com,delivered,brokers/d/dealerx.md
 dealfront_finland_oy,Dealfront Finland Oy,leadfeeder.com,2,email,,dpo@leadfeeder.com,filed,brokers/d/dealfront_finland_oy.md
 dealmachine,DealMachine,dealmachine.com,2,web_form,https://privacyrequest.dealmachine.com/remove,support@dealmachine.com,filed,brokers/d/dealmachine.md
 decide,Decide,decide.co,2,email,,privacy@decide.co,delivered,brokers/d/decide.md
@@ -548,7 +548,7 @@ greenhouse_software,Greenhouse Software,greenhouse.io,2,email,,privacy@greenhous
 greenstein_property_tax,Greenstein Property Tax LLC,atxteaparty.com,2,email,https://www.atxteaparty.com/privacy,alex@atxteaparty.com,published,brokers/g/greenstein_property_tax.md
 grin_technologies,GRIN Technologies Inc.,grin.co,2,email,,legal@grin.co,filed,brokers/g/grin_technologies.md
 groundtruth,Groundtruth,groundtruth.com,2,email,,legal@groundtruth.com,filed,brokers/g/groundtruth.md
-growbots,Growbots,growbots.com,2,email,,operations@growbots.com,filed,brokers/g/growbots.md
+growbots,Growbots,growbots.com,2,web_form,https://forms.gle/S7vW6zXPwgtnZ9ZF9,operations@growbots.com,filed,brokers/g/growbots.md
 growing_libraries,"Growing Libraries, LLC",growinglibraries.com,2,email,https://growinglibraries.com/do-not-sell,privacyteam@growinglibraries.com,published,brokers/g/growing_libraries.md
 growthcode,"GrowthCode, LLC",growthcode.io,2,email,,privacy@growthcode.io,published,brokers/g/growthcode.md
 h1,H1,h1insights.com,2,email,,inquiries@h1insights.com,none,brokers/h/h1.md
@@ -717,7 +717,7 @@ lusha_systems,Lusha Systems Inc,lusha.co,2,email,,privacy@lusha.co,filed,brokers
 m1_data,M1 Data,m1-data.com,2,email,,service@m1-data.com,published,brokers/m/m1_data.md
 machintel,Machintel Inc.,machintel.com,2,email,,dpo@machintel.com,filed,brokers/m/machintel.md
 madhive,Madhive,madhive.com,2,email,,privacy@madhive.com,filed,brokers/m/madhive.md
-madison_logic,"Madison Logic, Inc.",madisonlogic.com,2,email,,privacy@madisonlogic.com,filed,brokers/m/madison_logic.md
+madison_logic,"Madison Logic, Inc.",madisonlogic.com,2,web_form_captcha,https://madisonlogic-privacy.my.onetrust.com/webform/b7449bea-44c6-4823-a2ac-30a8f33047d0/9a375b0c-9030-44ce-bfd3-217fd7a71993,privacy@madisonlogic.com,filed,brokers/m/madison_logic.md
 magnite,Magnite,magnite.com,2,email,,privacy@magnite.com,filed,brokers/m/magnite.md
 mailinglists_com,Mailinglists.com,mailinglists.com,2,email,,unsubscribe@mailinglists.com,filed,brokers/m/mailinglists_com.md
 maine_arrests,Maine Arrests,mainearrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/m/maine_arrests.md
@@ -1482,9 +1482,9 @@ marrieddivorce,Marrieddivorce,marrieddivorce.com,1,unknown,,,none,brokers/m/marr
 massachusetts_people_records,Massachusetts People Records,massachusettspeoplerecords.org,1,unknown,,,none,brokers/m/massachusetts_people_records.md
 medifind,Medifind,medifind.com,1,email,https://www.medifind.com/privacy,privacy@medifind.com,published,brokers/m/medifind.md
 merchantcircle,Merchantcircle,merchantcircle.com,1,email,,support@merchantcircle.com,published,brokers/m/merchantcircle.md
-mississippi_people_records,Mississippi People Records,mississippipeoplerecords.org,1,unknown,https://mississippipeoplerecords.org/privacy-policy,privacy@mississippi.org,published,brokers/m/mississippi_people_records.md
+mississippi_people_records,Mississippi People Records,mississippipeoplerecords.org,1,unknown,https://mississippipeoplerecords.org/privacy-policy,,none,brokers/m/mississippi_people_records.md
 misterwhat,Misterwhat,misterwhat.com,1,email,https://www.misterwhat.com/content/privacy,info@fabulabs.com,published,brokers/m/misterwhat.md
-modern_hire,Modern Hire,modernhire.com,1,email,,support@modernhire.com,published,brokers/m/modern_hire.md
+modern_hire,Modern Hire,modernhire.com,1,email,,privacy@hirevue.com,published,brokers/m/modern_hire.md
 morningstar,Morningstar,morningstar.com,1,email,,privacyenquiries@morningstar.com,published,brokers/m/morningstar.md
 movoto,Movoto Inc,movoto.com,1,email,https://www.movoto.com/about/ca_privacy/,privacy@ojolabs.com,none,brokers/m/movoto.md
 muck_rack,Muck Rack,muckrack.com,1,email,,hello@muckrack.com,published,brokers/m/muck_rack.md

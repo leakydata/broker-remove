@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-10-05)
-- Note: Statutory deletion/opt-out letter sent 2026-10-05 to info@touchsuite.com (on-domain, privacy_policy verified). Category/business model unclear (POS/payments company); sent the standard letter and asked what categories of PI they hold.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

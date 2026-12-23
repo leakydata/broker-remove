@@ -1,23 +1,25 @@
 # Modern Hire
 
-- **Email:** support@modernhire.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Email:** privacy@hirevue.com
+- **Method:** email — Privacy mailbox; deletion itself goes through a form.
 - **Priority: 1.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-18)
-- Note: 2026-09-18 sent the standard consumer deletion/opt-out/suppression letter to the registry contact address (part of the 2026-09-18 batch send). No reply yet.
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-22: the old support mailbox is closed. HireVue, the parent, replied automatically that it holds applicant data only for employers and deletes it through a form naming the employer. Nothing suggests a record exists there.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `support@modernhire.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **If you applied for a job through HireVue or Modern Hire**, use the candidate deletion form in the HireVue help centre and name the employer. HireVue passes the request to that employer for approval.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **2026-12-22:** Modern Hire is now part of HireVue. The old support mailbox is closed. HireVue handles applicant data for employers and takes deletion requests only through its help-centre form, naming the employer.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
-- Note: Sent 2026-08-20 05:35 UTC to info@gostrata.com (registry had operations@; verify_emails replaced it from their own site). Direct-mail production and print. Letter reframes the ask from deletion to SUPPRESSION and says why they diverge here specifically: delete the record and the next client file restores it and the mail resumes; add a house suppression file applied across every client campaign before output and the mail stops regardless of who supplies the list. Also addressed the processor defence head-on - being a processor limits what they decide, it does not stop them naming which client's file I appeared in - and asked for the date after which nothing further will be produced, since print in production keeps arriving for weeks.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

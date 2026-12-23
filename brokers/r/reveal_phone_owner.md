@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Reverse phone lookup. Standard number-keyed asks, with two precedents cited by name to make the good answers easy to give: that two sites in this sector answered the stored-index-vs-pass-through question this week and named their upstream source, resolving both entries in one exchange; and that another operator actioned a request from the identifiers supplied rather than demanding a profile URL per record. Citing live peer behaviour is cheap and reframes the better route as normal practice rather than a demand.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

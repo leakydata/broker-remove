@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: 2026-08-25: emailed contact@datadojo.ai. CUSTOMER DATA PLATFORM - a category whose whole function is identity resolution, so the letter says plainly that THE LINKAGE IS THE THING: deleting attribute rows while keeping the resolved profile ID, match keys or identifier mappings does not fulfil the request, because the profile is rebuilt from the next inbound feed. Pre-accepted the service-provider answer for in-tenant resolution, then asked what makes them a REGISTERED DATA BROKER anyway - cross-customer or reference identity graph, enrichment supplied rather than received, audience products licensed onward - and pre-committed to accepting a clean 'none of these exist' as complete, provided they then name which customers hold matching records and confirm suppression applies.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

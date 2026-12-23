@@ -1,29 +1,26 @@
 # Dealerx
 
-- **Email:** privacy@dealerx.com (verified)
 - **Opt-out:** https://dealerx.com/privacy-options/
-- **Method:** web_form_captcha — the published email address rejects outside mail.
+- **Method:** web_form — Web form with an emailed confirmation link.
 - **Domain:** dealerx.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-23)
-- Note: 2026-12-22: the follow-up to privacy@dealerx.com was blocked by the company's mail policy (550 5.7.1), so the August letter may not have arrived either. The working route is the form at dealerx.com/privacy-options/, which has a CAPTCHA and an identity check. Not filled in yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: submitted the removal form and clicked the emailed link; the site said the address was verified and the submission received.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@dealerx.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Open the form:** https://dealerx.com/privacy-options/ . Ask for deletion, no sale or sharing, and suppression.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
 
-- **2026-12-22: privacy@dealerx.com rejects outside mail** (550 5.7.1, blocked by
-  company policy), although their privacy policy and state filing both name it.
-  Use the form at https://dealerx.com/privacy-options/ (CAPTCHA, identity check).
+- **2026-12-22:** The mailbox blocks outside mail. The form has only an invisible CAPTCHA and sends a confirmation link that must be clicked. The device-identifier question is optional.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

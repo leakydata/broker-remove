@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-13)
-- Note: Supplement 2026-09-13 correcting a proactive refusal. The 30 August letter volunteered a declinature of the LinkedIn URL and work-email fields (per the Cognism lesson) before SMARTe had even asked. Now supplied, with the reasoning that for a B2B compiler assembled from public professional sources the profile is the input rather than a new disclosure, and that two companies in this sector have now said in writing that a name-only request cannot be actioned safely because they hold numerous people called [PERSONAL]. Same two conditions, plus a restatement of the derived-address ask.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

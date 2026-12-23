@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Wrote with an explicit identification question first, because 'PropertyIQ' is used as a product name by property-management software, real-estate analytics and property-data publishing businesses alike, and the right request differs sharply between them. Asked whether they publish owner or resident names to the public web or sell only to business customers, and whether they hold individual data as controller or processor - then gave two branches: de-indexing plus ownership-history and neighbour-panel removal if they publish, or identifier-matching, ingest-suppression and downstream-deletion questions if they are a licensed data product. Better than guessing wrong and getting a technically-correct answer to the wrong question.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

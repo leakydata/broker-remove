@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-10-04)
-- Note: 2026-10-04: email discovered via verify_emails.py (published on the broker's own site) and statutory deletion/opt-out letter sent. No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

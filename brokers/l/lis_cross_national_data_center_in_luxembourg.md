@@ -6,8 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-18)
-- Note: 2026-09-18 sent the standard consumer deletion/opt-out/suppression letter to the registry contact address (part of the 2026-09-18 batch send). No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: asked for the outcome in the original thread; automatic reply says the office is closed until 4 January. Look again after that.
 
 ## Steps
 

@@ -1,15 +1,14 @@
 # Awl
 
 - **Opt-out:** https://dnc.allwebleads.com/Unsubscribe
-- **Email:** onlineops@awl.com (verified)
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** awl.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
-- Note: Statutory delete/opt-out request emailed, tailored to the broker's data category; awaiting reply.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-22: automatic reply to the follow-up says the sale opt-out will be honoured and personal information deleted to the extent the law requires, with a completion notice to come. It also says email requests are not handled by hand and names a non-California opt-out form.
 
 ## Steps
 
@@ -23,6 +22,8 @@
 6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **2026-12-22:** The opt-out form takes an email address and phone number and has a CAPTCHA. Emailed requests get an automatic reply promising to honour the opt-out and deletion.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

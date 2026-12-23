@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
-- Note: Emailed ccpa@monitorbase.com 2026-08-28 (Lender Feed LC; registry domain ww3.monitorbase.com, 2020-2023). CREDIT-TRIGGER/MORTGAGE-LEAD VARIANT. The central ask is the FCRA fork, put as an exclusive choice so either answer costs nothing: are any alerts, triggers or scores derived from CREDIT DATA -- credit header, prescreen file, or a trigger lead from a CRA? If yes, the output is likely a consumer report and the letter additionally requests the §609 file disclosure INCLUDING ANY SCORE AND KEY FACTORS plus the list of everyone who obtained it. If no, then no FCRA exemption applies to the state statutes and the request stands in full under those. Four specifics: (1) THE ALERT IS THE RECORD -- if his name was ever surfaced to a lender as a likely mortgage prospect, that event is an assertion about his financial intentions made to a third party without his knowledge, and deleting a current row does not reach it; asked whether any alert was generated and to how many recipients. (2) Which lenders received it, names or categories, since a lead already in a lender's CRM is what generates the calls. (3) Which bureaus or resellers supply the monitored signal. (4) Suppression against RE-MONITORING, not just deletion -- a monitoring service re-evaluates continuously, so deletion today means nothing if the next refresh re-enrolls him. Also offered them an out that would be more useful than a suppression: if this is a prescreen-based product, the durable remedy may be optoutprescreen.com rather than anything they can do, and saying so plainly would be worth more. NO SSN SENT and explicitly refused in advance.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

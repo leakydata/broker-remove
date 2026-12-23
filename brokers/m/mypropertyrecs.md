@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-16)
-- Note: Adopted from the shared ledger: another agent recorded 'submitted' on 2026-09-16. No detail is carried across — re-read the broker's own reply before relying on this.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

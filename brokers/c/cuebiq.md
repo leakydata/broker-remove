@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: 2026-08-25: emailed legal@cuebiq.com. LOCATION DATA - the hardest category to make a request in, and the fullest statement of the geographic-query method so far. Set out honestly why a MAID cannot be supplied by anyone in my position (not reliably surfaced, resettable, historical rows keyed to identifiers I cannot know), then offered the substitute that works BECAUSE of what location data is: a person's home is where their device dwells overnight persistently for months or years. Asked them to query residential dwell patterns at each listed address over the periods I lived there, report how many device IDs matched and over what date ranges, and CONFIRM BACK TO ME BEFORE DELETING - which preserves the whole protective purpose of verification. Deliberately OMITTED the two PO Box addresses from the query list, noting a device does not dwell at a post office box overnight and including them would only add noise; that also demonstrates the query is being offered in good faith rather than as a fishing expedition. Also asked for sensitive-location visit inferences by name (worship, medical, legal, shelters, union halls, protest sites) and said I want to be told even where they conclude they may retain them. Asked for app-publisher and SDK suppliers.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

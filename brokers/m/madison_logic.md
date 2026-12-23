@@ -1,24 +1,26 @@
 # Madison Logic, Inc.
 
-- **Email:** privacy@madisonlogic.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://madisonlogic-privacy.my.onetrust.com/webform/b7449bea-44c6-4823-a2ac-30a8f33047d0/9a375b0c-9030-44ce-bfd3-217fd7a71993
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** madisonlogic.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
-- Note: Emailed privacy@madisonlogic.com 2026-08-28 (CA registry 2020-2023). Account-based-marketing / intent-data variant: derived first.last@employer addresses he cannot list because he never owned them (search on name plus employment history plus profile URL instead), intent and engagement records including the 'in-market' inference itself, and the B2B carve-out sunset raised pre-emptively. Asked for supplier and client categories. Carries the §154 scope paragraph.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-22: automatic reply says requests are not taken by email. Their official form is filled in and waiting on a picture code.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@madisonlogic.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Open the form:** https://madisonlogic-privacy.my.onetrust.com/webform/b7449bea-44c6-4823-a2ac-30a8f33047d0/9a375b0c-9030-44ce-bfd3-217fd7a71993 . Ask for deletion, no sale or sharing, and suppression.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **2026-12-22:** The privacy mailbox answers automatically that deletion and opt-out requests are not taken by email; use the form or call 1-800-401-7413 on weekdays.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

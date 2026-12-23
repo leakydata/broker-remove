@@ -6,9 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-20)
-- Note: 2026-09-19, first contact to `privacy@streetdirectory.com` (sourced from an Optery-directory import; `email_verified_by` had been `"optery_directory"`, which only means a commercial directory listed the company, not that the mailbox was ever confirmed to accept mail). Hard-bounced same day (550, address not found).
-- **2026-09-20: corrected and resent.** Streetdirectory's own published privacy policy names `carecenter@streetdirectory.com` for removal requests; resent there (cc `mobileapp@streetdirectory.com`), noting plainly that the first attempt bounced. `data/curated_brokers.json` updated to the working address with `email_verified: true`. No reply yet as of 2026-10-02 (12 days) — due for a chase if nothing arrives soon.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

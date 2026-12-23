@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Direct-mail platform with audience targeting and retargeting; same online-to-postal resolution framing as postpilot, sent to info@ with a request to forward to a privacy mailbox. Added look-alike and modelled audience membership to the deletion scope. Also asked them to search every PRIOR address specifically, on the reasoning that a direct-mail file retains former addresses precisely so that a move can be detected - so the old addresses are not incidental to this category, they are functional.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

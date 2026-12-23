@@ -7,11 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed [named individual]@dateas.com 2026-09-17. Spanish people-search
-  site; used the standard letter (full identifier set), citing both CCPA and
-  GDPR since jurisdiction is unclear, and asked which basis they'd apply if
-  neither reaches them. No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

@@ -6,16 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed media@people.ai 2026-09-17 (the only published contact was a
-  media/press address; may need a dedicated privacy address if a bounce or
-  non-response follows). Revenue-intelligence platform that captures sales
-  activity data from a customer's CRM/mailbox integration — used the "client-
-  uploaded / correspondent data" variant: asked which mail/CRM scopes their
-  integration requests (a checkable fact from the consent screen, not an
-  assurance), asked for a do-not-contribute ingest rule rather than only a
-  one-time deletion, and explicitly declined to ask which colleague's account
-  might have contributed the record. No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

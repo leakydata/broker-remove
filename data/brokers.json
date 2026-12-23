@@ -4145,7 +4145,7 @@
    "name": "Awl",
    "domain": "awl.com",
    "priority": 2,
-   "method": "web_form",
+   "method": "web_form_captcha",
    "optout_url": "https://dnc.allwebleads.com/Unsubscribe",
    "needs_email_confirm": null,
    "source": "optery_scrape",
@@ -4154,6 +4154,7 @@
    "email_verified": true,
    "email_verified_by": "delivery_evidence",
    "listing_basis": "third_party_directory",
+   "notes": "2026-12: the opt-out form takes an email address and phone number and has a CAPTCHA. Emailed requests get an automatic reply promising to honour the opt-out and deletion.",
    "route_evidence": "delivered"
   },
   {
@@ -6139,20 +6140,21 @@
    "name": "Clarivate",
    "domain": "clarivate.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "web_form_captcha",
+   "optout_url": "https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/b3bd01ea-3d43-4c9a-9df2-835147557d8b",
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "drgdsr@clarivate.com",
-   "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_to": null,
+   "email_verified": false,
+   "email_verified_by": null,
    "registry_years": [
     "2026"
    ],
    "legal_name": "DR Decision Resources, LLC",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "notes": "2026-12: the filed address drgdsr@clarivate.com no longer exists. Clarivate says the registered data-broker business was sold to Insira on 2026-10-06. The contact address for requests about that business is printed at the top of this form; the form itself covers Clarivate only.",
+   "route_evidence": "none"
   },
   {
    "id": "classmates_com",
@@ -6943,9 +6945,9 @@
    "name": "CoStar Realty Information, Inc.",
    "domain": "costar.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
-   "needs_email_confirm": null,
+   "method": "web_form",
+   "optout_url": "https://privacy.costar.com/DSAR-submission",
+   "needs_email_confirm": true,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
    "email_to": "globalprivacyinbox@costar.com",
@@ -6959,6 +6961,7 @@
    ],
    "legal_name": null,
    "listing_basis": "state_register",
+   "notes": "2026-12: the filed mailbox is not monitored for requests. The portal emails a link to the address you enter, then opens the form. One request per brand (Homes.com, Apartments.com, LoopNet and others). No CAPTCHA seen.",
    "route_evidence": "filed"
   },
   {
@@ -7867,9 +7870,9 @@
    "name": "Dealerx",
    "domain": "dealerx.com",
    "priority": 2,
-   "method": "web_form_captcha",
+   "method": "web_form",
    "optout_url": "https://dealerx.com/privacy-options/",
-   "needs_email_confirm": null,
+   "needs_email_confirm": true,
    "source": "optery_scrape",
    "optery_slug": "dealerx",
    "email_to": "privacy@dealerx.com",
@@ -7878,6 +7881,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "third_party_directory",
+   "notes": "2026-12: the mailbox blocks outside mail. The form has only an invisible CAPTCHA and sends a confirmation link that must be clicked. The device-identifier question is optional.",
    "route_evidence": "delivered"
   },
   {
@@ -11167,9 +11171,9 @@
    "name": "Growbots",
    "domain": "growbots.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
-   "needs_email_confirm": null,
+   "method": "web_form",
+   "optout_url": "https://forms.gle/S7vW6zXPwgtnZ9ZF9",
+   "needs_email_confirm": true,
    "source": "optery_scrape",
    "optery_slug": "growbots",
    "email_to": "operations@growbots.com",
@@ -11185,6 +11189,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
+   "notes": "2026-12: emailed requests get an automatic reply naming this form. It takes one email address and sends a confirmation link.",
    "route_evidence": "filed"
   },
   {
@@ -14756,8 +14761,8 @@
    "name": "Madison Logic, Inc.",
    "domain": "madisonlogic.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "web_form_captcha",
+   "optout_url": "https://madisonlogic-privacy.my.onetrust.com/webform/b7449bea-44c6-4823-a2ac-30a8f33047d0/9a375b0c-9030-44ce-bfd3-217fd7a71993",
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
@@ -14771,6 +14776,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
+   "notes": "2026-12: the privacy mailbox answers automatically that deletion and opt-out requests are not taken by email; use the form or call 1-800-401-7413 on weekdays.",
    "route_evidence": "filed"
   },
   {
@@ -29595,11 +29601,12 @@
    "source": "optery_directory 2026-09-12",
    "optery_slug": "mississippi-people-records",
    "optery_url": "https://www.optery.com/data-brokers/mississippi-people-records/",
-   "route_evidence": "published",
-   "email_to": "privacy@mississippi.org",
-   "email_verified": true,
-   "email_verified_by": "optery_directory",
-   "category_hint": "People Search"
+   "route_evidence": "none",
+   "email_to": null,
+   "email_verified": false,
+   "email_verified_by": null,
+   "category_hint": "People Search",
+   "notes": "2026-12: every page on the site returned 404. The address listed earlier, at mississippi.org, belongs to a state agency and not to this site; do not write to it."
   },
   {
    "id": "misterwhat",
@@ -29629,9 +29636,10 @@
    "optery_slug": "modern-hire",
    "optery_url": "https://www.optery.com/data-brokers/modern-hire/",
    "route_evidence": "published",
-   "email_to": "support@modernhire.com",
+   "email_to": "privacy@hirevue.com",
    "email_verified": true,
-   "email_verified_by": "optery_directory"
+   "email_verified_by": "privacy_policy",
+   "notes": "2026-12: Modern Hire is now part of HireVue. The old support mailbox is closed. HireVue handles applicant data for employers and takes deletion requests only through its help-centre form, naming the employer."
   },
   {
    "id": "morningstar",

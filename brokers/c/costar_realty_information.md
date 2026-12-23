@@ -1,24 +1,26 @@
 # CoStar Realty Information, Inc.
 
-- **Email:** globalprivacyinbox@costar.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://privacy.costar.com/DSAR-submission
+- **Method:** web_form — Web form with an emailed confirmation link.
 - **Domain:** costar.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: 2026-08-25: emailed globalprivacyinbox@costar.com. Asked for group scope including the RESIDENTIAL marketplace brands, on the ground that someone who once searched for an apartment has no reason to know the record sits with the same company as a commercial property database. Conceded county deeds/transfers/assessments as public records they did not create, then asked for the four things the concession does not cover: the compiled cross-jurisdiction person record; CONTACT DETAILS THAT CAME FROM NO PUBLIC RECORD (a deed does not carry an email address - if they hold one it was bought or derived, so name the supplier); tenant/renter/lease and enquiry records, which are not public records at all; and ownership-likelihood / investor / equity inferences. Closed by asking that if they answer 'all public record and therefore exempt' they cite the statute AND confirm items (b),(c),(d) genuinely do not exist, rather than letting the public-record point answer the whole letter.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: the filed mailbox is not monitored for requests. Verified the email address on their portal and submitted a deletion request naming the main brands; the page said the request was submitted successfully.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `globalprivacyinbox@costar.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Open the form:** https://privacy.costar.com/DSAR-submission . Ask for deletion, no sale or sharing, and suppression.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **2026-12-22:** The filed mailbox is not monitored for requests. The portal emails a link to the address you enter, then opens the form. One request per brand (Homes.com, Apartments.com, LoopNet and others). No CAPTCHA seen.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

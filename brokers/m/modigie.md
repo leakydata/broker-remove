@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
-- Note: 2026-08-29 sent the 182 configuration note to [named individual]@modigie.com, the personal address the registry was corrected to on 2026-08-22. Told them privacy@modigie.com is a restricted group, gave the fix, and added the argument to move BACK to the role address once it works: a personal privacy contact stops working the day that person changes role and nothing notices -- citing this week's departed-employee autoresponder at another registrant as the live example.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

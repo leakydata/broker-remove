@@ -8,7 +8,7 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: the follow-up bounced because the mailbox is full, which is temporary. Their state filing names a 'Do Not Sell My Info' button at the bottom of the website as the other route; try that next.
+- Note: 2026-12-22: the mailbox is full and the website's home page now returns 404, so the opt-out button named in their state filing cannot be reached. Try again in a few weeks.
 
 ## Steps
 
