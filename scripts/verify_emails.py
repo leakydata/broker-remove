@@ -97,7 +97,7 @@ POLICY_LINK = re.compile(r"privacy|ccpa|do-?not-?sell|opt-?out|your-?choices|rem
 # a marketing one. Rank the intent, wherever it appears in the string.
 PREFERENCE = [
     # purpose-built for deletion / opt-out
-    "dataremoval", "removalrequest", "deletemydata", "delete_mydata", "optout",
+    "dataremoval", "removal", "removalrequest", "deletemydata", "delete_mydata", "optout",
     "opt-out", "opt_out", "donotsell", "do-not-sell", "consumerchoice", "ccpa",
     "gdpr", "dsar", "datarequest", "privacyrequest",
     # privacy and data-protection functions

@@ -1,36 +1,21 @@
 # Plcom Net
 
-- **Email:** [named individual]@plcom.net (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** none needed
 - **Domain:** plcom.net
 - **Priority: 1.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-20)
-- Note: HARD BOUNCE 2026-09-12, two seconds after sending: '550 5.0.1 address not found' for [named individual]@plcom.net. Optery-published, and it had PASSED the pre-send check -- plcom.net resolves, publishes MX, site answered 200. Live domain, dead local-part, which the pre-check explicitly cannot see. THE LETTER IS LOST AND IT WAS THE GOOD ONE: this was the row written with an explicit admission of ignorance, asking what they actually hold and what it is keyed to rather than assuming, and offering to withdraw if it was the wrong company. That question still deserves an answer and now has no route. NOTHING GUESSED. The site answers 200, so this row is a candidate for scripts/find_optout_pages.py to look for a published contact or form -- a real route discovered on the site beats a second guess at a local-part. Recorded unreachable pending that.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-22: the site is now a publication about local history. It says it keeps no contact profiles or lookup reports.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `[named individual]@plcom.net`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+Nothing to do. Check that the site still says it keeps no contact profiles.
 
 ## Gotchas
 
-- **2026-09-20 recheck: the site's TLS certificate is now broken**
-  (self-signed / cert error), blocking automated access to `/contact` —
-  a different failure than the 2026-09-12 precheck, which recorded the
-  site answering 200. Worth noting rather than smoothing over: either the
-  cert lapsed in the eight days between checks, or the two tools hit it
-  differently. Either way, a human with a real browser (which tolerates
-  or bypasses a cert warning a script won't) is the only way to find out
-  whether a contact form still exists. No verified company email
-  surfaced in a search either. Operates as "P&L Communications" (Ottawa),
-  formerly branded Pub360.com — useful search terms if the domain itself
-  becomes unreachable.
+- **It is no longer a people-search site.** It now publishes articles and says it keeps no contact profiles (checked 2026-12-22).
 
 ## Verification
 

@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `failed` (updated 2026-08-17)
-- Note: Their Data Subject Request form (a Google Form) is restricted to 16 states and PENNSYLVANIA IS NOT AMONG THEM; selecting 'None of the above' does not advance past page one. Structural exclusion, not a bug — PA has no comprehensive consumer privacy statute. Original email request stands and already asks them to honor it as a matter of published policy. Awaiting reply.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: asked for the request to be handled by email, because the form lists only certain states and stops after 'None of the above'. The same automatic reply came back.
 
 ## Steps
 

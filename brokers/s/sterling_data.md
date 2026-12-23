@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `unreachable` (updated 2026-09-02)
-- Note: STATUS CORRECTED 2026-09-02 to match the committed playbook (SF 274). Tracker said 'submitted' from a filename inference. Reality: the 2026-08-31 unknown-broker categorisation letter to info@sterlingstrategies.co HARD-BOUNCED 550 5.1.1 -- and that is the address the CA data broker registry lists as CURRENT for registration 547507. sterlingstrategies.co returns 404 at the root, so there is no privacy page, contact page or form to fall back to. No route exists.
+- Current: `not_found` (updated 2026-12-23)
+- Note: Reply of 2026-09-03 from privacy@sterling.ai, recorded 2026-12-22: a search found no personal information for the details supplied.
 
 ## Steps
 
@@ -21,19 +21,12 @@
 
 ## Gotchas
 
+- **They answer from privacy@sterling.ai within a few days,** and say plainly whether anything was found.
+
 Registry-published contact addresses for small/shell CA-registered brokers are
 not maintained the way a real company's are — see `_SILENT_FAILURES.md` for the
 pattern (a registration entry does not mean an active mailbox).
 
-## Gotchas
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
 
 ## Verification
 

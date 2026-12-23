@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `unreachable`
-- Note: privacy@valassis.com HARD BOUNCED four seconds after send, as the cc on the RRD letter. That is the contact on the 2020-2023 registration. So two of the three Valassis register contacts are dead -- this one and privacyrequests@vericast.com (2024) -- and only the CURRENT registrant's address at rrd.com is live. SF 216 predicted exactly this: a lapsed filing's contact is the one most likely to be dead, because nobody maintains a mailbox for a registration they no longer file. Two for two. The request is live in the RRD thread, which covers all three names.
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Note: Covered by RRD, which now owns Valassis and confirmed the request was completed.
 
 ## Steps
 

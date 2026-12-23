@@ -49,6 +49,7 @@ private directory and put `data/profile.json` there instead.
 | Draft a request | `scripts/make_optout_email.py <id>` (writes to `outbox/`, sends nothing) |
 | A broker pushed back | search `brokers/_DEFLECTIONS.md` |
 | A broker never answered | Have the user check their spam folder first (Gmail empties it after 30 days), then follow up in the same thread |
+| A broker is marked `unreachable` or `failed` | `scripts/recheck_unreachable.py` every month or two; sites get rebuilt and publish new addresses |
 | Tailor a letter by broker type | search `brokers/_CATEGORY_VARIANTS.md` |
 | Something "succeeded" but did not | `brokers/_SILENT_FAILURES_INDEX.md`, then open only the line it points to |
 | Shared operators and sister sites | `brokers/_FAMILIES.md`, `brokers/_BROKER_FAMILIES.md` |

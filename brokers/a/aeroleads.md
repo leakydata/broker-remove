@@ -1,32 +1,28 @@
 # Aeroleads
 
-- **Email:** ~~support@aeroleads.com~~ — **hard-bounces 5.1.3, account does not exist**
-- **Method:** none confirmed working — no alternate address found
+- **Email:** removal@aeroleads.com
+- **Opt-out:** https://aeroleads.com/remove-my-data (has a CAPTCHA)
+- **Method:** email, or web form
 - **Domain:** aeroleads.com
 - **Priority: 1.**
 
 ## Status
 
-- Current: `unreachable`
-- Note: HARD BOUNCE. support@aeroleads.com returned 'the email account that you tried to reach does not exist' on 1 Sep, in the cloud agent's B2B batch. Row was never successfully contacted despite carrying a verified-looking address. Demoted; needs an alternative route before the row can be closed either way.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: removal@aeroleads.com is now published for removals. Request sent there, with a profile link.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `support@aeroleads.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. If you can open your page on aeroleads.com, copy its address (it starts with `aeroleads.com/in/`).
+2. Email it to `removal@aeroleads.com`, or use the form at `https://aeroleads.com/remove-my-data`.
+3. Without the address, send your LinkedIn profile link, name, email addresses and phone number, and ask them to look.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They ask for the address of your AeroLeads page.** If you cannot find it, give your LinkedIn profile link and ask them to look.
+- **They say pages are removed within 7 days,** and that no account is needed.
+- **Lists already saved by a customer are not changed.** Their policy says so.
+- **support@aeroleads.com bounces.**
 
 ## Verification
 

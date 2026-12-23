@@ -1,39 +1,25 @@
 # Cience Technologies Inc
 
-- **Email:** privacy@cience.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://graph8.com/privacy-request/
+- **Method:** web form
+- **Domain:** cience.com
 - **Priority: 1.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-20)
-- Note: HARD BOUNCE 2026-09-12, one second after sending: '550 5.1.1 the email account that you tried to reach does not exist' for privacy@cience.com. THIS ADDRESS WAS IN THE CONFIRMED-PUBLISHED SET. scripts/address_published checked cience.com's own pages on 2026-09-12 and found privacy@cience.com printed there; the verdict was PUBLISHED, 'the company still prints this address'. It still bounced. So publication does not even guarantee DELIVERABILITY, which is the narrower claim SF 447 made for the check after SF 447b had already taken away the wider one. A company can print an address on its live site that its own mail server rejects -- a stale privacy policy is as easy to leave in place as a stale directory entry, and nothing about the page tells you which you are looking at. THE LETTER IS LOST AND IT WAS A GOOD ONE: the B2B prospecting letter that pre-empted the business-contact carve-out (sunset 1 January 2023), asked which sources supplied the record, whether it was ever delivered to a client, whether they hold a direct-dial or personal mobile, and what is inferred rather than collected. See _SILENT_FAILURES 447d.
-- **The route was found: CIENCE rebranded to graph8.** 2026-08-27, a
-  separate letter went to support@graph8.com (found independently, not yet
-  linked to this row at the time). support@graph8.com replied 2026-08-28
-  asking for the request to be resent to **privacy@graph8.com** — which
-  then bounced: *"the group you tried to contact (privacy) may not exist,
-  or you may not have permission to post."* That is a Google Workspace
-  internal-distribution-group bounce (see CONTRIBUTING.md's two-bounce-
-  classes note) — the group exists, it just rejects external senders — not
-  a dead address. Wrote back to support@graph8.com 2026-08-29 explaining
-  the loop; no reply since as of 2026-09-20. **The working address for
-  this row is support@graph8.com, never privacy@cience.com or
-  privacy@graph8.com.** This row was wrongly left at `unreachable` for a
-  week after the graph8.com route was already established — the two
-  threads (cience.com bounce, graph8.com correspondence) weren't
-  connected until now because nothing on cience.com's own site says it
-  rebranded.
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Note: 2026-12-22: graph8's request page says one request covers CIENCE too, because they use the same database. graph8 confirmed the opt-out on 2026-12-10 and the deletion on 2026-12-13.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `support@graph8.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open `https://graph8.com/privacy-request/` and ask for deletion and for no sale or sharing.
+2. Reply to the email that asks you to confirm.
 
 ## Gotchas
+
+- **One request at graph8 covers CIENCE.** They use the same database, and graph8's page says so.
+- **You must confirm by email.** They act only after you reply to their confirmation message.
+- **privacy@cience.com bounces.**
 
 - **cience.com and graph8.com are the same company** (CIENCE Technologies
   → graph8). Nothing on cience.com's live pages says this; the only

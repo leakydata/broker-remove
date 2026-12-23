@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `unreachable`
-- Note: SUPERSEDED: the 2024 Vericast registration is a single year between two RRD ones. Request now sent to the current registrant at rrd.com covering all three names, so this row is answered through that thread rather than needing its own route. Handoff for a Vericast webform can be dropped unless the RRD reply disclaims the 2024 holdings.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: followed up with privacy@vericast.com. The request of 2026-09-03 was delivered but not answered. RRD's answer covers only the business it took over.
 
 ## Gotchas
 

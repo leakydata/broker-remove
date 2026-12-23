@@ -1,44 +1,26 @@
 # IDCaller
 
 - **Email:** support@idcaller.com (verified via privacy_policy, 2026-12-03)
-- **Opt-out:** https://idcaller.com
 - **Method:** email — Statutory request by email.
 - **Domain:** idcaller.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-03)
-- Note: 2026-12-03: emailed support@idcaller.com (gmail:1a23b78cfd8f6514) with
-  the standard CCPA/CPRA deletion + opt-out + suppression letter and the
-  full identifier set. The address was discovered in their privacy policy —
-  a route the 2026-11-01 sweep below had missed entirely. Awaiting reply.
-- Earlier: `unreachable` (2026-11-16): CHECKED in a real browser: idcaller.com
-  returns HTTP 503 (server unable to handle the request), the same as a
-  plain fetch. No page or route to use at the time. Worth noting: an
-  `unreachable` verdict can be transient (a site outage, not a dead
-  company) rather than final — this one flipped to a working email route
-  on a later sweep with no other change.
+- Current: `submitted` (updated 2026-12-23)
+- Note: Request sent to support@idcaller.com on 2026-12-03 and not returned. The unreachable status was wrong. Corrected 2026-12-22.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://idcaller.com
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Email `support@idcaller.com`,** the address in their privacy policy. There is no opt-out form.
+2. **Give the phone numbers you want searched.** The site is organised by number.
+3. **Ask them to say what they found.**
 
 ## Gotchas
 
-- 2026-11-01: Checked the site's privacy/contact pages for a published email address (`verify_emails.py`) — the site is reachable but publishes no email at all. The web form above is the only route; there is no email fallback to use against the CAPTCHA/form gate.
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The site is sometimes down.** It returned an error in November and worked again in December.
 
 ## Verification
 

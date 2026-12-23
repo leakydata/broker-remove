@@ -185,6 +185,7 @@ removes the "which Python / which venv" problem entirely.
 | `import_state_registries.py` | Pulls new registrants from the California data-broker registry CSVs. |
 | `import_registry_rows.py` | Adds registrants from registries with no download (Texas, or anything searched by hand). |
 | `find_optout_pages.py` | Looks for a removal link on brokers that publish no contact address. |
+| `recheck_unreachable.py` | Looks again at brokers you gave up on, and lists any new address or form. Sends nothing. |
 
 Record every attempt as you go:
 

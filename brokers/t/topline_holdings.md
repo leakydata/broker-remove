@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-22: On 2026-09-08 they asked for a link inside their own platform. Answered that there is no account, and gave identifiers to search instead.
+- Current: `not_found` (updated 2026-12-23)
+- Note: Reply of 2026-12-22: searched by profile link, email addresses and phone number and found nothing. Details added to the suppression list anyway.
 
 ## Steps
 

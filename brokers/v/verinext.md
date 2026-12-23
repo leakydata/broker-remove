@@ -1,20 +1,19 @@
 # Verinext
 
-- **Email:** dpo@verinext.com — **unverified, may bounce**
+- **Email:** privacy@arctiq.com
 - **Method:** email — Statutory request by email. No web form needed.
-- **Domain:** verinext.com
+- **Domain:** verinext.com (now redirects to arctiq.com)
 - **Priority: 2.**
 
 ## Status
 
-- Current: `unreachable` (updated 2026-11-15)
-- Note: 2026-11-15: the 09-03 re-send to dpo@verinext.com got a permanent bounce from FireEye cloud mail. The 08-20 letter drew no reply. Verinext's site describes an IT consulting firm, so it was probably misclassified as a broker. Not chased.
-- Earlier: Recovered from the committed playbook brokers/v/verinext.md, because the ledger carries no notes and this row's status had no evidence behind it: Emailed dpo@verinext.com. Verinext's own site describes an IT consulting / digital-transformation firm (cloud, data protection, automation, security, AI implementation) — another likely false positive on the broker list it came from.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-22: the company is now Arctiq. Request sent to privacy@arctiq.com.
 
 ## Steps
 
-1. Email `dpo@verinext.com` — a named DPO address, which is usually a live
-   route even at firms with no consumer-facing privacy program.
+1. Email `privacy@arctiq.com`. Verinext is now part of Arctiq, and
+   `dpo@verinext.com` bounces.
 2. Use the "professional-services" short letter (see
    `brokers/_CATEGORY_VARIANTS.md`): say plainly a "no records outside a
    business relationship" answer is complete, and concede any retention

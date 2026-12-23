@@ -59,9 +59,9 @@
     "via": "email"
   },
   "4eyes_ai_4_eyes_ai": {
-    "status": "submitted",
-    "changed": "2026-10-01",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "5x5": {
     "status": "submitted",
@@ -248,8 +248,8 @@
     "via": "web"
   },
   "aeroleads": {
-    "status": "unreachable",
-    "changed": "2026-09-02",
+    "status": "submitted",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "affinity": {
@@ -1333,9 +1333,9 @@
     "via": "reply"
   },
   "cience_technologies": {
-    "status": "submitted",
-    "changed": "2026-09-20",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "cinqdi": {
     "status": "not_found",
@@ -1378,9 +1378,9 @@
     "via": "email"
   },
   "civis": {
-    "status": "failed",
-    "changed": "2026-08-17",
-    "via": null
+    "status": "submitted",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "claritas": {
     "status": "manual_required",
@@ -2709,9 +2709,9 @@
     "via": "web"
   },
   "findwhocallsyou": {
-    "status": "submitted",
-    "changed": "2026-09-03",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "findymail": {
     "status": "replied",
@@ -2875,9 +2875,9 @@
     "via": "reply"
   },
   "foundry": {
-    "status": "unreachable",
-    "changed": "2026-08-28",
-    "via": null
+    "status": "submitted",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "four_corner_media": {
     "status": "not_found",
@@ -3437,7 +3437,7 @@
   },
   "idcaller": {
     "status": "submitted",
-    "changed": "2026-12-03",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "idcrawl": {
@@ -4166,9 +4166,9 @@
     "via": "email"
   },
   "list_service_direct": {
-    "status": "failed",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "listkit": {
     "status": "submitted",
@@ -5735,8 +5735,8 @@
     "via": "web"
   },
   "phonenumberinfo_us": {
-    "status": "unreachable",
-    "changed": "2026-08-19",
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
     "via": "web"
   },
   "phonenumbers_org": {
@@ -5745,9 +5745,9 @@
     "via": "email"
   },
   "phoneowner": {
-    "status": "unreachable",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "pickmedicare": {
     "status": "submitted",
@@ -5780,9 +5780,9 @@
     "via": null
   },
   "plcom_net": {
-    "status": "manual_required",
-    "changed": "2026-09-20",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "plexuss": {
     "status": "submitted",
@@ -6214,9 +6214,9 @@
     "via": "reply"
   },
   "real_performance_marketing": {
-    "status": "unreachable",
-    "changed": "2026-08-19",
-    "via": "web"
+    "status": "submitted",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "realeflow": {
     "status": "suppressed",
@@ -7168,9 +7168,9 @@
     "via": "reply"
   },
   "sterling_data": {
-    "status": "submitted",
-    "changed": "2026-09-03",
-    "via": null
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "stirista": {
     "status": "not_found",
@@ -7528,9 +7528,9 @@
     "via": "web"
   },
   "topline_holdings": {
-    "status": "replied",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "toptop_leads": {
     "status": "not_found",
@@ -7864,13 +7864,13 @@
     "via": "email"
   },
   "valassis_communications": {
-    "status": "unreachable",
-    "changed": "2026-08-31",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "valassis_communications_inc_a_vericast_business": {
     "status": "submitted",
-    "changed": "2026-09-03",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "valassis_communications_inc_an_rrd": {
@@ -7940,8 +7940,8 @@
     "via": "email"
   },
   "verinext": {
-    "status": "unreachable",
-    "changed": "2026-11-16",
+    "status": "submitted",
+    "changed": "2026-12-23",
     "via": "email"
   },
   "veripages": {

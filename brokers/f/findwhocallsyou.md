@@ -1,33 +1,26 @@
 # Findwhocallsyou
 
-- **Email:** findwhocallsyou@gmail.com — **weak sourcing, see below**
-- **Email fallback (dead):** contact@findwhocallsyou.com — hard-bounced
-- **Method:** email — Statutory request by email. No web form needed.
-- **Domain:** findwhocallsyou.com (site itself is behind a Cloudflare bot-challenge, could not be fetched to confirm on-site)
+- **Opt-out:** https://findwhocallsyou.com/removal
+- **Method:** web form
+- **Domain:** findwhocallsyou.com
 - **Priority: 1.**
 
 ## Status
 
-- Current: `unreachable`
-- Note: contact@findwhocallsyou.com hard-bounced two seconds after send. It is the only contact address published on the site. The letter -- which carefully separated 'unlink my name from these numbers' from 'do not touch the number pages, they may belong to strangers now' -- did not reach anyone. Queued for a site-form route.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: 2026-12-22: a removal form now exists at /removal. It covers pages about a phone number, asks for proof of ownership, and does not promise removal. The number was not searched, because the site logs lookups.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `[named individual]@gmail.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. If you know there is a page about your number, open `https://findwhocallsyou.com/removal`.
+2. Enter the number and explain what is wrong. They may call or text it to check that it is yours.
+3. They say they answer within 10 business days.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The form covers a phone number's page, not a person.** It asks for proof that the number is yours and does not promise removal.
+- **Do not search your own number to check.** The site counts and displays lookups.
+- **contact@findwhocallsyou.com bounces.**
 
 ## Verification
 

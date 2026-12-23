@@ -1,26 +1,28 @@
 # List Service Direct
 
-- **Email:** dataremoval@listservicedirect.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://listservicedirect.com/opt-out/
+- **Method:** web form, with an "I'm not a robot" box
+- **Email fallback:** info@listservicedirect.com
 - **Domain:** listservicedirect.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `failed` (updated 2026-09-07)
+- Current: `captcha_blocked` (updated 2026-12-23)
 - Reference: `gmail:1a079d7033ae9cb0 -- dataremoval@ 452 mailbox full, other two delivered`
-- Note: RESENT 2026-09-06 TO THREE ADDRESSES; TWO DELIVERED, THE DESIGNATED ONE BOUNCED AGAIN. dataremoval@listservicedirect.com returned 'The recipient's mailbox is full and can't accept messages now' within seven seconds -- the same soft bounce as before, so the mailbox has stayed full across the whole interval. micah@ and info@ did NOT bounce. So the company is reachable and it is specifically THE ADDRESS PUBLISHED FOR DATA REMOVAL that is broken. THE SHAPE OF THE FAILURE: their mail server accepts the connection and then discards the message for want of space. A consumer writing to the address the company itself nominates for removals gets a bounce that reads like their own mistake. Nobody at the company learns that the request existed. Not a refusal, not a dark pattern -- an unattended mailbox doing the work of one. The letter says this to them plainly and asks whoever receives it to forward it and to tell the mailbox owner it is full. WHAT WAS SENT: access with RENTALS named explicitly, because in a list business a rental leaves a copy with the renter that a deletion at the source never reaches; deletion with the 1798.105(c) direction and a count; and SUPPRESSION ASKED FOR IN PREFERENCE TO DELETION, with the reason -- in a compiled-list business a deletion is undone by the next refresh from the supplying source, and a suppression entry keyed to name and address survives it, so an accurate suppression is worth more than a deletion that lapses within the month. Also opt-out, and sources named. CA register 2020-2023, 2024. Watch micah@ and info@ for a reply.
+- Note: 2026-12-22: the opt-out form is filled in. The human check, typing YES to certify identity, and Send are left to the user.
 
 ## Steps
 
-1. Email `dataremoval@listservicedirect.com` -- a dedicated removal address, and
-   the only route they publish.
-2. If it bounces "mailbox full", wait and resend rather than looking elsewhere.
-   See below.
+1. Open `https://listservicedirect.com/opt-out/` and fill in the form on the left. Name, email and postal address are required.
+2. Put earlier addresses in the message box.
+3. Tick the CAPTCHA, type YES to certify who you are, and press Send.
 
 ## Gotchas
 
-The removal mailbox fills up. That is the whole gotcha, and it is covered below.
+- **Their removal mailbox is full.** dataremoval@ rejected mail in both August and September, so use the form.
+- **Typing YES certifies who you are.** An agent should leave that box and the CAPTCHA to the user.
+- **There are two forms on the page.** The opt-out is the one on the left.
 
 ## Verification
 
@@ -38,8 +40,8 @@ real, it was provisioned deliberately for data removal, and it has filled up
 because nobody is emptying it. That is different from `Address not found`, which
 means the mailbox was never there or has been torn down.
 
-Do not go looking for another route yet, and do not mark the broker unreachable.
-Retry in a later pass -- a full mailbox is often drained within a day or two.
+Retry once after a few days. This one was still full three weeks later, so use the
+form instead.
 
 **Worth noticing what a full removal mailbox implies.** It is not evidence of
 malice, but it is evidence that requests are arriving faster than anyone is reading
