@@ -1,7 +1,8 @@
 # SecurityTrails
 
-- **Opt-out:** https://securitytrails.com/corp/privacy
-- **Method:** web_form — Web form.
+- **Opt-out:** https://www.recordedfuture.com/legal/privacy-policy
+- **Email:** privacy@recordedfuture.com
+- **Method:** email — SecurityTrails belongs to Recorded Future, which handles requests.
 - **Domain:** securitytrails.com
 - **Priority: 2.**
 
@@ -14,26 +15,21 @@
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Open the opt-out page:** https://securitytrails.com/corp/privacy
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Email `privacy@recordedfuture.com`. Name SecurityTrails and its historical WHOIS
+   data, and ask for deletion, opt-out of sale and suppression.
+2. List the email addresses, phones and postal addresses you ever used to register a
+   domain. Ask them to search; do not run a reverse-WHOIS lookup yourself.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The old privacy page is gone.** `securitytrails.com/corp/privacy` is a 404.
+- **An automatic reply asks you to verify on a third-party form** (my.datasubject.com).
+  Recorded Future's own policy does not link to it. Ask them to verify through your
+  email address instead, and do not upload an ID.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Nothing public to search without an account. Ask which details they searched on.
 
 ## If they ignore you
 

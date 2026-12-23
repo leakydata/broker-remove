@@ -2209,7 +2209,7 @@
   "disqus": {
     "status": "captcha_blocked",
     "changed": "2026-10-16",
-    "via": "email"
+    "via": "web"
   },
   "distribution_processing_center": {
     "status": "submitted",
@@ -2333,9 +2333,9 @@
     "via": "reply"
   },
   "eab": {
-    "status": "submitted",
-    "changed": "2026-10-12",
-    "via": "reply",
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web",
     "supplemented": true
   },
   "easybackgroundchecks": {
@@ -5375,7 +5375,7 @@
   "optimal": {
     "status": "captcha_blocked",
     "changed": "2026-09-05",
-    "via": "reply"
+    "via": "web"
   },
   "optimal_fusion": {
     "status": "submitted",
@@ -5800,9 +5800,9 @@
     "via": "reply"
   },
   "pmg_worldwide": {
-    "status": "submitted",
-    "changed": "2026-10-12",
-    "via": "email",
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web",
     "supplemented": true
   },
   "podscribe": {
@@ -6557,7 +6557,7 @@
   "safeopt": {
     "status": "submitted",
     "changed": "2026-09-03",
-    "via": "email"
+    "via": "web"
   },
   "sagestream": {
     "status": "covered_by_sibling",

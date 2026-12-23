@@ -1,36 +1,35 @@
 # JMR Media
 
-- **Email:** [named individual]@jmr-media.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://jmr-media.com/do-not-sell
+- **Method:** web_form — their own form; email is refused automatically.
 - **Domain:** jmr-media.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-10-11)
-- Note: DELETION REQUEST SUBMITTED AND CONFIRMED 2026-10-11. 'Request Received. Request ID: bde0f84b-cf18-46f6-9c9d-b8c7a79d24f3. Your request has been received. We have recorded your request and forwarded it for processing where applicable. You will receive an acknowledgment email shortly.' A REFERENCE NUMBER, which most forms in this project do not issue. THE DESIGNATED METHOD EXISTS AND THE QUEUE HAD THE WRONG URL. JMR refused email -- 'we do not accept email as a submission method... please submit your request using one of our designated methods' -- without naming one, and the queue entry pointed at jmr-media.com/privacy-policy/. THAT PATH 404s. The real routes are in the site footer: /privacy-notice and /do-not-sell. So this was not a designated-method trap after all; it was a wrong path, and the company's refusal was legitimate. A TRAP FOR SCRIPTED CHECKING, worth recording beyond this row: jmr-media.com is a JAVASCRIPT SINGLE-PAGE APP, so EVERY path returns HTTP 200 with an identical 2.9KB shell. /privacy-policy/ returned 200 to curl and rendered '404 Oops! Page not found' in a browser. Any route_has_form-style check that trusts the status code will record a dead path as live and a live path as reachable without distinction. THE FORM ITSELF IS GOOD: all fifty states offered including [STATE], five request types, postal address collected separately for direct-mail records, and a Cloudflare Turnstile that passes by itself. ONE RIGHT PER SUBMISSION -- their own wording: 'If you wish to exercise more than one privacy right, please submit a separate request for each.' Deletion was chosen; the opt-out of sale/share still needs its own submission.
+- Current: `replied` (updated 2026-10-11)
+- Note: AUTORESPONDER REFUSED THE CHALLENGE IN 21 SECONDS. Privacy@jmr-media.com replied to my 22:29 challenge at 22:29:38 with the same template: 'If this message is a consumer privacy request, we do not accept email as a submission method... Submit your request here: https://jmr-media.com/do-not-sell'. THE LOOP IS CLOSED BY CONSTRUCTION: their form offers exactly five request types and 'your answer is wrong' is not one of them, while the mailbox auto-refuses anything that might be a privacy matter. A consumer handed an automated nil has NO ROUTE TO QUESTION IT. TWO ESCAPE HATCHES IN THEIR OWN TEXT, both invoked in the reply sent 2026-10-11: (1) the template is CONDITIONAL -- 'IF this message is a consumer privacy request' -- and mine is not one; it concerns answers already given to requests filed through the designated method, with all three IDs quoted back. (2) it closes 'If you have any issues submitting your request, please let us know', which is an invitation. Narrowed the ask to one line: does a suppression record exist keyed to my details and will it apply to FUTURE file loads -- for an intermediary holding nothing at rest that is the only answer worth having, and their own opt-out reply already said the request 'has been logged'. Also asked, if email truly cannot be used, what can: appeal address, postal address or phone. If that is auto-refused too, the finding is complete and provable from the thread.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `[named individual]@jmr-media.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open the form. It is linked in the site footer and lists all fifty states.
+2. File **Delete** first, then come back and file **Do Not Sell**. It takes one request
+   type at a time.
+3. Give your postal address. They run direct mail, so records may be matched on it.
+4. Keep the request ID shown after you submit.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Email goes nowhere.** Every message to them gets the same automatic refusal.
+- **The answers are automated.** Deletion, opt-out and access requests each got a
+  message saying they keep no consumer records, within an hour. Do not read that as
+  proof that somebody searched.
+- **Bad addresses look alive.** Every path on the site returns 200 to a script, even
+  the ones that show "page not found" in a browser.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Nothing public to search. The opt-out reply says the request was logged; keep it.
 
 ## Who they are, and how to reach them
 

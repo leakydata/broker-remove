@@ -172,7 +172,7 @@ ansonia_credit_data,"Ansonia Credit Data, Inc.",ansoniacreditdata.com,2,email,,u
 anteriad,Anteriad,anteriad.com,2,web_form,https://info.anteriad.com/marketing-data-unsubscribe-page,privacy@anteriad.com,delivered,brokers/a/anteriad.md
 apollo_interactive,"Apollo Interactive, LLC",apollointeractive.com,2,email,,legal@apollointeractive.com,filed,brokers/a/apollo_interactive.md
 app_science,"App Science, Inc",appscience.ai,2,email,,privacy@appscience.inc,filed,brokers/a/app_science.md
-appily,Appily,eab.com,2,email,https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18,privacy@eab.com,delivered,brokers/a/appily.md
+appily,Appily,eab.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18,privacy@eab.com,delivered,brokers/a/appily.md
 applovin,AppLovin Corporation,applovin.com,2,email,,datarequests@applovin.com,filed,brokers/a/applovin.md
 appscience,AppScience,appsci.io,2,email,,privacy@appsci.io,filed,brokers/a/appscience.md
 areacode_lookup,Areacode Lookup,areacode-lookup.com,2,web_form,https://www.areacode-lookup.com/optout,,none,brokers/a/areacode_lookup.md
@@ -420,7 +420,7 @@ diligent,Diligent Corporation,diligent.com,2,email,,privacy@diligent.com,filed,b
 direct_marketing_solutions,"Direct Marketing Solutions, Inc.",teamdms.com,2,email,,dataanalytics@teamdms.com,filed,brokers/d/direct_marketing_solutions.md
 disco_network,Disco Network,disconetwork.com,2,email,,privacy@disconetwork.com,filed,brokers/d/disco_network.md
 displaylogix,DisplayLogix LLC,display-logix.com,2,email,,brandon@display-logix.com,published,brokers/d/displaylogix.md
-disqus,Disqus,disqus.com,2,email,,privacy@disqus.com,filed,brokers/d/disqus.md
+disqus,Disqus,disqus.com,2,web_form_captcha,https://privacyportal-cdn.onetrust.com/dsarwebform/bc2d3301-11a5-4de5-b15e-ce796187a352/9a049fa1-37af-4598-a87a-d0df2e2d904b.html,privacy@disqus.com,filed,brokers/d/disqus.md
 distribution_processing_center,Distribution Processing Center,distpc.com,2,email,,customerservice@distpc.com,none,brokers/d/distribution_processing_center.md
 dmdatabases_com,Dmdatabases Com,dmdatabases.com,2,email,,optout@dmdatabases.com,published,brokers/d/dmdatabases_com.md
 dobsearch_com,Dobsearch Com,dobsearch.com,2,web_form,https://www.dobsearch.com/people-finder/block-record-request.php,,none,brokers/d/dobsearch_com.md
@@ -437,7 +437,7 @@ dtn,Dtn,dtn.com,2,web_form_captcha,https://www.dtn.com/do-not-sell-my-informatio
 dun_and_bradstreet,Dun and Bradstreet Inc.,dnb.com,2,email,,privacyofficer@dnb.com,filed,brokers/d/dun_and_bradstreet.md
 dynata,Dynata,dynata.com,2,email,,privacy@dynata.com,none,brokers/d/dynata.md
 e_republic,E Republic,erepublic.com,2,web_form,https://erepublic.my.salesforce-sites.com/PrivacyRequest/,privacy@erepublic.com,published,brokers/e/e_republic.md
-eab,Eab,eab.com,2,email,https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18,legal@eab.com,filed,brokers/e/eab.md
+eab,Eab,eab.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18,legal@eab.com,filed,brokers/e/eab.md
 easybackgroundchecks,Easybackgroundchecks,easybackgroundchecks.com,2,web_form,https://www.intelius.com/suppression-center/,support@intelius.com,replied,brokers/e/easybackgroundchecks.md
 economic_modeling_rhetorik,Economic Modeling; Rhetorik,lightcast.io,2,email,,privacy@lightcast.io,filed,brokers/e/economic_modeling_rhetorik.md
 edvisors_network,"Edvisors Network, Inc.",edvisors.com,2,email,,customerservice@edvisors.com,none,brokers/e/edvisors_network.md
@@ -641,7 +641,7 @@ jg_media,"JG Media, Inc.",communityimpact.com,2,email,https://communityimpact.co
 jigyasa_analytics,Jigyasa Analytics LLC,jigyasaanalytics.com,2,email,,info@jigyasaanalytics.com,filed,brokers/j/jigyasa_analytics.md
 jivox,Jivox (DaVinci Commerce),jivox.com,2,email,https://davincicommerce.ai/contact/,support@davincicommerce.ai,none,brokers/j/jivox.md
 jkid_consulting,JKID Consulting Inc.,jkidconsulting.com,2,email,,dennis@jkidconsulting.com,filed,brokers/j/jkid_consulting.md
-jmr_media,JMR Media,jmr-media.com,2,email,,jon@jmr-media.com,filed,brokers/j/jmr_media.md
+jmr_media,JMR Media,jmr-media.com,2,web_form,https://jmr-media.com/do-not-sell,,none,brokers/j/jmr_media.md
 juicebox_app,"Juicebox App, Inc.",juicebox.ai,2,email,,privacy@juicebox.work,filed,brokers/j/juicebox_app.md
 kalibrate,Kalibrate,intalytics.com,2,email,,privacy@kalibrate.com,filed,brokers/k/kalibrate.md
 kansas_arrests,Kansas Arrests,kansasarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/k/kansas_arrests.md
@@ -875,7 +875,7 @@ openpublicrecords,Openpublicrecords,open-public-records.com,2,web_form,https://w
 opensend,Opensend,opensend.com,2,email,,privacy@opensend.com,filed,brokers/o/opensend.md
 openx_technologies,"OpenX Technologies, Inc.",openx.com,2,email,https://app.sixfifty.com/request-easy/611c-1551/questions/5310164,privacy@openx.com,filed,brokers/o/openx_technologies.md
 optable,Optable,optable.co,2,email,,legal@optable.co,filed,brokers/o/optable.md
-optimal,Optimal,dspolitical.com,2,email,https://www.dspolitical.com/opt-out/,andy@mstreetlegal.com,none,brokers/o/optimal.md
+optimal,Optimal,dspolitical.com,2,web_form_captcha,https://www.dspolitical.com/opt-out/,,none,brokers/o/optimal.md
 oregon_arrests,Oregon Arrests,oregonarrest.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/o/oregon_arrests.md
 oregonarrests_org,Oregon Arrests,oregonarrests.org,2,unknown,,,none,brokers/o/oregonarrests_org.md
 oregoncourtrecords_us,Oregoncourtrecords Us,oregoncourtrecords.us,2,web_form,https://oregoncourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/o/oregoncourtrecords_us.md
@@ -929,7 +929,7 @@ place_exchange,"Place Exchange, Inc.",placeexchange.com,2,email,,privacy@placeex
 plexuss,Plexuss,plexuss.com,2,email,,compliance@plexuss.com,published,brokers/p/plexuss.md
 plug_industries,Plug Industries,plug-industries.com,2,email,,blakehogan@plug-industries.com,filed,brokers/p/plug_industries.md
 plunge_digital,Plunge Digital,plungedigital.com,2,email,,privacy@plungedigital.com,filed,brokers/p/plunge_digital.md
-pmg_worldwide,"PMG Worldwide, LLC",pmg.com,2,email,https://www.pmg.com/your-privacy-choices,dataprivacy@pmg.com,filed,brokers/p/pmg_worldwide.md
+pmg_worldwide,"PMG Worldwide, LLC",pmg.com,2,web_form_captcha,https://www.pmg.com/dsr-form,dataprivacy@pmg.com,filed,brokers/p/pmg_worldwide.md
 podscribe,Podscribe,podscribe.com,2,email,,privacy@podscribe.com,filed,brokers/p/podscribe.md
 pop_acta,Pop Acta,popacta.com,2,email,,legal@popacta.com,filed,brokers/p/pop_acta.md
 possiblenow,Possiblenow,possiblenow.com,2,email,https://www.possiblenow.com/do-not-sell-my-personal-information,californiadrop@possiblenowmarketing.com,filed,brokers/p/possiblenow.md
@@ -1062,7 +1062,7 @@ searchpublicrecords_com,Searchpublicrecords Com,searchpublicrecords.com,2,web_fo
 searchsystems_public_records,Searchsystems Public Records,publicrecords.searchsystems.net,2,web_form,https://publicrecords.searchsystems.net/opt-out.php,,none,brokers/s/searchsystems_public_records.md
 searchusapeople,Searchusapeople,searchusapeople.com,2,web_form,https://www.searchusapeople.com/data-removal-request/,,none,brokers/s/searchusapeople.md
 secretinfo,Secretinfo,secretinfo.org,2,web_form,https://www.secretinfo.org/api/helper/optOutLight/search,support@peoplesearcher.com,filed,brokers/s/secretinfo.md
-securitytrails,SecurityTrails,securitytrails.com,2,web_form,https://securitytrails.com/corp/privacy,,none,brokers/s/securitytrails.md
+securitytrails,SecurityTrails,securitytrails.com,2,email,https://www.recordedfuture.com/legal/privacy-policy,privacy@recordedfuture.com,published,brokers/s/securitytrails.md
 seedtable,Seedtable,seedtable.com,2,email,,helloteam@seedtable.com,published,brokers/s/seedtable.md
 seekout,Seekout,seekout.com,2,web_form,https://www.seekout.com/privacy/choices,legal@seekout.com,filed,brokers/s/seekout.md
 semantiq,SEMANTIQ INC,semantiqhealth.com,2,email,,privacy@semantiqhealth.com,published,brokers/s/semantiq.md

@@ -1,36 +1,15 @@
 # PMG Worldwide, LLC
 
-- **Email:** dataprivacy@pmg.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.pmg.com/dsr-form
+- **Email:** dataprivacy@pmg.com (refuses requests, points at the form)
+- **Method:** web_form_captcha — OneTrust form with a reCAPTCHA box.
 - **Domain:** pmg.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-10-21)
-- 2026-10-21: The same `FM6XRMKND5` "Needs Attention" notice has now fired
-  on every single day from 2026-10-11 through 2026-10-21 (several days more
-  than once), eleven-plus notices total, every one unreadable without a
-  browser. This is not a backlog of distinct comments -- the portal appears
-  to be re-sending the same notification on a loop regardless of whether
-  the underlying comment has changed. Confirms this is a broken notifier
-  on PMG's OneTrust instance rather than an active conversation; still
-  routed through `/dsr-form` per the 10-18 note, still queued for a human.
-  Nothing new to act on by email.
-- Prior (2026-10-18): Request `FM6XRMKND5` has sent six near-identical "Needs Attention"
-  notices since 2026-10-11 (initial confirm, then comments on 13th, 14th, 15th,
-  16th, 17th x2, 18th). Every "View request" link lands on OneTrust's access-code
-  screen, which demands a distorted-image CAPTCHA before it will even email a
-  code — this project does not solve CAPTCHAs, so the comment itself has never
-  been read. On 2026-10-17 wrote to `dataprivacy@pmg.com` directly explaining
-  this and pre-answering the four things a privacy desk usually asks (identity,
-  state of residence, identifiers, scope). The reply, from
-  `dataprivacy+noreply@pmg.com`, was the same canned template as Koddi/Kargo
-  (see Gotchas) and named a **different, ungated route**: `https://www.pmg.com/dsr-form`.
-  That is not the same URL as `optout_url` above (`/your-privacy-choices`) —
-  worth checking both exist and lead somewhere real. Queued for a human via
-  `handoff.py` since it needs a browser; not yet attempted.
-- 2026-08-27: first contact. PMG is a media/marketing agency, so used the ad-tech variant: hashed email, advertising/cookie IDs, modelled audience segments, and asked them to confirm client campaign data and DSP/SSP partners were directed to do the same.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: email is refused and the portal comments cannot be read, so PMG's /dsr-form was refilled as a deletion request that quotes the open request ID and answers their question about email addresses. The reCAPTCHA box is left for the user.
 
 ## Steps
 
@@ -41,8 +20,12 @@
    emailed, before you can even read the comment. Don't burn an email round
    asking PMG to repeat the comment by email — the canned reply (if any comes)
    just repeats the form link. Go straight to the form.
-3. Use `https://www.pmg.com/dsr-form`, named explicitly in the 2026-10-17
-   autoresponder, rather than guessing at `/your-privacy-choices`.
+3. Use `https://www.pmg.com/dsr-form`. The older `/your-privacy-choices` page is a 404
+   as of December 2026.
+4. "I am a" has no option for a member of the public. Customer is the closest; say so
+   in Request Details.
+5. List every email address you have used. They say they find people only by the
+   address used for online shopping.
 
 ## Gotchas
 

@@ -3439,7 +3439,7 @@
    "name": "Appily",
    "domain": "eab.com",
    "priority": 2,
-   "method": "email",
+   "method": "web_form_captcha",
    "optout_url": "https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18",
    "needs_email_confirm": null,
    "source": "optery_scrape",
@@ -3449,6 +3449,7 @@
    "email_verified_by": "delivery_evidence",
    "email_note": "|| 2026-08-30 REQUEST URL FOUND ON THEIR OWN SITE (SILENT_FAILURES 203a), via scripts/find_request_urls.py: https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18 -- recovered from their published privacy pages rather than from a mailed link, which is the route that can be corrupted in transit. Use this directly; no discovery needed.",
    "listing_basis": "third_party_directory",
+   "notes": "2026-12: EAB answers email requests by pointing at this OneTrust form (picture code). One request type per submission. The form now accepts states without a privacy law and requires an EAB program to be chosen. Contact: legal@eab.com.",
    "route_evidence": "delivered"
   },
   {
@@ -8553,8 +8554,8 @@
    "name": "Disqus",
    "domain": "disqus.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "web_form_captcha",
+   "optout_url": "https://privacyportal-cdn.onetrust.com/dsarwebform/bc2d3301-11a5-4de5-b15e-ce796187a352/9a049fa1-37af-4598-a87a-d0df2e2d904b.html",
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
@@ -8569,6 +8570,7 @@
    ],
    "legal_name": "Disqus",
    "listing_basis": "state_register",
+   "notes": "2026-12: support answers email by pointing at this OneTrust form, which the Disqus privacy policy also links. It has a reCAPTCHA box and takes one request type at a time.",
    "route_evidence": "filed"
   },
   {
@@ -8898,7 +8900,7 @@
    "name": "Eab",
    "domain": "eab.com",
    "priority": 2,
-   "method": "email",
+   "method": "web_form_captcha",
    "optout_url": "https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18",
    "needs_email_confirm": null,
    "source": "optery_scrape",
@@ -8914,7 +8916,7 @@
     "2026"
    ],
    "duplicate_of": "appily",
-   "notes": "Resolves to eab.com, the same site as appily. Same company registered twice under different domains and contact addresses. Held out of the send queue; raise any sibling question inside the appily thread rather than opening a second request.",
+   "notes": "Resolves to eab.com, the same site as appily. Same company registered twice under different domains and contact addresses. Held out of the send queue; raise any sibling question inside the appily thread rather than opening a second request. 2026-12: EAB answers email with this OneTrust form (picture code), which now accepts states without a privacy law and requires a program to be chosen.",
    "email_note": "|| 2026-08-30 REQUEST URL FOUND ON THEIR OWN SITE (SILENT_FAILURES 203a), via scripts/find_request_urls.py: https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18 -- recovered from their published privacy pages rather than from a mailed link, which is the route that can be corrupted in transit. Use this directly; no discovery needed.",
    "listing_basis": "state_register",
    "route_evidence": "filed"
@@ -13153,14 +13155,14 @@
    "name": "JMR Media",
    "domain": "jmr-media.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "web_form",
+   "optout_url": "https://jmr-media.com/do-not-sell",
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "jon@jmr-media.com",
-   "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_to": "",
+   "email_verified": false,
+   "email_verified_by": "no_address_published",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -13169,7 +13171,8 @@
    ],
    "legal_name": "JMR Media Consulting, Inc.",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "notes": "2026-12: email requests are refused automatically. Use the web form; it takes one request type at a time and answers by email within the hour with an automated message.",
+   "route_evidence": "none"
   },
   {
    "id": "juicebox_app",
@@ -17897,12 +17900,12 @@
    "name": "Optimal",
    "domain": "dspolitical.com",
    "priority": 2,
-   "method": "email",
+   "method": "web_form_captcha",
    "optout_url": "https://www.dspolitical.com/opt-out/",
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "andy@mstreetlegal.com",
+   "email_to": "",
    "email_verified": false,
    "email_verified_by": "no_address_published",
    "registry_years": [
@@ -17914,6 +17917,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
+   "notes": "2026-12: use the OneTrust form linked from the opt-out page (reCAPTCHA box, one right per submission; date of birth, address and phone required). The contact in the state filing is outside counsel who declined to accept requests.",
    "route_evidence": "none"
   },
   {
@@ -18970,8 +18974,8 @@
    "name": "PMG Worldwide, LLC",
    "domain": "pmg.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "https://www.pmg.com/your-privacy-choices",
+   "method": "web_form_captcha",
+   "optout_url": "https://www.pmg.com/dsr-form",
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
@@ -18987,6 +18991,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
+   "notes": "2026-12: email requests are refused with a canned reply. Use /dsr-form (reCAPTCHA box). The older /your-privacy-choices page is now a 404.",
    "route_evidence": "filed"
   },
   {
@@ -21696,16 +21701,17 @@
    "name": "SecurityTrails",
    "domain": "securitytrails.com",
    "priority": 2,
-   "method": "web_form",
-   "optout_url": "https://securitytrails.com/corp/privacy",
+   "method": "email",
+   "optout_url": "https://www.recordedfuture.com/legal/privacy-policy",
    "needs_email_confirm": null,
    "source": "whois_source_discovery",
-   "email_to": "",
-   "email_verified": false,
-   "email_verified_by": "site returns 403 to scripted fetches; no address recovered yet",
+   "email_to": "privacy@recordedfuture.com",
+   "email_verified": true,
+   "email_verified_by": "privacy_policy",
    "note": "Added on a category hypothesis (firms that may hold pre-redaction WHOIS records), NOT on evidence about this company. Verify the actual product line before writing - ViewDNS was on this list and does not offer historical WHOIS. See _SILENT_FAILURES.md 67 correction.",
    "listing_basis": "own_research",
-   "route_evidence": "none"
+   "notes": "2026-12: owned by Recorded Future; the old securitytrails.com privacy page is a 404. An automatic reply asks for identity verification on a third-party form that the policy does not link to.",
+   "route_evidence": "published"
   },
   {
    "id": "seedtable",
@@ -30997,7 +31003,7 @@
    "email_verified_by": "privacy_policy",
    "category": "adtech",
    "listing_basis": "third_party_directory",
-   "notes": "2026-12: privacy@addshoppers.com now bounces (address not found). The contact form on safeopt.com sends to privacy-requests@safeopt.com. Phone 877-266-3548. AddShoppers now trades as Minty.",
+   "notes": "2026-12: privacy@addshoppers.com now bounces (address not found). The contact form on safeopt.com sends to privacy-requests@safeopt.com. Phone 877-266-3548. AddShoppers now trades as Minty. An automatic reply also points to the self-service page (the opt-out URL): one email address at a time, behind a reCAPTCHA box.",
    "route_evidence": "published"
   },
   {

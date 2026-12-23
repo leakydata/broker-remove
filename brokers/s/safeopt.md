@@ -9,7 +9,7 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-23: privacy@addshoppers.com bounced as not found, so the September letter may never have been read. Full request sent to privacy-requests@safeopt.com, the address behind their own contact form, covering SafeOpt, AddShoppers and Minty.
+- Note: 2026-12-23: automatic reply points to the self-service page manage.safeopt.com/manage for deletion and opt-out. It has a reCAPTCHA box, so the page is filled in and left for the user. The full letter sent the same day still stands for the other addresses.
 
 ## Steps
 
@@ -17,7 +17,10 @@
    ask for deletion, opt-out of sale and sharing, and suppression.
 2. List every email address you have used and ask for hashed versions to be
    searched too. Retargeting is matched on email.
-3. No answer? Call 877-266-3548.
+3. An automatic reply points to their self-service page,
+   <https://manage.safeopt.com/manage>. It takes one email address at a time and has
+   a reCAPTCHA box. Do both: the page covers one address, the letter covers the rest.
+4. No answer? Call 877-266-3548.
 
 ## Gotchas
 

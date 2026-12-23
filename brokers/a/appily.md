@@ -1,25 +1,25 @@
 # Appily
 
-- **Email:** privacy@eab.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18
+- **Email:** legal@eab.com (answers by pointing at the form)
+- **Method:** web_form_captcha — OneTrust form with a picture code.
 - **Domain:** eab.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-10-11)
-- Note: EMAIL ROUTE FOUND IN THEIR OWN REGISTRATION, SO THE CAPTCHA WAS NEVER THE ONLY ROUTE. This row sat on the subject's manual CAPTCHA list. data/register_profiles.json -- already in this repo -- lists legal@eab.com as the filed contact for EAB, Appily AND Cappex, all three. ONE LETTER SENT 2026-10-11 to legal@eab.com covering all three brands, asking them to say if any is a separate controller so it can be written to separately rather than having EAB answer for a business that is not theirs. Said plainly why email rather than the form: the web route is CAPTCHA-gated and cannot be completed, and a CAPTCHA-only route excludes anyone using assistive technology -- framed as an observation, not a demand to remove it, since the filing already provides an alternative. TWO ASKS TAILORED TO THE BUSINESS. (1) STUDENT-RECRUITMENT PROVENANCE: Appily and Cappex are college-search products and EAB's enrollment work runs on student lists from test registrations, scholarship searches, college fairs and high-school lists. Asked which source any record came from, by name. Also asked whether any part of it was created WHILE HE WAS A MINOR -- anything originating before [the month the subject turned 18] was collected when he was under 18 -- framed as a question about their own policy categories rather than a legal claim. The [UNIVERSITY].edu closed mailbox is the likeliest match key here by a wide margin, so the letter asks specifically whether the match came from it. (2) CONTROLLER VS PROCESSOR: much of EAB's work is for client institutions, so asked them to name the university if a record is held on its behalf. Also asked which of four plausibly distinct stores was searched -- Appily, Cappex, EAB enrollment services, and legacy Cappex systems retained from before the acquisition.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: covered by the EAB form, refilled today and waiting for the user's signature and picture code.
 
 ## Steps
 
 Covered by the EAB request — same privacy contact, same OneTrust forms. See
 **`eab.md`**, which carries the whole story.
 
-The short version: **the form cannot be completed from [STATE].** Its State of
-Residence dropdown lists only states with comprehensive privacy statutes, and the
-type-ahead silently substitutes a different state rather than refusing. Do not
-submit it. Use the email thread and ask them to honour the request as company
-policy.
+The short version: use the opt-out link above. As of December 2026 it accepts
+states without a privacy law, takes one right per submission, and ends with a picture code.
+An older form listed only some states and silently filled in the wrong one, so
+check the State box before you submit.
 
 ## Gotchas
 
