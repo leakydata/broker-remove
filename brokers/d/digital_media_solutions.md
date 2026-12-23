@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
-- Note: Sent to [named individual]@dmsgroup.com. The mailbox name suggests automated processing, so the letter asks explicitly what format their parser needs and warns that acting only on the sending address would leave seven of eight addresses untouched with no way to tell from the confirmation. Lead-gen variant otherwise.
+- Current: `submitted` (updated 2026-12-23)
+- Reference: `YH9B5STCAC`
+- Note: OneTrust form for delete, opt-out of sale and opt-out of targeted ads submitted and email-verified 2026-12-23.
 
 ## Steps
 
@@ -21,6 +21,8 @@
    suppression rather than one-time deletion.
 
 ## Gotchas
+
+- **The OneTrust form accepts every state and several request types at once.** Check that all the types you want stay highlighted before submitting, because the page moves as you click. Then open the emailed confirmation link.
 
 The mailbox is called **autodelete**, which is a useful piece of information
 before you have any reply at all: the request is likely being parsed by a machine

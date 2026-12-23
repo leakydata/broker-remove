@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: the filed mailbox is not monitored for requests. Verified the email address on their portal and submitted a deletion request naming the main brands; the page said the request was submitted successfully.
+- Current: `confirmed` (updated 2026-12-23)
+- Reference: `110088564`
+- Note: 2026-12-23: CoStar wrote that the web request is complete and the information covered was deleted or suppressed from its active systems. The answer took under a day after the form was submitted. It did not say whether a record was found, and it was filed under the CoStar brand only, so asked in the same thread whether the sister brands and older email addresses were covered.
 
 ## Steps
 
@@ -19,6 +20,8 @@
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **Fast, but filed under one brand.** An emailed deletion was completed in under a day. The closing note named only the CoStar brand, so ask in the same thread whether its sister sites were covered.
 
 - **2026-12-22:** The filed mailbox is not monitored for requests. The portal emails a link to the address you enter, then opens the form. One request per brand (Homes.com, Apartments.com, LoopNet and others). No CAPTCHA seen.
 

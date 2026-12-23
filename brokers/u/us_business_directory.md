@@ -1,12 +1,13 @@
 # Us Business Directory
 
-- **Opt-out:** https://us-business.info/faq/link_removal/
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://us-business.info/feedback/
+- **Method:** web_form_captcha — Contact form protected by reCAPTCHA; only needed if you are listed.
 - **Priority: 1.**
 
 ## Status
 
-- Current: `pending`
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: Searched the site by name (all five result pages), by current and older phone numbers and by street address. Nothing matched; a control search on a listed number worked. It is a directory of businesses, and removal goes through the contact form, which has a reCAPTCHA.
 
 ## Steps
 
@@ -19,13 +20,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **This lists businesses, not people.** Search your name, address and phone first. If you are listed, use the Contact Us form and choose "A listing should be removed". If your address or phone appears on somebody else's listing, use "Report incorrect data". The form ends in a CAPTCHA.
 
 ## Verification
 

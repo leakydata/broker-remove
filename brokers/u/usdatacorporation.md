@@ -1,20 +1,21 @@
 # US Data Corporation
 
-- **Opt-out:** —
+- **Opt-out:** https://www.usdatacorporation.com/opt-out
 - **Email:** privacy@usdatacorporation.com (kept — verification found
   `info@usdatacorporation.com` published, but a generic mailbox is not an
   improvement on a purpose-named privacy one; `info@` recorded as fallback)
-- **Method:** email
+- **Method:** web_form — Web form.
 - **Domain:** usdatacorporation.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-17)
-- Note: 45-day chase sent 2026-11-17 in the original thread: no reply of any kind since the request, so asked one question, whether it arrived and whether any record was found, plus the usual fallback to their published privacy policy.
-- Earlier: Letter sent 2026-08-20, tailored to category.
+- Current: `submitted` (updated 2026-12-23)
+- Note: Deletion submitted 2026-12-23 through the form its site embeds; page promised an email shortly, none seen yet.
 
 ## Gotchas
+
+- **The opt-out page now embeds a request form.** Choose "OTHER" if your jurisdiction is not listed. One category per request, so send deletion and opt-out separately.
 
 **Never trade a privacy address down to a generic one.** `verify_emails.py`
 returns KEEP_BETTER here: `info@` is definitely real because it is published,

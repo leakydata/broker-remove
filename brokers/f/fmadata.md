@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.fmadata.com/opt-out-requests/new
 - **Email:** privacy@fmadata.com — **unverified, may bounce**
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** fmadata.com
 - **Priority: 2.**
 
@@ -20,6 +20,8 @@
 4. Ask about **sensitive-category selects** by name.
 
 ## Gotchas
+
+- **The form offers deletion as well as opt-out** (the box starts on "Opt out"). It takes a name and one address and ends in a CAPTCHA. A printable form can be posted instead.
 
 The list-broker pattern, worked through at length in `dmdatabases_com.md` and
 `focus_usa.md`. The addition worth repeating on every letter of this kind is

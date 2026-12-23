@@ -22,6 +22,8 @@
 
 ## Gotchas
 
+- **The web form asks for a declaration under penalty of perjury** and requires an organization; private individuals can write "none". It offers erasure to every state.
+
 Trade publishing in a government market is a data business wearing a media
 business's clothes. The subscriber file *is* the product sold to sponsors, and the
 records arrive from three different directions, only one of which the person

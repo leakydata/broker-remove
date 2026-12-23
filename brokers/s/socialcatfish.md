@@ -1,6 +1,7 @@
 # Socialcatfish
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://socialcatfish.com/opt-out/
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** socialcatfish.com
 - **Priority: 1.**
 

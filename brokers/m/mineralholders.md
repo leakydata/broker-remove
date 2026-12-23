@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.mineralholders.com/opt-out
 - **Email:** support@mineralholders.com (verified)
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** mineralholders.com
 - **Priority: 2.**
 
@@ -24,13 +24,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The form needs the link to your listing and the address on it,** and ends in a CAPTCHA. Search the site first; if you are not listed there is nothing to submit.
 
 ## Verification
 

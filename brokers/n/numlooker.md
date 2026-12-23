@@ -1,6 +1,8 @@
 # Numlooker
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://numlooker.com/remove-my-info
+- **Email:** support@numlooker.com
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** numlooker.com
 - **Priority: 1.**
 
@@ -14,7 +16,7 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **No route is confirmed for this broker yet.** Check the registry block above for a filed contact, and see `## Gotchas`.
+1. **Email `support@numlooker.com`** with a written request for deletion, opt-out of sale and sharing, and suppression.
 2. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas

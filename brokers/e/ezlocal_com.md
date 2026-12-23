@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://contact.ezlocal.com/form/remove-listing/
 - **Email:** privacy@ezlocal.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Priority: 1.**
 
 ## Status

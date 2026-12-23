@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://privacyportal-eu-cdn.onetrust.com/dsarwebform/942fbf02-bbfe-4a5d-808d-080b06c5651c/3fdf8f1d-7ab3-4a99-bb4e-24965500290d.html
 - **Email:** ccpa@rgrmarketing.com — **unverified, may bounce**
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** rgrmarketing.com
 - **Priority: 2.**
 
@@ -24,13 +24,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **One request type per form:** choosing "do not sell" clears "deletion". Deletion needs a further confirmation button, a postal address and an emailed link. The form ends in a CAPTCHA.
 
 ## Verification
 

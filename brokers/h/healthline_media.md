@@ -1,7 +1,7 @@
 # Healthline Media
 
 - **Opt-out:** https://privacyportal.onetrust.com/webform/b45407c6-ee79-4a08-912e-02ce898f9a14/6685ab48-74c4-4eed-944b-38307e40ed1a
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** healthlinemedia.com
 - **Priority: 1.**
 
@@ -45,6 +45,8 @@
    its reply-to — OneTrust forms frequently gate on a verification click.
 
 ## Gotchas
+
+- **This form is an opt-out of sale and targeted ads only, not a deletion.** Ask for deletion by email.
 
 - **The registry's imported contact address was wrong.** Optery's domain
   match (`fullspanhealth.com`) picked up a sibling brand under the same

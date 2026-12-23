@@ -1,8 +1,8 @@
 # Webbula
 
-- **Opt-out:** —
+- **Opt-out:** https://webbula.com/opt-out-request-d/#OptOut
 - **Email:** privacy@webbula.com (CONFIRMED — published and matched exactly)
-- **Method:** email
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** webbula.com
 - **Priority: 2.**
 
@@ -20,6 +20,8 @@
    the address rather than at the name.
 
 ## Gotchas
+
+- **It matches on name plus address,** so an opt-out for one address does not cover another. Submit again for each former address. The form ends in a CAPTCHA and it quotes about five days.
 
 **Concede the legitimate retention up front.** A hygiene or suppression product
 may genuinely need to keep a hashed form of an address so it is not re-added

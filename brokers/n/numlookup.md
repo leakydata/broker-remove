@@ -1,7 +1,8 @@
 # NumLookup
 
 - **Email:** `hello@numlookup.com` — replies within minutes, substantively
-- **Method:** email
+- **Opt-out:** https://www.numlookup.com/opt_out
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** numlookup.com
 - **Priority: 2.**
 

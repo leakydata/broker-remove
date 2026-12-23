@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://komodohealth-privacy.my.onetrust.com/webform/5c3cf8b1-3cf1-422d-84d5-618844b7316f/267fe393-726e-4ba9-87ad-c470e0e554ae
 - **Email:** trust-and-safety@komodohealth.com — **unverified, may bounce**
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** komodohealth.com
 - **Priority: 2.**
 
@@ -21,6 +21,8 @@
    provider, payer) and the client recipients.
 
 ## Gotchas
+
+- **One request type per form.** Choose "Other Individual" if you are not a health professional, then deletion. The form ends in a CAPTCHA.
 
 **The de-identification answer is coming, so ask a question it does not answer.**
 

@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
-- Note: Lead-gen/affiliate variant: asked for the acquisition source (publisher, affiliate, list, date), the clients it was sold to, permanent suppression rather than one-time deletion, and a search of hashed identifier forms.
+- Current: `confirmed` (updated 2026-12-23)
+- Reference: `0bf0ac94-f8fc-4064-b85c-8aa53250b135`
+- Note: Deletion and do-not-sell requests both email-verified and marked complete within minutes on 2026-12-23. Worded 'if we were able to locate'; keeps consent-proof records.
 
 ## Steps
 
@@ -20,6 +20,8 @@
 4. Ask for **permanent suppression**, in those words, not deletion.
 
 ## Gotchas
+
+- **The request form accepts all states, one right per submission.** Send deletion and do-not-sell separately and open the emailed link for each. Both were marked complete within minutes. The deletion notice says "if we were able to locate" a record, and proof-of-consent records are kept.
 
 Affiliate and performance marketing, which shapes what a good outcome is.
 

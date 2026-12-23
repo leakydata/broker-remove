@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://lenso.ai/en/opt-out
 - **Email:** contact@lenso.ai (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form — Web form.
 - **Domain:** lenso.ai
 - **Priority: 1.**
 

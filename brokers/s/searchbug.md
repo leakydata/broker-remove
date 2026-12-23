@@ -1,6 +1,7 @@
 # Searchbug Inc
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://www.searchbug.com/ccpa.aspx
+- **Method:** web_form — Web form.
 - **Domain:** searchbug.com
 - **Priority: 1.**
 

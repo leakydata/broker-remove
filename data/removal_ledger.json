@@ -1062,7 +1062,7 @@
   "brooksim": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": "email"
+    "via": "web"
   },
   "buildertrend": {
     "status": "submitted",
@@ -1688,9 +1688,9 @@
     "supplemented": true
   },
   "costar_realty_information": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "courtcasefinder": {
     "status": "submitted",
@@ -2078,7 +2078,7 @@
   "deep_sync": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": "email"
+    "via": "web"
   },
   "deepdy": {
     "status": "not_found",
@@ -2162,9 +2162,9 @@
     "via": "email"
   },
   "diablomedia": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "dice_com": {
     "status": "confirmed",
@@ -2179,7 +2179,7 @@
   "digital_media_solutions": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": "email"
+    "via": "web"
   },
   "digital_segment": {
     "status": "not_found",
@@ -2399,9 +2399,9 @@
     "via": "email"
   },
   "emailmovers": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "emailusa": {
     "status": "submitted",
@@ -3134,7 +3134,7 @@
   "grassroots_analytics": {
     "status": "submitted",
     "changed": "2026-08-18",
-    "via": "email"
+    "via": "web"
   },
   "grata": {
     "status": "submitted",
@@ -3373,7 +3373,7 @@
   "homeyou": {
     "status": "submitted",
     "changed": "2026-09-18",
-    "via": "email"
+    "via": "web"
   },
   "houston_association_of_realtors": {
     "status": "submitted",
@@ -7766,6 +7766,11 @@
     "status": "not_found",
     "changed": "2026-09-06",
     "via": "reply"
+  },
+  "us_business_directory": {
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "us_marketing_group": {
     "status": "suppressed",

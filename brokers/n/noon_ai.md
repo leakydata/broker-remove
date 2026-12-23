@@ -1,6 +1,8 @@
 # Noon Ai
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://noon.ai/privacy-center
+- **Email:** team@noon.ai
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** noon.ai
 - **Priority: 1.**
 
@@ -14,7 +16,7 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **No route is confirmed for this broker yet.** Check the registry block above for a filed contact, and see `## Gotchas`.
+1. **Email `team@noon.ai`** with a written request for deletion, opt-out of sale and sharing, and suppression.
 2. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas

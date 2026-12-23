@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://privacyportal-cdn.onetrust.com/dsarwebform/dd6500c7-03cb-45b0-8bed-97ece55a892d/cfcefb69-41db-4aee-bd00-c702df72ee0f.html
 - **Email:** clientcareemail@thryv.com — **unverified, may bounce**
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** dexknows.com
 - **Priority: 2.**
 
@@ -21,6 +21,8 @@
 3. Ask which **syndication partners or feeds** the listing was supplied to.
 
 ## Gotchas
+
+- **Thryv runs this form for DexKnows, YellowPages.com and SuperPages.** Choose Myself, Consumer, "not a registered user", then Delete Data. It ends in a picture code.
 
 Two things distinguish a directory from a people-search site.
 

@@ -1,6 +1,7 @@
 # Publicrecordssearcher Com
 
-- **Method:** unknown — Route not yet established.
+- **Email:** contact@publicrecordssearcher.com
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** publicrecordssearcher.com
 - **Priority: 1.**
 

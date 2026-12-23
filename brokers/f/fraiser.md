@@ -18,6 +18,8 @@
 
 ## Gotchas
 
+- **The web form is state-gated.** It detects your state and shows no form if that state has no supported privacy law. Email is the route for everyone else.
+
 - Domain and business model unclear from public sources at send time — flag for the next person to fill in once a reply clarifies what data they hold.
 
 ## Verification

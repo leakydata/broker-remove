@@ -1,7 +1,7 @@
 # Infobel S A
 
 - **Opt-out:** https://dpo.infobel.com/
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** infobel.com
 - **Priority: 1.**
 

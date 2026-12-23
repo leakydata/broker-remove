@@ -1,8 +1,8 @@
 # Versium
 
-- **Opt-out:** —
+- **Opt-out:** https://versium.com/ccpa-opt-out
 - **Email:** optout@versium.com (CONFIRMED — the address is published on their own page and matched exactly)
-- **Method:** email
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** versium.com
 - **Priority: 2.**
 
@@ -18,6 +18,8 @@
 2. Send the identity-graph variant of the letter.
 
 ## Gotchas
+
+- **The opt-out form is open to everyone,** asks for name, address, phone and email, then a certification that you are the person, and a CAPTCHA.
 
 **Ask for the edges, not the rows.** Versium sells identity resolution and data
 append. In that business the graph *is* the product, so a deletion that clears

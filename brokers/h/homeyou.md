@@ -2,13 +2,13 @@
 
 - **Opt-out:** https://www.homeyou.com/opt-out
 - **Email:** [named individual]@homeyou.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form — Web form.
 - **Priority: 1.**
 
 ## Status
 
 - Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Note: Opt-out form submitted and the emailed confirmation link opened 2026-12-23; site says processed within 30 days.
 
 ## Steps
 
@@ -23,13 +23,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The opt-out form works from any state.** Submit it, open the emailed confirmation link, and allow 30 days. It covers the name and email you enter, so repeat it for each email address.
 
 ## Verification
 

@@ -2,14 +2,14 @@
 
 - **Opt-out:** https://www.visualvisitor.com/opt-out/
 - **Email:** support@visualvisitor.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form — Web form.
 - **Priority: 1.**
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Reference: `218459`
-- Note: 2026-12-22 automatic receipt, ticket 218459. No outcome yet.
+- Current: `submitted` (updated 2026-12-23)
+- Reference: `13593568`
+- Note: Erasure 13593568 and opt-out 13593573 submitted and email-verified 2026-12-23.
 
 ## Steps
 
@@ -24,13 +24,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The opt-out page leads to a request form hosted by Superset.** One right per request (erasure, then opt-out of sale). Each needs the emailed link opened within an hour. Check the country box before submitting: typing in it can pick the wrong country.
 
 ## Verification
 

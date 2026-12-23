@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://optout.postie.com/
 - **Email:** info@postie.com — **unverified, may bounce**
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** postie.com
 - **Priority: 2.**
 
@@ -24,13 +24,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The opt-out form takes a name and one postal address** and ends in a CAPTCHA. Repeat it for former addresses.
 
 ## Verification
 

@@ -38,6 +38,8 @@
 
 ## Gotchas
 
+- **The web form is limited to a list of states.** Everyone else should write by email.
+
 - **The request-type grid looks multi-select and is single-select.** Clicking a
   second option silently replaces the first, with no visual warning that anything
   was lost. Check `aria-selected` across the group before submitting — exactly one

@@ -22,6 +22,8 @@
 
 ## Gotchas
 
+- **The removal form is a search, and its state list omits states without a privacy law.** Search under a former address if one was in a listed state, and match on the street before removing anything.
+
 Standard people-search shape — `fastpeoplesearch_io.md` works the two recurring
 gaps through at length: former identifiers, because the index is built from them,
 and relatives-and-associates listings, because a profile-scoped deletion leaves the

@@ -19,6 +19,8 @@
 
 ## Gotchas
 
+- **The web form asks for a declaration under penalty of perjury.** Read it before submitting.
+
 **Three artefacts a general deletion request never reaches**, and they are the
 whole reason to write to a contact centre at all:
 

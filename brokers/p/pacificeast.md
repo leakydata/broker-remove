@@ -20,6 +20,8 @@
 
 ## Gotchas
 
+- **The form asks you to confirm that no automated service is submitting it.** Fill it in yourself, or send the same details by email.
+
 **An append service holds relationships, and each one is separately
 queryable.** Ask for removal in every direction the data can be asked for:
 phone→name-and-address, name-and-address→phone, email→anything, and the linkage

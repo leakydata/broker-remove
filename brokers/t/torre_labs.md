@@ -2,7 +2,7 @@
 
 - **Email:** legal@torre.ai (named in the company's own privacy policy)
 - **Method:** email — Statutory request by email. No web form needed.
-- **Domain:** torrelabs.com (product domain: torre.ai)
+- **Domain:** torre.ai
 - **Priority: 1.**
 
 ## Status

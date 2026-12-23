@@ -1,6 +1,7 @@
 # Searchmobilenumber Com
 
-- **Method:** unknown — Route not yet established.
+- **Email:** ilaunchweb@gmail.com
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** searchmobilenumber.com
 - **Priority: 1.**
 

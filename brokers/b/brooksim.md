@@ -9,7 +9,8 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Reference: `13593713`
+- Note: Erasure submitted on its request form and email-verified 2026-12-23; site says most are fulfilled within minutes.
 
 ## Steps
 
@@ -24,13 +25,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Its form is hosted by Superset, open to every state,** and takes name, email, phone and address. Open the emailed link within an hour. The company says most requests are fulfilled within minutes.
 
 ## Verification
 

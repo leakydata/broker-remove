@@ -7,9 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
-- Note: UK list broker. Pre-empted the jurisdictional deflection explicitly: stated that no UK/EU data-subject status is being claimed, and that the question is simply whether they will action a deletion request from the US person whose data they hold, as law or as policy - because a jurisdictional answer does not say whether the data was deleted. Also asked for hashed-form search, permanent suppression, recipients and source.
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-23: Emailmovers searched three of the older email addresses and holds nothing for them. The reply did not mention the other addresses in the letter, so asked in the same thread for those to be searched too.
 
 ## Steps
 
@@ -18,6 +17,8 @@
 3. Ask for hashed-form search, permanent suppression, recipients and source.
 
 ## Gotchas
+
+- **It searched only some of the addresses it was given.** The reply listed the addresses checked and found nothing. If yours is a longer list, ask for the rest to be searched too, with your name and phone number.
 
 A UK company holding US consumer data. The predictable reply is jurisdictional,
 and the important thing about a jurisdictional reply is that **it does not answer

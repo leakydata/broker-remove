@@ -25,6 +25,8 @@
 
 ## Gotchas
 
+- **Submitting the web form sends your home IP address,** which is how it finds TV viewing records. Write by email if you do not want that.
+
 **Their index is IP/device-keyed, not identity-keyed.** A name/address/email/phone
 statutory letter — the standard shape this project uses everywhere else — gives
 Alphonso literally nothing to search on, by their own account. Asking them to

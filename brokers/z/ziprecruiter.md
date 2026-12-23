@@ -1,6 +1,7 @@
 # Ziprecruiter Inc
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://www.ziprecruiter.com/ccpa-opt-out
+- **Method:** web_form — Web form.
 - **Domain:** ziprecruiter.com
 - **Priority: 1.**
 
@@ -13,7 +14,7 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **No route is confirmed for this broker yet.** Check the registry block above for a filed contact, and see `## Gotchas`.
+1. **Open the opt-out page:** https://www.ziprecruiter.com/ccpa-opt-out
 2. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
