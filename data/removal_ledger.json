@@ -510,9 +510,9 @@
     "via": "email"
   },
   "ancestry_com_uk": {
-    "status": "submitted",
-    "changed": "2026-09-17",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "anchor": {
     "status": "submitted",
@@ -583,6 +583,11 @@
     "status": "submitted",
     "changed": "2026-11-16",
     "via": "email"
+  },
+  "archives_com": {
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "areacode_lookup": {
     "status": "unreachable",

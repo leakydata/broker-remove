@@ -6,8 +6,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-23: The September letter only ever reached an automatic message about a support form. Sent a fresh request to the privacy addresses in their statement, covering the record indexes, family trees and sister sites (Newspapers.com, Fold3, Archives, Find a Grave).
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-23: answered in two hours. It removes named records at its discretion and wants the web address of each one. Sent the links of the entries found on its site and asked it to match them on birth date and address before removing any.
 
 ## Steps
 
@@ -20,6 +20,15 @@
 4. Ask them to hide you if you appear in someone else's public family tree.
 5. Give your date of birth and old addresses. Their indexes are old, so a search on
    today's details misses most entries.
+6. **Send the web address of each record.** They answer within hours, but with a template
+   that says they need the exact records. Find them before you write:
+   - Search your name on ancestry.com with your birth year.
+   - Set "Place lived" to a town you lived in, pick it from the list and tick **Exact**.
+     Without a subscription most details are blurred, but an exact town match still tells
+     you which entries are yours.
+   - Copy each link that looks like `ancestry.com/search/collections/<n>/records/<n>`.
+     Repeat for every town.
+7. Check the **yearbook** collection for your school years. Those entries have pictures.
 
 ## Gotchas
 
@@ -27,11 +36,16 @@
   a support form, and nobody reads the request.
 - **If you have an account, say what should happen to it.** Deleting an account also
   removes trees and DNA results, and that cannot be undone.
+- **Archives.com needs its own form.** See `archives_com.md`.
+- They ask for a government ID only to report on or delete an Archives account. Removing
+  records does not need one.
+- Their reply can arrive under another person's subject line. Ask them to check that your
+  request is in the right case.
 - They will not alter the original records. Those stay with the archive that owns them.
 
 ## Verification
 
-Search your own name on Ancestry without signing in, using an old address and birth year.
+Repeat the exact-town search and open the links you sent. Removed records stop appearing.
 
 ## If they ignore you
 

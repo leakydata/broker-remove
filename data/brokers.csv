@@ -175,6 +175,7 @@ app_science,"App Science, Inc",appscience.ai,2,email,,privacy@appscience.inc,fil
 appily,Appily,eab.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18,privacy@eab.com,delivered,brokers/a/appily.md
 applovin,AppLovin Corporation,applovin.com,2,email,,datarequests@applovin.com,filed,brokers/a/applovin.md
 appscience,AppScience,appsci.io,2,email,,privacy@appsci.io,filed,brokers/a/appscience.md
+archives_com,Archives.com,archives.com,2,web_form_captcha,https://www.archives.com/optout,usprivacyrequests@ancestry.com,replied,brokers/a/archives_com.md
 areacode_lookup,Areacode Lookup,areacode-lookup.com,2,web_form,https://www.areacode-lookup.com/optout,,none,brokers/a/areacode_lookup.md
 aristotle_international,"Aristotle International, Inc.",aristotle.com,2,email,,dpo@aristotle.com,filed,brokers/a/aristotle_international.md
 arity,Arity,arity.com,2,email,,privacy@arity.com,delivered,brokers/a/arity.md
@@ -1484,7 +1485,7 @@ medifind,Medifind,medifind.com,1,email,https://www.medifind.com/privacy,privacy@
 merchantcircle,Merchantcircle,merchantcircle.com,1,email,,support@merchantcircle.com,published,brokers/m/merchantcircle.md
 mississippi_people_records,Mississippi People Records,mississippipeoplerecords.org,1,unknown,https://mississippipeoplerecords.org/privacy-policy,,none,brokers/m/mississippi_people_records.md
 misterwhat,Misterwhat,misterwhat.com,1,email,https://www.misterwhat.com/content/privacy,info@fabulabs.com,published,brokers/m/misterwhat.md
-modern_hire,Modern Hire,modernhire.com,1,email,,privacy@hirevue.com,published,brokers/m/modern_hire.md
+modern_hire,Modern Hire,modernhire.com,1,web_form,https://hvinterviews.zendesk.com/hc/en-us/requests/new,privacy@hirevue.com,published,brokers/m/modern_hire.md
 morningstar,Morningstar,morningstar.com,1,email,,privacyenquiries@morningstar.com,published,brokers/m/morningstar.md
 movoto,Movoto Inc,movoto.com,1,email,https://www.movoto.com/about/ca_privacy/,privacy@ojolabs.com,none,brokers/m/movoto.md
 muck_rack,Muck Rack,muckrack.com,1,email,,hello@muckrack.com,published,brokers/m/muck_rack.md

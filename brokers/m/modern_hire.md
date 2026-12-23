@@ -1,25 +1,36 @@
 # Modern Hire
 
 - **Email:** privacy@hirevue.com
-- **Method:** email — Privacy mailbox; deletion itself goes through a form.
+- **Opt-out:** https://hvinterviews.zendesk.com/hc/en-us/requests/new
+- **Method:** web_form — HireVue's candidate request form, then a confirmation by reply.
 - **Priority: 1.**
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-22: the old support mailbox is closed. HireVue, the parent, replied automatically that it holds applicant data only for employers and deletes it through a form naming the employer. Nothing suggests a record exists there.
+- Current: `submitted` (updated 2026-12-23)
+- Reference: `990953`
+- Note: 2026-12-23: HireVue's candidate form submitted, then the required confirmation sent by reply the same hour. No hiring company is known, so they were asked to search by email address and phone.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **If you applied for a job through HireVue or Modern Hire**, use the candidate deletion form in the HireVue help centre and name the employer. HireVue passes the request to that employer for approval.
+1. Open HireVue's candidate request form: <https://hvinterviews.zendesk.com/hc/en-us/requests/new>.
+   Choose the applicant profile and "Request to Delete My Interview/Assessment/Data".
+   There is no CAPTCHA and no account. The phone box takes digits only.
+   If you do not know the hiring company, say so in that box.
+   **Then answer the confirmation email within 7 days**, or the ticket closes and nothing
+   is deleted. It arrives within a minute and asks for the same details again. Say that you
+   want a full deletion, not a retake.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
 
-- **2026-12-22:** Modern Hire is now part of HireVue. The old support mailbox is closed. HireVue handles applicant data for employers and takes deletion requests only through its help-centre form, naming the employer.
+- Modern Hire is now part of HireVue, and the old support mailbox is closed.
+- The privacy mailbox cannot see applicant records. It only points to the form.
+- **HireVue cannot delete an interview without the hiring company's approval.** It contacts
+  that company for you. If you know which one it was, write to them as well.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
@@ -31,7 +42,7 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The ticket reply says whether a record was found and which company it belongs to.
 
 ## If they ignore you
 

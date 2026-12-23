@@ -1546,7 +1546,22 @@
       "email_to": "privacy@ancestry.com",
       "email_verified": true,
       "email_verified_by": "privacy_policy",
-      "notes": "2026-12: support@ancestry.co.uk only sends an automatic message about a support form. The privacy statement names privacy@ancestry.com (US), usprivacyrequests@ancestry.com (US state requests) and dpo@ancestry.com (outside the US). It covers Newspapers.com, Fold3, Archives and Find a Grave, and says removal from searchable record indexes is considered case by case."
+      "notes": "2026-12: support@ancestry.co.uk only sends an automatic message about a support form. The privacy statement names privacy@ancestry.com (US), usprivacyrequests@ancestry.com (US state requests) and dpo@ancestry.com (outside the US). It covers Newspapers.com, Fold3, Archives and Find a Grave, and says removal from searchable record indexes is considered case by case. It answers within hours and asks for the address of each record on its site."
+    },
+    {
+      "id": "archives_com",
+      "name": "Archives.com",
+      "domain": "archives.com",
+      "priority": 2,
+      "method": "web_form_captcha",
+      "optout_url": "https://www.archives.com/optout",
+      "needs_email_confirm": null,
+      "source": "ancestry_reply 2026-12-23",
+      "email_to": "usprivacyrequests@ancestry.com",
+      "email_verified": true,
+      "email_verified_by": "broker_reply",
+      "category": "people_search",
+      "notes": "2026-12: Owned by Ancestry. Has its own living-person search, and this form hides you in it for 5 years. Allow 30 days."
     },
     {
       "id": "anchor",
@@ -15241,8 +15256,8 @@
       "name": "Modern Hire",
       "domain": "modernhire.com",
       "priority": 1,
-      "method": "email",
-      "optout_url": "",
+      "method": "web_form",
+      "optout_url": "https://hvinterviews.zendesk.com/hc/en-us/requests/new",
       "needs_email_confirm": null,
       "source": "optery_directory 2026-09-12",
       "optery_slug": "modern-hire",
@@ -15251,7 +15266,7 @@
       "email_to": "privacy@hirevue.com",
       "email_verified": true,
       "email_verified_by": "privacy_policy",
-      "notes": "2026-12: Modern Hire is now part of HireVue. The old support mailbox is closed. HireVue handles applicant data for employers and takes deletion requests only through its help-centre form, naming the employer."
+      "notes": "2026-12: Modern Hire is now part of HireVue. The old support mailbox is closed. Deletion goes through HireVue's candidate request form (no account, no CAPTCHA). An email then asks you to confirm by reply within 7 days, or the ticket closes. HireVue needs the hiring company's approval to delete."
     },
     {
       "id": "modfx_labs",
