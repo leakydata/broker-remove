@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-02)
+- Current: `submitted` (updated 2026-12-23)
 - Reference: `RZ3AZVMFVW`
-- Note: REVERTED 2026-09-02, SAME DAY (SILENT_FAILURES 287). I moved this row to email_pending an hour earlier on the strength of an unconfirmed-looking verification email sitting in the inbox. THE ROW'S OWN HISTORY ALREADY SAID THE VERIFICATION WAS COMPLETED -- variously 'email verification clicked', 'Your request is confirmed!', 'successfully verified', or a later substantive reply that could only have followed confirmation. A verification mail stays in the inbox forever because nobody archives it; ITS PRESENCE IS NOT EVIDENCE THAT IT WAS NEVER USED. Nine of the ten rows I downgraded were already verified. Restored to submitted, which is what the evidence supports.
+- Note: 2026-12-23: Followed up in the email thread. In August they wrote that they hold no directly identifying data unless the person was a panel member, employee or partner, but the web request confirmed on 2026-08-19 never got an answer. Asked for its result.
 
 ## Steps
 

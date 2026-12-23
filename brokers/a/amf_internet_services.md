@@ -2,18 +2,19 @@
 
 - **Opt-out:** https://anymailfinder.com/legal/gdpr
 - **Email:** legal@anymailfinder.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — answered by a person within minutes.
 - **Priority: 1.**
 
 ## Status
 
 - Current: `suppressed` (updated 2026-12-23)
-- Note: 2026-12-22 reply, one minute after the follow-up: four email addresses added to the suppression list. Sent the remaining addresses and asked whether any stored profile or phone is held.
+- Note: 2026-12-23: Anymail Finder answered the follow-up within minutes and the second message in four hours. All addresses given are on its suppression list and will not be returned in searches. It says it holds no phone numbers and does not directly hold LinkedIn profiles.
 
 ## Steps
 
-1. Email `legal@anymailfinder.com`, or see their GDPR page:
-   https://anymailfinder.com/legal/gdpr
+1. Email `legal@anymailfinder.com`.
+2. List every email address you want hidden. They suppress addresses, not people, so
+   anything you leave out stays findable.
 
 ## Gotchas
 
@@ -22,7 +23,8 @@
 
 ## Verification
 
-No reply yet.
+They confirm by email that the addresses are on the suppression list and will no longer be
+returned in searches. They say they hold no phone numbers.
 
 ## If they ignore you
 

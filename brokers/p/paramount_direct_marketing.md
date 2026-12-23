@@ -1,20 +1,21 @@
 # Paramount Direct Marketing
 
-- **Email:** ccpa@paramountdirectmarketing.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.paramountdirectmarketing.com/do-not-sell-non-ca
+- **Method:** web_form_captcha — their form, with a reCAPTCHA box. The published email address bounces.
 - **Domain:** paramountdirectmarketing.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-08-19)
-- Note: The emailed letter bounced: ccpa@paramountdirectmarketing.com is Recipient Unknown - an address published for CCPA requests that does not exist. The bounce itself was the useful part: it came from postmaster@PARAMOUNTLISTS.COM, naming the Office 365 tenant behind the domain and therefore a sibling brand nobody advertised. A non-delivery report is a family-detection signal in its own right; the sending tenant is on the envelope even when the website says nothing. Their web form is better than most in two ways: separate CA and NON-CA routes, so the jurisdiction question never arises, and the request types are MULTI-SELECT checkboxes - Right to Opt Out and Right to Delete can both be asked for in one submission rather than needing two runs. Both ticked, form filled and verified; reCAPTCHA gates submission. Also note they geolocate: 'the state you select is compared against the general location of your connection', so this cannot be submitted on someone's behalf from elsewhere.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: Form refilled for both opt-out and deletion. The page now says Paramount Lists no longer sells or holds consumer data but still answers requests. The reCAPTCHA box is left for the user.
 
 ## Steps
 
-1. Write to `ccpa@paramountdirectmarketing.com`.
-   Their MX is Microsoft 365 and delivers.
-2. Same suppression-first ordering as `outward_media.md`.
+1. Open <https://www.paramountdirectmarketing.com/do-not-sell-non-ca> (California residents: `/do-not-sell-ca`).
+2. Choose "I am the person opting out".
+3. Tick **both** Right to Opt Out and Right to Delete, and fill in your details.
+4. Tick the reCAPTCHA box and submit from your normal connection, not a VPN.
 
 ## Gotchas
 
@@ -34,7 +35,8 @@ confirmation scoped to one entity looks identical to a complete removal.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The form page has a "check the status of your opt-out request" link. In December 2026 the
+page also said the company no longer sells or holds consumer data.
 
 
 ## Outcome: the address does not exist, and the bounce named the parent

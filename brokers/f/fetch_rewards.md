@@ -1,39 +1,33 @@
 # Fetch Rewards, LLC
 
-- **Email:** privacy@fetch.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://preferences.fetch.com/form/deletion
+- **Email:** privacy@fetch.com (support answers by pointing at the form)
+- **Method:** web_form_captcha — DataGrail form ending in an hCaptcha box.
 - **Domain:** fetch.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-16)
-- Note: 2026-11-16 19:24 UTC: Fetch support (ticket 17756066) pointed to preferences.fetch.com (DataGrail). Deletion form filled (US/[STATE], relationship Other, comment asking them to search every identifier from the August email) through the Review step; submit is gated by an hCaptcha 'I am human' box, left to the user. Tab kept open.
-- Earlier: 2026-11-16: the chase opened Fetch support ticket 17756066 (privacy@fetch.com auto-acknowledgement).
-- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
-- Earlier: Opt-out letter sent by email to privacy@fetch.com (delete + opt out of sale/sharing + direct downstream recipients + suppress against future ingestion). All twelve email addresses, sixteen prior addresses and eleven prior phone numbers listed for search. Sent as HTML per letter_html.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: Deletion form refilled up to the hCaptcha box, which is left for the user. The November tab was lost before it was sent.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `privacy@fetch.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open <https://preferences.fetch.com/form/deletion>. It guesses your state from your connection; correct it if it is wrong.
+2. Enter your name and email and choose your relationship. "Other" works if you never
+   had an account.
+3. Press Review Request, tick the hCaptcha box and press Submit Request.
+4. Open any link they email you.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Deletion closes your Fetch account**, if you have one. The page says so.
+- The form takes one email address. If you used others, submit it again for each.
+- Emailing first only opens a support ticket that sends you here.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Nothing public to search. Keep the completion email.
 
 ## Who they are, and how to reach them
 

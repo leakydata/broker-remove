@@ -1,38 +1,34 @@
 # MonitorBase
 
-- **Email:** privacy@monitorbase.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://my.monitorbase.com/privacypolicy
+- **Email:** privacy@monitorbase.com (support answers by pointing at the form)
+- **Method:** web_form_captcha — form at the bottom of the privacy policy, with a picture code.
 - **Domain:** monitorbase.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-11-16)
-- Note: Their reply pointed to the web form at my.monitorbase.com/privacypolicy (Know / Opt out of sale / Delete, one type per submission). Opened it 2026-11-16 and filled every field; it requires a typed image CAPTCHA and a penalty-of-perjury certification, so it is handed to the user (submit twice: Delete, then Opt-out of sale).
-- Earlier: AUDIT 2026-11-15, reply of 2026-08-31 never recorded: The thread assigned in the audit holds only a 09-01 satisfaction-survey email for ticket 113670, so the ticket looks closed on their side. The substantive reply is in a separate thread (1a057fa218f398ca, 08-31): MonitorBase will not handle this by email and points to its Data Deletion and Opt-Out form, or a phone submission via support.monitorbase@mmi.io. It answered none of his FCRA or prescreen questions. Form route queued for a browser pass.
-- Earlier: Ticket #113670. support.monitorbase@mmi.io 2026-08-31: directs to a Data Deletion and Opt-Out Form, but ALSO offers email as an alternative -- unusual and worth noting, since most portal redirects close the email route entirely. The letter's substance was prescreen/trigger monitoring and what sits OUTSIDE the FCRA: mortgage-trigger leads are the classic case where a company is a CRA for one activity and a marketer for another, and 1798.145(d) is activity-scoped not entity-scoped. Awaiting an answer on that rather than just the form.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: Form refilled as a deletion request. The penalty-of-perjury box and picture code are left for the user, then a second submission for the opt-out.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `privacy@monitorbase.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open <https://my.monitorbase.com/privacypolicy> and scroll to the form at the very bottom.
+2. Fill in your name, contact details and address, and choose **Delete My Information**.
+3. Tick the box certifying under penalty of perjury that you are the person named.
+4. Type the picture code and submit.
+5. Reload and send it again with **Opt Me Out Of Having My Data Sold**. It takes one
+   request type at a time.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They watch credit activity for lenders.** Deletion here does not stop credit
+  bureaus selling prescreened lists; <https://www.optoutprescreen.com/> does.
+- There is no free-text box, so other questions have to go by email.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Nothing public to search. Fewer mortgage offers after a credit check is the practical sign.
 
 ## Who they are, and how to reach them
 

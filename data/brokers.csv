@@ -199,7 +199,7 @@ audiencefirst_media,AudienceFirst Media,simiocloud.com,2,email,,privacy@simioclo
 audiencemix,AudienceMix,audiencemix.net,2,email,,privacy@audiencemix.net,filed,brokers/a/audiencemix.md
 audiencepoint,AudiencePoint Inc.,audiencepoint.com,2,email,,privacy@audiencepoint.com,published,brokers/a/audiencepoint.md
 audiencerate,Audiencerate,audiencerate.com,2,web_form,https://www.audiencerate.com/optout,admin@audiencerate.com,filed,brokers/a/audiencerate.md
-audiense,Audiense,audiense.com,2,email,,consumerprivacy@buxtonco.com,published,brokers/a/audiense.md
+audiense,Audiense,audiense.com,2,web_form,https://www.audiense.com/legal/privacy-opt-out/,,none,brokers/a/audiense.md
 audigent,Audigent,audigent.com,2,email,,optout@experian.com,none,brokers/a/audigent.md
 austin_consolidated,"Austin Consolidated Holdings, Inc.",equifax.com,2,email,,usprivacy@equifax.com,filed,brokers/a/austin_consolidated.md
 autodata_solutions,"Autodata Solutions, Inc.",jdpower.com,2,email,,jdpowerprivacy@jdpa.com,filed,brokers/a/autodata_solutions.md
@@ -259,7 +259,7 @@ bumper,Bumper,bumper.com,2,web_form,https://www.bumper.com/svc/optout/search/com
 bureau_van_dijk_electronic_publishing,Bureau van Dijk Electronic Publishing Ltd.,bvdinfo.com,2,email,,privacy@moodys.com,published,brokers/b/bureau_van_dijk_electronic_publishing.md
 business_watch_network,Business Watch Network,bizwatchnetwork.com,2,email,,support@bizwatchnetwork.com,delivered,brokers/b/business_watch_network.md
 businessentitysearch_com,"BUSINESSENTITYSEARCH.COM, LLC",businessregistry.com,2,email,https://businessregistry.com/privacy-policy/,support@businessregistry.com,published,brokers/b/businessentitysearch_com.md
-buxton,"Buxton Company, LLC",buxtonco.com,2,email,,consumerprivacy@buxtonco.com,filed,brokers/b/buxton.md
+buxton,"Buxton Company, LLC",buxtonco.com,2,web_form,https://www.audiense.com/legal/privacy-opt-out/,,none,brokers/b/buxton.md
 buyerlink,Buyerlink Inc.,buyerlink.co,2,email,https://www.buyerlink.co/do-not-sell-or-share-my-personal-information,legal@buyerlink.com,filed,brokers/b/buyerlink.md
 cadent,Cadent,cadent.tv,2,email,,privacy@cadent.tv,delivered,brokers/c/cadent.md
 california_arrests,California Arrests,californiaarrests.org,2,web_form,https://www.californiaarrests.org/ccpaOptOut/,,none,brokers/c/california_arrests.md
@@ -442,9 +442,9 @@ easybackgroundchecks,Easybackgroundchecks,easybackgroundchecks.com,2,web_form,ht
 economic_modeling_rhetorik,Economic Modeling; Rhetorik,lightcast.io,2,email,,privacy@lightcast.io,filed,brokers/e/economic_modeling_rhetorik.md
 edvisors_network,"Edvisors Network, Inc.",edvisors.com,2,email,,customerservice@edvisors.com,none,brokers/e/edvisors_network.md
 ekata,"Ekata, Inc.",ekata.com,2,email,,privacysupport@ekata.com,filed,brokers/e/ekata.md
-el_toro_com,"El Toro.com, LLC",eltoro.com,2,email,https://eltoro.com/do-not-sell-my-personal-information/,privacy@eltoro.com,filed,brokers/e/el_toro_com.md
+el_toro_com,"El Toro.com, LLC",eltoro.com,2,web_form_captcha,https://eltoro.com/do-not-sell-my-personal-information/,,none,brokers/e/el_toro_com.md
 electronic_voice_services,"Electronic Voice Services, Inc.",evs7.com,2,email,,richard@evs7.com,filed,brokers/e/electronic_voice_services.md
-elevar,Elevar,getelevar.com,2,email,,consumerprivacy@buxtonco.com,published,brokers/e/elevar.md
+elevar,Elevar,getelevar.com,2,web_form,https://www.audiense.com/legal/privacy-opt-out/,,none,brokers/e/elevar.md
 email_industries,Email Industries,emailindustries.com,2,email,,privacy@emailindustries.com,published,brokers/e/email_industries.md
 email_marketing_services,"Email Marketing Services, INC",listmatch.co,2,email,,jonathan@listmatch.com,delivered,brokers/e/email_marketing_services.md
 emailmovers,Emailmovers,emailmovers.com,2,email,,compliance+ccpa@emailmovers.com,filed,brokers/e/emailmovers.md
@@ -474,7 +474,7 @@ faraday,"Faraday, Inc.",faraday.ai,2,email,,ccpa@faraday.io,filed,brokers/f/fara
 fastbackgroundcheck,Fastbackgroundcheck,fastbackgroundcheck.com,2,web_form,https://www.fastbackgroundcheck.com/optout,support@fastbackgroundcheck.com,published,brokers/f/fastbackgroundcheck.md
 fastpeoplesearch_io,Fastpeoplesearch Io,fastpeoplesearch.io,2,web_form,https://fastpeoplesearch.io/remove-my-info,support@fastpeoplesearch.io,published,brokers/f/fastpeoplesearch_io.md
 feedzai,"Feedzai, Inc.",feedzai.com,2,email,,privacy@feedzai.com,filed,brokers/f/feedzai.md
-fetch_rewards,"Fetch Rewards, LLC",fetch.com,2,email,,privacy@fetch.com,published,brokers/f/fetch_rewards.md
+fetch_rewards,"Fetch Rewards, LLC",fetch.com,2,web_form_captcha,https://preferences.fetch.com/form/deletion,privacy@fetch.com,published,brokers/f/fetch_rewards.md
 fha_mortgage_finder,Fha Mortgage Finder,seememail.net,2,email,,unusubscribcfmf@seememail.net,none,brokers/f/fha_mortgage_finder.md
 fi_navigator,FI Navigator Corporation,fi-navigator.com,2,email,,privacy@fi-navigator.com,filed,brokers/f/fi_navigator.md
 findaneighborhood,FindANeighborhood,peoplefinders.com,2,email,,customercare@peoplefinders.com,filed,brokers/f/findaneighborhood.md
@@ -780,7 +780,7 @@ modigie,Modigie,modigie.com,2,email,,support@modigie.com,published,brokers/m/mod
 mogean,Mogean,mogean.com,2,email,,info@mogean.com,published,brokers/m/mogean.md
 monevo,"Monevo, Inc.",monevo.com,2,email,,usasupport@monevo.com,filed,brokers/m/monevo.md
 moneybot5000,Moneybot5000,moneybot5000.com,2,web_form,https://www.moneybot5000.com/svc/optout/search/optouts,support@moneybot5000.com,none,brokers/m/moneybot5000.md
-monitorbase,MonitorBase,monitorbase.com,2,email,,privacy@monitorbase.com,filed,brokers/m/monitorbase.md
+monitorbase,MonitorBase,monitorbase.com,2,web_form_captcha,https://my.monitorbase.com/privacypolicy,privacy@monitorbase.com,filed,brokers/m/monitorbase.md
 monocl,Monocl,monocl.com,2,email,,privacy@monocl.com,filed,brokers/m/monocl.md
 montana_arrests,Montana Arrests,montanaarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/m/montana_arrests.md
 montanacourtrecords_us,Montanacourtrecords Us,montanacourtrecords.us,2,web_form,https://montanacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/m/montanacourtrecords_us.md
@@ -1321,10 +1321,10 @@ allpeople_biz,Allpeople Biz,allpeople.biz,1,unknown,,,none,brokers/a/allpeople_b
 altrata,Altrata Inc,altrata.com,1,email,,privacy@altrata.com,published,brokers/a/altrata.md
 alumni_us,Alumni Us,alumnius.net,1,web_form,https://alumnius.net/opt-out,,none,brokers/a/alumni_us.md
 amedisys,Amedisys Inc,amedisys.com,1,email,,privacy@amedisys.com,published,brokers/a/amedisys.md
-amf_internet_services,Amf Internet Services Limited,anymailfinder.com,1,unknown,https://anymailfinder.com/legal/gdpr,legal@anymailfinder.com,published,brokers/a/amf_internet_services.md
+amf_internet_services,Amf Internet Services Limited,anymailfinder.com,1,email,https://anymailfinder.com/legal/gdpr,legal@anymailfinder.com,published,brokers/a/amf_internet_services.md
 amfibi,Amfibi,amfibi.com,1,unknown,,,none,brokers/a/amfibi.md
 amone,Amone,amone.com,1,unknown,,,none,brokers/a/amone.md
-ancestry_com_uk,Ancestry Com Uk Limited,ancestry.co.uk,1,email,,support@ancestry.co.uk,published,brokers/a/ancestry_com_uk.md
+ancestry_com_uk,Ancestry Com Uk Limited,ancestry.co.uk,1,email,https://www.ancestry.com/c/legal/privacystatement,privacy@ancestry.com,published,brokers/a/ancestry_com_uk.md
 answerlady,Answerlady,answerlady.com,1,unknown,,,none,brokers/a/answerlady.md
 apartments_com,Apartments Com,apartments.com,1,unknown,,,none,brokers/a/apartments_com.md
 arizona_corporation_commission,Arizona Corporation Commission,,1,unknown,,,none,

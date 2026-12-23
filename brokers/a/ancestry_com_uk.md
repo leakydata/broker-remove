@@ -1,38 +1,37 @@
 # Ancestry Com Uk Limited
 
-- **Email:** support@ancestry.co.uk (verified)
-- **Method:** unknown — Route not yet established.
+- **Email:** privacy@ancestry.com (US), dpo@ancestry.com (outside the US)
+- **Method:** email — addresses named in their privacy statement.
 - **Priority: 1.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-17)
-- Note: Emailed support@ancestry.co.uk 2026-09-17. Standard consumer
-  delete/opt-out/suppress letter with full identifier set (all four emails, DOB,
-  current + 16 prior addresses, 11 prior phones), asked to cover the full
-  record set (not only a directory-style hint) and to suppress by person rather
-  than by bare identifier, since several prior addresses/numbers have since
-  been reassigned. Included the former-[PUBLIC-ROLE] context (ended 2022, not a
-  claim the statute compels a private company). No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: The September letter only ever reached an automatic message about a support form. Sent a fresh request to the privacy addresses in their statement, covering the record indexes, family trees and sister sites (Newspapers.com, Fold3, Archives, Find a Grave).
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `support@ancestry.co.uk`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Email `privacy@ancestry.com` and copy `usprivacyrequests@ancestry.com`. Outside the
+   US, write to `dpo@ancestry.com`.
+2. Say you are a **living person** asking to be removed from their **searchable record
+   indexes**: public records, phone and address directories, voter lists, yearbooks.
+   Their privacy statement says they consider these requests case by case.
+3. Name the sister sites: Newspapers.com, Fold3, Archives and Find a Grave.
+4. Ask them to hide you if you appear in someone else's public family tree.
+5. Give your date of birth and old addresses. Their indexes are old, so a search on
+   today's details misses most entries.
 
 ## Gotchas
 
-- Genealogy sites index heavily on historical addresses and family-tree
-  associations; a current-details-only search is likely to under-report. Worth
-  asking explicitly whether "record hints" and DNA-match suggestions are
-  covered by a deletion, or only the profile itself.
+- **`support@ancestry.co.uk` does not work.** It answers with an automatic message about
+  a support form, and nobody reads the request.
+- **If you have an account, say what should happen to it.** Deleting an account also
+  removes trees and DNA results, and that cannot be undone.
+- They will not alter the original records. Those stay with the archive that owns them.
 
 ## Verification
 
-No reply yet.
+Search your own name on Ancestry without signing in, using an old address and birth year.
 
 ## If they ignore you
 

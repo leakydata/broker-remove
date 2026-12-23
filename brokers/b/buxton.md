@@ -1,51 +1,41 @@
 # Buxton Company, LLC
 
-- **Email:** consumerprivacy@buxtonco.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.audiense.com/legal/privacy-opt-out/
+- **Method:** web_form — opt-out form with an emailed verification link. Email is refused.
 - **Domain:** buxtonco.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- 2026-12-22: Opt-out form submitted by the person with Buxton and Elevar both selected, and the emailed verification link opened. They say up to 45 days, with a possible 45 more. The email comes from Audiense but its link goes through a Buxton address.
-- 2026-12-21: Opt-out form filled with both Buxton and Elevar selected. No CAPTCHA was visible before Submit. Submit itself is a declaration under penalty of perjury, so the person must press it. Nothing submitted yet.
-- Note: THE DEFLECTION TEMPLATE CONTAINED THE ROUTE THE PRIVACY POLICY DOES NOT. Their auto-reply of 2026-10-10 refuses email outright -- 'Audiense does not accept privacy requests submitted by email, so this request will not be processed' -- but it then supplies TWO WORKING URLS that nothing on the policy page reaches: the Consumer Personal Information Request Web Form at audiense.com/legal/consumer-personal-information-requests/ and an OPT OUT form at audiense.com/legal/privacy-opt-out/. It also confirms the corporate position in terms: 'We're now Audiense, the new name for our combined entities -- Audiense, Elevar, and Buxton.' SO THE AUTORESPONDER IS MORE USEFUL THAN THE POLICY. 488 recorded that the policy's own 'Your Privacy Choices' link is circular; the template that rejects your email hands you the working address. Worth generalising: when a company refuses email and redirects, READ THE REDIRECT -- it may contain the route the published policy lost in a migration. THE OPT-OUT FORM IS REAL AND NEARLY DRIVABLE. Fields: first name, alternative first name, middle initial, last name, suffix, email, phone, address, address 2, city, state ([STATE] present), zip, and MOBILE ADVERTISING ID -- which is NOT a required field, so it can be left as N/A, which is what the form's own instruction says to do for inapplicable fields. Company is a MULTI-SELECT offering Buxton and Elevar; Audiense itself is not listed. There is a penalty-of-perjury declaration. PRESS-SUBMIT TESTED (457a): filled completely with Buxton selected and MAID as N/A, clicked Submit Request, page did not change, no validation message, no console errors. A reCAPTCHA is present on the page. Not attempting further -- 484's rule. HANDED OFF with the exact values; it is a one-minute job for a person, and the only non-obvious step is CTRL+CLICK to select Buxton AND Elevar rather than one.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: Buxton wrote that the opt-out was processed with the details given in the form, two days after the form and its emailed link. This covers sale and sharing only; deletion is a separate form.
 
 ## Steps
 
-1. Do not expect a reply at consumerprivacy@buxtonco.com for a direct consumer
-   request — buxtonco.com's privacy policy now redirects (301) to
-   `audiense.com/legal/privacy`, and reading it shows `consumerprivacy@buxtonco.com`
-   is documented as being for **authorized-agent requests specifically**, not
-   direct consumer ones. That is consistent with the auto-reply saying "we do
-   not accept privacy requests submitted by email."
-2. Use the web form at `https://www.audiense.com/legal/privacy` instead — queued
-   in `handoff.py` for a human to complete (browser required).
-3. Phone fallback published on the same page: 1-888-228-9866.
+1. Open the opt-out form: <https://www.audiense.com/legal/privacy-opt-out/>. Buxton, Elevar and Audiense are now one
+   company and share it.
+2. In the company list select **both** Buxton and Elevar (Ctrl+click).
+3. Pressing Submit is a declaration under penalty of perjury that you are the person
+   named, so press it yourself.
+4. Open the verification link they email, within 24 hours.
+5. They get data from Experian. Opt out there too, or it comes back with the next file:
+   <https://consumerprivacy.experian.com/>
 
 ## Gotchas
 
-**Buxton now operates under the Audiense brand.** Audiense, LLC (with
-subsidiaries Elevar, LLC and Audiense, LTD) is the current legal entity;
-`buxtonco.com`'s own privacy policy repeatedly references "Buxton" internally
-while redirecting to audiense.com for the actual policy text and request form.
-Nothing on buxtonco.com's homepage announces this — you only find it by
-following the privacy-policy link.
-
-## Gotchas
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Email is refused.** `consumerprivacy@buxtonco.com` sends an automatic refusal
+  that contains the two form links.
+- **The privacy page link goes in a circle.** buxtonco.com/privacy redirects to a page
+  that links back to it. Use the address above.
+- **Deletion is a different form with a high bar.** It is written for California and
+  Virginia residents and asks for two forms of ID, one government-issued. The opt-out
+  form asks for neither.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+An email titled "Buxton CCPA Request Results" said the opt-out was processed, two days
+after the form. Their stated limit is 45 days, with a possible 45 more. It covers sale
+and sharing, not deletion.
 
 ## Who they are, and how to reach them
 
