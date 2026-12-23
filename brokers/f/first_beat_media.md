@@ -7,23 +7,28 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- Note: 2026-12-22: Contact form (Remove Listing) sent after the person ticked the hCaptcha; the page confirmed the message was sent and says it answers within 24 hours.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: PhoneLookup.com support replied that the number is already unpublished, so no name, address or carrier is shown for it. Asked whether the data is deleted or only hidden, and whether the name is on any other number.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Open the contact form: <https://www.phonelookup.com/contact>. Choose the topic "Remove Listing".
+2. Give the phone number, and ask for any name, address or comment tied to it to go too.
+   Say you do not want an account and ask for the removal to be done by hand.
+3. Tick the hCaptcha yourself and send. The page confirms the message was sent.
+4. The answer comes by email, usually within a day, from a free-mail address and not from
+   phonelookup.com. It quotes your form message underneath, which is how to tell it is real.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Their word is "unpublished".** That means the listing is hidden. It does not say the data was
+  deleted, so ask.
+- They answer about the number only. If you also asked about your name on other numbers, check
+  that they answered that part.
+- The site shows a public list of live searches, so do not look your own number up first.
+- The self-service removal needs an account and a code sent to the phone. The form avoids both.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The reply says whether the number is unpublished. Old search-engine snippets can stay for a few
+weeks; Google's "remove outdated content" tool clears them sooner.

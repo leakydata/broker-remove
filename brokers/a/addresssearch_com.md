@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `failed` (updated 2026-09-08)
+- Current: `confirmed` (updated 2026-10-17)
 - Reference: `positive control: Smith/[STATE] and a nonsense surname both return no results`
-- Note: RE-CHECK ATTEMPTED 2026-09-08 AND IT CANNOT SETTLE ANYTHING -- the search fails its own positive control. This row's note had set the next step: 'write to them about the 500, and re-check the directory by name/address in a few days -- that search is the only thing that can settle whether any of it took effect.' The re-check was due and was run. WHAT WAS DONE: found the real search endpoints from their own home page -- results.php with type=forward for a name lookup and type=address for an address lookup, the type parameter being required and a query without it falling through to an EMAIL lookup that reports the address 'doesn't seem valid'. Ran the subject's name filtered to [STATE], and the current address. Both returned 'no results'. THEN THE CONTROL, before believing it (SILENT_FAILURES 289): searched the surname SMITH in [STATE], and a nonsense surname, through the same endpoint. ALL THREE RESPONSES ARE THE SAME -- 'no results', zero result links, and page lengths of 1406, 1408 and 1425 characters. The engine returns nothing to this client FOR ANYBODY. So the nil on the subject's name is an artefact of the client, not a fact about the directory, and it establishes nothing about whether the sixteen submissions took effect. Recording that plainly rather than as a removal. THE ROW THEREFORE STANDS AT: sixteen submissions on 2026-09-05, every one returning HTTP 500 behind a page reading 'Your information has successfully been removed', and no way to verify from outside. The only remaining route to ask them about the 500 is the contact form at contact.php, which is blocked on a distorted-text CAPTCHA and is staged in full at outbox/staged/addresssearch_contact.txt. Re-verification here belongs in the batched browser handoff, alongside the other twenty-four people-search rows (SILENT_FAILURES 409) -- a real browser may get results where this client gets none.
+- Note: REMOVAL SUBMITTED AND CONFIRMED ON SCREEN, 2026-10-17: 'Your information has successfully been removed.' NO CAPTCHA OF ANY KIND on the removal form -- the queue had this row filed as a CAPTCHA item, and the classification was wrong because it pointed at the WRONG PAGE. The queued URL was /contact.php, which does carry a CAPTCHA (and an obsolete one -- its fields are recaptcha_challenge_field and recaptcha_response_field, the reCAPTCHA v1 names, a service Google retired in March 2018). The contact page's own text links to the real route: /remove-info.php, a plain form taking first name, last name, email, address, city, state and zip, with no CAPTCHA at all. ONE LINK AWAY FROM THE PAGE WE HAD QUEUED AS BLOCKED. CAVEAT ON THE CONFIRMATION, RECORDED RATHER THAN GLOSSED: the success message was INSTANT and UNCONDITIONAL. No search was shown, no identifiers echoed back, and the same message would presumably appear for a name the site has never held -- 289's problem again. It is the site's own statement of completion and is recorded as such, but it is an ASSERTED removal, not a demonstrated one. The page also carries a dissuasion notice ('Removing yourself can make it difficult for friends and loved ones to find you so please consider this request carefully') and the claim 'This site does not sell or share information with third parties'.
 
 ## Steps
 
@@ -32,7 +32,9 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+**The site cannot confirm a removal.** Checked in a normal browser on 2026-12-23: a search for one
+of the commonest names in the country returns "No Results" in the same way as a search for you.
+The page only shows adverts for PeopleFinders and Intelius, so opt out of those two instead.
 
 ## If they ignore you
 

@@ -2759,9 +2759,9 @@
     "via": "reply"
   },
   "first_beat_media": {
-    "status": "submitted",
-    "changed": "2026-12-22",
-    "via": "web"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "email"
   },
   "first_direct_national_list_services": {
     "status": "confirmed",
@@ -4677,9 +4677,9 @@
     "via": "reply"
   },
   "modern_hire": {
-    "status": "replied",
+    "status": "not_found",
     "changed": "2026-12-23",
-    "via": "reply"
+    "via": "email"
   },
   "modfx_labs": {
     "status": "submitted",

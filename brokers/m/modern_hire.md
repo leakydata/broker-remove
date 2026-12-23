@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
+- Current: `not_found` (updated 2026-12-23)
 - Reference: `990953`
-- Note: 2026-12-23: HireVue's candidate form submitted, then the required confirmation sent by reply the same hour. No hiring company is known, so they were asked to search by email address and phone.
+- Note: 2026-12-23: HireVue searched both platforms by five email addresses and the phone number, found no interview, assessment or applicant record, and closed the ticket. Older addresses sent for one more search the same morning.
 
 ## Steps
 
@@ -42,7 +42,9 @@
 
 ## Verification
 
-The ticket reply says whether a record was found and which company it belongs to.
+The ticket reply says whether a record was found and which company it belongs to. It came about
+two hours after the confirmation. They search only the addresses and numbers you list, so list old
+ones too; they will search again if you reply with more.
 
 ## If they ignore you
 

@@ -152,15 +152,26 @@ def check(item, subject):
     # into the record as "the removal has been undone". The subject's own city
     # appeared ZERO times on that page. See _SILENT_FAILURES 409, and §380 and
     # §388 before it: a result at the wrong granularity is not an answer.
-    locality = re.search(rf"\b({re.escape(subject['city'])}|{re.escape(subject['zip'])})\b",
-                         text, re.I) if subject.get("zip") else \
-               re.search(rf"\b{re.escape(subject['city'])}\b", text, re.I)
-    if name_present and LISTED.search(text) and locality:
-        return (bid, "LISTED", url, text[max(0, locality.start()-90):
-                                         locality.start()+120])
+    # ONE SHARED TOWN IS NOT ENOUGH EITHER. A same-named stranger can live in the
+    # subject's current town, and two sites were reported LISTED for months on
+    # exactly that. What tells them apart is the ADDRESS HISTORY, so LISTED now
+    # needs two of the subject's towns close together (one listing), or the
+    # full middle name. One town alone is reported as ONE-TOWN.
+    hits = sorted((m.start(), town) for town in subject["towns"]
+                  for m in re.finditer(rf"\b{re.escape(town)}\b", text, re.I))
+    pair = next((pos for i, (pos, town) in enumerate(hits)
+                 if any(t != town and p - pos <= 300 for p, t in hits[i + 1:])), None)
+    middle = subject.get("middle") and re.search(
+        rf"{subject['first']}\s+{re.escape(subject['middle'])}\s+{subject['last']}", text, re.I)
+    if name_present and LISTED.search(text) and (pair is not None or middle):
+        at = middle.start() if middle else pair
+        return (bid, "LISTED", url, text[max(0, at-90):at+120])
+    if name_present and LISTED.search(text) and hits:
+        at = hits[0][0]
+        return (bid, "ONE-TOWN", url, text[max(0, at-90):at+120])
     if name_present and LISTED.search(text):
         return (bid, "NAME-ONLY", url,
-                "name page for everyone of this name; subject's city absent")
+                "name page for everyone of this name; none of subject's towns on it")
     if len(text) < 400:
         return (bid, "JS-SHELL", url, "")
     return (bid, "UNCLEAR", url, text[:90])
@@ -185,7 +196,18 @@ def main():
         "state": prof["state"].upper(),
         "city":  prof["city"].title(),
         "zip":   str(prof.get("zip_code", "")),
+        "middle": (prof.get("middle_name") or "").strip(". "),
     }
+    # An initial proves little; only a full middle name counts as a match.
+    if len(subject["middle"]) < 3:
+        subject["middle"] = ""
+    # Current town plus every former one, from "street, town, ST zip" lines.
+    towns = {subject["city"]}
+    for addr in prof.get("prior_addresses") or []:
+        parts = [x.strip() for x in str(addr).split(",")]
+        if len(parts) >= 3:
+            towns.add(parts[-2])
+    subject["towns"] = sorted(t for t in towns if t)
     items = [(k, v) for k, v in SITES.items() if not args.ids or k in args.ids]
     print(f"re-verifying {len(items)} public listings, read-only, one query each\n")
 
@@ -194,7 +216,7 @@ def main():
         for res in ex.map(lambda i: check(i, subject), items):
             out.append(res)
 
-    order = ["LISTED", "NAME-ONLY", "UNCLEAR", "BLOCKED", "JS-SHELL",
+    order = ["LISTED", "ONE-TOWN", "NAME-ONLY", "UNCLEAR", "BLOCKED", "JS-SHELL",
              "NOT-LISTED"]
     out.sort(key=lambda r: (order.index(r[1]) if r[1] in order else 99, r[0]))
     for bid, verdict, url, detail in out:
@@ -211,10 +233,12 @@ def main():
     print("    Read any headline count against that, not against the site total.")
 
     print("""
-  LISTED is the one to act on: the SUBJECT -- name and city both -- is being
-  published again on a site that confirmed a removal. Re-open that row.
-  NAME-ONLY means the site has a page for everyone of that name and the
-  subject's own locality is absent from it. That is not a listing.
+  LISTED is the one to act on: the name appears with two of the subject's towns
+  in one listing, or with the full middle name. Re-open that row.
+  ONE-TOWN means the name appears with only one of the subject's towns. That is
+  often a stranger. Compare middle name, age and former towns before acting.
+  NAME-ONLY means the site has a page for everyone of that name and
+  none of the subject's towns is on it. That is not a listing.
   BLOCKED and JS-SHELL are not verdicts -- the check could not see the page.
   NOT-LISTED means not published; it does NOT mean deleted (SF 388).""")
     # Merge, so checking one site does not discard the results for the others.
