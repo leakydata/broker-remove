@@ -7,7 +7,7 @@
 ## Status
 
 - Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-23: answered in two hours. It removes named records at its discretion and wants the web address of each one. Sent the links of the entries found on its site and asked it to match them on birth date and address before removing any.
+- Note: 2026-12-23: Find a Grave restricted its one match the same day. Restricting is not deletion, so deletion has to be asked for in words. Ancestry's own index entries are still open.
 
 ## Steps
 

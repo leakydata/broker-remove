@@ -9,8 +9,8 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-23)
-- Reference: `OneTrust request ID on file`
-- Note: 2026-12-23: past the 45-day period after the verified deletion form. Asked for the outcome by email, although the mailbox is not monitored regularly.
+- Reference: `VL4BJP8L3C`
+- Note: 2026-12-23: the user sent the separate opt-out form and confirmed the email address; the page says review will begin. The confirmation email carries the Adstra name.
 
 ## Steps
 

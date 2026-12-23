@@ -512,7 +512,7 @@
   "ancestry_com_uk": {
     "status": "replied",
     "changed": "2026-12-23",
-    "via": "email"
+    "via": "reply"
   },
   "anchor": {
     "status": "submitted",
@@ -895,7 +895,7 @@
   "belardi_wong": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": "email"
+    "via": "web"
   },
   "benutech": {
     "status": "submitted",
@@ -2212,9 +2212,9 @@
     "via": "email"
   },
   "disqus": {
-    "status": "submitted",
+    "status": "confirmed",
     "changed": "2026-12-23",
-    "via": "web"
+    "via": "email"
   },
   "distribution_processing_center": {
     "status": "submitted",
@@ -5512,7 +5512,7 @@
   "path2response": {
     "status": "submitted",
     "changed": "2026-12-23",
-    "via": "web"
+    "via": "email"
   },
   "pathway_ventures": {
     "status": "unreachable",

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: 2026-12-23: support's October answer sent us to a OneTrust form that was never submitted. Refilled with deletion plus opt-out; the reCAPTCHA box is left for the user.
+- Current: `confirmed` (updated 2026-12-23)
+- Reference: `WHDSBLQ3DC`
+- Note: 2026-12-23: Zeta Global, the parent, marked the deletion and opt-out request completed the same day it was sent. The outcome text is behind a portal login with a CAPTCHA, so it has not been read.
 
 ## Steps
 

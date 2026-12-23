@@ -8,11 +8,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-22)
-- 2026-12-22: Support passed the request to the responsible team and will send an update. Nothing needed for now.
-- 2026-12-22: Second answer: with no iHeartRadio account it says no information is stored, and it sent the person to iheart.com/ccpa to opt out. Did that: the page only turns off cookie-based sale and sharing in one browser. For anything else it points to iheart.com/privacycontrols, a form that lists only certain states, has a CAPTCHA and is signed under penalty of perjury, so it was not used. Asked customer care to pass the search by name and phone to the privacy team, or to say plainly that it does not accept requests from this state.
-- 2026-12-22: Customer care answered in about three hours, but checked only for iHeartRadio accounts under the email addresses and found none. Asked in the same ticket about station contest entries and marketing lists by name and phone, the advertising and audience data, and the opt-out from sale.
-- 2026-12-22: First request to the privacy address in the iHeart privacy notice. An automatic answer opened a ticket within a minute. The notice also gives 1-800-317-8708 for requests.
+- Current: `replied` (updated 2026-12-23)
+- Reference: `1281130`
+- Note: 2026-12-23: support says the review should be finished next week and that it will write again. Nothing needed until then.
 
 ## Steps
 

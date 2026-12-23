@@ -9,7 +9,7 @@
 
 - Current: `submitted` (updated 2026-12-23)
 - Reference: `WMWZ5YJWQF`
-- Note: 2026-12-23: opt-out form sent by the user and the emailed link opened; the portal said the request is confirmed and will be reviewed.
+- Note: 2026-12-23: a comment was added to the opt-out request within 45 minutes. Reading it needs a portal code behind a CAPTCHA, left to the user.
 
 ## Steps
 
