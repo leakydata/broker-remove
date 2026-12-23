@@ -152,7 +152,7 @@
     "supplemented": true
   },
   "ad_direct": {
-    "status": "acknowledged",
+    "status": "suppressed",
     "changed": "2026-12-23",
     "via": "reply"
   },
@@ -895,7 +895,7 @@
   "belardi_wong": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": null
+    "via": "email"
   },
   "benutech": {
     "status": "submitted",
@@ -1009,9 +1009,9 @@
     "via": "reply"
   },
   "bombora": {
-    "status": "submitted",
+    "status": "acknowledged",
     "changed": "2026-12-23",
-    "via": "email",
+    "via": "reply",
     "supplemented": true
   },
   "bookyourdata": {
@@ -1207,9 +1207,9 @@
     "via": "web"
   },
   "campaigner_smtp": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "cappex_com": {
     "status": "captcha_blocked",
@@ -1388,9 +1388,9 @@
     "via": "email"
   },
   "claritas": {
-    "status": "captcha_blocked",
+    "status": "acknowledged",
     "changed": "2026-12-23",
-    "via": "web"
+    "via": "reply"
   },
   "clarivate": {
     "status": "submitted",
@@ -2515,9 +2515,9 @@
     "via": "reply"
   },
   "everyday_health": {
-    "status": "submitted",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "evolve_commercial_development": {
     "status": "submitted",
@@ -2784,9 +2784,9 @@
     "via": "email"
   },
   "five_by_five": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "five_star_rated": {
     "status": "submitted",
@@ -3191,7 +3191,7 @@
   "growing_libraries": {
     "status": "submitted",
     "changed": "2026-09-05",
-    "via": "web"
+    "via": "email"
   },
   "growjo": {
     "status": "covered_by_sibling",
@@ -5024,7 +5024,7 @@
   "nexxa": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "web"
+    "via": "email"
   },
   "nexxen": {
     "status": "replied",
@@ -5053,9 +5053,9 @@
     "via": "reply"
   },
   "no": {
-    "status": "submitted",
-    "changed": "2026-09-11",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "nocallername": {
     "status": "submitted",
@@ -5512,7 +5512,7 @@
   "path2response": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "web"
+    "via": "email"
   },
   "pathway_ventures": {
     "status": "unreachable",

@@ -1,6 +1,6 @@
 # Five By Five
 
-- **Opt-out:** https://5x5coop.com/do-not-sell-my-info/
+- **Opt-out:** https://privacy.5x5data.com/5x5/opt-out
 - **Email:** privacy@5x5coop.com — **unverified, may bounce**
 - **Method:** web_form — Web form.
 - **Domain:** 5x5coop.com
@@ -13,13 +13,19 @@
 
 ## Steps
 
-1. Email `privacy@5x5coop.com`.
+1. Open the opt-out form: https://privacy.5x5data.com/5x5/opt-out It accepts every
+   state and takes one request type at a time, so file deletion first and "do not
+   sell or share" second. Two emails to `privacy@5x5coop.com` got no answer.
 2. Ask the co-operative question: is data pooled from members, and does the
    deletion reach the pool or only their own copy?
 3. Ask which members or clients received the data.
 4. Invite a written negative.
 
 ## Gotchas
+
+**The site moved.** The old opt-out address on 5x5coop.com now lands on a 404 page at
+5x5data.com. Its Submit button also confirms a statement that the details are true and
+that you are the person or their agent, so read it first.
 
 The name and structure suggest a **co-operative or consortium**: members
 contribute data into a shared pool and draw from it. If so, that is the single

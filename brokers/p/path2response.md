@@ -1,6 +1,6 @@
 # Path2response
 
-- **Email:** agents@path2response.com (verified)
+- **Email:** privacyinfo@path2response.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** path2response.com
 - **Priority: 2.**
@@ -13,8 +13,8 @@
 
 ## Steps
 
-1. Write to `[named individual]@path2response.com` (verified). Ask them
-   to forward it if there is a dedicated privacy mailbox.
+1. Consumers write to `privacyinfo@path2response.com` or use the request portal. The
+   `agents@` address is for authorized agents only.
 2. Order the asks around **contribution**, not deletion — see below.
 
 ## Gotchas

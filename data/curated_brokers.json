@@ -9049,7 +9049,7 @@
       "domain": "5x5coop.com",
       "priority": 2,
       "method": "web_form",
-      "optout_url": "https://5x5coop.com/do-not-sell-my-info/",
+      "optout_url": "https://privacy.5x5data.com/5x5/opt-out",
       "needs_email_confirm": null,
       "source": "optery_scrape",
       "optery_slug": "five-by-five",
@@ -9061,7 +9061,7 @@
         "2024",
         "2025"
       ],
-      "notes": "The registered contact contact@join5x5.com is undeliverable - that domain publishes no mail records at all. Almost certainly a typo in the filing. Rewritten onto the broker's own domain; unverified until a reply arrives.",
+      "notes": "2026-12: the site moved from 5x5coop.com to 5x5data.com and the old opt-out address shows a 404 page. The new form accepts every state and takes one request type at a time. The registered contact contact@join5x5.com is undeliverable: that domain publishes no mail records.",
       "listing_basis": "state_register"
     },
     {
