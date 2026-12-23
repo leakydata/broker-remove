@@ -8,7 +8,7 @@
 ## Status
 
 - Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-22 reply: the deletion request is being processed and they will write when it is complete.
+- Note: 2026-12-23: asked for the email addresses and mobile numbers to search; all sent the same night. They close requests left unanswered for 45 days.
 
 ## Steps
 
@@ -21,6 +21,8 @@
 ## Gotchas
 
 - **A receipt is not an answer.** They confirmed receipt within hours and promised to write when done, then nothing for over three months.
+- **They search by email and mobile number.** When chased they asked for every
+  address and mobile you may have used, so put them all in the first letter.
 
 ## Verification
 

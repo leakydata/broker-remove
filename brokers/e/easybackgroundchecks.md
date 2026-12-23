@@ -1,15 +1,15 @@
 # Easybackgroundchecks
 
 - **Opt-out:** https://www.intelius.com/suppression-center/
-- **Email:** priorityoptout@intelius.com — **unverified, may bounce**
+- **Email:** support@intelius.com (has answered; priorityoptout@intelius.com blocked a message in December 2026)
 - **Method:** web_form — Web form.
 - **Domain:** easybackgroundchecks.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Sent to priorityoptout@intelius.com, which easybackgroundchecks.com publishes as its privacy contact. PeopleConnect's 17 Aug suppression confirmation did not name this property, so asked them to confirm it is covered, treat this as fresh, or name the operator. Carried over the open question: does the display suppression persist across source refreshes, and was an opt-out of sale applied separately?
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Note: 2026-12-23: the site footer names Intelius LLC as owner, and Intelius said in October that its suppression covers the public-records search sites in its corporate family. The question mailed tonight was blocked by their mail system and is not needed.
 
 ## Steps
 
@@ -18,7 +18,7 @@
 1. **Open the opt-out page:** https://www.intelius.com/suppression-center/
 2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
 3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `priorityoptout@intelius.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+4. **Or email `support@intelius.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 

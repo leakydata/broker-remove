@@ -1,37 +1,32 @@
 # TransUnion
 
-- **Opt-out:** https://www.transunion.com/consumer-privacy
+- **Opt-out:** https://service.transunion.com/dss/ccpa_optout.page
 - **Email:** privacy@transunion.com (verified)
-- **Method:** web_form — Web form.
+- **Method:** web_form — one-time opt-out form, no account needed.
 - **Domain:** transunion.com
 - **Priority: 5.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED: 85 days of total silence beyond the out-of-office autoreply below. Sent a one-line chase in-thread asking for confirmation of receipt and current status, with the fallback clause for state-coverage pushback.
-- Earlier: 2026-08-25: out-of-office autoreply from the named individual at TransUnion, offering a mobile number for urgent matters. NOT calling it - a deletion request is not urgent, and a personal cell is not a channel for this. Waiting for their return. Recording only so the thread state is clear.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: one-time opt-out form on service.transunion.com submitted with all four choices (sale and sharing, profiling, targeted ads, sensitive data). It says it finishes within about 15 business days and sends no confirmation. Deletion is a separate request.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Open the opt-out page:** https://www.transunion.com/consumer-privacy
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacy@transunion.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open the opt-out form. It takes every state and needs no account.
+2. Select all the opt-out choices, fill in your details and submit.
+3. Deletion is a separate request. Call 866-310-8783, or use an existing
+   TransUnion account. Ask for marketing and people-search data, including
+   Neustar and Monevo records.
+4. Do not give an SSN over the phone for this.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The guest deletion page is an account sign-up** with an identity check. The
+  opt-out form is not, so do that one first.
+- **No confirmation is sent.** The page says "You've submitted your request" and
+  allows about 15 business days. Keep a note of the date.
+- **Your credit file is not covered.** It falls under the Fair Credit Reporting Act.
 
 ## Verification
 

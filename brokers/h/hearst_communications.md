@@ -1,57 +1,39 @@
 # Hearst Communications Inc
 
-- **Opt-out:** https://www.hearst.com/-/us-magazines-privacy-notice
+- **Opt-out:** https://accessprivacy.hearstmags.com
 - **Email:** magsdatarequests@hearst.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form_captcha — two OneTrust forms, each with a reCAPTCHA box.
 - **Priority: 1.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-22)
-- Reference: `gmail:1a0b415257fea3b0`
-- Note: 9/21 reply from magsdatarequests@hearst.com: "we process privacy
-  rights requests through our online privacy portals to account for
-  cookie-level data... unless a request is submitted through the appropriate
-  form or device-level mechanism, we may not be able to apply the request to
-  this device-specific cookie-level data." Pointed to the "Your Privacy
-  Choices (Opt Out of Sale/Targeted Ads)" footer link on each Hearst
-  Magazines site/app, which is per-browser/per-device — this is a genuine
-  no-email-route case (see `_DEFLECTIONS.md`), not a boilerplate deflection,
-  since the stated reason (cookie/device scoping) is a real technical
-  constraint an email can't carry. Queued in `scripts/handoff.py` for a
-  human with a browser (`hearst_communications`, ~5 min, `form`). No further
-  email action here — the identity/deletion portion of the letter may still
-  get answered separately; watch for a second reply.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: the privacy notice names a deletion form (accessprivacy.hearstmags.com) and a separate contact-level opt-out form. Both filled in and waiting on a robot box.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Open the opt-out page:** https://www.hearst.com/-/us-magazines-privacy-notice
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `magsdatarequests@hearst.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open https://accessprivacy.hearstmags.com and choose "Delete My Personal
+   Information". Fill in name, email and postal address.
+2. Open the separate "Do Not Sell My Information" form, linked in the text at the
+   top of that page, and enter the same details. Submit both.
+3. Tick the reCAPTCHA box yourself, then click any link they email.
+4. No browser? Call 1-800-659-7156, or post the opt-out to Hearst Magazines,
+   PO Box 37870, Boone, IA 50037.
+5. Cookies are separate again: use "Your Privacy Choices" in the footer of each
+   Hearst site, once per browser.
 
 ## Gotchas
 
-**Cookie/device-level opt-out cannot be carried by an emailed letter, and
-Hearst says so plainly rather than hiding behind it.** Their reply explains
-the actual reason a form is required for the sale/targeted-ads opt-out: it's
-tied to a specific browser/device via cookies, and there is no way to apply
-that from an emailed identifier list. This is a legitimate technical
-constraint, not a designated-method stonewall — treat it as `manual_required`,
-not as a deflection to argue with. Requires opening each Hearst site/app you
-use, clicking the footer's "Your Privacy Choices" link, and repeating per
-device/browser.
+- **The email reply describes only half the opt-out.** It points at cookie
+  settings on each site, which reads as if nothing else existed. The privacy
+  notice names contact-level forms for deletion and for sale of name, address
+  and email. An earlier version of this page repeated the cookie-only answer.
+- **Two forms, not one.** Deletion does not include the Do Not Sell request.
 
 ## Verification
 
-Once the human handoff is done, there's no server-side confirmation beyond
-the form's own "your preference has been saved" — re-check by loading the
-same footer link on the same browser/device and confirming it still shows
-opted out.
+Keep the confirmation emails for both forms. For the cookie setting, load the
+same footer link in the same browser and check it still shows opted out.
 
 ## If they ignore you
 

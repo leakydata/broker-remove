@@ -15,7 +15,7 @@ people_data_labs,People Data Labs,peopledatalabs.com,5,web_form,https://www.peop
 peoplefinders,PeopleFinders,peoplefinders.com,5,web_form,https://privacy.peoplefinders.com/optout,customercare@peoplefinders.com,none,brokers/p/peoplefinders.md
 radaris,Radaris,radaris.com,5,unknown,,,none,brokers/r/radaris.md
 spokeo,Spokeo,spokeo.com,5,web_form,https://www.spokeo.com/optout,legal@spokeo.com,filed,brokers/s/spokeo.md
-transunion,TransUnion,transunion.com,5,web_form,https://www.transunion.com/consumer-privacy,privacy@transunion.com,filed,brokers/t/transunion.md
+transunion,TransUnion,transunion.com,5,web_form,https://service.transunion.com/dss/ccpa_optout.page,privacy@transunion.com,filed,brokers/t/transunion.md
 truepeoplesearch,TruePeopleSearch,truepeoplesearch.com,5,web_form_captcha,https://www.truepeoplesearch.com/removal,privacy@truepeoplesearch.com,filed,brokers/t/truepeoplesearch.md
 truthfinder,TruthFinder,truthfinder.com,5,web_form,https://suppression.peopleconnect.us,help@truthfinder.com,filed,brokers/t/truthfinder.md
 whitepages,Whitepages,whitepages.com,5,web_form,https://www.whitepages.com/suppression-requests,legal@whitepages.com,filed,brokers/w/whitepages.md
@@ -50,7 +50,7 @@ usphonebook,USPhoneBook,usphonebook.com,4,web_form,https://privacy.usphonebook.c
 west_publishing_corp,"West Publishing Corp (Thomson Reuters — CLEAR, Public Records on Westlaw)",thomsonreuters.com,4,web_form,https://privacyportal.onetrust.com/webform/dbf5ae8a-0a6a-4f4b-b527-7f94d0de6bbc/23dce484-737f-4d47-a389-2e990f683e8c,privacy.enquiries@thomsonreuters.com,replied,brokers/w/west_publishing_corp.md
 zoominfo,ZoomInfo,zoominfo.com,4,web_form,https://privacyrequest.zoominfo.com/remove/verify,privacy@zoominfo.com,published,brokers/z/zoominfo.md
 6sense,6sense,6sense.com,3,web_form,https://6sense.com/privacy,privacy@6sense.com,filed,brokers/0-9/6sense.md
-addresses_com,Addresses.com,addresses.com,3,web_form,https://www.addresses.com/optout.php,priorityoptout@intelius.com,delivered,brokers/a/addresses_com.md
+addresses_com,Addresses.com,addresses.com,3,web_form,https://www.addresses.com/optout.php,support@intelius.com,replied,brokers/a/addresses_com.md
 adform,Adform,site.adform.com,3,web_form,https://site.adform.com/privacy-center/website-privacy/opt-out/,,none,brokers/a/adform.md
 allareacodes,AllAreaCodes,allareacodes.com,3,web_form,https://www.allareacodes.com/remove_name.htm,,none,brokers/a/allareacodes.md
 alpha_data_labs,Alpha Data Labs,alphadatalabs.com,3,email,,privacy@alphadatalabs.com,published,brokers/a/alpha_data_labs.md
@@ -65,7 +65,7 @@ coresignal,Coresignal,coresignal.com,3,web_form,https://coresignal.com/privacy-r
 crunchbase,Crunchbase,preferences.crunchbase.com,3,web_form,https://preferences.crunchbase.com/form/opt_out,legal@crunchbase.com,filed,brokers/c/crunchbase.md
 dealfront,Dealfront,privacycockpit.leadfeeder.com,3,web_form,https://privacycockpit.leadfeeder.com/,,none,brokers/d/dealfront.md
 demandscience,DemandScience,demandscience.com,3,web_form,https://demandscience.com/privacy-policy/,legal@demandscience.com,filed,brokers/d/demandscience.md
-equimine_propstream,Equimine (PropStream),propstream.com,3,web_form,https://www.propstream.com/your-privacy-choices,privacyinquiry@propstream.com,published,brokers/e/equimine_propstream.md
+equimine_propstream,Equimine (PropStream),propstream.com,3,web_form_captcha,https://privacyportal.onetrust.com/webform/23dbbccc-a76c-4410-a68e-f247d70e566c/7d013624-d2db-430a-9265-3112f7c4177c,privacyinquiry@propstream.com,published,brokers/e/equimine_propstream.md
 exact_data,Exact Data,data-axle.com,3,email,,privacy@exactdata.com,filed,brokers/e/exact_data.md
 eyeota,Eyeota,eyeota.com,3,web_form,https://www.eyeota.com/how-to-opt-out,privacy@eyeota.com,filed,brokers/e/eyeota.md
 firecrawl,Firecrawl,firecrawl.dev,3,email,,support@firecrawl.dev,replied,brokers/f/firecrawl.md
@@ -93,7 +93,7 @@ uplead,UpLead,uplead.com,3,web_form_captcha,https://www.uplead.com/opt-out/,priv
 ussearch,US Search,ussearch.com,3,web_form,https://www.ussearch.com/opt-out/,support@ussearch.com,none,brokers/u/ussearch.md
 veripages,Veripages,veripages.com,3,web_form,https://veripages.com/optout,support@veripages.com,delivered,brokers/v/veripages.md
 xverum,Xverum (Operia),xverum.com,3,web_form,https://www.xverum.com/dontusemydata/,privacy@xverum.us,published,brokers/x/xverum.md
-zabasearch,ZabaSearch,zabasearch.com,3,web_form,https://www.zabasearch.com/block_records/,priorityoptout@intelius.com,none,brokers/z/zabasearch.md
+zabasearch,ZabaSearch,zabasearch.com,3,web_form,https://www.zabasearch.com/block_records/,support@intelius.com,replied,brokers/z/zabasearch.md
 01advertising,01Advertising Inc.,01advertising.com,2,email,,privacy@01advertising.com,filed,brokers/0-9/01advertising.md
 33_mile_radius,33 Mile Radius,33mileradius.com,2,email,,operations@ignitevisibility.com,filed,brokers/0-9/33_mile_radius.md
 33across,33across,33across.com,2,web_form,https://udp.33across.com/udp_opt_out,privacy@33across.com,delivered,brokers/0-9/33across.md
@@ -349,7 +349,7 @@ cox_automotive,"Cox Automotive, Inc.",coxautoinc.com,2,email,,consumer-privacy-o
 crawlbee,CrawlBee Corp,crawlbee.com,2,email,,,none,brokers/c/crawlbee.md
 crexi,Crexi,crexi.com,2,email,,privacy@crexi.com,filed,brokers/c/crexi.md
 criminal_com,Criminal Com,criminal.com,2,web_form,https://www.truthfinder.com/opt-out/v2/submit/,feedback@criminal.com,delivered,brokers/c/criminal_com.md
-criminaldatacheck,Criminaldatacheck,criminaldatacheck.com,2,web_form,https://www.intelius.com/privacy-center,priorityoptout@intelius.com,replied,brokers/c/criminaldatacheck.md
+criminaldatacheck,Criminaldatacheck,criminaldatacheck.com,2,web_form,https://www.intelius.com/privacy-center,support@intelius.com,replied,brokers/c/criminaldatacheck.md
 criminalrecords_com,Criminalrecords Com,criminalrecords.com,2,web_form,https://www.intelius.com/privacy-center,support@mailer.intelius.com,delivered,brokers/c/criminalrecords_com.md
 crisil_irevna_us_llc,CRISIL Irevna US LLC,greenwich.com,2,email,,privacy1@crisil.com,filed,brokers/c/crisil_irevna_us_llc.md
 cross_pixel,Cross Pixel,crosspixel.net,2,email,,privacy@rbarrel.com,filed,brokers/c/cross_pixel.md
@@ -438,7 +438,7 @@ dun_and_bradstreet,Dun and Bradstreet Inc.,dnb.com,2,email,,privacyofficer@dnb.c
 dynata,Dynata,dynata.com,2,email,,privacy@dynata.com,none,brokers/d/dynata.md
 e_republic,E Republic,erepublic.com,2,web_form,https://erepublic.my.salesforce-sites.com/PrivacyRequest/,privacy@erepublic.com,published,brokers/e/e_republic.md
 eab,Eab,eab.com,2,email,https://privacyportal.onetrust.com/webform/2d4f8bee-b269-434d-a07f-3b94c6618cb4/795af979-a3a2-431b-9d7e-b777155c7a18,legal@eab.com,filed,brokers/e/eab.md
-easybackgroundchecks,Easybackgroundchecks,easybackgroundchecks.com,2,web_form,https://www.intelius.com/suppression-center/,priorityoptout@intelius.com,none,brokers/e/easybackgroundchecks.md
+easybackgroundchecks,Easybackgroundchecks,easybackgroundchecks.com,2,web_form,https://www.intelius.com/suppression-center/,support@intelius.com,replied,brokers/e/easybackgroundchecks.md
 economic_modeling_rhetorik,Economic Modeling; Rhetorik,lightcast.io,2,email,,privacy@lightcast.io,filed,brokers/e/economic_modeling_rhetorik.md
 edvisors_network,"Edvisors Network, Inc.",edvisors.com,2,email,,customerservice@edvisors.com,none,brokers/e/edvisors_network.md
 ekata,"Ekata, Inc.",ekata.com,2,email,,privacysupport@ekata.com,filed,brokers/e/ekata.md
@@ -1437,7 +1437,7 @@ granicus,Granicus Llc,granicus.com,1,email,https://granicus.com/trust-center/us-
 growjo,Growjo,growjo.com,1,unknown,,,none,brokers/g/growjo.md
 h1bdata_info,H1bdata Info,h1bdata.info,1,email,,admin@h1bdata.info,none,brokers/h/h1bdata_info.md
 healthline_media,Healthline Media,healthlinemedia.com,1,web_form,https://privacyportal.onetrust.com/webform/b45407c6-ee79-4a08-912e-02ce898f9a14/6685ab48-74c4-4eed-944b-38307e40ed1a,,none,brokers/h/healthline_media.md
-hearst_communications,Hearst Communications Inc,hearst.com,1,unknown,https://www.hearst.com/-/us-magazines-privacy-notice,magsdatarequests@hearst.com,published,brokers/h/hearst_communications.md
+hearst_communications,Hearst Communications Inc,hearst.com,1,web_form_captcha,https://accessprivacy.hearstmags.com,magsdatarequests@hearst.com,published,brokers/h/hearst_communications.md
 hiremyfriend_io,Hiremyfriend Io,hiremyfriend.io,1,unknown,,,none,brokers/h/hiremyfriend_io.md
 hireright,Hireright Llc,hireright.com,1,email,,hirerightprivacy@hireright.com,published,brokers/h/hireright.md
 hitta_se,Hitta Se,hitta.se,1,email,,kundservice@hitta.se,published,brokers/h/hitta_se.md
@@ -1568,7 +1568,7 @@ revonect,Revonect,revonect.com,1,email,,support@revonect.com,none,brokers/r/revo
 rhodeislandpeoplerecords_org,Rhodeislandpeoplerecords Org,rhodeislandpeoplerecords.org,1,unknown,,,none,brokers/r/rhodeislandpeoplerecords_org.md
 robokiller,Robokiller,robokiller.com,1,email,https://support.bendingspoons.com/privacy?app=1022831885,privacy@bendingspoons.com,published,brokers/r/robokiller.md
 saavn_media,Saavn Media Limited,jiosaavn.com,1,email,,legal@jiosaavn.com,published,brokers/s/saavn_media.md
-safeopt,Safeopt,safeopt.com,1,unknown,,,none,brokers/s/safeopt.md
+safeopt,"SafeOpt (AddShoppers, Minty)",safeopt.com,1,email,https://manage.safeopt.com/manage,privacy-requests@safeopt.com,published,brokers/s/safeopt.md
 sagestream,Sagestream Llc,sagestreamllc.com,1,unknown,,,none,brokers/s/sagestream.md
 salary_com,Salary.com,salary.com,1,email,https://www.salary.com/legal/privacy-controls/,privacy@salary.com,none,brokers/s/salary_com.md
 salesblink,Salesblink,salesblink.io,1,web_form,https://salesblink.io/contact-us,,none,brokers/s/salesblink.md

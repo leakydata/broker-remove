@@ -1,7 +1,7 @@
 # ZabaSearch
 
 - **Opt-out:** https://www.zabasearch.com/block_records/
-- **Email:** priorityoptout@intelius.com (verified)
+- **Email:** support@intelius.com (has answered; priorityoptout@intelius.com blocked a message in December 2026)
 - **Method:** web_form — Web form.
 - **Domain:** zabasearch.com
 - **Priority: 3.**
@@ -15,7 +15,7 @@
 
 ## Steps
 
-1. ZabaSearch shares its privacy contact with Addresses.com and criminaldatacheck.com — file against `priorityoptout@intelius.com`, naming "ZabaSearch.com" explicitly in the subject and body so the request isn't mistaken for one of the other properties on the same thread.
+1. ZabaSearch shares its privacy contact with Addresses.com and criminaldatacheck.com — file against `support@intelius.com`, naming "ZabaSearch.com" explicitly in the subject and body so the request isn't mistaken for one of the other properties on the same thread.
 2. Do not assume a request already filed for `addresses_com` under the same recipient covers ZabaSearch — file a separate, explicitly-named request per property; PeopleConnect processes these against a specific listing UUID, not the shared mailbox itself.
 
 ## Gotchas

@@ -1097,7 +1097,7 @@
   "business_watch_network": {
     "status": "submitted",
     "changed": "2026-08-17",
-    "via": null
+    "via": "email"
   },
   "businessentitysearch_com": {
     "status": "submitted",
@@ -1742,7 +1742,7 @@
   "criminaldatacheck": {
     "status": "submitted",
     "changed": "2026-08-18",
-    "via": "reply"
+    "via": "email"
   },
   "criminalpages_com": {
     "status": "unreachable",
@@ -1816,9 +1816,9 @@
     "via": "email"
   },
   "cybba": {
-    "status": "submitted",
-    "changed": "2026-08-31",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "cyberbackgroundchecks": {
     "status": "manual_required",
@@ -2339,9 +2339,9 @@
     "supplemented": true
   },
   "easybackgroundchecks": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "economic_modeling_rhetorik": {
     "status": "submitted",
@@ -2485,9 +2485,9 @@
     "via": "email"
   },
   "equimine_propstream": {
-    "status": "manual_required",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "esite_analytics": {
     "status": "confirmed",
@@ -3179,7 +3179,7 @@
     "via": "reply"
   },
   "growbots": {
-    "status": "email_pending",
+    "status": "submitted",
     "changed": "2026-12-23",
     "via": "web"
   },
@@ -3284,9 +3284,9 @@
     "via": "email"
   },
   "hearst_communications": {
-    "status": "manual_required",
-    "changed": "2026-09-22",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "heartbeat_ai": {
     "status": "confirmed",
@@ -6773,7 +6773,7 @@
   "semasio": {
     "status": "replied",
     "changed": "2026-09-05",
-    "via": "email"
+    "via": "reply"
   },
   "semcasting": {
     "status": "submitted",
@@ -7276,7 +7276,7 @@
   "tagx": {
     "status": "submitted",
     "changed": "2026-09-02",
-    "via": null
+    "via": "email"
   },
   "tandem_marketing": {
     "status": "submitted",
@@ -7723,9 +7723,9 @@
     "supplemented": true
   },
   "unity": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": null
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "unmask": {
     "status": "confirmed",

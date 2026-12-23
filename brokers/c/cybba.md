@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `acknowledged` (updated 2026-12-23)
+- Reference: `BA5MB8WT3P`
+- Note: 2026-12-23: Cybba opened a OneTrust deletion and do-not-sell request in answer to the follow-up; the emailed confirmation link was clicked and the page said the request is confirmed. Decision to come.
 
 ## Steps
 
@@ -20,13 +21,8 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Watch for a OneTrust link.** A follow-up email opened a formal request, and
+  the confirmation link they sent back has to be clicked.
 
 ## Verification
 

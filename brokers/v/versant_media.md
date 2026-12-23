@@ -9,7 +9,7 @@
 ## Status
 
 - Current: `captcha_blocked` (updated 2026-12-23)
-- Note: Opt-out form filled in 2026-12-22 and waiting on a robot box. Deletion is a separate form, not yet sent.
+- Note: 2026-12-23: the opt-out form and the separate deletion form are both filled in and waiting on a robot box.
 
 ## Steps
 
@@ -17,8 +17,11 @@
 2. Pick the state **first**. Doing so inserts an "I am a (an)" question above
    the brand buttons and moves everything below it, so check the values again.
 3. Choose "Consumer" and "All brands", fill in the name and email, tick the box.
-4. Deletion is a separate form in the same portal, linked from the privacy
-   policy. Submit both.
+4. Deletion is a separate form:
+   https://privacyportal.onetrust.com/webform/941b48f1-4637-4ecd-b01d-629494daf8b2/b932d7e5-941a-4129-bb6b-c3401136941b
+   Read its warning first. Deleting can permanently remove Fandango or Vudu
+   purchases, GolfNow bookings, credits and gift cards. If you use any of these,
+   choose only the other brands.
 
 ## Gotchas
 
@@ -40,7 +43,7 @@ routed to a portal.** NBCUniversal's reply named `privacy@versantmedia.com` as
 the route for "California and Colorado residents or their authorized agents"
 and pointed all other countries to an "Individual Rights Request portal." This
 project's subject is a [STATE] resident, so strictly the named channel
-does not apply to him. Wrote anyway, disclosed the [STATE] residency up front rather
+does not apply to them. Wrote anyway, disclosed the [STATE] residency up front rather
 than staying silent about it, and invoked the fallback clause (honor as
 company policy if statute doesn't reach you) — that is the correct way to use
 an out-of-scope email channel: transparently, not by omission. Watch for

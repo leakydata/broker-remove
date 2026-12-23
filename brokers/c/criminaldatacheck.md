@@ -1,15 +1,15 @@
 # Criminaldatacheck
 
 - **Opt-out:** https://www.intelius.com/privacy-center
-- **Email:** priorityoptout@intelius.com, naming CriminalDataCheck.com specifically (verified — broker_reply, same shared address used successfully for addresses_com and zabasearch)
+- **Email:** support@intelius.com, naming CriminalDataCheck.com (priorityoptout@intelius.com blocked a message in December 2026)
 - **Method:** web_form — Web form.
 - **Domain:** criminaldatacheck.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: FAMILY CONSOLIDATION, no cap spend. CriminalDataCheck.com publishes priorityoptout@intelius.com - the PeopleConnect family mailbox already serving Intelius, ZabaSearch, EasyBackgroundChecks and Addresses.com. Named it on the open PeopleConnect thread rather than sending a fresh letter, and used it as a concrete test of their unverifiable scope claim ('sites within our corporate family that we control'): CriminalDataCheck was found by following a published contact back to them, not by being named. Also re-raised the three still-unanswered points - name the sites, the name-search-only limitation, and deletion versus suppression.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: the follow-up to priorityoptout@intelius.com was blocked by their mail system. Not confirmed whether this site is Intelius-owned or an affiliate that only links to it; the Intelius suppression already on file is the best cover available.
 
 ## Steps
 
@@ -18,7 +18,7 @@
 2. This site's own `optout_url` already names `intelius.com/privacy-center` —
    that is the tell that it is an Intelius/PeopleConnect affiliate front rather
    than an independent data holder.
-3. File instead against `priorityoptout@intelius.com`, naming
+3. File instead against `support@intelius.com`, naming
    "CriminalDataCheck.com" explicitly in the subject and body, the same
    pattern used for `addresses_com` and `zabasearch` (both share this
    recipient and are separate PeopleConnect-family properties).

@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-12-23)
-- Note: 2026-12-22: automatic reply named the opt-out form again. Submitted it with the contact address; waiting for the emailed confirmation link.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: form sent. They say public email domains are not processed and such requests may simply be marked complete, so no confirmation email is expected.
 
 ## Steps
 
@@ -21,6 +21,9 @@
 ## Gotchas
 
 - **2026-12-22:** Emailed requests get an automatic reply naming this form. It takes one email address and sends a confirmation link.
+- **Gmail-type addresses go nowhere.** The same reply says public email domains
+  are not processed and such a request may just be marked complete, with no
+  confirmation. Only a professional address is likely to get a result.
 
 **Ask for the engagement log, not just the contact.** An outbound platform holds
 more than an address: messages sent, opens, clicks, replies, bounce status. That

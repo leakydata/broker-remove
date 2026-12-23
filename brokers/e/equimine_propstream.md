@@ -1,37 +1,30 @@
 # Equimine (PropStream)
 
-- **Opt-out:** https://www.propstream.com/your-privacy-choices
-- **Email:** privacyinquiry@propstream.com (verified)
-- **Method:** web_form — Web form.
+- **Opt-out:** https://privacyportal.onetrust.com/webform/23dbbccc-a76c-4410-a68e-f247d70e566c/7d013624-d2db-430a-9265-3112f7c4177c
+- **Email:** privacyinquiry@propstream.com (refuses requests, points to the form)
+- **Method:** web_form_captcha — OneTrust form with a reCAPTCHA box.
 - **Domain:** propstream.com
 - **Priority: 3.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-16)
-- Note: AUDIT 2026-11-16: the 2026-08-23 email got a same-day reply that was never recorded, so this row sat at `submitted` for 85 days as though nothing had come back. privacyinquiry+noreply@propstream.com answered: "we are unable to process privacy requests submitted via email, and you must re-submit via an approved method" — pointing to the web form at the opt-out URL above. Email is a dead route here; a human needs to complete https://www.propstream.com/your-privacy-choices with a browser. Not chased by email again since they've already said plainly they won't act on it that way.
-- Earlier: Recovered from the committed playbook brokers/e/equimine_propstream.md, because the ledger carries no notes and this row's status had no evidence behind it: Statutory opt-out/deletion email sent 2026-08-23, category-tailored.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: privacy form filled in (consumer, opt-out and delete) and waiting on the robot box. Their page says they treat property records as public and do not act on consumer requests, so a refusal is possible.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Open the opt-out page:** https://www.propstream.com/your-privacy-choices
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacyinquiry@propstream.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. Open the form (linked from https://www.propstream.com/your-privacy-choices).
+2. Choose Consumer and Myself, then tick both the opt-out and the delete request.
+3. Pick your state, fill in name and email, and mention any earlier request.
+4. Tick the reCAPTCHA box yourself and submit. Phone alternative: 877-204-9040.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Email is a dead route.** They answer the same day that emailed requests are
+  not processed and must be sent again through the form.
+- **Expect a partial result.** Their page says property records are public
+  information and outside consumer requests. The form may cover account and
+  marketing data only.
 
 ## Verification
 
