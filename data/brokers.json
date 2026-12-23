@@ -25141,17 +25141,17 @@
    "name": "Verinext",
    "domain": "verinext.com",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "phone",
+   "optout_url": "https://arctiq.com/notice-of-right-to-opt-out-of-sale/sharing-of-personal-information",
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "verinext",
    "email_to": "privacy@arctiq.com",
-   "email_verified": true,
-   "email_verified_by": "privacy_policy",
+   "email_verified": false,
+   "email_verified_by": "bounced",
    "listing_basis": "third_party_directory",
-   "notes": "Now Arctiq; verinext.com redirects to arctiq.com. dpo@verinext.com bounced in September 2026.",
-   "route_evidence": "published"
+   "notes": "Now Arctiq; verinext.com redirects to arctiq.com. On 2026-12-22 its mail system blocked a request to privacy@arctiq.com and gave +1-844-790-3952 instead. dpo@verinext.com also bounces.",
+   "route_evidence": "none"
   },
   {
    "id": "verisk_marketing_solutions",

@@ -1,25 +1,25 @@
 # Verinext
 
-- **Email:** privacy@arctiq.com
-- **Method:** email — Statutory request by email. No web form needed.
+- **Phone:** +1-844-790-3952
+- **Method:** phone. Their mail system blocks privacy requests.
 - **Domain:** verinext.com (now redirects to arctiq.com)
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: the company is now Arctiq. Request sent to privacy@arctiq.com.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: 2026-12-22: the company is now Arctiq. Its mail system blocked the request to privacy@arctiq.com and says to phone +1-844-790-3952. Its web opt-out is for California residents.
 
 ## Steps
 
-1. Email `privacy@arctiq.com`. Verinext is now part of Arctiq, and
-   `dpo@verinext.com` bounces.
-2. Use the "professional-services" short letter (see
-   `brokers/_CATEGORY_VARIANTS.md`): say plainly a "no records outside a
-   business relationship" answer is complete, and concede any retention
-   obligation up front.
+1. Call +1-844-790-3952. Verinext is now part of Arctiq.
+2. Ask them to delete any contact record they hold and not to sell or share it.
 
 ## Gotchas
+
+- **Email does not get through.** `privacy@arctiq.com` is published in their policy, but a mail rule blocks it and
+  tells you to phone (2026-12-22). `dpo@verinext.com` bounces.
+- **The web opt-out is written for California residents.**
 
 Same pattern as `td_cowen.md` — an IT services vendor holding client and
 vendor contact data under a business relationship, not a data broker with a
