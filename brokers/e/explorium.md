@@ -1,6 +1,6 @@
 # Explorium Inc
 
-- **Opt-out:** https://explorium.ai/do-not-sell-my-personal-information/
+- **Opt-out:** https://www.explorium.ai/privacy/
 - **Email:** privacy@explorium.ai (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** explorium.ai
@@ -8,22 +8,17 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- Note: 2026-12-22: First request sent to the privacy address on its current domain.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: its site now says it has ceased operations and deleted its data as of 2026-12-31, and takes no more requests. That date is still ahead, so recheck in January.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+No request can be sent. The privacy page says the company has ceased all operations as of 2026-12-31, deleted the personal information it held apart from limited records the law makes it keep, and no longer accepts opt-out or deletion requests.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The notice was already online a week before the date it gives. Check the page again in January 2027.
+- Customers and suppliers may still hold copies, so opt out of other business-contact brokers as well.
 
 ## Verification
 

@@ -1,31 +1,26 @@
 # Reverse Contact Visum Sas
 
-- **Opt-out:** https://help.reversecontact.com/en/articles/10269483-is-reverse-contact-gdpr-ccpa-compliant
+- **Opt-out:** https://www.reversecontact.com/opt-out
 - **Email:** dpo@reversecontact.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Priority: 1.**
 
 ## Status
 
 - Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Note: 2026-12-23: found its new opt-out form; asked for deletion and for the exclusion list. The page showed 'Request received' and promises an email within one month.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Email `dpo@reversecontact.com`** with a written request for deletion, opt-out of sale and sharing, and suppression.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open <https://www.reversecontact.com/opt-out>.** Name and email are required. LinkedIn address, phone and extra details are optional.
+2. **List your other email addresses in the details box.**
+3. **Tick both choices:** delete my data, and add me to the exclusion list. Deletion alone does not stop it collecting you again.
+4. **Expect an email within one month.** For a copy of your data or a correction, write to `dpo@reversecontact.com`.
 
 ## Gotchas
 
-- Do not supply the LinkedIn URL to this one even if asked "to help us find
-  your record" — see `_DEFLECTIONS.md` §38/§44 and `_CATEGORY_VARIANTS.md`'s
-  B2B section. The exception is only if they already show they hold the
-  profile.
-- They publish a compliance FAQ (linked above) worth reading before any
-  follow-up — check whether it already answers the export/customer question.
+- Its records are built around professional profiles, so a LinkedIn address helps it find you. Giving one is your choice; the form works without it.
+- A letter to the privacy address went unanswered for months. Use the form.
 
 ## Verification
 

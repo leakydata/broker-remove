@@ -1,24 +1,27 @@
 # Worldwide Information, LLC
 
-- **Opt-out:** https://worldwideinformation.com/privacy-rights/
-- **Email:** [named individual]@worldwideinformation.com (verified)
+- **Opt-out:** https://worldwideinformation.com/privacy
+- **Email:** support@worldwideinformation.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** worldwideinformation.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to srusso@worldwideinformation.com (tx_data_broker_registry-verified contact), 2026-12-19. No reply yet.
-
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: its privacy support mailbox confirmed it received the request and will write with the outcome or ask for more details.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Email `support@worldwideinformation.com`.** This is the address its privacy page gives for requests.
+2. **Give your name, addresses and phone numbers, and the plates or VINs of vehicles you have owned** if you are willing to. Its records are about vehicle owners.
+3. **Ask to be left out of future lookups, not only deleted.** It says it fetches data for each customer request and keeps no lasting database, so a deletion alone may change nothing.
 
 ## Gotchas
 
-B2B/contact-enrichment company. Letter noted the subject has no current employer address or public professional profile URL to supply, and asked them to search whatever employment/business-affiliation history they hold, including any constructed (guessed) address patterns, per `_CATEGORY_VARIANTS.md`'s B2B guidance.
+- **Vehicle records, not business contacts.** It finds registered owners by licence plate or VIN for customers with a purpose allowed under the Driver's Privacy Protection Act. Your state motor vehicle office is the source.
+- Its privacy page lists rights for Texas and Vermont residents only, and says it does not serve California or Oregon.
+- The older `/privacy-rights/` page is gone. The current page is `/privacy`.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

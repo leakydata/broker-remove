@@ -1,6 +1,6 @@
 # Firearmscalifornia Org
 
-- **Opt-out:** http://www.firearmscalifornia.org/about#contact
+- **Opt-out:** https://www.firearmscalifornia.org/about
 - **Email:** contact@licensedata.org (verified)
 - **Method:** web_form — Web form.
 - **Domain:** firearmscalifornia.org
@@ -18,7 +18,7 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** http://www.firearmscalifornia.org/about#contact
+1. **Open the opt-out page:** https://www.firearmscalifornia.org/about
 2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
 3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
 4. **Or email `contact@licensedata.org`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.

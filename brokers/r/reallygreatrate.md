@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `not_found` (updated 2026-12-23)
+- Reference: `N9MGWRZ8E9`
+- Note: 2026-12-23: privacy team searched every email address given in the letter and found no data. Its answer covers email addresses only and does not mention phone numbers or postal addresses.
 
 ## Steps
 

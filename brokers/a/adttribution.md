@@ -1,6 +1,6 @@
 # Adttribution
 
-- **Opt-out:** https://www.adttribution.com/opt-out.html
+- **Opt-out:** https://www.adttribution.com/opt-out/
 - **Email:** info@adttribution.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** adttribution.com
@@ -8,20 +8,16 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-30)
-- Reference: `gmail:1a00c69c6aa01661`
-- Note: 2026-08-29 CHASED (13d vs 45, not overdue and said so). Attribution-graph shaped, which is a different object from a list: it links devices, browsers, IPs and sessions to decide two events were the same person. Two questions -- what is it keyed to, and IS THE LINK STORED OR RECOMPUTED. The second is the 171 doctrine applied to attribution: if the association is derived on demand from incoming signals rather than stored, deleting today's output accomplishes nothing because the same link rebuilds on the next matching signals; invited the honest 'we can delete but cannot prevent recreation'. Also applied the reassigned-identifier caution to IP: residential IPs are reassigned and household-shared, so suppressing an IP takes strangers out with me -- what I want removed is the ASSOCIATION between those signals and me, not the signals. Hashed-email offer, MAID refused with reasoning.
+- Current: `suppressed` (updated 2026-12-23)
+- Reference: `gmail:1a2a3b2d253ab323`
+- Note: 2026-12-23: used the new opt-out page. It showed 'You have been opted out successfully' for the one email address entered. The mobile ad ID option was not used.
 
 ## Steps
 
-*Written for anyone, not just the person who filed the original request.*
-
-1. **Open the opt-out page:** https://www.adttribution.com/opt-out.html
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `hello@adttribution.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open <https://www.adttribution.com/opt-out/>** and find "Opt out of Adttribution products by email".
+2. **Enter one email address, wait for the Cloudflare box to say Success, then press "Opt me out".** Repeat for each address.
+3. **Look for "You have been opted out successfully".** If the box empties without that line, enter the address again.
+4. The cookie button covers only the browser you are using. The mobile ID option needs an advertising ID; skip it unless you are happy to share that.
 
 ## Gotchas
 

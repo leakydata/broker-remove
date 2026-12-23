@@ -1,6 +1,6 @@
 # Peoplewin
 
-- **Opt-out:** https://peoplewin.com/privacy/control
+- **Opt-out:** https://peoplewin.com/optout
 - **Method:** web_form — Web form.
 - **Domain:** peoplewin.com
 - **Priority: 2.**
@@ -15,10 +15,10 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://peoplewin.com/privacy/control
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search the site for yourself** and open your listing. Match on age and former addresses, not on the name alone.
+2. **Copy the address of that listing and paste it into <https://peoplewin.com/optout>.**
+3. **Click the link in the confirmation email.** Nothing is removed until you do.
+4. **Repeat for each listing.** It hides one listing at a time and does not cover ThatsThem, which has its own form.
 
 ## Gotchas
 

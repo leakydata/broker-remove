@@ -238,9 +238,9 @@
     "via": "email"
   },
   "adttribution": {
-    "status": "submitted",
-    "changed": "2026-08-16",
-    "via": "reply"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "advancedbackgroundchecks": {
     "status": "manual_required",
@@ -545,9 +545,9 @@
     "via": "reply"
   },
   "anywho": {
-    "status": "submitted",
-    "changed": "2026-08-27",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "apartments_com": {
     "status": "covered_by_sibling",
@@ -1454,9 +1454,9 @@
     "via": "reply"
   },
   "cloudlead": {
-    "status": "submitted",
-    "changed": "2026-08-24",
-    "via": "reply"
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "clustrmaps": {
     "status": "unreachable",
@@ -2569,7 +2569,7 @@
   "explorium": {
     "status": "submitted",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "web"
   },
   "eyeota": {
     "status": "submitted",
@@ -5745,9 +5745,9 @@
     "via": "web"
   },
   "phonenumbers_org": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "reply"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "phoneowner": {
     "status": "not_found",
@@ -6234,7 +6234,7 @@
     "via": "web"
   },
   "reallygreatrate": {
-    "status": "replied",
+    "status": "not_found",
     "changed": "2026-12-23",
     "via": "reply"
   },
@@ -6427,7 +6427,7 @@
   "reverse_contact_visum_sas": {
     "status": "submitted",
     "changed": "2026-09-17",
-    "via": "email"
+    "via": "web"
   },
   "reverseaustralia": {
     "status": "not_found",
@@ -8267,9 +8267,9 @@
     "via": "email"
   },
   "worldwide_information": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": null
+    "status": "acknowledged",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "wunderkind": {
     "status": "acknowledged",

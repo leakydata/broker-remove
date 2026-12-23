@@ -1,6 +1,6 @@
 # Verifyrecords
 
-- **Opt-out:** https://members.verifyrecords.com/customer/opt-out
+- **Opt-out:** http://verifyrecords.com/optout.html
 - **Email:** support@verifyrecords.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** verifyrecords.com

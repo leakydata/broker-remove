@@ -1,6 +1,6 @@
 # Phonenumbers Org
 
-- **Opt-out:** https://phonenumbers.org/optout/
+- **Opt-out:** https://infotracer.com/optout/
 - **Email:** privacy@privacy.phonenumbers.org — **unverified, may bounce**
 - **Method:** web_form — Web form.
 - **Domain:** privacy.phonenumbers.org
@@ -8,15 +8,15 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-07)
-- Reference: `no acknowledgement; 45-day window open until ~2026-10-01`
-- Note: RESTS ON A SEND AND NOTHING ELSE, flagged 2026-09-07. No acknowledgement, no reference number, no reply since the 17-19 August letter -- and the company's published opt-out URL now returns HTTP 404, so if the email did not land there is no second channel to fall back on. 'submitted' is doing more work for this row than the evidence supports; treat it as sent, not as received. See SILENT_FAILURES 393. NOT CHASED YET, DELIBERATELY: at 19-21 days this is well inside a 45-day response window and nothing is overdue. Telling a company it is late when it is not is both wrong and costs credibility on every later letter. DIARISED FOR THE FIRST WEEK OF OCTOBER 2026, when the ask is an acknowledgement rather than an accusation, and the dead route becomes a fact to report to them rather than a grievance -- your published opt-out URL returns 404, so if my email did not reach you there is now no route at all. A NOTE ON WHY THIS ROW IS NOT AN ERROR: a cross-reference of dead routes against submitted rows initially looked like fourteen requests filed through doors that no longer exist. All fourteen went by EMAIL; the dead URL is a stale field on the broker record, not the channel used. The route field describes the company, the via field describes the transaction, and joining on the wrong one manufactures an alarm.
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Reference: `gmail:1a2a3b2f5fd4b250`
+- Note: 2026-12-23: its privacy policy sends removals to InfoTracer's opt-out page. InfoPay, which runs InfoTracer, had already searched, found nothing and set a lasting block.
 
 ## Steps
 
-1. Write to **`privacy@privacy.phonenumbers.org`** — note
-   the privacy *subdomain*, not the apex.
-2. Standard reverse-lookup framing; see `numberguru.md` and `numlookup.md`.
+1. **Use the InfoTracer opt-out page:** <https://infotracer.com/optout/>. The PhoneNumbers.org privacy policy names it as the way to be removed from this site and its affiliates.
+2. If you have already opted out with InfoTracer or InfoPay, check whether you still appear here before writing again.
+3. `privacy@privacy.phonenumbers.org` accepts mail but has not answered.
 
 ## Gotchas
 

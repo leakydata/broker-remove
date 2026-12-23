@@ -1,6 +1,6 @@
 # Citydata
 
-- **Opt-out:** https://citydata.ai/privacy/do_not_sell_personal_information/
+- **Opt-out:** https://www.citydata.ai/privacy/
 - **Email:** privacy@citydata.ai (verified)
 - **Method:** web_form — Web form.
 - **Domain:** citydata.ai

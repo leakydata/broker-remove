@@ -1,6 +1,6 @@
 # WhoisXML API
 
-- **Opt-out:** https://www.whoisxmlapi.com/privacy-policy.php
+- **Opt-out:** https://main.whoisxmlapi.com/privacy-policy
 - **Email:** sales@whoisxmlapi.com — **unverified, may bounce**
 - **Method:** web_form — Web form.
 - **Domain:** whoisxmlapi.com
@@ -15,7 +15,7 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.whoisxmlapi.com/privacy-policy.php
+1. **Open the opt-out page:** https://main.whoisxmlapi.com/privacy-policy
 2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
 3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
 4. **Or email `sales@whoisxmlapi.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
