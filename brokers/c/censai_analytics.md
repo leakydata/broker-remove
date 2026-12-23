@@ -7,15 +7,8 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-09-18)
-- Note: 2026-08-25: emailed privacy@rushmorelabs.com. Registry name (Cens.ai Analytics) does not match the contact domain (Rushmore Labs), so the letter names both and asks which entities were actioned - the standard name/domain-mismatch family framing. Otherwise the two general-purpose asks (suppliers, inferred-vs-collected) plus the identifier-keyed fallback.
-- 2026-09-18: privacy@rushmorelabs.com replied, three and a half weeks later:
-  "Thank you for your request. We have received and will process your
-  request as required by applicable state law," pointing at their published
-  privacy policy. A bare acknowledgement -- no confirmation of completion, no
-  categories held, no answer to the two specific questions asked (upstream
-  suppliers, inferred-vs-collected data). Follow up if nothing further
-  arrives within the statutory window.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-22: followed up in the same thread. They confirmed receipt in September and had not written since. Asked for the outcome at both Rushmore Labs and Cens.ai, and for the supplier of any record.
 
 ## Steps
 
@@ -27,13 +20,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The registered name and the mailbox differ.** Rushmore Labs answers for Cens.ai Analytics, about three weeks after the request, with a receipt only.
 
 ## Verification
 

@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `acknowledged`
-- Note: ACKNOWLEDGED. privacy@vi.co replied 2026-09-01 02:03: 'We confirm receipt of your request regarding the deletion of personal information under applicable privacy regulations. Your request is currently being processed, and we will notify you...' A receipt, not an outcome -- no identifiers echoed, no systems named, no statement of whether anything was found. Recording it as a live route rather than a result: the address works and a human-or-template read it. The minimised letter's questions (which data layer, whether the activation/engagement/measurement products carry a separate copy, and the SF 222 escape hatch) are all still open. Next check at the statutory 45-day mark; do not promote to confirmed on a receipt.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-22: followed up in the same thread. They confirmed receipt in September and promised to say when it was done, but had not written since. Asked whether it is finished and whether anything was found.
 
 ## Steps
 
@@ -20,13 +20,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **A receipt is not an answer.** They confirmed receipt within hours and promised to write when done, then nothing for over three months.
 
 ## Verification
 

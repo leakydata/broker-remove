@@ -6,8 +6,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-10-09)
-- Note: CONFIRMED RECEIVED 2026-10-09 17:02 UTC, 24 minutes after submission: no-reply@socialcatfish.com, 'Privacy Request Received - Thank you... This email is intended to confirm our receipt of your request pursuant to applicable privacy law.' So the opt-out landed and is in their queue. Watch for a completion notice; the DELETION form remains separate and unfiled.
+- Current: `confirmed` (updated 2026-12-23)
+- Reference: `O27925809`
+- Note: Reply of 2026-11-17, recorded 2026-12-22: all related information deleted, and service providers told to delete it too. They will look again if sent the address of a live page.
 
 ## Steps
 
@@ -19,17 +20,13 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Their opt-out form takes extra emails, phone numbers and earlier states.** Fill them all in.
+- **The final answer took about six weeks** and arrived as a new email thread.
+- **Someone else's old report can still show their data.** They will look again if you send the address of a live page.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They email a request ID and say the data was deleted and service providers told to do the same.
 
 ## Who they are, and how to reach them
 

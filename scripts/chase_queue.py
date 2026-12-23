@@ -26,6 +26,12 @@ Within the uncorroborated set it orders by what a reply would settle:
                  RE-ROUTED rather than chased, which is better than a second
                  letter down a channel that already produced nothing.
 
+A third group is listed separately: PROMISED, THEN SILENT. A row still at
+`acknowledged` past the window is corroborated, so the rule above skips it, but
+the company said an answer was coming and none was recorded. On 2026-12-22, nine
+such rows held four answers nobody had logged. Search the mailbox first; follow
+up only if there is no answer in it.
+
 Usage:  chase_queue.py [--as-of YYYY-MM-DD] [--limit N]
 
 It writes nothing and sends nothing. It prints a worklist.
@@ -84,7 +90,7 @@ def main():
     except FileNotFoundError:
         pass
 
-    rows = []
+    rows, promised = [], []
     for k, v in recs.items():
         if v.get("status") not in OPEN:
             continue
@@ -98,6 +104,10 @@ def main():
             continue
         bucket, _ = classify(v)
         if bucket != "uncorroborated":
+            last = max([(h.get("at") or "")[:10] for h in hist] or [first])
+            if (v.get("status") == "acknowledged"
+                    and datetime.date.fromisoformat(last) + WINDOW <= today):
+                promised.append((last, k, bi.get(k, {}).get("email_to") or "-"))
             continue
         b = bi.get(k, {})
         alt = bool(b.get("email_alt")) or k in usable_form
@@ -105,6 +115,13 @@ def main():
                      b.get("email_to") or "-", "alt route" if alt else "SOLE ROUTE"))
 
     rows.sort()
+    promised.sort()
+    if promised:
+        print(f"{len(promised)} promised an answer, then silent past 45 days "
+              "(search the mailbox first)")
+        for last, k, em in promised[:a.limit]:
+            print(f"  last {last}  {k:32} {em}")
+        print()
     print(f"as of {today}: {len(rows)} uncorroborated rows past 45 days\n")
     if not rows:
         print("  nothing due. The oldest open row has not reached the window.\n")

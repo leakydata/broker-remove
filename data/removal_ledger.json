@@ -308,8 +308,8 @@
     "via": "email"
   },
   "aidentified": {
-    "status": "replied",
-    "changed": "2026-09-16",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "airlines_reporting": {
@@ -867,9 +867,9 @@
     "via": "reply"
   },
   "beenverified": {
-    "status": "submitted",
-    "changed": "2026-11-04",
-    "via": "email",
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "beenverified_inc_and_its_subsidiaries_and_affiliates": {
@@ -918,9 +918,9 @@
     "via": "email"
   },
   "billtrust": {
-    "status": "replied",
-    "changed": "2026-09-02",
-    "via": null
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "biointelli": {
     "status": "submitted",
@@ -1244,7 +1244,7 @@
   "catalina_marketing": {
     "status": "replied",
     "changed": "2026-09-04",
-    "via": null
+    "via": "reply"
   },
   "catalist": {
     "status": "confirmed",
@@ -1279,7 +1279,7 @@
   "censai_analytics": {
     "status": "acknowledged",
     "changed": "2026-09-19",
-    "via": "reply"
+    "via": "email"
   },
   "censia": {
     "status": "submitted",
@@ -1781,8 +1781,8 @@
     "via": "email"
   },
   "crunchbase": {
-    "status": "replied",
-    "changed": "2026-10-21",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "crustdata": {
@@ -3249,9 +3249,9 @@
     "via": "web"
   },
   "health_union": {
-    "status": "submitted",
-    "changed": "2026-11-04",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "healthcare": {
     "status": "submitted",
@@ -3325,9 +3325,9 @@
     "via": "web"
   },
   "hireright": {
-    "status": "acknowledged",
-    "changed": "2026-09-02",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "hitta_se": {
     "status": "submitted",
@@ -4868,9 +4868,9 @@
     "via": "reply"
   },
   "neighborwho": {
-    "status": "replied",
-    "changed": "2026-10-21",
-    "via": "email",
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "neptune_ops": {
@@ -5464,9 +5464,9 @@
     "supplemented": true
   },
   "ownerly": {
-    "status": "replied",
-    "changed": "2026-10-21",
-    "via": "email",
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "oxford_university_press": {
@@ -5622,9 +5622,9 @@
     "via": "email"
   },
   "peoplelooker": {
-    "status": "replied",
-    "changed": "2026-10-21",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "peoplesearch": {
     "status": "confirmed",
@@ -5654,9 +5654,9 @@
     "via": "web"
   },
   "peoplesmart": {
-    "status": "replied",
-    "changed": "2026-10-16",
-    "via": "email",
+    "status": "suppressed",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "peoplewhiz_com": {
@@ -5765,8 +5765,8 @@
     "via": "email"
   },
   "pitchbook": {
-    "status": "replied",
-    "changed": "2026-09-16",
+    "status": "not_found",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "place_exchange": {
@@ -6289,8 +6289,8 @@
     "via": "email"
   },
   "redi_data": {
-    "status": "replied",
-    "changed": "2026-09-06",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "redmob": {
@@ -6751,9 +6751,9 @@
     "via": "reply"
   },
   "seekhd": {
-    "status": "manual_required",
-    "changed": "2026-09-15",
-    "via": "email"
+    "status": "unreachable",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "seekout": {
     "status": "confirmed",
@@ -6927,8 +6927,8 @@
     "supplemented": true
   },
   "socialcatfish": {
-    "status": "acknowledged",
-    "changed": "2026-10-09",
+    "status": "confirmed",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "socialgist": {
@@ -7410,8 +7410,8 @@
     "via": "reply"
   },
   "the_dots_global": {
-    "status": "manual_required",
-    "changed": "2026-10-21",
+    "status": "suppressed",
+    "changed": "2026-12-23",
     "via": "reply"
   },
   "the_feed_foundation": {
@@ -7629,9 +7629,9 @@
     "via": "email"
   },
   "truepeoplesearch": {
-    "status": "replied",
-    "changed": "2026-10-16",
-    "via": "web",
+    "status": "failed",
+    "changed": "2026-12-23",
+    "via": "reply",
     "supplemented": true
   },
   "truepeoplesearch_net": {
@@ -8204,7 +8204,7 @@
   "whoseno": {
     "status": "acknowledged",
     "changed": "2026-10-17",
-    "via": "reply"
+    "via": "email"
   },
   "whoxy": {
     "status": "submitted",

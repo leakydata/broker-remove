@@ -8,21 +8,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-17)
-- 2026-10-17: **The `/contact-us` form works and is not CAPTCHA-gated.** Submitting
-  it (name, email, message) does not go to a human review queue silently — it
-  is relayed by email from `smtp@whoseno.com` and reaches a real person, who
-  replied same-day from a personal Gmail address (`mawaisch4@gmail.com`,
-  signed "Awais"). His first reply: *"We checked our database and did not find
-  these numbers in our system. Please share the exact URL where you can see
-  this information so we can investigate further."* Replied explaining that a
-  reverse-phone site builds result pages on the fly from a search, so there is
-  no fixed listing URL to hand over, and running a search ourselves would
-  itself create a new lookup record — then asked two follow-ups: (1) did the
-  search also cover the name + DOB, or only the bare numbers, and (2) please
-  add the current number to any suppression list, scoped to the current
-  number only (see the reassigned-number limit below). Awaiting that reply.
-- 2026-10-17 (earlier): `contact@whoseno.com`, the address named in Section 8 of the privacy policy, is published only as Cloudflare-obfuscated markup (`data-cfemail`) — a plain-text scrape of the rendered page returns nothing, and a consumer reading the page in a browser cannot copy it either, only see rendered text that looks like an address. Decoded it out of the page source and sent the full consumer request. It hard-bounced in under a minute: `550 5.1.1 <contact@whoseno.com>: ... User doesn't exist`. **The address is markup, not a mailbox** — being named in a privacy policy is not evidence a mailbox exists behind it; that only comes from sending and not bouncing.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-22: followed up in the same thread. Two questions from October were still open: whether the name was searched too, and whether they can keep a suppression entry.
 
 ## Steps
 

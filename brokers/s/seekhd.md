@@ -8,8 +8,8 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-09-12)
-- Note: contact@seekhd.com, 2026-09-12 03:26 UTC: 'we have received your request and will follow up as soon as we can.' Reference 1746160:1365051. Receipt only, no outcome stated.
+- Current: `unreachable` (updated 2026-12-23)
+- Note: 2026-12-22: the home page says the service closed in October 2026. The opt-out page they sent in September no longer exists. It is not known what happened to the data.
 
 ## Steps
 

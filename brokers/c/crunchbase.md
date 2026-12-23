@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-11)
-- Note: ACKNOWLEDGED WITHIN SECONDS, AND IT OPENED A NEW TICKET RATHER THAN REOPENING THE OLD ONE. The reply of 2026-10-10 supplying the profile URL produced 'Your request (2831197) has been received and is being reviewed by the Crunchbase team. Please allow up to 2 business days'. NOTE THE NUMBER CHANGE: the original nil was ticket 2820893; this is 2831197. A new ticket may not carry the earlier thread's context, so if the second answer looks like a fresh nil rather than a reassessment, say so explicitly and quote Frank's own invitation back -- the offer to reassess on a profile URL was made in 2820893 and the reassessment is happening in 2831197. Two business days from 2026-10-10 is roughly 2026-10-14.
+- Current: `not_found` (updated 2026-12-23)
+- Reference: `2831197`
+- Note: Reply of 2026-10-14, recorded 2026-12-22: nothing found on a second review, after a profile address was supplied. Further questions go to legal@crunchbase.com.
 
 ## Steps
 
@@ -24,13 +25,8 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **A second review needs new details.** They ask for another name, email, employer or profile address before looking again.
+- **Support closes the ticket after that** and sends further questions to legal@crunchbase.com.
 
 ## Verification
 

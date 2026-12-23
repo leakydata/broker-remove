@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-10-10)
+- Current: `suppressed` (updated 2026-12-23)
 - Reference: `gmail:1a0063929652c5ef`
-- Note: REAL REQUEST SENT 2026-10-10 to privacy@beenverified.com, replacing the unearned 'confirmed' regressed earlier this pass. USED THEIR OWN FAQ AGAINST THE WEB FORM'S LIMITS, which is why email was the right channel rather than the online opt-out: (1) the FAQ states the online process permits removal of ONE RECORD ONLY and directs anyone with more to email this address -- and a thirty-year, sixteen-address history is exactly the case their own FAQ says produces multiple unmatched records; (2) the FAQ states that opting out of People Search may leave a name appearing in their OTHER search services, and the opt-out page separately names Property Search and Contact Search; (3) the FAQ admits that when a data partner supplies a record they cannot match to an existing one, it MAY APPEAR AFTER AN OPT-OUT, and invites the consumer to write again each time. So the web flow removes one record from one product with no forward protection -- asked instead for all records, all products, and a STANDING DO-NOT-ADD LIST checked on ingestion, with an explicit offer to accept 'we cannot do that' as a complete architectural answer. ALSO ASKED WHETHER THE REQUEST REACHES OWNERLY AND NEIGHBORWHO, both Lifetime Value Co. brands, both of which carry adopted 'confirmed' with no correspondence in the mailbox at all. Better to ask once than discover in six months that an opt-out covered one brand of three. WARNED THEM OFF LOOSE MATCHING and gave the reason: the Seamless.AI disclosure (464) was a composite of four or five people sharing the name, so DOB [DATE OF BIRTH] is the discriminator and fewer-but-correct removals are preferred to more-but-careless. Standing limit restated -- key to the name-plus-DOB association, never a bare address or number, because other people live at those addresses now. DISCLAIMED DANIEL'S LAW EXPLICITLY: they offer a covered-person route for judges, prosecutors and law enforcement; the subject is a FORMER [PUBLIC ROLE] and the letter says so rather than letting anyone later think the category was stretched. Also asked for the CATEGORIES of their data partners, to write upstream rather than keep catching the same record downstream.
+- Note: Written confirmation of 2026-09-22 from NumberGuru support, recorded 2026-12-22: opt-out applied to each phone number, email and profile supplied, and suppressed against re-listing. An opt-out at one brand covers BeenVerified, MoneyBot5000, NeighborWho, NumberGuru, Ownerly, PeopleLooker, PeopleSmart and ReversePhone.
 
 ## 2026-11-02: a second confirmation of the same September/October outcome
 
@@ -100,6 +100,9 @@ to rely on without re-filing to each sibling, but if any sibling later denies
 having a record, cite both dates back to them.
 
 ## Gotchas
+
+**One opt-out covers eight brands, confirmed in writing (2026-09-22):** BeenVerified, MoneyBot5000, NeighborWho, NumberGuru, Ownerly, PeopleLooker, PeopleSmart and ReversePhone. It is suppression against re-listing, applied to each phone number, email and profile address you supply.
+
 - Web opt-out requires an emailed confirmation link — unconfirmed requests are
   void. Point the confirmation at a mailbox you can actually read.
 - The web flow surfaces multiple candidate records for a common name. Match on

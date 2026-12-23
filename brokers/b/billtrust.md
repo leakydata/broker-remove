@@ -7,10 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-06)
-- **2026-10-06**: Humberto's 9/3 reply (see below) asked a fair question -- what makes me think Billtrust holds my data specifically. Then on 10/5, instead of continuing that thread, he sent a generic templated request to complete a OneTrust web form, as if the direct exchange hadn't happened. Replied 10/6: answered the 9/3 question honestly (this is a systematic request to AR/invoicing-software providers generally, not a specific tip -- said so plainly rather than imply a reason that doesn't exist), declined the form, and re-posed the three-way closure (name the client / forward without naming / confirm a search across client instances and direct records found nothing) plus the still-open credit-application/guarantor-record question. **Worth watching for next time: a human agent who has engaged substantively can still have their ticketing system auto-revert to a templated form-redirect days later** -- possibly their own system treating a quiet thread as stale rather than Humberto himself changing position. Don't read it as bad faith; answer it as what it probably is, a system nudge, and keep pointing back at the live thread.
-- Prior (2026-09-03): see note below -- Humberto's clarification that Billtrust's clients are businesses and he can only check Billtrust's own direct records, asking why I believe Billtrust holds anything on me.
-- Note (2026-09-02): PUSHED BACK 2026-09-02 on a closure that neither searched nor forwarded. Billtrust's reply made three separable claims and I answered them separately. (1) 'As a B2B service provider we do not engage directly with individual consumers' -- accepted as description, refused as reasoning: NOT ENGAGING DIRECTLY IS THE CONDITION THE STATUTES ARE WRITTEN FOR, since the broker definition turns on having no direct relationship, and the CCPA B2B exemption expired 1 Jan 2023 while GDPR never had one. (2) 'we do not control the personal information involved' -- ACCEPTED, and said so plainly: a processor cannot delete a controller's records on a stranger's say-so and a vendor that did would be doing something worse than refusing. But 1798.140(ag) and CPPA regs 7050-7051 require a service provider to ASSIST the business in responding -- the duty is not to decide the request, it is not to be the place it stops. (3) THE ONE THAT CANNOT BE RIGHT: 'contact the business associated with your transaction.' I DO NOT KNOW WHICH BUSINESS THAT IS AND THEY DO. No invoice names the vendor's accounts-receivable software, so the instruction resolves to 'guess, from a list only we can see, which company routes receivables through us'. A redirection to a party only the redirector can identify ends the request while appearing to continue it. Offered three closures, any of which I would accept: name the client instance, forward it without naming them, or state that a search across client instances returned nothing. NEW CATEGORY ASK from their own words -- the service runs 'from CREDIT APPLICATIONS to the processing of invoices and payments', and a trade credit application routinely names a natural person as owner, officer or PERSONAL GUARANTOR with home address and DOB. That is consumer data inside a B2B product, it is a different store from payment transactions, and 'ask your card issuer' cannot reach it because no card was involved. Also re-reported that privacy@billtrust.com REJECTS MAIL FROM OUTSIDE THEIR ORGANISATION -- a privacy address closed to the only population it exists for, invisible from inside because bounces reach only the sender.
+- Current: `not_found` (updated 2026-12-23)
+- Note: Reply of 2026-10-07, recorded 2026-12-22: searched contacts, credit applications and account records for every identifier supplied and found nothing. They cannot search their clients' own systems.
 
 ## Steps
 
@@ -22,17 +20,12 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They may answer with a form link first.** Replying that the details are already in the thread was accepted.
+- **They search only their own systems:** contacts, credit applications and account records. They cannot search the systems of the businesses that use their software.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+A named person says which records were searched and that nothing matched.
 
 ## The published privacy address cannot receive external mail
 

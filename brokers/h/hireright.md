@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-08-29)
-- Note: SUBMISSION RECEIVED, CASE OPENED. noreply@hireright.com: 'We have received your submission and a member of our Consumer Support team will contact you shortly if additional information is needed'. HireRight is FCRA-regulated background screening, so the SF-standing point applies: the 1798.145(d) exemption is ACTIVITY-SCOPED, NOT ENTITY-SCOPED -- it reaches consumer-reporting activity and not whatever else the business does. Any decline should NAME THE ACTIVITY. Also worth remembering that FCRA 609 gives an independent right of file disclosure that does not depend on the CCPA at all, so a CCPA decline is not the end of the route here.
+- Current: `not_found` (updated 2026-12-23)
+- Reference: `22764280`
+- Note: Reply of 2026-09-10, recorded 2026-12-22: no reports found under the details supplied, so the file request was closed. Two attached letters, on deletion and on opt-out, have not been opened yet.
 
 ## Steps
 
@@ -20,17 +21,12 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **It is a background-check company,** so ask for your file under the Fair Credit Reporting Act as well as for deletion.
+- **The answer comes from a separate address** with PDF letters attached, about 12 days after the request. Open the attachments; the email itself only covers the file search.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Reply with a case number. "Unable to locate any reports" means nothing matched the details you gave.
 
 ## If they ignore you
 

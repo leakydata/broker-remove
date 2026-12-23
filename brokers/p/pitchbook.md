@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-16)
+- Current: `not_found` (updated 2026-12-23)
 - Reference: `gmail:1a0785bfeec9b6fc`
-- Note: CIRCULAR VERIFICATION, NAMED AS SUCH. Sakshi Jain (Associate Dataset Lead, PitchBook/Morningstar), 2026-09-16 12:16: 'We do not have any data associated with this email address in our platform. If you believe you do have data stored by PitchBook... please resend your request from the email associated with your information in our platform so we can verify the sender.' The instruction cannot be followed by a non-subscriber: the address a record is filed under is the thing being asked about, and in a private-capital dataset it is likely a work address at a former employer or one CONSTRUCTED from name plus employment history and never owned. So the rule returns a nil by construction for exactly the people a data-broker registration concerns. Replied 2026-09-16 saying so without alleging bad faith, and supplying what can be given instead: the LinkedIn profile URL, twelve emails, twelve phones, aliases and DOB, with the derived-work-address category flagged as the most likely form a record here would take. Accepted in advance that a nil against THOSE keys closes the matter.
+- Note: Reply of 2026-09-23, recorded 2026-12-22: searched with all identifiers supplied and possible matches, and found nothing.
 
 ## Steps
 
@@ -20,6 +20,8 @@
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+**Asking again worked.** After a second message listing every identifier and a profile address, they searched all of them and confirmed that nothing was found (2026-09-23).
 
 **A "no data for this email" reply may mean they only checked the From:
 address.** PitchBook's first answer read like a real search but was scoped to

@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-09-06)
+- Current: `confirmed` (updated 2026-12-23)
 - Reference: `gmail:1a076071c1835f79`
-- Note: REPLIED 2026-09-06, eighteen days after the 19 August letter and well inside the statutory window. The whole reply: 'We received your request and processed the request. We have added the provided information in our suppression list.' THEY DID THE MOST VALUABLE THING. The letter argued that in a compiled-data business a suppression is the only ask with a lasting effect, because a deletion alone is undone by the next refresh from the same upstream source -- and a suppression is what they applied. Recorded as done and credited. BUT IT ANSWERS ONE OF EIGHT ASKS. Unanswered: which identifiers matched; the source and date of the record; the recipients it has been licensed to and whether they were directed to delete; whether the SENSITIVE SELECTS were deleted or merely flagged; derived and modelled attributes; and archived or recycled inventory. INSTRUCTIVE CONTRAST, same morning: L.S Mobile Apps answered four distinct things in nine lines (see _SILENT_FAILURES 374). Length is not the variable -- both replies are short. The difference is that one reports outcomes per item and the other reports a single act. FOLLOW-UP SENT, deliberately narrowed to three questions with the acceptable answers written out so each can be answered in a line, and an undertaking to close on any answer: (1) is it a suppression with the record retained, or a deletion, or both -- 'added to our suppression list' is ambiguous between them and they fail differently; (2) were the sensitive selects DELETED or merely flagged, since a do-not-mail flag stops the letters and leaves the attribute licensable to everyone else, and this is the ask with real consequence; (3) are customers who already licensed or downloaded a file containing the record contractually required to delete it -- a plain no is as useful as a yes, because it says the suppression protects forward and not backward.
+- Note: Reply of 2026-09-25, recorded 2026-12-22: deleted and added to the suppression file. Their licence terms require customers to delete too.
 
 ## Steps
 
@@ -31,6 +31,8 @@ Also: name the sensitive selects individually and insist on deletion rather than
 a do-not-mail flag, ask which identifier types they matched on, ask whether
 derived and modelled attributes are in scope, and ask about archived, aged and
 recycled inventory held apart from the live database.
+
+**They answered all three questions (2026-09-25):** the record was deleted and also added to the suppression file, and their licence terms require customers to delete it too.
 
 ## Verification
 
