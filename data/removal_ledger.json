@@ -3244,9 +3244,9 @@
     "via": "email"
   },
   "hd_signals": {
-    "status": "submitted",
-    "changed": "2026-12-21",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-23",
+    "via": "reply"
   },
   "hdml": {
     "status": "manual_required",
@@ -5510,9 +5510,9 @@
     "via": "web"
   },
   "path2response": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-23",
+    "via": "web"
   },
   "pathway_ventures": {
     "status": "unreachable",
@@ -6219,9 +6219,9 @@
     "via": "reply"
   },
   "real_performance_marketing": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-12-23",
-    "via": "email"
+    "via": "reply"
   },
   "realeflow": {
     "status": "suppressed",

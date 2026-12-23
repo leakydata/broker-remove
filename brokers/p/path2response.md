@@ -1,7 +1,7 @@
 # Path2response
 
 - **Email:** privacyinfo@path2response.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — OneTrust form, reCAPTCHA at submit.
 - **Domain:** path2response.com
 - **Priority: 2.**
 
@@ -13,8 +13,10 @@
 
 ## Steps
 
-1. Consumers write to `privacyinfo@path2response.com` or use the request portal. The
-   `agents@` address is for authorized agents only.
+1. Use the request form linked from https://path2response.com/privacy-approach/ or call
+   (888) 914-9661, PIN 625484. Both email addresses, `privacyinfo@` for consumers and
+   `agents@` for agents, only send an automatic reply saying email is not processed.
+   The form takes one request type at a time, so file deletion and opt-out separately.
 2. Order the asks around **contribution**, not deletion — see below.
 
 ## Gotchas
