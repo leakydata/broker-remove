@@ -77,7 +77,7 @@ idtrue,IDTrue,idtrue.com,3,web_form,https://www.idtrue.com/optout,,none,brokers/
 infotracer,InfoTracer,infotracer.com,3,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/i/infotracer.md
 innovative_data_services,"Innovative Data Services, Inc. (dba Specialists Marketing Solutions)",specialistsmarketingsolutions.com,3,email,,privacy@specialistsdata.com,published,brokers/i/innovative_data_services.md
 l2_data,L2 Data,l2-data.com,3,email,https://www.l2-data.com/optout1-667457/,lauren.pembo@l2political.com,filed,brokers/l/l2_data.md
-locatefamily,LocateFamily,locatefamily.com,3,email,https://locatefamily.com/remove.html,support@locatefamily.com,none,brokers/l/locatefamily.md
+locatefamily,LocateFamily,locatefamily.com,3,web_form_captcha,https://www.locatefamily.com/TN,info@locatefamily.com,replied,brokers/l/locatefamily.md
 manta,Manta,manta.com,3,email,https://www.manta.com/privacy-policy,optout@manta.com,none,brokers/m/manta.md
 near_kroll_estate,"Near Intelligence (Ch.11 estate, c/o Kroll)",ra.kroll.com,3,email,,nearinfo@ra.kroll.com,none,brokers/n/near_kroll_estate.md
 neighborwho,NeighborWho,neighborwho.com,3,web_form,https://www.neighborwho.com/optout,support@neighborwho.com,delivered,brokers/n/neighborwho.md

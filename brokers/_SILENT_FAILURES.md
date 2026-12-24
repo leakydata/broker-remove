@@ -42293,3 +42293,17 @@ the search and still print the town in the heading.
 **When you search by town:** compare counts between towns. A small count is an answer for
 that town. A large, repeated count means no match there. Read the names before you trust
 either, and begin each search on a fresh page.
+
+## 659. The address search was clean because the list did not exist
+
+LocateFamily keeps public lists by ZIP code and by phone number. Every past street address
+was looked up and none showed the person. One ZIP code had returned "page not found", and
+that was read as "nothing there". The listing was in the phone lists all along, under an old
+number, with an address in the missing ZIP code.
+
+A letter sent in August had stalled for four months because neither side could say which
+listing it was about.
+
+**When a directory can be searched more than one way:** use every way. A missing page is not
+an empty result, so write it down as unchecked. Try old phone numbers as well as old
+addresses. Then quote the listing's own ID when you write.

@@ -1,28 +1,41 @@
 # LocateFamily
 
-- **Opt-out:** https://locatefamily.com/remove.html
-- **Email:** support@locatefamily.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.locatefamily.com/TN
+- **Email:** info@locatefamily.com (verified)
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** locatefamily.com
 - **Priority: 3.**
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-11)
+- Current: `submitted` (updated 2026-12-24)
 - Reference: `gmail:1a04033bb700af98`
-- Note: REVERTED 2026-09-11 to manual_required, COMPLETING A CORRECTION I SAID WAS FINISHED AND WAS NOT. An adoption on 2026-08-28 overwrote a deliberate downgrade and set this row to submitted, where it has read ever since as though a request went in. It did not -- the company refused the email route, which is why the downgrade was made. _SILENT_FAILURES 434 recorded this for seventeen rows and claimed all seventeen were corrected; only seven were, and this is one of the ten that was left reading 'submitted' for another hour. A handoff item is open under this same id [decision]. THE EVIDENCE THE ADOPTION ERASED, from 2026-08-26: 2026-08-26: identity-validation step, ref 526154, and their template's name merge-field came through EMPTY - four occurrences of 'information pertaining to ""'. So the message asks the recipient to prove they are nobody. Replied as a fault report rather than a complaint, and asked the question that follows from it: which listing is this, and what address is displayed on it. That matters practically - they require the
+- Note: 2026-12-24: found the listing through the site's phone index and sent its ID in the existing thread, asking for removal. The listing's own removal form is filled in and waiting for the robot box.
+- Earlier: REVERTED 2026-09-11 to manual_required, COMPLETING A CORRECTION I SAID WAS FINISHED AND WAS NOT. An adoption on 2026-08-28 overwrote a deliberate downgrade and set this row to submitted, where it has read ever since as though a request went in. It did not -- the company refused the email route, which is why the downgrade was made. _SILENT_FAILURES 434 recorded this for seventeen rows and claimed all seventeen were corrected; only seven were, and this is one of the ten that was left reading 'submitted' for another hour. A handoff item is open under this same id [decision]. THE EVIDENCE THE ADOPTION ERASED, from 2026-08-26: 2026-08-26: identity-validation step, ref 526154, and their template's name merge-field came through EMPTY - four occurrences of 'information pertaining to ""'. So the message asks the recipient to prove they are nobody. Replied as a fault report rather than a complaint, and asked the question that follows from it: which listing is this, and what address is displayed on it. That matters practically - they require the
 
 ## Steps
 
-1. Photograph a piece of mail, an invoice, or similar that shows the name and address as displayed on the listing, and email it to info@locatefamily.com referencing ticket 526154. No government ID.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Look yourself up by phone number first.** Open https://www.locatefamily.com/TN , pick the area code, and jump to the page for your number. The lists are in number order, so change the page number in the address bar and halve the gap each time. Check every number you have ever had.
+2. **Then look by address.** Open Street Lists, choose the state and ZIP code. These lists are in address order.
+3. **Press the small icon beside your listing.** It opens a removal form for that listing only.
+4. **Fill in your name, your email twice and a reason,** tick the robot box and press Remove. Use your ordinary email address, because temporary ones are rejected.
+5. **Answer the confirmation email.** They say listings usually go within 72 hours.
+6. **If they ask for proof,** they accept a mailing label, an invoice or a business card that shows the listed address. They say not to send government ID.
 
 ## Gotchas
+
+- **A letter without the listing goes nowhere.** Their reply to one left the name blank and asked for proof of an address it did not state. Find the listing first and quote its ID, which is in the link behind the icon.
+- **Some ZIP codes have no list,** so an address search can look clean while you are still listed. The phone lists show those people too.
+- **The search box is a Google search of the site** and misses most listings.
+- **Load pages slowly.** The site answers "too many requests" (429) after about 25 quick page loads.
 
 - **Wants proof-of-address, not proof-of-identity**, and is explicit that a driver's licence or similar would be inappropriate here — one of the more proportionate verification asks in the registry. Still requires the subject personally, since no assistant can produce a photo of their own mail.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Open the same page of the phone list again after 72 hours. Entries shift by a page or so, so check the neighbouring pages too.
 
 ## If they ignore you
 

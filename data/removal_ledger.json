@@ -4292,8 +4292,8 @@
     "via": "web"
   },
   "locatefamily": {
-    "status": "manual_required",
-    "changed": "2026-09-11",
+    "status": "submitted",
+    "changed": "2026-12-24",
     "via": "email",
     "supplemented": true
   },

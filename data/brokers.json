@@ -1523,16 +1523,16 @@
    "name": "LocateFamily",
    "domain": "locatefamily.com",
    "priority": 3,
-   "method": "email",
-   "optout_url": "https://locatefamily.com/remove.html",
-   "email_to": "support@locatefamily.com",
+   "method": "web_form_captcha",
+   "optout_url": "https://www.locatefamily.com/TN",
+   "email_to": "info@locatefamily.com",
    "needs_email_confirm": false,
-   "email_verified": false,
-   "email_verified_by": "no_address_published",
+   "email_verified": true,
+   "email_verified_by": "broker_reply",
    "category": "people_search",
    "category_source": "site_classifier 2026-08-31",
    "source": "curated",
-   "route_evidence": "none"
+   "route_evidence": "replied"
   },
   {
    "id": "manta",
