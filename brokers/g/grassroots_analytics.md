@@ -1,7 +1,7 @@
 # Grassroots Analytics
 
 - **Opt-out:** https://www.grassrootsanalytics.com/california-consumer-privacy-act-ccpa
-- **Email:** compliance@grassrootsanalytics.com — **unverified, may bounce**
+- **Email:** compliance@grassrootsanalytics.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** grassrootsanalytics.com
 - **Priority: 2.**

@@ -1,6 +1,6 @@
 # Xome
 
-- **Email:** privacy@xome.com — **unverified, may bounce**
+- **Email:** privacy@xome.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** xome.com
 - **Priority: 2.**

@@ -1,6 +1,6 @@
 # Telgrow LLC
 
-- **Email:** [named individual]@telgrow.ai (verified)
+- **Email:** privacy@telgrow.ai (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** telgrow.ai
 - **Priority: 2.**

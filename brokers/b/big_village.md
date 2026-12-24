@@ -1,7 +1,7 @@
 # Big Village
 
 - **Opt-out:** https://big-village.com/do-not-sell-or-share-my-personal-information/
-- **Email:** dpo_US@big-village.com (verified)
+- **Email:** dpo_us@big-village.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** big-village.com
 - **Priority: 2.**
@@ -18,7 +18,7 @@
 1. **Open the opt-out page:** https://big-village.com/do-not-sell-or-share-my-personal-information/
 2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
 3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `[named individual]@brightmountainmedia.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+4. **Or email `dpo_us@big-village.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 

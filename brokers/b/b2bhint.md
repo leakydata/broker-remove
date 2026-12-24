@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- The first letter got no answer because it had probably landed in their spam folder, which empties after 30 days. A follow-up in the same thread got a full answer.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

@@ -1863,9 +1863,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "33-mile-radius",
-   "email_to": "operations@ignitevisibility.com",
+   "email_to": "privacy@33mileradius.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "privacy@33mileradius.com",
    "registry_years": [
     "2020-2023",
@@ -1876,7 +1876,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "33across",
@@ -3298,9 +3298,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "anchor",
-   "email_to": "hkhan@anchorcomputer.com",
+   "email_to": "privacyteam@anchorcomputer.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "privacyteam@anchorcomputer.com",
    "registry_years": [
     "2020-2023",
@@ -3311,7 +3311,7 @@
    "category": "list_broker",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "andrews_wharton",
@@ -4581,9 +4581,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "big-village",
-   "email_to": "jp.sardi@brightmountainmedia.com",
+   "email_to": "dpo_us@big-village.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "dpo_US@big-village.com",
    "registry_years": [
     "2024",
@@ -4593,7 +4593,7 @@
    "category": "compiler",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "bigdbm",
@@ -4868,16 +4868,16 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "dev@bluefireleads.com",
+   "email_to": "compliance@homeupgradepros.us",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
    "legal_name": "Solar Connect, LLC",
    "domain_source": "ca_registry_contact_email",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "blueprint_audiences",
@@ -5783,9 +5783,9 @@
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
-   "email_to": "hello@catchlight.ai",
+   "email_to": "privacy@catchlight.ai",
    "email_verified": true,
-   "email_verified_by": "tx_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_states": [
     "TX"
    ],
@@ -5802,16 +5802,16 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "james.kinzer@cdk.com",
+   "email_to": "privacy@cdk.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2025",
     "2026"
    ],
    "legal_name": "CDK Global, LLC",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "censai_analytics",
@@ -5962,9 +5962,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "privacy@getelevar.com",
+   "email_to": "consumerprivacy@audiense.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2025",
     "2026"
@@ -5973,7 +5973,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "cinqdi",
@@ -6129,9 +6129,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "civis",
-   "email_to": "dataprotectionmail@civisanalytics.com",
+   "email_to": "dataprotection@civisanalytics.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "dataprotection@civisanalytics.com",
    "registry_years": [
     "2020-2023",
@@ -6142,7 +6142,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "claritas",
@@ -6385,9 +6385,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "info@dealershiptoolkit.com",
+   "email_to": "privacy@coasttech.ai",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
@@ -6395,7 +6395,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "cognism",
@@ -6540,8 +6540,8 @@
    "name": "Common Room, Inc.",
    "domain": "commonroom.io",
    "priority": 2,
-   "method": "email",
-   "optout_url": "",
+   "method": "web_form",
+   "optout_url": "https://app.commonroom.io/remove-my-info",
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
@@ -6631,9 +6631,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "complementics",
-   "email_to": "akatavic@econtext.ai",
+   "email_to": "privacy@complementics.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "Privacy@complementics.com",
    "registry_years": [
     "2020-2023",
@@ -6643,7 +6643,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "complete_mailing_lists",
@@ -7246,9 +7246,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "legal@cuebiq.com",
+   "email_to": "privacy@cuebiq.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -7259,7 +7259,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "customer_communications",
@@ -7471,16 +7471,16 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "rcooksey@rkdgroup.com",
+   "email_to": "privacy@data-management.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2020-2023",
     "2024"
    ],
    "legal_name": null,
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "data_marketing_solutions",
@@ -8761,15 +8761,15 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "amareshr@draup.com",
+   "email_to": "privacy@draup.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
    "legal_name": null,
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "dresden_direct",
@@ -9201,16 +9201,16 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "info@endgame.io",
+   "email_to": "privacy@endgame.io",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2025",
     "2026"
    ],
    "legal_name": "Endgame Labs, Inc.",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "enigma",
@@ -9373,9 +9373,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "operations@ignitevisibility.com",
+   "email_to": "privacy@bestpickreports.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2024",
     "2025",
@@ -9383,7 +9383,7 @@
    ],
    "legal_name": "Best Pick Reports, LLC",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "everleads_listsonline_internet_directory_publishers_stanford",
@@ -9480,9 +9480,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "compliance@exa.ai",
+   "email_to": "privacy@exa.ai",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
@@ -9490,7 +9490,7 @@
    "category": "people_search",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "exact_customer",
@@ -9568,9 +9568,9 @@
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
-   "email_to": "john.dettra@facteus.com",
+   "email_to": "privacy@facteus.com",
    "email_verified": true,
-   "email_verified_by": "tx_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_states": [
     "TX"
    ],
@@ -10041,9 +10041,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "operations@ignitevisibility.com",
+   "email_to": "privacy@fivestarrated.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2024",
     "2025",
@@ -10053,7 +10053,7 @@
    "category": "list_broker",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "flashintel",
@@ -10875,9 +10875,9 @@
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
-   "email_to": "jimmy@glasshouse.biz",
+   "email_to": "privacyrequest@glasshousepro.com",
    "email_verified": true,
-   "email_verified_by": "tx_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_states": [
     "TX"
    ],
@@ -10995,9 +10995,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "grassroots-analytics",
-   "email_to": "operations@grassrootsanalytics.com",
+   "email_to": "compliance@grassrootsanalytics.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "compliance@grassrootsanalytics.com",
    "registry_years": [
     "2020-2023",
@@ -11006,7 +11006,7 @@
     "2026"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "grata",
@@ -11018,9 +11018,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "hello@grata.com",
+   "email_to": "privacy.grata@grata.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2020-2023"
    ],
@@ -11028,7 +11028,7 @@
    "category": "compiler",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "gravy_analytics",
@@ -11214,9 +11214,9 @@
    "needs_email_confirm": true,
    "source": "optery_scrape",
    "optery_slug": "growbots",
-   "email_to": "operations@growbots.com",
+   "email_to": "privacy@growbots.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "privacy@growbots.com",
    "registry_years": [
     "2020-2023",
@@ -11228,7 +11228,7 @@
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
    "notes": "2026-12: emailed requests get an automatic reply naming this form. It takes one email address and sends a confirmation link. The reply also says public email domains such as Gmail are not processed, so only a professional address is likely to get a result.",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "growing_libraries",
@@ -12641,9 +12641,9 @@
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
-   "email_to": "hello@policeconduct.org",
+   "email_to": "privacy@policeconduct.org",
    "email_verified": true,
-   "email_verified_by": "tx_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_states": [
     "TX"
    ],
@@ -13114,9 +13114,9 @@
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
-   "email_to": "dev@communityimpact.com",
+   "email_to": "privacy@communityimpact.com",
    "email_verified": true,
-   "email_verified_by": "tx_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_states": [
     "TX"
    ],
@@ -13436,9 +13436,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "keyword-connects",
-   "email_to": "operations@ignitevisibility.com",
+   "email_to": "privacy@keywordconnects.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "privacy@keywordconnects.com",
    "registry_years": [
     "2020-2023",
@@ -13449,7 +13449,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "kids_live_safe",
@@ -14552,9 +14552,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "locatesmarter",
-   "email_to": "teri.ettelson@locatesmarter.com",
+   "email_to": "privacy@locatesmarter.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "privacy@locatesmarter.com",
    "registry_years": [
     "2020-2023",
@@ -14564,7 +14564,7 @@
    "category": "people_search",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "logiq",
@@ -15207,9 +15207,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "tgonzalez@maxmind.com",
+   "email_to": "privacy@maxmind.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -15218,7 +15218,7 @@
    ],
    "legal_name": "MaxMind, Inc.",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "mch",
@@ -15869,21 +15869,21 @@
    "name": "MixRank",
    "domain": "mixrank.com",
    "priority": 2,
-   "method": "web_form",
-   "optout_url": "https://www.mixrank.com/privacy-policy",
+   "method": "email",
+   "optout_url": "https://mixrank.com/privacy-request/",
    "needs_email_confirm": null,
    "category": "b2b_contact",
    "source": "privacyinsightsolutions",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": null,
-   "email_to": "privacy@omginc.xyz",
+   "email_to": "privacy@mixrank.com",
    "registry_years": [
     "2026"
    ],
    "category_source": " | normalised from 'b2b' 2026-09-01",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "mobilefuse",
@@ -17508,9 +17508,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "kny@ocean.io",
+   "email_to": "privacy@ocean.io",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
@@ -17518,7 +17518,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "ogury",
@@ -17744,15 +17744,15 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "privacy@omginc.xyz",
+   "email_to": "privacy@mixrank.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2025"
    ],
    "legal_name": null,
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "onpoint_data_strategy",
@@ -19387,16 +19387,16 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "contact@prodpro.com",
+   "email_to": "privacy@prodpro.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2024",
     "2025"
    ],
    "legal_name": null,
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "propbot",
@@ -20600,9 +20600,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "remodeling-com",
-   "email_to": "operations@ignitevisibility.com",
+   "email_to": "privacy@remodeling.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "privacy@remodeling.com",
    "registry_years": [
     "2020-2023",
@@ -20611,7 +20611,7 @@
     "2026"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "reonomy",
@@ -20623,9 +20623,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "reonomy",
-   "email_to": "info@reonomy.com",
+   "email_to": "privacy@reonomy.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "support@reonomy.com",
    "registry_years": [
     "2020-2023"
@@ -20633,7 +20633,7 @@
    "category": "people_search",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "researchusa",
@@ -22167,9 +22167,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "roger.abbott@slashdotmedia.com",
+   "email_to": "privacy@slashdotmedia.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -22181,7 +22181,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "slashdot_media_sourceforge_voipreview_slashdot_linux_journal",
@@ -22193,9 +22193,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "roger.abbott@slashdotmedia.com",
+   "email_to": "privacy@slashdotmedia.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
@@ -22206,7 +22206,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "sma_communications",
@@ -22305,9 +22305,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "info@socialgist.com",
+   "email_to": "privacy@socialgist.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -22315,7 +22315,7 @@
    ],
    "legal_name": "Effyis, Inc.",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "socialgist_boardreader",
@@ -22327,9 +22327,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "cwolfe@socialgist.com",
+   "email_to": "privacy@socialgist.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
@@ -22337,7 +22337,7 @@
    "duplicate_of": "socialgist",
    "notes": "Resolves to socialgist.ai, the same site as socialgist. Same company registered twice under different domains and contact addresses. Held out of the send queue; raise any sibling question inside the socialgist thread rather than opening a second request.",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "sojern",
@@ -23566,9 +23566,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "california-opt-out@telesign.com",
+   "email_to": "privacyoffice@telesign.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2025",
     "2026"
@@ -23577,7 +23577,7 @@
    "category": "compiler",
    "category_source": "site_classifier 2026-08-30",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "telgrow",
@@ -23589,9 +23589,9 @@
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
-   "email_to": "jb@telgrow.ai",
+   "email_to": "privacy@telgrow.ai",
    "email_verified": true,
-   "email_verified_by": "tx_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_states": [
     "TX"
    ],
@@ -24282,15 +24282,15 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "privacy@hugelegaltech.com",
+   "email_to": "optout@trustandwill.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_years": [
     "2026"
    ],
    "legal_name": "Huge Legal Technology Company, Inc",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "trustoria",
@@ -24974,9 +24974,9 @@
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
-   "email_to": "dee@vanguardai.net",
+   "email_to": "legal@vanguardai.net",
    "email_verified": true,
-   "email_verified_by": "tx_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_states": [
     "TX"
    ],
@@ -25876,9 +25876,9 @@
    "needs_email_confirm": null,
    "source": "tx_data_broker_registry",
    "optery_slug": null,
-   "email_to": "jamal@wednes.day",
+   "email_to": "privacy@wednes.day",
    "email_verified": true,
-   "email_verified_by": "tx_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "registry_states": [
     "TX"
    ],
@@ -26389,15 +26389,15 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "xome",
-   "email_to": "licensing@xome.com",
+   "email_to": "privacy@xome.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "privacy_policy",
    "email_alt": "privacy@xome.com",
    "registry_years": [
     "2020-2023"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "published"
   },
   {
    "id": "yellow_pages_directory",
@@ -30394,9 +30394,9 @@
    "optery_slug": "people-ai-inc",
    "optery_url": "https://www.optery.com/data-brokers/people-ai-inc/",
    "route_evidence": "published",
-   "email_to": "media@people.ai",
+   "email_to": "privacy@backstory.ai",
    "email_verified": true,
-   "email_verified_by": "optery_directory"
+   "email_verified_by": "privacy_policy"
   },
   {
    "id": "people_search_expert",

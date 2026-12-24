@@ -1,7 +1,7 @@
 # Wednesday LLC
 
 - **Opt-out:** https://wednes.day/privacy/texas
-- **Email:** [named individual]@wednes.day (verified)
+- **Email:** privacy@wednes.day (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** wednes.day
 - **Priority: 2.**

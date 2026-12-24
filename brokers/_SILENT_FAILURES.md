@@ -42082,3 +42082,23 @@ every mailbox search excluded that tab.
 - **Look there for login and verification links too.** Transcend's was filed there.
 - **A refusal does not mean a listing exists.** Search the site before spending
   more effort on it. Here there was no matching record.
+
+## §646 — The filed address was real, and nobody was reading it
+
+Requests to more than twenty brokers went to the contact filed with a state data
+broker registry. That address is official, so the registry here marked it
+verified and no script looked at it again. It was often one employee, a sales
+mailbox or a parent company. The letters did not bounce. They were not answered.
+
+The privacy policy on each company's own site named a different address. On
+2026-12-24 the same request went there. Two companies that had been silent since
+August answered within minutes.
+
+- **Compare the two addresses before the first letter,** not after two chases:
+  `scripts/verify_emails.py --ids <id>`, or `--filed` for all of them.
+- **Look for a required subject line.** Some policies ask for one, such as
+  "Forget me" or "Opt-out".
+- **A published address can also be wrong.** One of them rejected outside mail.
+  Watch for a bounce in the first minutes and keep the old address until then.
+- **A form can also lead nowhere.** One request form ended with a page saying its
+  handler was not connected. Read the last page before you count it as sent.

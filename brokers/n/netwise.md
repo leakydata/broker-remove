@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- NetWise is now part of Dun & Bradstreet, and its site leads to a D&B product page. Deal with D&B.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

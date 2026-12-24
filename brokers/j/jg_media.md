@@ -1,7 +1,7 @@
 # JG Media, Inc.
 
 - **Opt-out:** https://communityimpact.com/consumer-rights
-- **Email:** [named individual]@communityimpact.com (verified)
+- **Email:** privacy@communityimpact.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** communityimpact.com
 - **Priority: 2.**

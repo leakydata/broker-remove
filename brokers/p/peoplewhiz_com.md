@@ -27,6 +27,7 @@
 
 ## Gotchas
 
+- Any search leads to the same email step, so it does not show whether a listing exists. Use the advanced search to give your middle initial, city and age. The emailed link returns you to the start page with no message, and the email asks for ID, which you should not send.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

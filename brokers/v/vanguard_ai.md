@@ -1,7 +1,7 @@
 # VANGUARD AI LLC
 
 - **Opt-out:** https://electhq.net/privacy.html
-- **Email:** [named individual]@vanguardai.net (verified)
+- **Email:** legal@vanguardai.net (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** electhq.net
 - **Priority: 2.**

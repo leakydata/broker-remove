@@ -314,6 +314,9 @@ def main():
               + (f" ({len(from_pb)} from committed playbooks with no ledger entry)"
                  if from_pb else "")
               + (f": {', '.join(adopted[:12])}" if adopted else ""))
+        if adopted:
+            print("  their notes stay in the playbooks: run "
+                  "`python3 scripts/backfill_notes.py --apply` to copy them here")
         if supplemented_adopted:
             print(f"  +{len(supplemented_adopted)} marked supplemented from the "
                   f"ledger: {', '.join(supplemented_adopted[:12])}")

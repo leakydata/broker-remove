@@ -1,6 +1,6 @@
 # Trust & Will
 
-- **Email:** privacy@hugelegaltech.com (verified)
+- **Email:** optout@trustandwill.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** trustandwill.com
 - **Priority: 2.**
@@ -17,6 +17,7 @@
 
 ## Gotchas
 
+- The policy gives one address for opt-outs and `legal@trustandwill.com` for other rights. Write to both.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

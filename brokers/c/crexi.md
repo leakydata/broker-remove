@@ -32,6 +32,7 @@
 
 ## Gotchas
 
+- If the deletion search finds nothing, the sale opt-out still completes as a separate request.
 `privacy@crexi.com` is unmonitored for DSARs — it auto-replies and routes to
 the BigID portal. The portal itself is a two-step SPA: submit, then click an
 emailed "Verify your email" link before anything is searched. That link is

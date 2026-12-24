@@ -1,6 +1,6 @@
 # Facteus, Inc.
 
-- **Email:** [named individual]@facteus.com (verified)
+- **Email:** privacy@facteus.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** facteus.com
 - **Priority: 2.**

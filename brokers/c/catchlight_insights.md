@@ -1,7 +1,7 @@
 # Catchlight Insights LLC
 
 - **Opt-out:** https://catchlight.ai/privacy
-- **Email:** hello@catchlight.ai (verified)
+- **Email:** privacy@catchlight.ai (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** catchlight.ai
 - **Priority: 2.**

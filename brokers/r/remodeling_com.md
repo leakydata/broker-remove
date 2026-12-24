@@ -1,6 +1,6 @@
 # Remodeling Com
 
-- **Email:** privacy@remodeling.com — **unverified, may bounce**
+- **Email:** privacy@remodeling.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** remodeling.com
 - **Priority: 2.**

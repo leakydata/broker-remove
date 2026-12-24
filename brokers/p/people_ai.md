@@ -1,6 +1,6 @@
 # People Ai Inc
 
-- **Email:** [named individual]@people.ai (verified)
+- **Email:** privacy@backstory.ai (verified)
 - **Method:** unknown — Route not yet established.
 - **Priority: 1.**
 
@@ -17,6 +17,7 @@
 
 ## Gotchas
 
+- People.ai is now Backstory. The web form at https://www.backstory.ai/privacy-management makes you agree to the Terms of Service and wants a business email address. Email avoids both.
 - This is a correspondent-data product: the subject's own actions never
   created a record here, a customer's connected mailbox/CRM did. A one-time
   deletion without an ingest-level suppression rule is undone at the next

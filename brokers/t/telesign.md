@@ -1,6 +1,6 @@
 # Telesign Corporation
 
-- **Email:** california-opt-out@telesign.com (verified)
+- **Email:** privacyoffice@telesign.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** telesign.com
 - **Priority: 2.**
@@ -17,6 +17,7 @@
 
 ## Gotchas
 
+- The Privacy Requests form refuses states without a privacy law, and the California mailbox only sends an automatic reply. Write to the privacy office address.
 **Mailbox name pre-gates the request.** See `_DEFLECTIONS.md` §23 — write anyway and name it in the first paragraph.
 
 ## Verification

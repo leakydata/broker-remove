@@ -1,7 +1,7 @@
 # GlassHouse Inc
 
 - **Opt-out:** https://www.glasshousepro.com/content-policy
-- **Email:** [named individual]@glasshouse.biz (verified)
+- **Email:** privacyrequest@glasshousepro.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** glasshousepro.com
 - **Priority: 2.**

@@ -1,7 +1,8 @@
 # Common Room, Inc.
 
+- **Opt-out:** https://app.commonroom.io/remove-my-info
 - **Email:** compliance@commonroom.io (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** commonroom.io
 - **Priority: 2.**
 
@@ -18,9 +19,11 @@
 
 ## Steps
 
-1. Email compliance@commonroom.io gets a Zendesk auto-ack, then a reply
-   pointing to the form below — email alone does not complete the request.
-2. Complete https://app.commonroom.io/remove-my-info (needs a browser).
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open the form** linked above. Their privacy team gives this link when you write to them.
+2. **Enter your email address.** Name, country and phone are optional, but a phone number needs a country.
+3. **Submit again for every other email address you have used.** The form takes one at a time and clears itself after each.
 
 ## Gotchas
 
@@ -30,4 +33,4 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page says the request has been submitted and will be processed shortly. No email is promised.

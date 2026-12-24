@@ -35,6 +35,13 @@ address where one was found.
     ./verify_emails.py --unverified --limit 40        # propose
     ./verify_emails.py --unverified --limit 40 --apply
     ./verify_emails.py --ids spokeo,radaris --apply
+    ./verify_emails.py --filed --limit 2000           # filed address vs published one
+
+--filed covers addresses taken from a state data broker registry. They count as
+verified, so --unverified skips them, yet the filed contact is often one employee
+or a general mailbox while the privacy policy names a privacy@ address. Letters to
+the filed address then go unanswered. With --apply, --filed only writes REPLACE:
+a site that publishes nothing is no evidence against a filed address.
 
 Be a good citizen: this makes a handful of GETs per broker. Concurrency is
 deliberately modest and there is a small delay between requests to the same host.
@@ -570,6 +577,8 @@ def main():
                     help="only brokers whose email_verified is not true")
     ap.add_argument("--no-email", action="store_true",
                     help="only brokers that have a domain but no email_to at all")
+    ap.add_argument("--filed", action="store_true",
+                    help="only addresses taken from a state registry; upgrades, never downgrades")
     ap.add_argument("--ids", help="comma-separated broker ids")
     ap.add_argument("--limit", type=int, default=40)
     ap.add_argument("--min-priority", type=int, default=1)
@@ -593,7 +602,9 @@ def main():
     else:
         pool = [b for b in brokers
                 if b.get("email_to") and b.get("priority", 0) >= args.min_priority
-                and (not args.unverified or not b.get("email_verified"))]
+                and (not args.unverified or not b.get("email_verified"))
+                and (not args.filed or str(b.get("email_verified_by")).endswith(
+                    "data_broker_registry"))]
         pool.sort(key=lambda b: (-b.get("priority", 0), b["id"]))
     pool = pool[: args.limit]
 
@@ -624,6 +635,8 @@ def main():
     reg_by_id = {b["id"]: b for b in brokers}
     written = 0
     for r in results:
+        if args.filed and r["verdict"] != "REPLACE":
+            continue
         b = by_id.get(r["id"])
         if not b:
             # Most of the registry is generated from the Optery scrape and only

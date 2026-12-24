@@ -1,7 +1,7 @@
 # MaxMind
 
 - **Opt-out:** https://www.maxmind.com/en/data-deletion-and-verification
-- **Email:** [named individual]@maxmind.com (verified)
+- **Email:** privacy@maxmind.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** maxmind.com
 - **Priority: 2.**

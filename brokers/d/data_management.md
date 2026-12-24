@@ -1,6 +1,6 @@
 # Data Management LLC
 
-- **Email:** rcooksey@rkdgroup.com (verified)
+- **Email:** privacy@data-management.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** data-management.com
 - **Priority: 2.**
@@ -15,7 +15,7 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `[named individual]@rkdgroup.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Email `privacy@data-management.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 

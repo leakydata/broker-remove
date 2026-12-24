@@ -161,7 +161,12 @@ extracts the addresses they publish, and compares them with the registry:
 uv run scripts/verify_emails.py --unverified --limit 40           # propose
 uv run scripts/verify_emails.py --unverified --limit 40 --apply   # write
 uv run scripts/verify_emails.py --ids spokeo,radaris --apply
+uv run scripts/verify_emails.py --filed --limit 3000              # state-registry addresses
 ```
+
+`--filed` matters because an address filed with a state registry is real but often
+belongs to one employee or a general mailbox. It counts as verified, so
+`--unverified` never looks at it. The full run takes a while.
 
 Verdicts are deliberately five-way, because collapsing them is how a working
 address gets marked dead:

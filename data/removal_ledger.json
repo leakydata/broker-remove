@@ -438,9 +438,9 @@
     "supplemented": true
   },
   "always_on_data": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "amedisys": {
     "status": "not_found",
@@ -786,8 +786,8 @@
     "via": "reply"
   },
   "b2bhint": {
-    "status": "submitted",
-    "changed": "2026-09-02",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "b_i_science_2009": {
@@ -1289,7 +1289,7 @@
   "cdk": {
     "status": "submitted",
     "changed": "2026-08-25",
-    "via": "reply"
+    "via": "email"
   },
   "censai_analytics": {
     "status": "acknowledged",
@@ -1484,8 +1484,8 @@
     "via": null
   },
   "coalition_greenwich": {
-    "status": "acknowledged",
-    "changed": "2026-11-16",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "coast_technology": {
@@ -1548,7 +1548,7 @@
   "common_room": {
     "status": "submitted",
     "changed": "2026-12-18",
-    "via": "email"
+    "via": "web"
   },
   "community_impact_printing": {
     "status": "submitted",
@@ -1739,9 +1739,9 @@
     "via": null
   },
   "crexi": {
-    "status": "submitted",
-    "changed": "2026-11-17",
-    "via": "email",
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "reply",
     "supplemented": true
   },
   "crime_informer": {
@@ -1995,9 +1995,9 @@
     "via": "web"
   },
   "datashark": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "dataskip": {
     "status": "submitted",
@@ -2424,8 +2424,8 @@
     "via": "reply"
   },
   "endgame": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "enformion": {
@@ -4126,8 +4126,8 @@
     "via": "reply"
   },
   "lg_ads_solutions": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "replied",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "licensedata_org": {
@@ -4752,9 +4752,9 @@
     "via": "reply"
   },
   "morningstar": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": null
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "mortgage_rates_pro_online_mortgage_loans_best_auto_insurance": {
     "status": "suppressed",
@@ -5318,8 +5318,8 @@
     "via": "reply"
   },
   "online_media": {
-    "status": "submitted",
-    "changed": "2026-09-01",
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
     "via": "email"
   },
   "onlinesearches_com": {
@@ -5951,9 +5951,9 @@
     "via": "email"
   },
   "prodpro": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "profile_systems": {
     "status": "unreachable",
@@ -6495,9 +6495,9 @@
     "via": "reply"
   },
   "rhodeislandpeoplerecords_org": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "unreachable",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "rich_media": {
     "status": "not_found",
@@ -7455,9 +7455,9 @@
     "via": "web"
   },
   "the_org": {
-    "status": "manual_required",
-    "changed": "2026-12-17",
-    "via": "reply",
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web",
     "supplemented": true
   },
   "the_people_searchers": {

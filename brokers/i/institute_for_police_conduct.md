@@ -1,7 +1,7 @@
 # Institute for Police Conduct
 
 - **Opt-out:** https://policeconduct.org/legal-notice/privacy
-- **Email:** hello@policeconduct.org (verified)
+- **Email:** privacy@policeconduct.org (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** policeconduct.org
 - **Priority: 2.**

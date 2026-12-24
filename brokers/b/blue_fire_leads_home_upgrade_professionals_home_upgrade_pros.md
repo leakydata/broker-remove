@@ -1,7 +1,7 @@
 # Blue Fire Leads; Home Upgrade Professionals; Home Upgrade Pros; Stratos Media; Verified Solar; Solar Partnr; Home Heroes
 
 - **Opt-out:** https://datarights.bluefireleads.com/
-- **Email:** dev@bluefireleads.com (verified)
+- **Email:** compliance@homeupgradepros.us (verified)
 - **Method:** web_form — Web form.
 - **Domain:** bluefireleads.com
 - **Priority: 2.**

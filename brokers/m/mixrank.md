@@ -1,8 +1,8 @@
 # MixRank
 
-- **Opt-out:** https://www.mixrank.com/privacy-policy
-- **Email:** privacy@omginc.xyz (verified)
-- **Method:** web_form — Web form.
+- **Opt-out:** https://mixrank.com/privacy-request/
+- **Email:** privacy@mixrank.com (verified)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** mixrank.com
 - **Priority: 2.**
 
@@ -16,26 +16,19 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.mixrank.com/privacy-policy
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacy@omginc.xyz`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Email the address above.** Ask for deletion, opt-out of sale, and to be kept on their suppression list.
+2. **List your LinkedIn address, name and employer details first.** They hold professional profiles.
+3. **Expect a link to a portal** where you choose the right you want to use.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Their request form at https://mixrank.com/privacy-request/ looks like it works, but on 2026-12-24 its last page said the request handler is not connected and asked for an email instead. Read the last page before you count it as sent.
+- The address filed with the state registry went unanswered for months. The one in the privacy policy is the address to use.
+- Other brokers buy from them. Lusha has named MixRank as its source.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They say they answer within about 45 days.
 
 ## Who they are, and how to reach them
 
