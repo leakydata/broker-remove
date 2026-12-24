@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-23)
-- Reference: `gmail:1a01043ead76ac7b`
-- Note: 2026-12-23: searched the site by name in current and former towns and across the whole country, reading every result page. No listing matched. Neither email was answered.
+- Current: `manual_required` (updated 2026-12-24)
+- Note: 2026-12-24: CORRECTED: a listing exists, filed surname first, which the search of 2026-12-23 missed. Sent its exact address by email. The removal tool is filled in; the declaration box is left for the person.
+- Earlier: 2026-12-23: searched the site by name in current and former towns and across the whole country, reading every result page. No listing matched. Neither email was answered.
 
 ## Steps
 
@@ -24,6 +24,9 @@
 6. **Repeat on the sister sites:** allbiz.com and bizarchive.com for the United States, bizireland.com for Ireland, ausibiz.com for Australia.
 
 ## Gotchas
+
+- **Search surname first.** These sites file a sole trader or a professional licence under the person's own name, written "Surname, First Middle". A search for "First Surname" can miss it.
+- A person listed on AllPeople usually has a page on AllBiz too. The AllPeople page links to it under "AllBiz Business Profile".
 
 - "Do Not Sell My Personal Information" and "How do I opt-out?" both lead to the same listing removal tool. There is no form for a person with no listing.
 - A location the site does not recognise is ignored: it then shows matches from the whole country, and the distances shown are meaningless. That is a useful way to read every match.

@@ -105,9 +105,9 @@
     "via": "email"
   },
   "accudata_integrated_marketing": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "accurate_append": {
     "status": "suppressed",
@@ -359,8 +359,8 @@
     "supplemented": true
   },
   "all_biz": {
-    "status": "not_found",
-    "changed": "2026-12-23",
+    "status": "manual_required",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "all_global_resources": {
@@ -400,9 +400,9 @@
     "via": "web"
   },
   "allpeople": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": "reply"
+    "status": "manual_required",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "allpeople_biz": {
     "status": "submitted",
@@ -645,9 +645,9 @@
     "via": "reply"
   },
   "asl_marketing": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "aspire_north": {
     "status": "submitted",
@@ -1136,9 +1136,9 @@
     "via": "reply"
   },
   "buzzfile_media": {
-    "status": "submitted",
-    "changed": "2026-09-17",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "cadent": {
     "status": "submitted",
@@ -1531,9 +1531,9 @@
     "supplemented": true
   },
   "commerce_signals": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "commercial_list": {
     "status": "not_found",
@@ -1556,9 +1556,9 @@
     "via": "email"
   },
   "compact_information_systems": {
-    "status": "submitted",
-    "changed": "2026-08-30",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "company_check": {
     "status": "failed",
@@ -2638,9 +2638,9 @@
     "via": "reply"
   },
   "fastbackgroundcheck": {
-    "status": "submitted",
-    "changed": "2026-11-17",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "fastbase": {
     "status": "submitted",
@@ -2809,9 +2809,9 @@
     "via": "reply"
   },
   "flashintel": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "flexera": {
     "status": "not_found",
@@ -3067,9 +3067,9 @@
     "supplemented": true
   },
   "getemails": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "getprospect": {
     "status": "confirmed",
@@ -3172,9 +3172,9 @@
     "via": null
   },
   "great_lakes_list_management": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "greenhouse_software": {
     "status": "confirmed",
@@ -3365,9 +3365,9 @@
     "via": "reply"
   },
   "homedata": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "homemetry": {
     "status": "manual_required",
@@ -3637,9 +3637,9 @@
     "via": "web"
   },
   "inmarket": {
-    "status": "acknowledged",
+    "status": "confirmed",
     "changed": "2026-12-24",
-    "via": "web"
+    "via": "email"
   },
   "inmatessearcher": {
     "status": "confirmed",
@@ -3647,8 +3647,8 @@
     "via": "email"
   },
   "inmobi": {
-    "status": "submitted",
-    "changed": "2026-08-18",
+    "status": "replied",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "innovative_data_services": {
@@ -4242,9 +4242,9 @@
     "via": "reply"
   },
   "local_pages": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "localchiros_com": {
     "status": "unreachable",
@@ -4599,9 +4599,9 @@
     "via": "reply"
   },
   "mineralholders": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "minerva": {
     "status": "submitted",
@@ -7140,7 +7140,7 @@
   "statara": {
     "status": "submitted",
     "changed": "2026-08-20",
-    "via": "reply"
+    "via": "email"
   },
   "state_information_services": {
     "status": "unreachable",

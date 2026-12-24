@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `covered_by_sibling` (updated 2026-12-24)
+- Note: 2026-12-24: its opt-out link leads to TransUnion's form, which was submitted on 2026-12-23.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

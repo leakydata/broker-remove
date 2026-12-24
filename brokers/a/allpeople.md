@@ -8,34 +8,31 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
-- Reference: `gmail:1a01043c6333cecb`
-- Note: Statutory deletion + opt-out emailed from [EMAIL]. Full identifier set: 8 emails, 10 prior addresses, 9 phones, DOB, aliases. Asks them to search hashed email forms and prior identifiers, and pre-empts the residency deflection. Asked how many records matched and whether suppression applies to future feeds.
+- Current: `manual_required` (updated 2026-12-24)
+- Note: 2026-12-24: a listing was found under the full name. Sent its exact address by email. The removal tool is filled in; the declaration box is left for the person.
+- Earlier: Statutory deletion + opt-out emailed from [EMAIL]. Full identifier set: 8 emails, 10 prior addresses, 9 phones, DOB, aliases. Asks them to search hashed email forms and prior identifiers, and pre-empts the residency deflection. Asked how many records matched and whether suppression applies to future feeds.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://allpeople.com/removal
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `webmaster@allpeople.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search by name and state** on allpeople.com and open every likely match. The results load after a short automatic check.
+2. **Copy the address of your listing.** Then open the removal tool: https://allpeople.com/removal
+3. **Enter your email, tick the box** saying the record is about you, wait for the check to pass and press "Begin Removal Process".
+4. **Find your record again and press "Remove".**
+5. **Click the link in the email they send.** Removal can take up to 72 hours.
+6. **Look for the same record on AllBiz** and remove it there as well.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The "Remove" link on the listing itself asks you to sign in. The removal tool does not.
+- Letters to the webmaster address were not answered. Send the exact listing address if you write.
+- **Search surname first.** These sites file a sole trader or a professional licence under the person's own name, written "Surname, First Middle". A search for "First Surname" can miss it.
+- A person listed on AllPeople usually has a page on AllBiz too. The AllPeople page links to it under "AllBiz Business Profile".
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Open the listing address again after 72 hours, and search by name.
 
 ## If they ignore you
 

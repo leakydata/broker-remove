@@ -1,7 +1,7 @@
 # Jivox (DaVinci Commerce)
 
 - **Opt-out:** https://davincicommerce.ai/contact/
-- **Email:** support@jivox.com — **unverified, may bounce**
+- **Email:** privacy@davincicommerce.ai (verified)
 - **Method:** web_form — Web form.
 - **Domain:** jivox.com
 - **Priority: 2.**

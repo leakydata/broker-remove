@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-24: now FlashLabs. The form is filled in; the check box and Submit are left for the person.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Sales-intelligence/B2B contact data. Asked them to search PROFESSIONAL identifiers (work and .edu addresses, direct dials, employer, title, profile URLs) since a home address will not reach a B2B contact record; plus hashed forms and enriched fields (seniority, tenure, buying intent). Asked which customers the record was exported to, since a contact in a customer CRM is a copy their deletion does not reach.
 
@@ -23,6 +24,8 @@
 4. Ask which **customers** the record was exported to.
 
 ## Gotchas
+
+- FlashIntel is now FlashLabs. Its form accepts requests from any state or country and ends with a box to tick.
 
 A B2B contact database will not find you from a home address, so a consumer-shaped
 letter gets a truthful "no record" while a full contact record sits under a work

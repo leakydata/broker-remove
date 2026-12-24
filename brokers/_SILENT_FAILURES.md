@@ -42102,3 +42102,33 @@ August answered within minutes.
   Watch for a bounce in the first minutes and keep the old address until then.
 - **A form can also lead nowhere.** One request form ended with a page saying its
   handler was not connected. Read the last page before you count it as sent.
+
+## §647 — The silent broker was a brand of a company already dealt with
+
+Six brokers had not answered since August. Each turned out to be a trade name or
+subsidiary of a company that had already received, and in one case confirmed, the
+same request. Nobody was reading the old mailbox because the brand had been folded
+into the parent.
+
+- **Open the broker's own domain and see where it lands.** A redirect to another
+  company is the quickest sign.
+- **Read the first paragraph of the parent's privacy policy.** It often says
+  "doing business as" and lists every brand.
+- **Follow the "Do Not Sell" link.** It may open the parent's form.
+- **Write to the parent, naming the brand.** Then record the brand as covered, not
+  as confirmed: the parent has to answer first.
+
+## §648 — "No listing found" was wrong, because the name was filed surname first
+
+A business directory was searched by "First Surname" in several towns and across
+the country, and every result page was read. Nothing matched, so the row was
+closed as not found. A sister site then linked straight to a listing on that same
+directory. It was filed as a business called "Surname, First Middle", which is how
+sole traders and licence holders appear in public registers.
+
+- **On a business directory, search four ways:** first and last name, surname
+  first, full name with middle name, and any trade name.
+- **Follow links between sister sites.** A person page can point to a business page
+  that the search box does not return.
+- **A nil result is only as good as the search behind it.** Write down which forms
+  of the name were tried, so the next person can see what was not.

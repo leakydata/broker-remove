@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-17)
-- Note: 45-day chase sent 2026-11-17 in the original thread: no reply of any kind since the request, so asked one question, whether it arrived and whether any record was found, plus the usual fallback to their published privacy policy.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched by name with former town, by phone number and by address. No listing matched.
+- Earlier: 45-day chase sent 2026-11-17 in the original thread: no reply of any kind since the request, so asked one question, whether it arrived and whether any record was found, plus the usual fallback to their published privacy policy.
 - Earlier: Background/public-record. Asked for DISCLOSURE and source of any criminal or court entry attributed to the subject, not just removal, since an inaccurate entry hidden rather than corrected returns at the next ingest. Also pre-empted the FCRA exemption by asking them to identify which products they claim it for and to reconcile it with any consumer-reporting-agency disclaimer in their own terms.
 
 ## Steps
@@ -22,6 +23,8 @@
 5. Ask about relatives-and-associates listings.
 
 ## Gotchas
+
+- Name, phone and address searches work without an account. An address page can list other households; match on more than the street.
 
 **Ask for disclosure before deletion on anything criminal or court-derived.** A
 common name is easily matched to the wrong person's record, and an inaccurate

@@ -1,37 +1,34 @@
 # Great Lakes List Management
 
+- **Opt-out:** https://greatlakeslists.com/do-not-sell-non-ca
 - **Email:** ccpa@greatlakeslists.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** greatlakeslists.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-24: says it no longer holds consumer data. The opt-out and deletion form is filled in; the robot check and Submit are left for the person.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Opt-out letter sent by email to ccpa@greatlakeslists.com (delete + opt out of sale/sharing + direct downstream recipients + suppress against future ingestion). All twelve email addresses, sixteen prior addresses and eleven prior phone numbers listed for search. Sent as HTML per letter_html.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `ccpa@greatlakeslists.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the form for people outside California:** https://greatlakeslists.com/do-not-sell-non-ca. Residents of California have their own form on the same site.
+2. **Choose both Opt Out and Delete,** and fill in your name, address, email and phone.
+3. **Tick "I'm not a robot" and press Submit.**
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The site says it no longer sells, shares or holds consumer data. Send the form anyway, so that a suppression is on record.
+- Letters to the filed CCPA address were not answered.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+No timeframe is published.
 
 ## Who they are, and how to reach them
 

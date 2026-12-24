@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Recovered from the committed playbook brokers/i/inmobi.md, because the ledger carries no notes and this row's status had no evidence behind it: No note in the playbook; its status line records `submitted` as of 2026-08-18. That is the whole of the evidence for this row.
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: answered at last. Wants an affidavit before deleting. Asked for an emailed link or code instead, for a search first, and for the opt-out now.
+- Earlier: Recovered from the committed playbook brokers/i/inmobi.md, because the ledger carries no notes and this row's status had no evidence behind it: No note in the playbook; its status line records `submitted` as of 2026-08-18. That is the whole of the evidence for this row.
 
 ## Steps
 
@@ -16,6 +17,9 @@
 2. InMobi is a large mobile-advertising SDK vendor (not consumer-facing) — expect a formal, GDPR/CCPA-literate privacy team and a real (if slow) process, unlike a lot of the smaller entries in this batch.
 
 ## Gotchas
+
+- The policy also gives dsr@inmobi.com. It opens a ticket and then bounces, because the mailbox is full (2026-12-24). Write to the privacy address.
+- They ask for an affidavit before deleting. Ask for an emailed link or code instead, and ask for the opt-out to go ahead without proof of identity.
 
 - Sizeable, mature ad-tech company with a dedicated `privacy@` address — a good candidate for actually getting a substantive written response rather than a form letter; worth reading the reply closely for which identifier types they matched on.
 

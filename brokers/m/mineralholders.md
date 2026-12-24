@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Mineral/property ownership plus owner contact data. Three tailored points: property-keyed records outlive the relationship so every prior address must be searched; the deed is public but the APPENDED phone/email is not, so delete the append and the linkage and name the vendor; and owner contact data is bought to solicit, so asked for do-not-contact plus the list of subscribers who already received it. Pre-empted the 'it is public record' answer by distinguishing the filing from their copy, the appends and the indexing.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched owners by name. None matched on address or middle name.
+- Earlier: Mineral/property ownership plus owner contact data. Three tailored points: property-keyed records outlive the relationship so every prior address must be searched; the deed is public but the APPENDED phone/email is not, so delete the append and the linkage and name the vendor; and owner contact data is bought to solicit, so asked for do-not-contact plus the list of subscribers who already received it. Pre-empted the 'it is public record' answer by distinguishing the filing from their copy, the appends and the indexing.
 
 ## Steps
 
@@ -23,6 +24,8 @@
 6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- The owner search is a real test: if no owner under your name matches your addresses, you are not listed.
 
 - **The form needs the link to your listing and the address on it,** and ends in a CAPTCHA. Search the site first; if you are not listed there is nothing to submit.
 

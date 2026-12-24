@@ -125,9 +125,9 @@
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
-      "email_to": "ccpa@mediaocean.com",
+      "email_to": "datasecurity@mediaocean.com",
       "email_verified": true,
-      "email_verified_by": "ca_data_broker_registry",
+      "email_verified_by": "privacy_policy",
       "registry_years": [
         "2020-2023",
         "2024"
@@ -4970,7 +4970,8 @@
         "2026"
       ],
       "legal_name": null,
-      "listing_basis": "state_register"
+      "listing_basis": "state_register",
+      "notes": "A TransUnion company. Its \"Do Not Sell or Share\" link opens TransUnion's opt-out form."
     },
     {
       "id": "compact_information_systems",
@@ -6188,9 +6189,9 @@
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
-      "email_to": "privacy@datadesk.io",
+      "email_to": "support@datadesk.io",
       "email_verified": true,
-      "email_verified_by": "ca_data_broker_registry",
+      "email_verified_by": "published_general_mailbox",
       "registry_years": [
         "2026"
       ],
@@ -8590,9 +8591,9 @@
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
-      "email_to": "ccpa@faraday.io",
+      "email_to": "privacy@faraday.io",
       "email_verified": true,
-      "email_verified_by": "ca_data_broker_registry",
+      "email_verified_by": "privacy_policy",
       "registry_years": [
         "2024",
         "2025",
@@ -9885,7 +9886,8 @@
         "2020-2023"
       ],
       "legal_name": null,
-      "listing_basis": "state_register"
+      "listing_basis": "state_register",
+      "notes": "GetEmails, LLC trades as Retention.com, according to Retention.com's privacy policy. One request to Retention.com covers both."
     },
     {
       "id": "getprospect",
@@ -10180,8 +10182,8 @@
       "name": "Great Lakes List Management",
       "domain": "greatlakeslists.com",
       "priority": 2,
-      "method": "email",
-      "optout_url": "",
+      "method": "web_form_captcha",
+      "optout_url": "https://greatlakeslists.com/do-not-sell-non-ca",
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
@@ -12876,13 +12878,13 @@
       "domain": "kontextdata.com",
       "priority": 2,
       "method": "email",
-      "optout_url": "",
+      "optout_url": "https://kontextdata.com/opt_out",
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
-      "email_to": "info@kontextdata.com",
+      "email_to": "privacy@kontextdata.com",
       "email_verified": true,
-      "email_verified_by": "ca_data_broker_registry",
+      "email_verified_by": "privacy_policy",
       "registry_years": [
         "2024",
         "2025",
@@ -16106,9 +16108,9 @@
       "needs_email_confirm": null,
       "source": "ca_data_broker_registry",
       "optery_slug": null,
-      "email_to": "mpratschler@newfrontierdata.com",
+      "email_to": "records@newfrontierdata.com",
       "email_verified": true,
-      "email_verified_by": "ca_data_broker_registry",
+      "email_verified_by": "privacy_policy",
       "registry_years": [
         "2024"
       ],
@@ -16517,8 +16519,8 @@
       "name": "Nocallername",
       "domain": "nocallername.com",
       "priority": 1,
-      "method": "email",
-      "optout_url": "",
+      "method": "web_form",
+      "optout_url": "https://nocallername.com/removal-request",
       "needs_email_confirm": null,
       "source": "optery",
       "optery_slug": "nocallername",
@@ -21857,9 +21859,9 @@
       "needs_email_confirm": null,
       "source": "optery_scrape",
       "optery_slug": "share-local-media",
-      "email_to": "privacy-team@sharelocalmedia.com",
+      "email_to": "legal@sharelocalmedia.com",
       "email_verified": true,
-      "email_verified_by": "ca_data_broker_registry",
+      "email_verified_by": "privacy_policy",
       "email_alt": "privacy@sharelocalmedia.com",
       "registry_years": [
         "2020-2023",
@@ -28981,12 +28983,12 @@
       "domain": "jivox.com",
       "priority": 2,
       "method": "email",
-      "email_to": "support@davincicommerce.ai",
-      "email_verified": false,
+      "email_to": "privacy@davincicommerce.ai",
+      "email_verified": true,
       "source": "adtech_review_2026_12",
-      "notes": "Jivox now trades as DaVinci Commerce. No privacy address published; the policy points to a contact form.",
+      "notes": "Jivox now trades as DaVinci Commerce. Its privacy policy gives privacy@davincicommerce.ai.",
       "optout_url": "https://davincicommerce.ai/contact/",
-      "email_verified_by": "published_general_mailbox"
+      "email_verified_by": "privacy_policy"
     },
     {
       "id": "mediavine",

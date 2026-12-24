@@ -1,21 +1,22 @@
 # Datadesk
 
-- **Email:** privacy@datadesk.io (verified)
+- **Email:** support@datadesk.io (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** datadesk.io
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the filed address was silent; the request went to the only address on the website.
+- Earlier: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.
 - Earlier: 2026-08-25: emailed privacy@datadesk.io. Two general-purpose asks, identifier-keyed fallback with the hash-it-yourself clause, processor fallback, LinkedIn suppression and derived-address asks.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@datadesk.io`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Email `support@datadesk.io`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 

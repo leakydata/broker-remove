@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-23)
-- Note: 2026-12-23: searched the site by name in current and former towns and across the whole country, reading every result page. No listing matched. Neither email was answered.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched again surname first, after a sister site turned out to have a listing filed that way. Nothing here.
+- Earlier: 2026-12-23: searched the site by name in current and former towns and across the whole country, reading every result page. No listing matched. Neither email was answered.
 
 ## Steps
 

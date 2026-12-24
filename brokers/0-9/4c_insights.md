@@ -1,14 +1,15 @@
 # 4C Insights
 
-- **Email:** ccpa@mediaocean.com (verified)
+- **Email:** datasecurity@mediaocean.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** mediaocean.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-15)
-- Note: 2026-11-15: tried the Mediaocean form. As a consumer, its only option is 'opt out of tracking technologies on the Mediaocean website', with no deletion or sale opt-out. Replied in the 08-22 thread explaining that and asking them to process the emailed request, or say they hold nothing outside the website.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the filed address was silent. The address in the privacy policy opened a support ticket within minutes.
+- Earlier: 2026-11-15: tried the Mediaocean form. As a consumer, its only option is 'opt out of tracking technologies on the Mediaocean website', with no deletion or sale opt-out. Replied in the 08-22 thread explaining that and asking them to process the emailed request, or say they hold nothing outside the website.
 - Earlier: Recovered from the committed playbook brokers/0-9/4c_insights.md, because the ledger carries no notes and this row's status had no evidence behind it: Statutory opt-out/deletion email sent 2026-08-22.  [minimal: this is the whole of what the playbook records]
 
 ## Steps
@@ -22,13 +23,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- 4C Insights is now Mediaocean. The policy sends deletion and opt-out requests to its data security address, not the filed CCPA one.
 
 ## Verification
 

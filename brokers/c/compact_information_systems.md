@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `covered_by_sibling` (updated 2026-12-24)
+- Note: 2026-12-24: Deep Sync's policy names this as one of its own brands. The Deep Sync deletion and opt-out requests of 2026-12-23 cover it.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

@@ -1,14 +1,15 @@
 # Share Local Media
 
 - **Opt-out:** https://privacy.sharelocalmedia.com/
-- **Email:** privacy@sharelocalmedia.com — **unverified, may bounce**
+- **Email:** legal@sharelocalmedia.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** sharelocalmedia.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the filed address was silent; the request went to the legal address in the privacy policy.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Direct-mail / shared-mail advertising. Tailored letter: in this business the record is keyed to the ADDRESS, not the person, so a name-keyed deletion leaves the substance intact. Asked for household records, the mover/homeowner/income/life-stage propensity labels that are the actual product, hashed email, and the address-to-name linkage. THE CENTRAL ASK is a permanent ADDRESS-LEVEL do-not-mail suppression, and the letter asks explicitly whether suppression is keyed to the address, the name, or the pair -- because a pair-keyed suppression fails the moment a client uploads a variant spelling at the same address. Requested suppression of ALL prior addresses too, since mailing files carry old addresses for years and forwarding still delivers.
 
@@ -19,7 +20,7 @@
 1. **Open the opt-out page:** https://privacy.sharelocalmedia.com/
 2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
 3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacy-team@sharelocalmedia.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+4. **Or email `legal@sharelocalmedia.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 

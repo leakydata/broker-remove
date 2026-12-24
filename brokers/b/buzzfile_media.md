@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: no reply to the September or October letter, so a follow-up went out in the same thread.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched the whole country by full name and surname first, and read every result. Nothing matched.
+- Earlier: 2026-12-22: no reply to the September or October letter, so a follow-up went out in the same thread.
 
 ## Steps
 

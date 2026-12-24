@@ -101,7 +101,7 @@ zabasearch,ZabaSearch,zabasearch.com,3,web_form,https://www.zabasearch.com/block
 360_media_direct_bperx_adsmith_subco_clicknread_wrss,360 Media Direct; bPerx; AdSmith; Subco; ClicknRead; WRSS,www360mediadirect.com,2,email,,privacy@360mediadirect.com,filed,brokers/0-9/360_media_direct_bperx_adsmith_subco_clicknread_wrss.md
 365datasolutions,"365DataSolutions, LLC",365datasolutions.com,2,email,https://365datasolutions.com/privacy,support@365datasolutions.com,published,brokers/0-9/365datasolutions.md
 411_com,411 Com,411.com,2,web_form,https://www.whitepages.com/suppression-requests,privacyrequest@whitepages.com,delivered,brokers/0-9/411_com.md
-4c_insights,4C Insights,mediaocean.com,2,email,,ccpa@mediaocean.com,filed,brokers/0-9/4c_insights.md
+4c_insights,4C Insights,mediaocean.com,2,email,,datasecurity@mediaocean.com,published,brokers/0-9/4c_insights.md
 4eyes_ai_4_eyes_ai,"4Eyes.ai, 4-Eyes.ai",4-eyes.ai,2,email,,support@delivr.ai,none,brokers/0-9/4eyes_ai_4_eyes_ai.md
 5x5,"5x5 US, LLC",5x5data.com,2,email,,privacy@5x5coop.com,published,brokers/0-9/5x5.md
 aberdeen,Aberdeen,aberdeen.com,2,web_form,https://www.aberdeen.com/do-not-sell-my-personal-information/,privacy@spiceworks.com,published,brokers/a/aberdeen.md
@@ -371,7 +371,7 @@ data_management,Data Management LLC,data-management.com,2,email,,privacy@data-ma
 data_marketing_solutions,"Data Marketing Solutions, Inc.",businesswatchnetwork.com,2,email,,support@bizwatchnetwork.com,filed,brokers/d/data_marketing_solutions.md
 data_to_win,Data to Win LLC,datatowin.com,2,web_form,https://www.datatowin.com/privacy-requests,julie@datatowin.com,published,brokers/d/data_to_win.md
 data_trust,Data Trust,thedatatrust.com,2,web_form,https://thedatatrust.com/your-privacy-choices/,info@thedatatrust.com,none,brokers/d/data_trust.md
-datadesk,Datadesk,datadesk.io,2,email,,privacy@datadesk.io,filed,brokers/d/datadesk.md
+datadesk,Datadesk,datadesk.io,2,email,,support@datadesk.io,published,brokers/d/datadesk.md
 datadojo_cdp,DataDojo CDP Inc.,datadojo.ai,2,email,,contact@datadojo.ai,filed,brokers/d/datadojo_cdp.md
 datafy,"Datafy, LLC",datafy.com,2,email,,opt-out@datafy.com,filed,brokers/d/datafy.md
 datalane,Datalane,datalane.com,2,email,,admin@datalane.com,filed,brokers/d/datalane.md
@@ -471,7 +471,7 @@ facteus,"Facteus, Inc.",facteus.com,2,email,,privacy@facteus.com,published,broke
 factori,Factori,factori.ai,2,email,,privacy@factori.ai,published,brokers/f/factori.md
 familyrelatives,FamilyRelatives,familyrelatives.com,2,web_form,https://familyrelatives.com,,none,brokers/f/familyrelatives.md
 famous_birthdays,Famous Birthdays LLC,famousbirthdays.com,2,email,,privacy@famousbirthdays.com,filed,brokers/f/famous_birthdays.md
-faraday,"Faraday, Inc.",faraday.ai,2,email,,ccpa@faraday.io,filed,brokers/f/faraday.md
+faraday,"Faraday, Inc.",faraday.ai,2,email,,privacy@faraday.io,published,brokers/f/faraday.md
 fastbackgroundcheck,Fastbackgroundcheck,fastbackgroundcheck.com,2,web_form,https://www.fastbackgroundcheck.com/optout,support@fastbackgroundcheck.com,published,brokers/f/fastbackgroundcheck.md
 fastpeoplesearch_io,Fastpeoplesearch Io,fastpeoplesearch.io,2,web_form,https://fastpeoplesearch.io/remove-my-info,support@fastpeoplesearch.io,published,brokers/f/fastpeoplesearch_io.md
 feedzai,"Feedzai, Inc.",feedzai.com,2,email,,privacy@feedzai.com,filed,brokers/f/feedzai.md
@@ -544,7 +544,7 @@ grata,Grata Inc,grata.com,2,email,,privacy.grata@grata.com,published,brokers/g/g
 gravy_analytics,"Gravy Analytics, Inc.",gravyanalytics.com,2,email,,privacy@gravyanalytics.com,filed,brokers/g/gravy_analytics.md
 grayhair,Grayhair,grayhairsoftware.com,2,email,,privacy@grayhairsoftware.com,published,brokers/g/grayhair.md
 graze_social,Graze Social PBC,graze.social,2,email,,legal@graze.social,published,brokers/g/graze_social.md
-great_lakes_list_management,Great Lakes List Management,greatlakeslists.com,2,email,,ccpa@greatlakeslists.com,filed,brokers/g/great_lakes_list_management.md
+great_lakes_list_management,Great Lakes List Management,greatlakeslists.com,2,web_form_captcha,https://greatlakeslists.com/do-not-sell-non-ca,ccpa@greatlakeslists.com,filed,brokers/g/great_lakes_list_management.md
 greenhouse_software,Greenhouse Software,greenhouse.io,2,email,,privacy@greenhouse.io,replied,brokers/g/greenhouse_software.md
 greenstein_property_tax,Greenstein Property Tax LLC,atxteaparty.com,2,email,https://www.atxteaparty.com/privacy,alex@atxteaparty.com,published,brokers/g/greenstein_property_tax.md
 grin_technologies,GRIN Technologies Inc.,grin.co,2,email,,legal@grin.co,filed,brokers/g/grin_technologies.md
@@ -640,7 +640,7 @@ j_d_power,J D Power,jdpa.com,2,web_form,https://privacyportal.onetrust.com/webfo
 jdm_list_services,JDM LIST SERVICES,jdmlistservices.com,2,email,,privacy@jdmlistservices.com,published,brokers/j/jdm_list_services.md
 jg_media,"JG Media, Inc.",communityimpact.com,2,email,https://communityimpact.com/consumer-rights,privacy@communityimpact.com,published,brokers/j/jg_media.md
 jigyasa_analytics,Jigyasa Analytics LLC,jigyasaanalytics.com,2,email,,info@jigyasaanalytics.com,filed,brokers/j/jigyasa_analytics.md
-jivox,Jivox (DaVinci Commerce),jivox.com,2,email,https://davincicommerce.ai/contact/,support@davincicommerce.ai,none,brokers/j/jivox.md
+jivox,Jivox (DaVinci Commerce),jivox.com,2,email,https://davincicommerce.ai/contact/,privacy@davincicommerce.ai,published,brokers/j/jivox.md
 jkid_consulting,JKID Consulting Inc.,jkidconsulting.com,2,email,,contact@jkidconsulting.com,published,brokers/j/jkid_consulting.md
 jmr_media,JMR Media,jmr-media.com,2,web_form,https://jmr-media.com/do-not-sell,,none,brokers/j/jmr_media.md
 juicebox_app,"Juicebox App, Inc.",juicebox.ai,2,email,,privacy@juicebox.work,filed,brokers/j/juicebox_app.md
@@ -663,7 +663,7 @@ klarifi,Klarifi,klarifi.io,2,email,,privacy@klarifi.io,filed,brokers/k/klarifi.m
 klickly,"Klickly, Inc.",klickly.com,2,email,,privacy@klickly.com,replied,brokers/k/klickly.md
 koddi,"Koddi, Inc",koddi.com,2,email,https://koddi.com/do-not-sell-my-personal-information/,dataprivacy@koddi.com,filed,brokers/k/koddi.md
 komodo_health,Komodo Health,komodohealth.com,2,web_form_captcha,https://komodohealth-privacy.my.onetrust.com/webform/5c3cf8b1-3cf1-422d-84d5-618844b7316f/267fe393-726e-4ba9-87ad-c470e0e554ae,trust-and-safety@komodohealth.com,none,brokers/k/komodo_health.md
-kontext_data,Kontext Data,kontextdata.com,2,email,,info@kontextdata.com,filed,brokers/k/kontext_data.md
+kontext_data,Kontext Data,kontextdata.com,2,email,https://kontextdata.com/opt_out,privacy@kontextdata.com,published,brokers/k/kontext_data.md
 kyc_data,Kyc Data,kycdata.com,2,email,,consumers@kycdata.com,none,brokers/k/kyc_data.md
 l2,"L2, Inc.",l2political.com,2,email,,info@l2political.com,filed,brokers/l/l2.md
 l_s_mobile_apps,L.S Mobile Apps Holdings LTD,lsmapps.com,2,email,,guy.hamawi@lsmapps.com,filed,brokers/l/l_s_mobile_apps.md
@@ -810,7 +810,7 @@ networx_systems,Networx Systems Inc,networx.com,2,web_form,https://www.networx.c
 neustar,"Neustar, Inc.",home.neustar,2,email,,privacy@team.neustar,filed,brokers/n/neustar.md
 nevada_arrests,Nevada Arrests,nevadaarrests.org,2,web_form,https://www.nevadaarrests.org/contact-form,,none,brokers/n/nevada_arrests.md
 nevadacourtrecords_us,Nevadacourtrecords Us,nevadacourtrecords.us,2,web_form,https://nevadacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/n/nevadacourtrecords_us.md
-new_frontier_data,New Frontier Data,newfrontierdata.com,2,email,,mpratschler@newfrontierdata.com,filed,brokers/n/new_frontier_data.md
+new_frontier_data,New Frontier Data,newfrontierdata.com,2,email,,records@newfrontierdata.com,published,brokers/n/new_frontier_data.md
 new_hampshire_arrests,New Hampshire Arrests,nharrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/n/new_hampshire_arrests.md
 new_jersey_arrests,New Jersey Arrests,njarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/n/new_jersey_arrests.md
 new_mexico_arrests,New Mexico Arrests,nmarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/n/new_mexico_arrests.md
@@ -1072,7 +1072,7 @@ semcasting,Semcasting,semcasting.com,2,email,,privacychoice@semcasting.com,repli
 senioroi,"SenioROI, LLC",senioroi.com,2,email,,privacy@senioroi.com,published,brokers/s/senioroi.md
 sentilink,Sentilink,sentilink.com,2,email,,privacy@sentilink.com,published,brokers/s/sentilink.md
 sg360,Sg360,sg360.com,2,web_form,https://submit-irm.trustarc.com/services/validation/7fd92316-e710-4faa-9a3f-12a2f33b0e13,dataprivacy@sg360.com,published,brokers/s/sg360.md
-share_local_media,Share Local Media,sharelocalmedia.com,2,web_form,https://privacy.sharelocalmedia.com/,privacy-team@sharelocalmedia.com,filed,brokers/s/share_local_media.md
+share_local_media,Share Local Media,sharelocalmedia.com,2,web_form,https://privacy.sharelocalmedia.com/,legal@sharelocalmedia.com,published,brokers/s/share_local_media.md
 sharethis,Sharethis,sharethis.com,2,web_form,https://sharethis.com/do-not-sell-my-data-page/,privacy@predactiv.com,filed,brokers/s/sharethis.md
 sharethrough,Sharethrough,sharethrough.com,2,email,,dataprotection@sharethrough.com,filed,brokers/s/sharethrough.md
 sheerid,SheerID,sheerid.com,2,email,,privacy@sheerid.com,filed,brokers/s/sheerid.md
@@ -1499,7 +1499,7 @@ nestfully,Nestfully Llc,nestfully.com,1,unknown,https://www.nestfully.com/pages/
 new_work_se,New Work Se,xing.com,1,unknown,https://privacy.xing.com/en/privacy-policy/what-rights-can-you-assert/right-of-access,info@xing.com,published,brokers/n/new_work_se.md
 newcon,Newcon,newcon.io,1,unknown,,,none,brokers/n/newcon.md
 newyorkpublicrecords_org,Newyorkpublicrecords Org,newyorkpublicrecords.org,1,unknown,,,none,brokers/n/newyorkpublicrecords_org.md
-nocallername,Nocallername,nocallername.com,1,email,,support@nocallername.com,published,brokers/n/nocallername.md
+nocallername,Nocallername,nocallername.com,1,web_form,https://nocallername.com/removal-request,support@nocallername.com,published,brokers/n/nocallername.md
 noon_ai,Noon Ai,noon.ai,1,email,https://noon.ai/privacy-center,team@noon.ai,published,brokers/n/noon_ai.md
 north_dakota_people_records,North Dakota People Records,northdakotapeoplerecords.org,1,unknown,,,none,brokers/n/north_dakota_people_records.md
 north_data,North Data Gmbh,northdata.com,1,email,,privacy@northdata.com,published,brokers/n/north_data.md
