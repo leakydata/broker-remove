@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-30)
-- Note: Acknowledged 2026-08-31 00:36 by [named individual]@socialgist.com: request received, may contact for identity verification. Receipt only, no outcome.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the address published in the privacy policy had never been written to; the request was sent there, in the same thread.
+- Earlier: Acknowledged 2026-08-31 00:36 by [named individual]@socialgist.com: request received, may contact for identity verification. Receipt only, no outcome.
 
 ## Steps
 

@@ -7,8 +7,10 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-24: answered twenty minutes after the letter went to the address in its policy. They may send a separate verification email, to be answered within 15 days.
+- Earlier: 2026-12-24: the address published in the privacy policy had never been written to; the request was sent there, in the same thread.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Opt-out letter sent by email to compliance@exa.ai (delete + opt out of sale/sharing + direct downstream recipients + suppress against future ingestion). All twelve email addresses, sixteen prior addresses and eleven prior phone numbers listed for search. Sent as HTML per letter_html.
 
 ## Steps

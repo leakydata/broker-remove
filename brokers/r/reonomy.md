@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the address published in the privacy policy had never been written to; the request was sent there, in the same thread.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. support@ is unmonitored (its auto-reply says so), so this went to info@, the registry contact. The August letter was therefore probably never read.
 - Note: Commercial property intelligence, and the category-defining ask is the ENTITY-TO-PERSON RESOLUTION. Public records name the LLC or trust; connecting that entity to a natural person is an inference their product performs, and it is the step that turns an anonymous filing into a person's name. Asked for that linkage deleted, plus appended contact details (property records contain no phone numbers or emails - those come from a skip-trace supplier and are not public-record data, so the exemption does not reach them), plus PORTFOLIO LINKAGE showing all properties associated with the subject, which appears in no public record and is purely assembled. Do-not-append AND do-not-resolve suppression. Also the event-alert question: a transfer or lien notification is a fresh disclosure each time it fires.
 

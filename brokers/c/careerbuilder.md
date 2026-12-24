@@ -1,30 +1,37 @@
 # Careerbuilder
 
+- **Opt-out:** https://www.careerbuilder.com/privacy
 - **Email:** riskandcompliance@careerbuilder.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** careerbuilder.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-24: deletion and do-not-sell requests sent on the form shared with Monster; both emailed links opened. Both are active, answer due by 2027-01-23.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `riskandcompliance@careerbuilder.com`** with a written request for deletion, opt-out of sale and sharing, and suppression.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the form** linked above and enter your name, email and postal address.
+2. **Choose your relation.** "Other" fits if you never applied through them.
+3. **Choose Deletion** and submit.
+4. **Submit again** with "Do Not Sell or Share My Data".
+5. **Open the link in each email that follows.** A request is not processed until you do.
 
 ## Gotchas
+
+- The form covers both CareerBuilder and Monster. The emails come from `customerservice@tx.monster.com`.
+- There is no visible human check. Letters to the filed compliance address were not answered.
 
 - **The old opt-out page now redirects to the home page.** Write by email.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page the link opens says the request is active and gives a date for the answer, 30 days on.
 
 ## Who they are, and how to reach them
 

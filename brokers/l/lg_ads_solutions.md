@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-24)
-- Note: 2026-11-24: same company, same underlying thread as `brokers/a/alphonso.md`
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: found in a mailbox audit. Same company and thread as Alphonso: only IP addresses and device identifiers are held, so a search by name or email is not possible.
+- Earlier: 2026-11-24: same company, same underlying thread as `brokers/a/alphonso.md`
   (Alphonso Inc. trades as LG Ads Solutions and registers under two domains,
   alphonso.tv and lgads.tv, each with its own registry filing). The reply to the
   16 November chase on *this* thread (`privacy@alphonso.tv`) arrived from a named

@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-15) — queued for human handoff.
-- Note: 2026-12-15 reply, a fifth deflection cycle: after the GDPR-citation
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: the profiles with the same name on their opt-out page were compared with the person's history; none is theirs.
+- Earlier: 2026-12-15 reply, a fifth deflection cycle: after the GDPR-citation
   correction (CCPA's actual proportionate-verification standard, 11 CCR §
   7060, cited back with the specific identifiers already on file), the rep
   dropped the statute argument entirely rather than engaging with it, and

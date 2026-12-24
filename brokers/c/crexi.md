@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-19)
-- Note: 2026-12-19: Deletion request 2605666032 came back "No data found" —
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: found in a mailbox audit. The 2026-12-18 notice says no data was found for the deletion request. The sale opt-out was already complete.
+- Earlier: 2026-12-19: Deletion request 2605666032 came back "No data found" —
   "could not be completed at this time because we were unable to find any
   data based on the details provided with the request submission." An appeal
   link is offered (`.../Appeal?originalRequestId=2605666032`), but appealing

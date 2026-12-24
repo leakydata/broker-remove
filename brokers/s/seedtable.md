@@ -7,30 +7,25 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
-- Note: Startup/investor/people database compiled from public sources. Letter pre-empts the B2B deflection (CA carve-out sunset 2023-01-01, a professional record is still personal information about a person), asks for sources and dates, standing do-not-source entry, noindex on any indexed page, and offers the null result as a complete answer.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched the site. The one profile with the same full name belongs to someone else, at another company and in another state.
+- Earlier: Startup/investor/people database compiled from public sources. Letter pre-empts the B2B deflection (CA carve-out sunset 2023-01-01, a professional record is still personal information about a person), asks for sources and dates, standing do-not-source entry, noindex on any indexed page, and offers the null result as a complete answer.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `hello@seedtable.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search the site for your name** with the search box at the top. Profiles are public.
+2. **Check the employer and city.** They hold work details only.
+3. **If one is yours,** their page at https://seedtable.com/gdpr says to log in, claim the profile and choose Request deletion. They do not take deletion requests by email.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Deletion needs an account. If you do not want one, email `helloteam@seedtable.com` and ask for the other rights, such as objection.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Search for your name again.
 
 ## If they ignore you
 

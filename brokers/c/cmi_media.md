@@ -1,7 +1,7 @@
 # CMI Media, LLC
 
 - **Opt-out:** https://cmimediagroup.com/your-privacy-choices/
-- **Email:** [named individual]@cmimediagroup.com (verified)
+- **Email:** privacy-support@cmimediagroup.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** cmimediagroup.com
 - **Priority: 2.**

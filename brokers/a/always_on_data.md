@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to privacy@alwaysondata.com,
+- Current: `confirmed` (updated 2026-12-24)
+- Note: 2026-12-24: found in a mailbox audit. Two notices on 2026-12-18 say the deletion and the sale opt-out are complete.
+- Earlier: Sent statutory deletion/opt-out letter to privacy@alwaysondata.com,
   2026-12-18. Same day, two separate auto-confirmations arrived from
   noreply@trustsuperset.com (a third-party privacy-request processor, not
   their own domain): "we are writing to confirm that your right to erasure

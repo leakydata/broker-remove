@@ -1,21 +1,22 @@
 # JKID Consulting Inc.
 
-- **Email:** [named individual]@jkidconsulting.com (verified)
+- **Email:** contact@jkidconsulting.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** jkidconsulting.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the address on the website had never been written to; the request was sent there, in the same thread.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Emailed [named individual]@jkidconsulting.com 2026-08-28 (person-shaped route as filed on the CA registry, 2024). Standard letter incl. retention clause.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `[named individual]@jkidconsulting.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Email `contact@jkidconsulting.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 

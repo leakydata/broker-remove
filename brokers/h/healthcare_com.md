@@ -1,7 +1,7 @@
 # Healthcare.com
 
 - **Opt-out:** https://www.healthcare.com/data-request/request-form/
-- **Email:** security@healthcare.com (verified)
+- **Email:** privacy@healthcare.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** healthcare.com
 - **Priority: 2.**

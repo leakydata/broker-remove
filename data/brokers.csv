@@ -106,7 +106,7 @@ zabasearch,ZabaSearch,zabasearch.com,3,web_form,https://www.zabasearch.com/block
 5x5,"5x5 US, LLC",5x5data.com,2,email,,privacy@5x5coop.com,published,brokers/0-9/5x5.md
 aberdeen,Aberdeen,aberdeen.com,2,web_form,https://www.aberdeen.com/do-not-sell-my-personal-information/,privacy@spiceworks.com,published,brokers/a/aberdeen.md
 above_data,Above Data,abovedata.io,2,email,,privacy@abovedata.io,filed,brokers/a/above_data.md
-absolute_people_search,Absolute People Search,absolutepeoplesearch.com,2,email,,contact@absolutepeoplesearch.com,filed,brokers/a/absolute_people_search.md
+absolute_people_search,Absolute People Search,absolutepeoplesearch.com,2,email,,privacy@absolutepeoplesearch.com,published,brokers/a/absolute_people_search.md
 academixdirect,AcademixDirect,academixdirect.com,2,email,,tp-compliance@academixdirect.com,delivered,brokers/a/academixdirect.md
 accenture,Accenture LLP,accenture.com,2,email,,regulatory.licenses@accenture.com,filed,brokers/a/accenture.md
 accudata_integrated_marketing,"AccuData Integrated Marketing, Inc.",accudata.com,2,email,,privacy.compliance@accudata.com,filed,brokers/a/accudata_integrated_marketing.md
@@ -157,7 +157,7 @@ alphonso,Alphonso,lgads.tv,2,web_form,https://choice.alphonso.tv/donotsell,compl
 alpine_digital,Alpine Digital Group,alpinedigitalgroup.com,2,email,,compliance@alpinedigitalgroup.com,filed,brokers/a/alpine_digital.md
 altair_data_resources,"Altair Data Resources, Inc",altairdata.com,2,email,,connect@altairci.com,published,brokers/a/altair_data_resources.md
 always_on_data,Always On Data LLC,alwaysondata.com,2,email,https://alwaysondata.com/privacypolicy,privacy@alwaysondata.com,published,brokers/a/always_on_data.md
-american_city_business_journals,American City Business Journals,bizjournals.com,2,email,,legal@bizjournals.com,filed,brokers/a/american_city_business_journals.md
+american_city_business_journals,American City Business Journals,bizjournals.com,2,web_form,https://privacy.acbj.com/,legal@bizjournals.com,filed,brokers/a/american_city_business_journals.md
 american_treasury_tax_solutions,American Treasury Tax Solutions Inc,americantreasurytaxsolutions.com,2,email,,contact@americantreasurytaxsolutions.com,published,brokers/a/american_treasury_tax_solutions.md
 americaphonebook,Americaphonebook,americaphonebook.com,2,web_form,http://www.americaphonebook.com/contact.php,,none,brokers/a/americaphonebook.md
 amerilist,Amerilist Inc,amerilist.com,2,email,,privacy.compliance@amerilist.com,replied,brokers/a/amerilist.md
@@ -278,7 +278,7 @@ cappex_com,"Cappex.com, LLC",appily.com,2,web_form,https://www.appily.com/your-p
 captify_technologies,Captify Technologies,captifytechnologies.com,2,email,,data.requests@captify.co.uk,published,brokers/c/captify_technologies.md
 captiv8,Captiv8 Inc.,captiv8.io,2,email,,privacy@captiv8.io,filed,brokers/c/captiv8.md
 car_market_solutions,Car Market Solutions LLC,carmarketsolutions.com,2,email,,,none,brokers/c/car_market_solutions.md
-careerbuilder,Careerbuilder,careerbuilder.com,2,email,,riskandcompliance@careerbuilder.com,delivered,brokers/c/careerbuilder.md
+careerbuilder,Careerbuilder,careerbuilder.com,2,web_form,https://www.careerbuilder.com/privacy,riskandcompliance@careerbuilder.com,delivered,brokers/c/careerbuilder.md
 carney_direct_marketing,Carney Direct Marketing,carneydirect.com,2,email,,privacy@carneydirect.com,filed,brokers/c/carney_direct_marketing.md
 cashmere,Cashmere,cashmereai.com,2,email,,farbod@cashmereai.com,filed,brokers/c/cashmere.md
 catalina_marketing,Catalina Marketing,catalina.com,2,email,,privacyteam@catalina.com,filed,brokers/c/catalina_marketing.md
@@ -310,7 +310,7 @@ clearview_ai,"Clearview AI, Inc.",clearview.ai,2,email,,privacy-requests@clearvi
 clickagy,Clickagy,clickagy.com,2,web_form,https://www.clickagy.com/privacy-center/no-resell/,privacy@clickagy.com,filed,brokers/c/clickagy.md
 client_command,Client Command,clientcommand.com,2,email,,legal@clientcommand.com,filed,brokers/c/client_command.md
 cloudlead,Cloudlead,cloudlead.co,2,web_form,https://cloudlead.co/delete-my-data,hello@cloudlead.co,published,brokers/c/cloudlead.md
-cmi_media,"CMI Media, LLC",cmimediagroup.com,2,email,https://cmimediagroup.com/your-privacy-choices/,lsmith@cmimediagroup.com,published,brokers/c/cmi_media.md
+cmi_media,"CMI Media, LLC",cmimediagroup.com,2,email,https://cmimediagroup.com/your-privacy-choices/,privacy-support@cmimediagroup.com,published,brokers/c/cmi_media.md
 cml_medical,Cml Medical,completemedicallists.com,2,web_form,https://www.completemedicallists.com/ccpa.php,tburnell@completemedicallists.com,filed,brokers/c/cml_medical.md
 coalition_greenwich,Coalition Greenwich,crisil.com,2,email,,privacy1@crisil.com,delivered,brokers/c/coalition_greenwich.md
 coast_technology,"Coast Technology, LLC",coasttechnology.com,2,email,,privacy@coasttech.ai,published,brokers/c/coast_technology.md
@@ -396,7 +396,7 @@ decide,Decide,decide.co,2,email,,privacy@decide.co,delivered,brokers/d/decide.md
 decisionlinks,Decisionlinks,decisionlinks.com,2,web_form,https://www.decisionlinks.com/legal-pages/your-privacy-choices,support@decisionlinks.com,delivered,brokers/d/decisionlinks.md
 deep_root,Deep Root,tunnldata.com,2,web_form,https://privacy.deeprootanalytics.com/,notice@tunnldata.com,delivered,brokers/d/deep_root.md
 deep_root_analytics,"Deep Root Analytics, LLC",deeprootanalytics.com,2,email,,notice@deeprootanalytics.com,filed,brokers/d/deep_root_analytics.md
-deep_sync,Deep Sync,deepsync.com,2,web_form,https://privacy.deepsync.com/,legal@deepsync.com,filed,brokers/d/deep_sync.md
+deep_sync,Deep Sync,deepsync.com,2,web_form,https://privacy.deepsync.com/,privacy.compliance@deepsync.com,published,brokers/d/deep_sync.md
 deeptrace,Deeptrace Inc.,coresignal.com,2,email,,privacy@coresignal.com,filed,brokers/d/deeptrace.md
 definitive_healthcare,Definitive Healthcare,definitivehc.com,2,web_form_captcha,https://preferences.definitivehc.com/privacy,populidrop@definitivehc.com,filed,brokers/d/definitive_healthcare.md
 deimos_signals_pte,Deimos Signals Pte. Ltd.,deimos-signals.com,2,email,https://www.deimos-signals.com/privacy-center,legal@deimos-signals.com,published,brokers/d/deimos_signals_pte.md
@@ -562,7 +562,7 @@ hd_information,"HD Information, LLC",totalverify.equifax.com,2,email,,hdi_suppor
 hd_signals,HD Signals LLC,texaslistingwatch.com,2,email,https://texaslistingwatch.com/privacy-rights,hello@texaslistingwatch.com,published,brokers/h/hd_signals.md
 health_union,"Health Union, LLC",health-union.com,2,email,,privacy@health-union.com,filed,brokers/h/health_union.md
 healthcare,"HealthCare, Inc.",healthcare.com,2,web_form,https://www.healthcare.com/data-request/request-form/,privacy@healthcare.com,published,brokers/h/healthcare.md
-healthcare_com,Healthcare.com,healthcare.com,2,web_form,https://www.healthcare.com/data-request/request-form/,security@healthcare.com,filed,brokers/h/healthcare_com.md
+healthcare_com,Healthcare.com,healthcare.com,2,web_form,https://www.healthcare.com/data-request/request-form/,privacy@healthcare.com,published,brokers/h/healthcare_com.md
 healthlink_dimensions,HealthLink Dimensions,healthlinkdimensions.com,2,email,,privacy@healthlinkdimensions.com,filed,brokers/h/healthlink_dimensions.md
 healthwise_data,HealthWise Data,healthwisedata.com,2,email,,privacy@healthwisedata.com,filed,brokers/h/healthwise_data.md
 heartbeat_ai,Heartbeat Ai,heartbeat.ai,2,web_form,https://heartbeat.ai/optout,contact@heartbeat.ai,none,brokers/h/heartbeat_ai.md
@@ -641,7 +641,7 @@ jdm_list_services,JDM LIST SERVICES,jdmlistservices.com,2,email,,privacy@jdmlist
 jg_media,"JG Media, Inc.",communityimpact.com,2,email,https://communityimpact.com/consumer-rights,privacy@communityimpact.com,published,brokers/j/jg_media.md
 jigyasa_analytics,Jigyasa Analytics LLC,jigyasaanalytics.com,2,email,,info@jigyasaanalytics.com,filed,brokers/j/jigyasa_analytics.md
 jivox,Jivox (DaVinci Commerce),jivox.com,2,email,https://davincicommerce.ai/contact/,support@davincicommerce.ai,none,brokers/j/jivox.md
-jkid_consulting,JKID Consulting Inc.,jkidconsulting.com,2,email,,dennis@jkidconsulting.com,filed,brokers/j/jkid_consulting.md
+jkid_consulting,JKID Consulting Inc.,jkidconsulting.com,2,email,,contact@jkidconsulting.com,published,brokers/j/jkid_consulting.md
 jmr_media,JMR Media,jmr-media.com,2,web_form,https://jmr-media.com/do-not-sell,,none,brokers/j/jmr_media.md
 juicebox_app,"Juicebox App, Inc.",juicebox.ai,2,email,,privacy@juicebox.work,filed,brokers/j/juicebox_app.md
 kalibrate,Kalibrate,intalytics.com,2,email,,privacy@kalibrate.com,filed,brokers/k/kalibrate.md
@@ -697,7 +697,7 @@ limeleads,Limeleads,limeleads.com,2,email,,privacy@limeleads.com,none,brokers/l/
 liminal_ifish_digital_lead_lure,Liminal; iFish Digital; Lead Lure,getliminal.com,2,email,,privacy@getliminal.com,filed,brokers/l/liminal_ifish_digital_lead_lure.md
 lionshare,Lionshare,lionsharemarketing.com,2,email,,ap@lionsharemarketing.com,filed,brokers/l/lionshare.md
 list_service_direct,List Service Direct,listservicedirect.com,2,web_form,https://listservicedirect.com/opt-out/,micah@listservicedirect.com,delivered,brokers/l/list_service_direct.md
-listkit,ListKit LLC,listkit.io,2,email,,andre@listkit.io,filed,brokers/l/listkit.md
+listkit,ListKit LLC,listkit.io,2,email,,hello@listkit.io,published,brokers/l/listkit.md
 lists_direct_mail_solutions,Lists Direct Mail Solutions,lists-inc.com,2,email,,info@lists-inc.com,published,brokers/l/lists_direct_mail_solutions.md
 listsonline,Listsonline,listsonline.com,2,web_form,https://everleads.com/do-not-sell,privacyofficer@listsonline.com,none,brokers/l/listsonline.md
 live_data_technologies,Live Data Technologies,livedatatechnologies.com,2,email,https://www.livedatatech.com/opt-out,remove@livedatatechnologies.com,published,brokers/l/live_data_technologies.md
@@ -1297,7 +1297,7 @@ yobi_ai,Yobi AI,yobi.ai,2,email,,privacy@yobi.ai,filed,brokers/y/yobi_ai.md
 yobi_ventures,"Yobi Ventures, LLC",yobi.ai,2,email,,privacy@yobi.ai,none,brokers/y/yobi_ventures.md
 zeetogroup,"ZeetoGroup, LLC",zeeto.io,2,postal,https://www.zeeto.io/privacy-policy,,none,brokers/z/zeetogroup.md
 zeil,ZEIL Limited,zeil.com,2,email,https://zeil.com/privacy,zeiladmin@zeil.com,published,brokers/z/zeil.md
-zeotap,Zeotap GmbH,zeotap.com,2,email,,team.legal@zeotap.com,filed,brokers/z/zeotap.md
+zeotap,Zeotap GmbH,zeotap.com,2,email,,privacy@zeotap.com,published,brokers/z/zeotap.md
 zerotoone_ai,ZeroToOne.AI Inc.,zerotoone.ai,2,email,,legal@zerotoone.ai,filed,brokers/z/zerotoone_ai.md
 ziff_davis,Ziff Davis LLC,ziffdavis.com,2,email,,legal@ziffdavis.com,filed,brokers/z/ziff_davis.md
 zipstorm,Zipstorm LLC,seekout.io,2,email,,privacy@seekout.io,filed,brokers/z/zipstorm.md

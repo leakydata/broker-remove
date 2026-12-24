@@ -1242,9 +1242,9 @@
     "via": "email"
   },
   "careerbuilder": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "carney_direct_marketing": {
     "status": "suppressed",
@@ -2540,8 +2540,8 @@
     "via": "email"
   },
   "exa": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "acknowledged",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "exact_customer": {
@@ -6766,9 +6766,9 @@
     "via": "reply"
   },
   "seedtable": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "seekhd": {
     "status": "unreachable",

@@ -1,6 +1,6 @@
 # Absolute People Search
 
-- **Email:** contact@absolutepeoplesearch.com (verified)
+- **Email:** privacy@absolutepeoplesearch.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** absolutepeoplesearch.com
 - **Priority: 2.**

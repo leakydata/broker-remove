@@ -1,21 +1,22 @@
 # Zeotap GmbH
 
-- **Email:** team.legal@zeotap.com (verified)
+- **Email:** privacy@zeotap.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** zeotap.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted`
-- Note: 2026-11-16 CHASED in-thread: over 75 days with no reply to the August/September request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the address published in the privacy policy had never been written to; the request was sent there, in the same thread.
+- Earlier: 2026-11-16 CHASED in-thread: over 75 days with no reply to the August/September request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Minimised letter, GDPR-FRAMED. Zeotap GmbH is established in Germany, so the request leads on Art 17 (erasure), Art 15 (recipients + source), and Art 21(2)-(3) objection to direct-marketing processing, which is absolute and needs no balancing. Art 12(3) one-month deadline cited. CCPA/CPRA offered in the alternative for any US entity or affiliate, with the ask that they apply whichever gives the fuller result AND say which they applied. Data-minimisation framed under Art 5(1)(c) rather than as a preference. Notes that a hashed email is personal data under GDPR where it can be linked back -- which inside a resolution graph is exactly its purpose. Recital 64 cited against an ID-document demand. Also flags that the CA registration appears for 2024 only: lapsing changes a reporting obligation, it is not a statement that they stopped holding the data (SF 204).
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `team.legal@zeotap.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **Email `privacy@zeotap.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 

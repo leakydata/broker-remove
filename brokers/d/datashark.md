@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-19)
-- Note: 2026-12-19: [named individual] replied same-day, substantively: "We
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-24: found in a mailbox audit. They answered on 2026-12-18 that they will check their databases and move anything found to their opt-out file.
+- Earlier: 2026-12-19: [named individual] replied same-day, substantively: "We
   will check our databases for any of your information and it will be
   transferred to the opt-out file to prevent further import. As an aside, we
   have not received any data from [STATE] in probably 30 years." A

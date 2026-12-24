@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to compliance@commonroom.io,
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: opt-out form sent once for each current email address; the page confirmed each one.
+- Earlier: Sent statutory deletion/opt-out letter to compliance@commonroom.io,
   2026-12-18. Zendesk auto-ack same day (ticket #23260), then a substantive
   reply 2026-12-19 directing the request to a web form: "To request data
   removal or opt out of the sale of your personal information, please
