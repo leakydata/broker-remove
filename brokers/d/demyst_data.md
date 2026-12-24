@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- The web form requires a birth date and asks for two forms of identification. Use email instead.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

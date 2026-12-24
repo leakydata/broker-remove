@@ -1,7 +1,8 @@
 # Quad
 
+- **Opt-out:** https://privacyportal.onetrust.com/webform/9bbdeb31-9ca4-4397-b421-b165438ad177/1ca01042-21a7-4307-8b42-a6c7439c9685
 - **Email:** Compliancedept@quad.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** quad.com
 - **Priority: 2.**
 
@@ -13,11 +14,17 @@
 
 ## Steps
 
-1. Write to `Compliancedept@quad.com` (Microsoft 365, delivers).
-2. Ask which hat they are wearing, then ask for the suppression only a production
-   business can give.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open the form** linked above and choose your state. Every state is listed.
+2. **Enter your name, email and postal address.** The address is what a mailing-list record is filed under.
+3. **Type the picture code** and submit.
+4. **Write to `Compliancedept@quad.com` and `databroker@quad.com` as well.** Ask which hat they are wearing, then ask for the suppression only a production business can give (see below).
 
 ## Gotchas
+
+- Attaching a document is optional. Do not send an ID.
+- The form is an opt-out of sale and sharing. Ask for deletion at `databroker@quad.com`.
 
 **The two halves of this business need different requests.** A direct-mail
 printer holds a mailing file because a client handed it over — that is processor
@@ -46,7 +53,7 @@ still usable and still licensable.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+A receipt comes by email from the request system.
 
 ## Who they are, and how to reach them
 

@@ -23,6 +23,8 @@
 
 - They say this form is the only route they honour, and that they match on exact name and address.
 
+- The `dnm@` address (do-not-mail) is a strong signal this is a purpose-built suppression channel rather than a generic inbox — a good address to record as `email_verified_by: privacy_policy` once a reply confirms it's live.
+
 ## Verification
 
 No receipt is described on the page. Watch whether the mail stops.

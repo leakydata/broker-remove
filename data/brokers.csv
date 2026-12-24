@@ -99,7 +99,7 @@ zabasearch,ZabaSearch,zabasearch.com,3,web_form,https://www.zabasearch.com/block
 33across,33across,33across.com,2,web_form,https://udp.33across.com/udp_opt_out,privacy@33across.com,delivered,brokers/0-9/33across.md
 360_media_direct,360 Media Direct,360mediadirect.com,2,email,,privacy@360mediadirect.com,delivered,brokers/0-9/360_media_direct.md
 360_media_direct_bperx_adsmith_subco_clicknread_wrss,360 Media Direct; bPerx; AdSmith; Subco; ClicknRead; WRSS,www360mediadirect.com,2,email,,privacy@360mediadirect.com,filed,brokers/0-9/360_media_direct_bperx_adsmith_subco_clicknread_wrss.md
-365datasolutions,"365DataSolutions, LLC",365datasolutions.com,2,email,https://365datasolutions.com/privacy,srusso@365datasolutions.com,published,brokers/0-9/365datasolutions.md
+365datasolutions,"365DataSolutions, LLC",365datasolutions.com,2,email,https://365datasolutions.com/privacy,support@365datasolutions.com,published,brokers/0-9/365datasolutions.md
 411_com,411 Com,411.com,2,web_form,https://www.whitepages.com/suppression-requests,privacyrequest@whitepages.com,delivered,brokers/0-9/411_com.md
 4c_insights,4C Insights,mediaocean.com,2,email,,ccpa@mediaocean.com,filed,brokers/0-9/4c_insights.md
 4eyes_ai_4_eyes_ai,"4Eyes.ai, 4-Eyes.ai",4-eyes.ai,2,email,,support@delivr.ai,none,brokers/0-9/4eyes_ai_4_eyes_ai.md
@@ -149,7 +149,7 @@ alesco_data,Alesco Data,alescodata.com,2,email,,legal@alescodata.com,filed,broke
 alikeaudience,AlikeAudience,alikeaudience.com,2,email,,privacy@alikeaudience.com,filed,brokers/a/alikeaudience.md
 all_biz,All Biz,allbiz.com,2,web_form,https://www.allbiz.com/removal,webmaster@allbiz.com,none,brokers/a/all_biz.md
 all_global_resources,"All Global Resources, LLC",agrgroupinc.com,2,email,,info@agrgroupinc.com,none,brokers/a/all_global_resources.md
-all_web_leads,"All Web Leads, Inc",allwebleads.com,2,email,,onlineops@allwebleads.com,filed,brokers/a/all_web_leads.md
+all_web_leads,"All Web Leads, Inc",allwebleads.com,2,web_form_captcha,https://dnc.allwebleads.com/Unsubscribe,onlineops@allwebleads.com,filed,brokers/a/all_web_leads.md
 alliant,Alliant,alliantdata.com,2,web_form,https://privacyportal-cdn.onetrust.com/dsarwebform/591ac1c1-3a1e-496f-9e43-ff4afb5fef85/2b52262e-8ada-4725-b86e-e4b960336f96.html,compliance@alliantdata.com,delivered,brokers/a/alliant.md
 alliant_cooperative_data_solutions,Alliant Cooperative Data Solutions LLC,alliantinsight.com,2,email,,compliance@alliantdata.com,filed,brokers/a/alliant_cooperative_data_solutions.md
 allpeople,Allpeople,allpeople.com,2,web_form,https://allpeople.com/removal,webmaster@allpeople.com,delivered,brokers/a/allpeople.md
@@ -418,7 +418,7 @@ digital_media_solutions,Digital Media Solutions,dmsgroup.com,2,web_form,https://
 digital_segment,"Digital Segment, LLC",digitalsegment.com,2,email,,info@digitalsegment.com,filed,brokers/d/digital_segment.md
 digital_viking_media,Digital Viking Media Inc,digitalvikingmedia.com,2,email,,privacy@digitalvikingmedia.com,filed,brokers/d/digital_viking_media.md
 diligent,Diligent Corporation,diligent.com,2,email,,privacy@diligent.com,filed,brokers/d/diligent.md
-direct_marketing_solutions,"Direct Marketing Solutions, Inc.",teamdms.com,2,email,,dataanalytics@teamdms.com,filed,brokers/d/direct_marketing_solutions.md
+direct_marketing_solutions,"Direct Marketing Solutions, Inc.",teamdms.com,2,email,,optout@teamdms.com,published,brokers/d/direct_marketing_solutions.md
 disco_network,Disco Network,disconetwork.com,2,email,,privacy@disconetwork.com,filed,brokers/d/disco_network.md
 displaylogix,DisplayLogix LLC,display-logix.com,2,email,,brandon@display-logix.com,published,brokers/d/displaylogix.md
 disqus,Disqus,disqus.com,2,web_form_captcha,https://privacyportal-cdn.onetrust.com/dsarwebform/bc2d3301-11a5-4de5-b15e-ce796187a352/9a049fa1-37af-4598-a87a-d0df2e2d904b.html,privacy@disqus.com,filed,brokers/d/disqus.md
@@ -506,7 +506,7 @@ forager_ai,"Forager.ai, LLC",forager.ai,2,email,,privacy@forager.ai,filed,broker
 forddirect,Forddirect,forddirect.com,2,email,,dprivacy@forddirect.com,published,brokers/f/forddirect.md
 forewarn,"FOREWARN, LLC",forewarn.com,2,email,,statebasedprivacy@forewarn.com,filed,brokers/f/forewarn.md
 forian,"Forian Holdings, LLC",forian.com,2,web_form_captcha,https://privacy.forian.com,dan.pagliarello@forian.com,published,brokers/f/forian.md
-formerly_fullcontact,"formerly FullContact, Inc.",fideo.ai,2,email,,dpo@fideo.ai,filed,brokers/f/formerly_fullcontact.md
+formerly_fullcontact,"formerly FullContact, Inc.",fideo.ai,2,web_form,https://app.fideo.ai/your-privacy-choices/,dpo@fideo.ai,filed,brokers/f/formerly_fullcontact.md
 foundry,Foundry,foundryco.com,2,email,,dataprotection@foundryco.com,published,brokers/f/foundry.md
 four_corner_media,Four Corner Media Corp,fourcornerhome.com,2,email,,john@fourcornerhome.com,filed,brokers/f/four_corner_media.md
 fourleaf,Fourleaf,fourleafdata.com,2,email,,privacy@fourleafdata.com,published,brokers/f/fourleaf.md
@@ -799,7 +799,7 @@ narvar,"Narvar, Inc",corp.narvar.com,2,web_form,https://narvar.my.onetrust.com/w
 national_opinion_institute,"National Opinion Institute, LLC",nationalopinioninstitute.com,2,email,,privacy@nationalopinioninstitute.com,filed,brokers/n/national_opinion_institute.md
 national_public_data,National Public Data,nationalpublicdata.com,2,web_form,https://nationalpublicdata.com/optout.html,sales@nationalpublicdata.com,filed,brokers/n/national_public_data.md
 nativo,"Nativo, Inc.",nativo.com,2,email,,privacy@nativo.com,filed,brokers/n/nativo.md
-nc_solutions,Nc Solutions,ncsolutions.com,2,email,,ncs.privacy@ncsolutions.com,none,brokers/n/nc_solutions.md
+nc_solutions,Nc Solutions,ncsolutions.com,2,email,,privacy@circana.com,none,brokers/n/nc_solutions.md
 near_north_america,Near North America Inc.,near.com,2,email,,privacy@near.com,filed,brokers/n/near_north_america.md
 near_pte,NEAR PTE LTD,near.co,2,email,,privacy@near.co,filed,brokers/n/near_pte.md
 nebraska_arrests,Nebraska Arrests,nebraskaarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/n/nebraska_arrests.md
@@ -870,7 +870,7 @@ online_advertising_network_sp_z_o_o,Online Advertising Network sp. z o.o.,oan.pl
 online_media,ONLINE MEDIA GROUP INC.,omginc.xyz,2,email,,privacy@omginc.xyz,filed,brokers/o/online_media.md
 onpoint_data_strategy,OnPoint Data Strategy,onpointdatastrategy.com,2,web_form,https://onpointdatastrategy.com/opt-out/,jrkennelly@onpointdatastrategy.com,filed,brokers/o/onpoint_data_strategy.md
 onspot_data,OnSpot Data,onspotdata.com,2,email,,privacy@onspotdata.com,published,brokers/o/onspot_data.md
-openap,OpenAP,openap.tv,2,email,https://submit-irm.trustarc.com/services/validation/bddb9bc3-0795-4b74-aa72-d91dbe0979df,privacy@openap.tv,published,brokers/o/openap.md
+openap,OpenAP,openap.tv,2,web_form,https://submit-irm.trustarc.com/services/validation/bddb9bc3-0795-4b74-aa72-d91dbe0979df,privacy@openap.tv,published,brokers/o/openap.md
 openpeoplesearch,Openpeoplesearch,openpeoplesearch.com,2,web_form,https://www.openpeoplesearch.com/Consumer,,none,brokers/o/openpeoplesearch.md
 openpublicrecords,Openpublicrecords,open-public-records.com,2,web_form,https://www.open-public-records.com/records_removal.htm,,none,brokers/o/openpublicrecords.md
 opensend,Opensend,opensend.com,2,email,,privacy@opensend.com,filed,brokers/o/opensend.md
@@ -971,7 +971,7 @@ publicrecords_us,Publicrecords Us,publicrecords.us,2,web_form,https://dashboard.
 publicsearcher,Publicsearcher,publicsearcher.com,2,web_form,https://www.publicsearcher.com/api/helper/optOutLight/search,support@publicsearcher.com,none,brokers/p/publicsearcher.md
 purecars,PureCars,purecars.com,2,web_form,https://your-privacy-rights.purecars.com/,,none,brokers/p/purecars.md
 pwc,Pwc,pwc.com,2,email,,US_Privacy_Office@pwc.com,none,brokers/p/pwc.md
-quad,Quad,quad.com,2,email,,databroker@quad.com,filed,brokers/q/quad.md
+quad,Quad,quad.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/9bbdeb31-9ca4-4397-b421-b165438ad177/1ca01042-21a7-4307-8b42-a6c7439c9685,databroker@quad.com,filed,brokers/q/quad.md
 quadrant_global_pte,Quadrant Global Pte. Ltd.,quadrant.io,2,email,,privacy@quadrant.io,filed,brokers/q/quadrant_global_pte.md
 qualcomm,Qualcomm,qualcomm.com,2,email,,privacy@qualcomm.com,none,brokers/q/qualcomm.md
 qualfon,Qualfon,qualfon.com,2,web_form,https://ccpa.qualfon.com/deletionrequest,consumerprivacy@qualfon.com,published,brokers/q/qualfon.md

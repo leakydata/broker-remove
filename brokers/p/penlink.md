@@ -27,6 +27,8 @@
 - The form on their "Your Privacy Choices" page may not load. The Privacy Request Center link at the top of that page works.
 - Rejecting cookies on their site is a separate opt-out and does not touch the data they sell.
 
+- **Keep the request to data held for sale as a registered broker.** Questions about how the business works get a pointer to the state registry and nothing else.
+
 ## Verification
 
 Wait for a message that says the request is complete, not only that it was received.

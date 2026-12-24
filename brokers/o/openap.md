@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://submit-irm.trustarc.com/services/validation/bddb9bc3-0795-4b74-aa72-d91dbe0979df
 - **Email:** privacy@openap.tv (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** openap.tv
 - **Priority: 2.**
 
@@ -13,18 +13,17 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open the form** linked above and enter your name, email, state and ZIP code. Every state is listed.
+2. **Choose "Delete My Information".** The form takes one request type at a time.
+3. **Read the confirmation,** tick it if it is true, and submit.
+4. **Submit again** with "Do not Sell or Share My Personal Information".
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- They treat a correction request as a deletion.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They may write to the address you gave to verify the request.

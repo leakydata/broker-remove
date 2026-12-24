@@ -1,6 +1,6 @@
 # Nc Solutions
 
-- **Email:** ncs.privacy@ncsolutions.com — **unverified, may bounce**
+- **Email:** privacy@circana.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** ncsolutions.com
 - **Priority: 2.**
@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- Circana bought NCSolutions in June 2025 and the old site and forms now redirect to circana.com. Write to `privacy@circana.com`. Its search covers the companies it acquired.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

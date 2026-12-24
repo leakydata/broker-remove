@@ -26,6 +26,8 @@
 - They say they are a reseller and do not store consumer data, so the do-not-sell choice is the useful one.
 - MailingLists.com and Infinite Media Concepts share this form.
 
+- No dedicated privacy/CCPA contact is published anywhere findable on the site as of 2026-08-30 — only a marketing-list unsubscribe address. If a reply never comes, the next step is checking the site footer for a "Do Not Sell" or CCPA-specific link before assuming the company ignores requests outright.
+
 ## Verification
 
 They say requests are reviewed and answered within the legal timeframe.

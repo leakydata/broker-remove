@@ -1,6 +1,6 @@
 # Direct Marketing Solutions, Inc.
 
-- **Email:** dataanalytics@teamdms.com — verified against CA data broker registry
+- **Email:** optout@teamdms.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** teamdms.com
 - **Priority: 2.**
@@ -13,11 +13,16 @@
 
 ## Steps
 
-1. Email `[named individual]@teamdms.com` directly. This is a CA-registered data broker
-   with its own registry entry — do not confuse it with the unrelated company
-   "Data Direct Marketing" (datadirectmarketing.com), see Gotchas below.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Email `optout@teamdms.com`** with your full name, full postal address, email address and phone number. They ask for all four.
+2. **Ask for deletion** of the data file as well as the opt-out.
+3. **Or use the form at https://teamdms.com/optout.** It takes address, phone and email as three separate opt-outs.
 
 ## Gotchas
+
+- On 2026-12-23 the form failed with "Email delivery settings are incomplete". Check for a success message, and use email if you see that error.
+- `datanalytics@teamdms.com` bounces.
 
 **This company was mistakenly treated as an alias of a different, unrelated
 broker for two sends before anyone actually wrote to it correctly.** A prior
@@ -45,7 +50,7 @@ entry before assuming it's a fallback for something else.
 
 ## Verification
 
-No public listing. Awaiting reply as of 2026-08-24.
+They say two weeks, with a confirmation to a valid email address.
 
 ## Who they are, and how to reach them
 
