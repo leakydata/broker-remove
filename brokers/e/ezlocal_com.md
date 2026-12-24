@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched the directory by name and town; it returned only other businesses. The emailed request is still unanswered.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 
@@ -23,13 +24,9 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The removal form needs the address of the listing, so search first: enter the name under "What" and the town under "Where".
+- **It always returns something.** When nothing matches, it lists other businesses in the same town that share a word. Read the names.
+- Search old towns and any business name you ever registered.
 
 ## Verification
 

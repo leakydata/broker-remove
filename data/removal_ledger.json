@@ -1084,6 +1084,11 @@
     "changed": "2026-08-17",
     "via": "web"
   },
+  "brownbook": {
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
+  },
   "buildertrend": {
     "status": "submitted",
     "changed": "2026-10-09",
@@ -2607,9 +2612,9 @@
     "via": null
   },
   "ezlocal_com": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "facteus": {
     "status": "submitted",
@@ -6502,7 +6507,7 @@
   "revoptimal": {
     "status": "confirmed",
     "changed": "2026-09-02",
-    "via": "email"
+    "via": "reply"
   },
   "rhetorik": {
     "status": "confirmed",

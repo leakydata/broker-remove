@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-23: Find a Grave restricted its one match the same day. Restricting is not deletion, so deletion has to be asked for in words. Ancestry's own index entries are still open.
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: it found 11 possible records and asked which are right. Checked each by record number: five are, one is probable and was left for it to check on birth date and address, five belong to other people with other middle names. Its search only returns records that carry a birth year, so the others sent on 12-23 were listed again.
+- Earlier: 2026-12-23: Find a Grave restricted its one match the same day. Restricting is not deletion, so deletion has to be asked for in words. Ancestry's own index entries are still open.
 
 ## Steps
 
@@ -37,6 +38,8 @@
   a support form, and nobody reads the request.
 - **If you have an account, say what should happen to it.** Deleting an account also
   removes trees and DNA results, and that cannot be undone.
+- **They may send back a list and ask which records are yours.** Answer by record number (the figures after `collections/` and `records/` in the address). Say which are yours, which are not, and which you cannot tell because the site hides the details.
+- **Their own search can miss records.** If it filters on birth year, it leaves out entries with no birth year. Repeat the links you sent.
 - **Archives.com needs its own form.** See `archives_com.md`.
 - They ask for a government ID only to report on or delete an Archives account. Removing
   records does not need one.

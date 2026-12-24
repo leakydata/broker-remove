@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Best-behaved reply in the project so far: they echoed back the exact query they will act on, which is what makes an audit possible at all. Auditing it found a real defect. They split the identifiers into two blocks - 'State: [STATE]' carrying ONE phone number, and '[PERSONAL]' carrying the other eleven - which is a parsing artifact, not anything the letter said. Nearly all twelve numbers are [PERSONAL], both [STATE] area codes; only one is a [PERSONAL]. If redaction is applied per block, eleven numbers would go unremoved from any [STATE]-associated record. Replied asking them to drop the state qualifier and act on the numbers themselves, and noting that no address or email from the letter appears in their summary at all. Also queried 'redacted from our website', which is display-layer language - deleted from the index, or hidden from the page while still held and still supplied. They ask the consumer to verify after 5 days.
+- Current: `confirmed` (updated 2026-12-24)
+- Note: 2026-12-24: it confirms in writing that the information was removed from its website, on the details supplied. It does not say whether the record is deleted or only hidden, and its search shows a human check here, so not seen by us.
+- Earlier: Best-behaved reply in the project so far: they echoed back the exact query they will act on, which is what makes an audit possible at all. Auditing it found a real defect. They split the identifiers into two blocks - 'State: [STATE]' carrying ONE phone number, and '[PERSONAL]' carrying the other eleven - which is a parsing artifact, not anything the letter said. Nearly all twelve numbers are [PERSONAL], both [STATE] area codes; only one is a [PERSONAL]. If redaction is applied per block, eleven numbers would go unremoved from any [STATE]-associated record. Replied asking them to drop the state qualifier and act on the numbers themselves, and noting that no address or email from the letter appears in their summary at all. Also queried 'redacted from our website', which is display-layer language - deleted from the index, or hidden from the page while still held and still supplied. They ask the consumer to verify after 5 days.
 
 ## Steps
 

@@ -42169,3 +42169,18 @@ sent to a different mailbox, the brand's own, found on its website. The parent s
   a form that names the brand, is a good reason. A matching address is not.
 - **A promise from a sales desk to "take it up" with the parent is not a request.**
   Write to the parent's own privacy office as well.
+
+## §651 — "Results Found 0" was printed before the search had run
+
+A directory's results page said "Results Found 0" in plain text. Lower down, where
+the results belong, sat an unticked robot check. The count was only the page's
+starting value: no search had been made yet. Read quickly, or read as text by a
+script, the page looks like a clean nil result.
+
+- **Look at the page, not only its text.** A check box is a picture and may not
+  appear in the extracted text at all.
+- **Prove the search works before believing a zero.** Search for a business that is
+  certain to be listed. If that also gives zero, the search is not running.
+- **Record it as blocked, not as `not_found`,** and leave the check to the person.
+- The opposite also happens: a directory that never says "nothing found" and fills
+  the page with near matches. Read the names before treating it as a hit.

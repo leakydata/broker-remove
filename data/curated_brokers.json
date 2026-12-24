@@ -30340,6 +30340,18 @@
       "email_to": "support@showmelocal.com",
       "email_verified": false,
       "email_verified_by": "privacy_policy"
+    },
+    {
+      "id": "brownbook",
+      "name": "Brownbook",
+      "domain": "brownbook.net",
+      "priority": 1,
+      "method": "web_form_captcha",
+      "optout_url": "https://www.brownbook.net/contact",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "Business directory. Removal is asked for with the \"report\" option on the listing itself; the contact form is the fallback. Search results are hidden behind a robot check."
     }
   ],
   "count": 1517
