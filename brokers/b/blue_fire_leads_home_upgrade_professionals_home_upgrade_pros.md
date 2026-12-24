@@ -1,7 +1,8 @@
 # Blue Fire Leads; Home Upgrade Professionals; Home Upgrade Pros; Stratos Media; Verified Solar; Solar Partnr; Home Heroes
 
+- **Opt-out:** https://datarights.bluefireleads.com/
 - **Email:** dev@bluefireleads.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** bluefireleads.com
 - **Priority: 2.**
 
@@ -15,23 +16,19 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `[named individual]@bluefireleads.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open https://datarights.bluefireleads.com/** and choose "Right to Delete".
+2. **Enter your name, address, phone and email.**
+3. **Read the attestation,** tick the box if it is true, and submit.
+4. **Submit again** with "Opt-Out of Sale and Use".
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The introduction speaks of states with privacy laws, but the list offers every state.
+- The box attests that the details are yours and that you live in the state you chose.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page does not state a timeframe. Ask by email if you hear nothing in 45 days.
 
 ## Who they are, and how to reach them
 

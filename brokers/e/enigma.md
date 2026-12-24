@@ -1,7 +1,8 @@
 # Enigma
 
+- **Opt-out:** https://www.enigma.com/legal/do-not-sell
 - **Email:** privacy@enigma.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** enigma.com
 - **Priority: 2.**
 
@@ -12,13 +13,13 @@
 
 ## Steps
 
-1. Email `privacy@enigma.com`.
-2. Pre-empt the business-data deflection in the letter itself — see below.
-3. Ask specifically whether personal identifiers appear as owner, officer or
-   contact details on a business record.
-4. Ask for **modelled attributes** — revenue, transaction volume, card activity,
-   risk and stability scores — not only the identifying fields.
-5. If they decline, ask for the refusal in writing.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://www.enigma.com/legal/do-not-sell** and submit the form.
+2. **Email `privacy@enigma.com`** for deletion, and deal with the business-data argument in the letter itself (see below).
+3. **Ask whether your details appear as owner, officer or contact** on a business record.
+4. **Ask for modelled attributes** too: revenue, transaction volume, card activity, risk and stability scores.
+5. **If they decline, ask for the refusal in writing.**
 
 ## Gotchas
 

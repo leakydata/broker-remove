@@ -1040,9 +1040,9 @@
     "via": "email"
   },
   "bridg": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "bright_data": {
     "status": "not_found",
@@ -1090,9 +1090,9 @@
     "via": null
   },
   "bulldog_media": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "bumper": {
     "status": "not_found",
@@ -1282,9 +1282,9 @@
     "via": "email"
   },
   "cb_insights": {
-    "status": "submitted",
-    "changed": "2026-12-22",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "cdk": {
     "status": "submitted",
@@ -1826,9 +1826,9 @@
     "via": "email"
   },
   "customers_ai": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "cybba": {
     "status": "acknowledged",
@@ -1980,9 +1980,9 @@
     "via": "reply"
   },
   "datapartners": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "datarade": {
     "status": "not_found",
@@ -2436,7 +2436,7 @@
   "enigma": {
     "status": "submitted",
     "changed": "2026-08-18",
-    "via": "reply"
+    "via": "web"
   },
   "eniro_ab": {
     "status": "manual_required",
@@ -2602,9 +2602,9 @@
     "via": "email"
   },
   "family_me": {
-    "status": "submitted",
-    "changed": "2026-08-27",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "familyrelatives": {
     "status": "unreachable",
@@ -2885,9 +2885,9 @@
     "via": "reply"
   },
   "forian": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "formerly_fullcontact": {
     "status": "submitted",
@@ -2940,9 +2940,9 @@
     "via": "email"
   },
   "freepeopledirectory": {
-    "status": "submitted",
-    "changed": "2026-08-27",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "freepeoplesearch": {
     "status": "confirmed",
@@ -3329,9 +3329,9 @@
     "via": "email"
   },
   "hightouch": {
-    "status": "submitted",
-    "changed": "2026-08-27",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "hireez": {
     "status": "confirmed",
@@ -3637,9 +3637,9 @@
     "via": "web"
   },
   "inmarket": {
-    "status": "submitted",
-    "changed": "2026-08-28",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "inmatessearcher": {
     "status": "confirmed",
@@ -3719,9 +3719,9 @@
     "via": "reply"
   },
   "intentsify": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "internet_brands": {
     "status": "replied",
@@ -4402,7 +4402,7 @@
   "marketforce": {
     "status": "submitted",
     "changed": "2026-08-19",
-    "via": "reply"
+    "via": "web"
   },
   "marketing_architects": {
     "status": "replied",
@@ -5690,9 +5690,9 @@
     "via": "web"
   },
   "peoplewin": {
-    "status": "submitted",
-    "changed": "2026-08-27",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "perf_labs_inc_d_b_a_interseller": {
     "status": "acknowledged",
@@ -6500,9 +6500,9 @@
     "via": "reply"
   },
   "rich_media": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "ripple_effect_strategies": {
     "status": "confirmed",
@@ -7920,9 +7920,9 @@
     "via": "reply"
   },
   "vector": {
-    "status": "submitted",
-    "changed": "2026-08-31",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "veeva_systems": {
     "status": "submitted",

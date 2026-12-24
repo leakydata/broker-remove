@@ -1,8 +1,8 @@
 # Forian Holdings, LLC
 
-- **Opt-out:** https://forian.com/privacy-notice/
+- **Opt-out:** https://privacy.forian.com
 - **Email:** [named individual]@forian.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** forian.com
 - **Priority: 2.**
 
@@ -13,20 +13,20 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://privacy.forian.com** and choose your country and state.
+2. **Start a Deletion Request.** Enter your name and email address.
+3. **Choose your relationship.** "Other" fits someone who was never a customer.
+4. **Use the comment box** for your postal address, a request to opt out of sale and sharing, and a request for a suppression entry.
+5. **Press Review Request,** tick the human check, then submit.
+6. **Click the link in the email that follows** within 7 days. The request does not start until you do.
 
 ## Gotchas
 
-- health-adjacent categorization letter sent per _CATEGORY_VARIANTS.md (Forian is a healthcare/life-sciences data company; asked which of five categories applies and pre-empted the HIPAA deflection).
-
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The human check appears only on the review page, after everything is filled in.
+- They work with health data and may say it is de-identified. Ask them to exclude records that match your details.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page says the request will be processed once the email address is verified. Wait for a second message that says it is complete.

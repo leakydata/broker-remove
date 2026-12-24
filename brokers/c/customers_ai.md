@@ -1,7 +1,8 @@
 # Customers.ai
 
+- **Opt-out:** https://app.mobilemonkey.com/opt-out
 - **Email:** [named individual]@customers.ai (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** customers.ai
 - **Priority: 2.**
 
@@ -12,18 +13,17 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://app.mobilemonkey.com/opt-out** and enter your email address and ZIP code.
+2. **Leave the authorized-agent box empty** if the request is your own.
+3. **Tick the human check** and press Opt-Out.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The form is on the company's older domain, mobilemonkey.com.
+- It is an opt-out from tracking and processing. Ask for deletion by email.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+No timeframe is given on the page.
