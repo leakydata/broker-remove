@@ -1,6 +1,6 @@
 # SenioROI, LLC
 
-- **Email:** [named individual]@senioroi.com (verified)
+- **Email:** privacy@senioroi.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** senioroi.com
 - **Priority: 2.**
@@ -17,6 +17,7 @@
 
 ## Gotchas
 
+- The web form at https://senioroi.com/privacy-request/ has a declaration to tick. Email to the privacy address needs none and is answered with a ticket at once.
 Lead-gen/locator-style company. Letter asked them to identify any purchaser the record was sold/delivered to and pass the deletion request downstream, since removing their own copy does nothing about copies already delivered.
 
 <!-- Fill in from their reply. Recurring things worth capturing:

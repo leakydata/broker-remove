@@ -1,7 +1,8 @@
 # Acronymix LLC
 
+- **Opt-out:** https://acronymix.com/privacy-request
 - **Email:** privacy@acronymix.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** acronymix.com
 - **Priority: 2.**
 
@@ -13,24 +14,21 @@
 
 ## Steps
 
-1. Email `privacy@acronymix.com` with the standard statutory deletion/opt-out
-   letter, asking for hashed-email search and coverage of device/advertising
-   IDs and modelled attributes in case matching is identifier-based.
-2. No reply yet as of 2026-08-22 (sent same day). Awaiting response.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://acronymix.com/privacy-request** and choose deletion and opt-out. Both fit in one request.
+2. **Enter your name, email and postal address.**
+3. **Leave the birth date and Social Security fields empty.** They are optional.
+4. **Submit.**
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Any state is accepted.
+- Never enter a Social Security number, whole or part.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page says "Privacy request received".
 
 ## Who they are, and how to reach them
 

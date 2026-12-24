@@ -852,9 +852,9 @@
     "via": "email"
   },
   "bb_direct": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "bdex": {
     "status": "confirmed",
@@ -1899,7 +1899,7 @@
   "data_to_win": {
     "status": "submitted",
     "changed": "2026-12-18",
-    "via": "email"
+    "via": "web"
   },
   "data_trust": {
     "status": "submitted",
@@ -3281,7 +3281,7 @@
   "healthcare_com": {
     "status": "submitted",
     "changed": "2026-08-31",
-    "via": "email"
+    "via": "web"
   },
   "healthline_media": {
     "status": "acknowledged",
@@ -3376,9 +3376,9 @@
     "supplemented": true
   },
   "homeowner_marketing_services": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "homes_com": {
     "status": "covered_by_sibling",
@@ -3571,9 +3571,9 @@
     "via": "email"
   },
   "infinite_media_concepts": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "infobel": {
     "status": "captcha_blocked",
@@ -4082,7 +4082,7 @@
   "leadzod": {
     "status": "submitted",
     "changed": "2026-08-18",
-    "via": "reply"
+    "via": "web"
   },
   "learnmore": {
     "status": "confirmed",
@@ -4146,9 +4146,9 @@
     "via": "reply"
   },
   "liftengine": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "manual_required",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "lightbox_parent_l_p": {
     "status": "submitted",
@@ -4360,9 +4360,9 @@
     "via": "reply"
   },
   "mailinglists_com": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "maine_arrests": {
     "status": "covered_by_sibling",
@@ -5330,7 +5330,7 @@
   "onpoint_data_strategy": {
     "status": "submitted",
     "changed": "2026-08-29",
-    "via": "reply"
+    "via": "web"
   },
   "onspot_data": {
     "status": "acknowledged",
@@ -5565,9 +5565,9 @@
     "via": "web"
   },
   "penlink": {
-    "status": "replied",
-    "changed": "2026-09-16",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "pennsylvania_arrests": {
     "status": "covered_by_sibling",
@@ -6801,9 +6801,9 @@
     "via": "reply"
   },
   "senioroi": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": null
+    "status": "acknowledged",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "sentilink": {
     "status": "acknowledged",
@@ -7108,9 +7108,9 @@
     "via": "email"
   },
   "stackadapt": {
-    "status": "replied",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "submitted",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "stageresearch": {
     "status": "not_found",
@@ -7170,7 +7170,7 @@
   "statsocial": {
     "status": "submitted",
     "changed": "2026-08-30",
-    "via": "email"
+    "via": "web"
   },
   "step2success_marketing": {
     "status": "submitted",
@@ -7599,9 +7599,9 @@
     "via": "email"
   },
   "traded_media": {
-    "status": "submitted",
-    "changed": "2026-09-01",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "transcend": {
     "status": "submitted",

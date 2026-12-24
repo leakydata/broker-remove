@@ -1,7 +1,8 @@
 # LiftEngine
 
+- **Opt-out:** https://www.liftbasedata.com/your-privacy-choices/
 - **Email:** dataprivacy@liftbasedata.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** liftbasedata.com
 - **Priority: 2.**
 
@@ -13,15 +14,20 @@
 
 ## Steps
 
-Emailed dataprivacy@liftbasedata.com. B2B contact/sales-enrichment variant: personal-email search likely returns nothing on the wrong keys -- asked them to search phone numbers and name variants instead and name which customers received a copy.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://www.liftbasedata.com/your-privacy-choices/** and answer Yes to deletion and to opt-out.
+2. **Enter your name, email, postal address and birth date.** All are required.
+3. **Read the declaration,** tick it if it is true, and submit.
 
 ## Gotchas
 
-No reply yet -- nothing to report.
+- The declaration is made under penalty of perjury, so the person the data is about has to tick it.
+- The security check expires if the page sits open. Reload if Submit fails.
 
 ## Verification
 
-No reply yet.
+The page confirms the submission. Ask by email for the outcome.
 
 ## Who they are, and how to reach them
 

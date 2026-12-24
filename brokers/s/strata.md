@@ -1,6 +1,6 @@
 # Strata
 
-- **Email:** operations@gostrata.com — verified against their own published page
+- **Email:** dataprivacy@gostrata.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** gostrata.com
 - **Priority: 2.**
@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- The web form on their privacy page does not load. The page gives `dataprivacy@gostrata.com`.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

@@ -22,6 +22,7 @@
 
 ## Gotchas
 
+- The request portal linked from the "Do Not Sell My Information" page detects your state and shows no form for states without a privacy law. Write to `privacy.grata@grata.com` instead; `hello@grata.com` is not monitored.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

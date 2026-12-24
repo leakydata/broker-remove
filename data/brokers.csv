@@ -114,7 +114,7 @@ accurate_append,Accurate Append Inc.,accurateappend.com,2,web_form,https://clien
 ace_agents,Ace Agents,aceagents.ai,2,web_form,https://www.aceagents.ai/privacy-policy,admin@academixdirect.com,filed,brokers/a/ace_agents.md
 ach_address_clearing_house,Ach Address Clearing House,achcoop.com,2,web_form,https://www.achcoop.com/do-not-sell-my-personal-info,privacy@achcoop.com,delivered,brokers/a/ach_address_clearing_house.md
 acquire_media_u_s,"Acquire Media U.S., LLC",newsedge.com,2,email,,newsedgesupport@moodys.com,filed,brokers/a/acquire_media_u_s.md
-acronymix,Acronymix LLC,acronymix.com,2,email,,privacy@acronymix.com,filed,brokers/a/acronymix.md
+acronymix,Acronymix LLC,acronymix.com,2,web_form,https://acronymix.com/privacy-request,privacy@acronymix.com,filed,brokers/a/acronymix.md
 activimpact,ActivImpact,activimpact.ai,2,email,,privacy@activimpact.ai,filed,brokers/a/activimpact.md
 acuant,"Acuant, Inc.",acuant.com,2,email,,compliance@gbgplc.com,filed,brokers/a/acuant.md
 ad_direct,Ad Direct,addirectinc.com,2,email,,customerservice@addirectinc.com,delivered,brokers/a/ad_direct.md
@@ -216,7 +216,7 @@ background_hawk,Background Hawk,backgroundhawk.com,2,web_form,https://www.truthf
 backgroundcheckers,Backgroundcheckers,backgroundcheckers.net,2,web_form,https://www.backgroundcheckers.net/api/helper/optOutLight/search,support@backgroundcheckers.net,delivered,brokers/b/backgroundcheckers.md
 baron_app,"Baron App, Inc.",cameo.com,2,email,,safety@cameo.com,filed,brokers/b/baron_app.md
 batchleads,BatchLeads,batchleads.io,2,email,,ops@equimine.com,filed,brokers/b/batchleads.md
-bb_direct,BB Direct Inc,bbdirect.com,2,email,,melodyrongstad@bbdirect.com,filed,brokers/b/bb_direct.md
+bb_direct,BB Direct Inc,bbdirect.com,2,web_form_captcha,https://www.bbdirect.com/resources/privacy/privacy-compliance.html,melodyrongstad@bbdirect.com,filed,brokers/b/bb_direct.md
 bdex,"BDEX, LLC",bdex.com,2,email,,privacy@bdex.com,filed,brokers/b/bdex.md
 bdo,Bdo,bdo.com,2,web_form,https://form.bdo.com/,,none,brokers/b/bdo.md
 beacon_territory,Beacon Territory Group LLC,beaconterritory.com,2,web_form,https://www.beaconterritory.com/privacy-request/,privacy@beaconterritory.com,published,brokers/b/beacon_territory.md
@@ -369,7 +369,7 @@ data_delivers,Data Delivers,datadelivers.com,2,web_form,https://datadelivers.com
 data_direct_marketing,Data Direct Marketing,datadirectmarketing.com,2,email,,info@datadirectmarketing.com,none,brokers/d/data_direct_marketing.md
 data_management,Data Management LLC,data-management.com,2,email,,rcooksey@rkdgroup.com,filed,brokers/d/data_management.md
 data_marketing_solutions,"Data Marketing Solutions, Inc.",businesswatchnetwork.com,2,email,,support@bizwatchnetwork.com,filed,brokers/d/data_marketing_solutions.md
-data_to_win,Data to Win LLC,datatowin.com,2,email,https://www.datatowin.com/privacy-requests,julie@datatowin.com,published,brokers/d/data_to_win.md
+data_to_win,Data to Win LLC,datatowin.com,2,web_form,https://www.datatowin.com/privacy-requests,julie@datatowin.com,published,brokers/d/data_to_win.md
 data_trust,Data Trust,thedatatrust.com,2,web_form,https://thedatatrust.com/your-privacy-choices/,info@thedatatrust.com,none,brokers/d/data_trust.md
 datadesk,Datadesk,datadesk.io,2,email,,privacy@datadesk.io,filed,brokers/d/datadesk.md
 datadojo_cdp,DataDojo CDP Inc.,datadojo.ai,2,email,,contact@datadojo.ai,filed,brokers/d/datadojo_cdp.md
@@ -561,8 +561,8 @@ hawaiicourtrecords_us,Hawaiicourtrecords Us,hawaiicourtrecords.us,2,web_form,htt
 hd_information,"HD Information, LLC",totalverify.equifax.com,2,email,,hdi_support@hygenicsdata.com,filed,brokers/h/hd_information.md
 hd_signals,HD Signals LLC,texaslistingwatch.com,2,email,https://texaslistingwatch.com/privacy-rights,hello@texaslistingwatch.com,published,brokers/h/hd_signals.md
 health_union,"Health Union, LLC",health-union.com,2,email,,privacy@health-union.com,filed,brokers/h/health_union.md
-healthcare,"HealthCare, Inc.",healthcare.com,2,email,,privacy@healthcare.com,published,brokers/h/healthcare.md
-healthcare_com,Healthcare.com,healthcare.com,2,email,,security@healthcare.com,filed,brokers/h/healthcare_com.md
+healthcare,"HealthCare, Inc.",healthcare.com,2,web_form,https://www.healthcare.com/data-request/request-form/,privacy@healthcare.com,published,brokers/h/healthcare.md
+healthcare_com,Healthcare.com,healthcare.com,2,web_form,https://www.healthcare.com/data-request/request-form/,security@healthcare.com,filed,brokers/h/healthcare_com.md
 healthlink_dimensions,HealthLink Dimensions,healthlinkdimensions.com,2,email,,privacy@healthlinkdimensions.com,filed,brokers/h/healthlink_dimensions.md
 healthwise_data,HealthWise Data,healthwisedata.com,2,email,,privacy@healthwisedata.com,filed,brokers/h/healthwise_data.md
 heartbeat_ai,Heartbeat Ai,heartbeat.ai,2,web_form,https://heartbeat.ai/optout,contact@heartbeat.ai,none,brokers/h/heartbeat_ai.md
@@ -573,7 +573,7 @@ hightouch,Hightouch,hightouch.com,2,web_form_captcha,https://preferences.hightou
 hireez,Hireez,hireez.com,2,email,,privacy@hireez.com,none,brokers/h/hireez.md
 hivestack,Hivestack Inc.,hivestack.com,2,email,,privacy@hivestack.com,filed,brokers/h/hivestack.md
 homedata,HomeData,homedata.com,2,email,,privacy.compliance@deepsync.com,filed,brokers/h/homedata.md
-homeowner_marketing_services,Homeowner Marketing Services,homeownersmarketingservices.com,2,email,,dnm@homeownersmarketingservices.com,none,brokers/h/homeowner_marketing_services.md
+homeowner_marketing_services,Homeowner Marketing Services,homeownersmarketingservices.com,2,web_form_captcha,https://homeownersmarketingservices.com/list-removal-request-new/,dnm@homeownersmarketingservices.com,none,brokers/h/homeowner_marketing_services.md
 hubspot,"HubSpot, Inc.",hubspot.com,2,email,,privacy@hubspot.com,filed,brokers/h/hubspot.md
 hunt_club,Hunt Club Inc.,huntclub.com,2,email,,admin@huntclub.com,filed,brokers/h/hunt_club.md
 hybrid_theory,Hybrid Theory,hybridtheory.com,2,email,,privacy@hybridtheory.com,filed,brokers/h/hybrid_theory.md
@@ -599,7 +599,7 @@ index_exchange,Index Exchange Inc.,indexexchange.com,2,email,,privacy@indexexcha
 indiana_arrests,Indiana Arrests,indianaarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/i/indiana_arrests.md
 indianacourtrecords_us,Indianacourtrecords Us,indianacourtrecords.us,2,web_form,https://indianacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/i/indianacourtrecords_us.md
 infillion,Infillion,infillion.com,2,email,,privacy@infillion.com,filed,brokers/i/infillion.md
-infinite_media_concepts,Infinite Media Concepts Inc,mlxp.com,2,email,,sheck@mlxp.com,filed,brokers/i/infinite_media_concepts.md
+infinite_media_concepts,Infinite Media Concepts Inc,mlxp.com,2,web_form,https://41b1vr.share-na2.hsforms.com/2mF48cI-GSjaSTP9FG8gkjA,sheck@mlxp.com,filed,brokers/i/infinite_media_concepts.md
 infocore,"Infocore, Inc",infocore.com,2,email,,compliance@infocore.com,delivered,brokers/i/infocore.md
 infofree,Infofree,infofree.com,2,web_form,https://privacycompliance.biz/other-infofree/,info@infofree.com,published,brokers/i/infofree.md
 infomatics,Infomatics LLC,privatereports.com,2,email,,support@privatereports.com,filed,brokers/i/infomatics.md
@@ -678,7 +678,7 @@ leadpost,Leadpost,leadpost.com,2,web_form,https://leadpost.com/PrivacyRequest,am
 leadsherpa,LeadSherpa,propertyreach.com,2,web_form,https://www.propertyreach.com/privacy-rights,compliance@propertyreach.com,filed,brokers/l/leadsherpa.md
 leadsmarket_com,Leadsmarket Com,leadsmarket.com,2,email,,compliance@leadsmarket.com,published,brokers/l/leadsmarket_com.md
 leadspace,Leadspace,leadspace.com,2,email,,compliance_privacy@leadspace.com,published,brokers/l/leadspace.md
-leadzod,Leadzod,leadzod.com,2,email,,Privacy@leadzod.com,published,brokers/l/leadzod.md
+leadzod,Leadzod,leadzod.com,2,web_form,https://www.leadzod.com/your-privacy-choices,Privacy@leadzod.com,published,brokers/l/leadzod.md
 learnmore,"LearnMore, LLC",learnmore.com,2,email,,compliance@learnmore.com,filed,brokers/l/learnmore.md
 leidos_digital_solutions,"Leidos Digital Solutions, Inc.",intranetquorum.com,2,email,,iqdatarequest@leidos.com,filed,brokers/l/leidos_digital_solutions.md
 lemlist,lemlist,lemlist.com,2,email,,privacy@lempire.co,filed,brokers/l/lemlist.md
@@ -689,7 +689,7 @@ lg_ads_solutions,LG Ads Solutions,alphonso.tv,2,email,,privacy@alphonso.tv,publi
 licensedata_org,LicenseData.org / Data Services LLC,licensedata.org,2,email,,contact@dataservicesllc.com,replied,brokers/l/licensedata_org.md
 licensefiles,Licensefiles,licensefiles.com,2,web_form,https://licensefiles.com/pg/contact,support@licensefiles.com,none,brokers/l/licensefiles.md
 lifesight,Lifesight LLC,lifesight.io,2,email,,privacy@lifesight.io,filed,brokers/l/lifesight.md
-liftengine,LiftEngine,liftbasedata.com,2,email,,dataprivacy@liftbasedata.com,filed,brokers/l/liftengine.md
+liftengine,LiftEngine,liftbasedata.com,2,web_form,https://www.liftbasedata.com/your-privacy-choices/,dataprivacy@liftbasedata.com,filed,brokers/l/liftengine.md
 lightbox_parent_l_p,"LightBox Parent, L.P.",lightboxre.com,2,email,https://my.datasubject.com/16BXQXSvkBnuN4W2w/51306,privacyinfo@lightboxre.com,published,brokers/l/lightbox_parent_l_p.md
 lightcast,Lightcast,lightcast.io,2,email,,privacy@lightcast.io,filed,brokers/l/lightcast.md
 lighthouse_list,Lighthouse List,lighthouselist.com,2,email,,robert@lighthouselist.com,filed,brokers/l/lighthouse_list.md
@@ -720,7 +720,7 @@ machintel,Machintel Inc.,machintel.com,2,email,https://machintel.com/do-not-sell
 madhive,Madhive,madhive.com,2,email,,privacy@madhive.com,filed,brokers/m/madhive.md
 madison_logic,"Madison Logic, Inc.",madisonlogic.com,2,web_form_captcha,https://madisonlogic-privacy.my.onetrust.com/webform/b7449bea-44c6-4823-a2ac-30a8f33047d0/9a375b0c-9030-44ce-bfd3-217fd7a71993,privacy@madisonlogic.com,filed,brokers/m/madison_logic.md
 magnite,Magnite,magnite.com,2,email,,privacy@magnite.com,filed,brokers/m/magnite.md
-mailinglists_com,Mailinglists.com,mailinglists.com,2,email,,unsubscribe@mailinglists.com,filed,brokers/m/mailinglists_com.md
+mailinglists_com,Mailinglists.com,mailinglists.com,2,web_form,https://41b1vr.share-na2.hsforms.com/2mF48cI-GSjaSTP9FG8gkjA,unsubscribe@mailinglists.com,filed,brokers/m/mailinglists_com.md
 maine_arrests,Maine Arrests,mainearrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/m/maine_arrests.md
 mainecourtrecords_us,Mainecourtrecords Us,mainecourtrecords.us,2,web_form,https://mainecourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/m/mainecourtrecords_us.md
 malvern_media,Malvern Media Inc.,malvernmedia.com,2,web_form_captcha,https://privacyportal.privacypillar.com/dsar/form?orgid=369c8ff9-8ffb-4308-8362-f01691e77db8&propid=64c8904f-8bac-4dd9-8e6c-d052be1918a2&formid=6e6ff4b8-2296-4589-ae7f-563fa743ec2d&status=publish,info@malvernmedia.com,filed,brokers/m/malvern_media.md
@@ -868,7 +868,7 @@ onemata,Onemata,onemata.com,2,phone,https://www.onemata.com/do-not-sell-my-perso
 onemodel,Onemodel,onemodel.co,2,email,,privacy@onemodel.co,published,brokers/o/onemodel.md
 online_advertising_network_sp_z_o_o,Online Advertising Network sp. z o.o.,oan.pl,2,email,,privacy@oan.pl,filed,brokers/o/online_advertising_network_sp_z_o_o.md
 online_media,ONLINE MEDIA GROUP INC.,omginc.xyz,2,email,,privacy@omginc.xyz,filed,brokers/o/online_media.md
-onpoint_data_strategy,OnPoint Data Strategy,onpointdatastrategy.com,2,email,,jrkennelly@onpointdatastrategy.com,filed,brokers/o/onpoint_data_strategy.md
+onpoint_data_strategy,OnPoint Data Strategy,onpointdatastrategy.com,2,web_form,https://onpointdatastrategy.com/opt-out/,jrkennelly@onpointdatastrategy.com,filed,brokers/o/onpoint_data_strategy.md
 onspot_data,OnSpot Data,onspotdata.com,2,email,,privacy@onspotdata.com,published,brokers/o/onspot_data.md
 openap,OpenAP,openap.tv,2,email,https://submit-irm.trustarc.com/services/validation/bddb9bc3-0795-4b74-aa72-d91dbe0979df,privacy@openap.tv,published,brokers/o/openap.md
 openpeoplesearch,Openpeoplesearch,openpeoplesearch.com,2,web_form,https://www.openpeoplesearch.com/Consumer,,none,brokers/o/openpeoplesearch.md
@@ -895,7 +895,7 @@ pathway_ventures,"Pathway Ventures, LLC",indivizio.com,2,email,,,none,brokers/p/
 paynet,PayNet,paynet.com,2,email,,usprivacy@equifax.com,filed,brokers/p/paynet.md
 pbi_research,Pbi Research,pbinfo.com,2,web_form_captcha,https://www.pbinfo.com/crf/,ccparequests@pbinfo.com,filed,brokers/p/pbi_research.md
 pebblepost,"PebblePost, Inc.",pebblepost.com,2,email,https://privacyportal-cdn.onetrust.com/dsarwebform/f3224586-fa40-4b58-822e-e86fec4761ed/39d1f47c-b268-42dc-8009-25d1fd37d305.html,legal@pebblepost.com,published,brokers/p/pebblepost.md
-penlink,Penlink,penlink.com,2,email,,privacy@penlink.com,filed,brokers/p/penlink.md
+penlink,Penlink,penlink.com,2,web_form_captcha,https://privacy.penlink.com/,privacy@penlink.com,filed,brokers/p/penlink.md
 pennsylvania_arrests,Pennsylvania Arrests,pennsylvaniaarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/p/pennsylvania_arrests.md
 pennsylvaniacourtrecords_us,Pennsylvaniacourtrecords Us,pennsylvaniacourtrecords.us,2,web_form,https://pennsylvaniacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/p/pennsylvaniacourtrecords_us.md
 people_search_org,People Search Org,people-search.org,2,web_form,https://www.people-search.org/privacy-policy,support@peoplesearch.org,none,brokers/p/people_search_org.md
@@ -1069,7 +1069,7 @@ seekout,Seekout,seekout.com,2,web_form,https://www.seekout.com/privacy/choices,l
 semantiq,SEMANTIQ INC,semantiqhealth.com,2,email,,privacy@semantiqhealth.com,published,brokers/s/semantiq.md
 semasio,Semasio,semasio.com,2,email,,info@semasio.com,filed,brokers/s/semasio.md
 semcasting,Semcasting,semcasting.com,2,email,,privacychoice@semcasting.com,replied,brokers/s/semcasting.md
-senioroi,"SenioROI, LLC",senioroi.com,2,email,,jack.marks@senioroi.com,filed,brokers/s/senioroi.md
+senioroi,"SenioROI, LLC",senioroi.com,2,email,,privacy@senioroi.com,published,brokers/s/senioroi.md
 sentilink,Sentilink,sentilink.com,2,email,,privacy@sentilink.com,published,brokers/s/sentilink.md
 sg360,Sg360,sg360.com,2,web_form,https://submit-irm.trustarc.com/services/validation/7fd92316-e710-4faa-9a3f-12a2f33b0e13,dataprivacy@sg360.com,published,brokers/s/sg360.md
 share_local_media,Share Local Media,sharelocalmedia.com,2,web_form,https://privacy.sharelocalmedia.com/,privacy-team@sharelocalmedia.com,filed,brokers/s/share_local_media.md
@@ -1123,14 +1123,14 @@ statara,Statara,statara.com,2,email,,privacyinfo@statara.com,published,brokers/s
 statecourts,Statecourts,statecourts.org,2,email,,privacy@statecourts.org,published,brokers/s/statecourts.md
 staterecords_courtrecords,StateRecords; CourtRecords,intermedia.team,2,email,,compliance@intermedia.team,filed,brokers/s/staterecords_courtrecords.md
 staterecords_org,Staterecords Org,staterecords.org,2,web_form,https://staterecords.org/optout,privacy@staterecords.org,published,brokers/s/staterecords_org.md
-statsocial,StatSocial,statsocial.com,2,email,,privacy@statsocial.com,filed,brokers/s/statsocial.md
+statsocial,StatSocial,statsocial.com,2,web_form,https://www.statsocial.com/optout/,privacy@statsocial.com,filed,brokers/s/statsocial.md
 step2success_marketing,Step2success Marketing,step2successmarketing.com,2,email,,mary@step2successmarketing.com,filed,brokers/s/step2success_marketing.md
 steppingblocks,Steppingblocks,steppingblocks.com,2,web_form,https://www.steppingblocks.com/personal-information-inquiry,privacy@steppingblocks.com,published,brokers/s/steppingblocks.md
 sterling,Sterling,sterling.ai,2,email,,privacy@sterling.ai,published,brokers/s/sterling.md
 sterling_data,Sterling Data Company LLC,sterling.ai,2,email,,privacy@sterling.ai,published,brokers/s/sterling_data.md
 stirista,Stirista,stirista.com,2,web_form,https://unsubscribe.stirista.com/,info@stirista.com,filed,brokers/s/stirista.md
 stirista_123push_lbdigital_media_source_solutions_customer_p,Stirista; 123Push; LBDigital; Media Source Solutions; Customer Portfolios; Portfolio Solutions; Ameribase Digital; Lighthouse Lists; Andrews Wharton; Adstir; List Builder 360; List Connection; Magnetik,stirista.com,2,email,,info@stirista.com,filed,brokers/s/stirista_123push_lbdigital_media_source_solutions_customer_p.md
-strata,Strata,gostrata.com,2,email,,operations@gostrata.com,filed,brokers/s/strata.md
+strata,Strata,gostrata.com,2,email,,dataprivacy@gostrata.com,published,brokers/s/strata.md
 strategic_data_intelligence,Strategic Data Intelligence,sdintelligence.com,2,email,,m.curtis@sdintelligence.com,filed,brokers/s/strategic_data_intelligence.md
 structure,Structure,structure.ac,2,web_form,https://www.structure.ac/opt_outs/new,,none,brokers/s/structure.md
 subgraph,"Subgraph, Inc",subgraph.tech,2,email,,privacy@subgraph.tech,filed,brokers/s/subgraph.md
@@ -1627,7 +1627,7 @@ top4backgroundchecks,Top4backgroundchecks,top4backgroundchecks.com,1,unknown,,,n
 topline_holdings,Topline Holdings Inc,topline.com,1,email,,help@topline.com,published,brokers/t/topline_holdings.md
 torre_labs,Torre Labs Inc,torre.ai,1,email,,legal@torre.ai,published,brokers/t/torre_labs.md
 touchsuite,Touchsuite,touchsuite.com,1,email,,info@touchsuite.com,published,brokers/t/touchsuite.md
-traded_media,Traded Media Llc,traded-media.com,1,email,,hello@traded.co,published,brokers/t/traded_media.md
+traded_media,Traded Media Llc,traded-media.com,1,web_form,https://traded.co/do-not-sell-my-info/,hello@traded.co,published,brokers/t/traded_media.md
 transcend,Transcend Inc,transcend.io,1,email,,support@transcend.io,published,brokers/t/transcend.md
 transparent_nevada,Transparent Nevada,transparentnevada.com,1,web_form,https://transparentnevada.com/contact,info@nevadapolicy.org,none,brokers/t/transparent_nevada.md
 trulia,Trulia,trulia.com,1,email,https://support.trulia.com/hc/en-us/articles/221366928-How-do-I-remove-my-agent-s-listing-of-my-home,customerservice@trulia.com,none,brokers/t/trulia.md

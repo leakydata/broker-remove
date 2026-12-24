@@ -18,6 +18,7 @@
 
 ## Gotchas
 
+- The form at https://www.policeconduct.org/legal-notice/data-subject-access-request says it does not remove public records shown on the site. For those, write to the agency that holds the record.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

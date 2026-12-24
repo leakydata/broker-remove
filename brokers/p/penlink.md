@@ -1,7 +1,8 @@
 # Penlink
 
+- **Opt-out:** https://privacy.penlink.com/
 - **Email:** privacy@penlink.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** penlink.com
 - **Priority: 2.**
 
@@ -14,17 +15,21 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@penlink.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open https://privacy.penlink.com/** and check that it shows your state correctly.
+2. **Start an Opt Out Request.** It covers the profile data they sell to customers: name, phone, address, photo, job and location history.
+3. **Enter your name, email and phone.** Leave the advertising ID empty. It is optional.
+4. **Press Review Request,** tick the human check and submit.
+5. **Start a Deletion Request** the same way.
+6. **Click the link in any email that follows.**
 
 ## Gotchas
 
-- **Keep the request to data held for sale as a registered broker.** Questions about how the business works get a pointer to the state registry and nothing else.
+- The form on their "Your Privacy Choices" page may not load. The Privacy Request Center link at the top of that page works.
+- Rejecting cookies on their site is a separate opt-out and does not touch the data they sell.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Wait for a message that says the request is complete, not only that it was received.
 
 ## Who they are, and how to reach them
 

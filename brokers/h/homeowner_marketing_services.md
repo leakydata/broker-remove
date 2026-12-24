@@ -1,7 +1,8 @@
 # Homeowner Marketing Services
 
+- **Opt-out:** https://homeownersmarketingservices.com/list-removal-request-new/
 - **Email:** dnm@homeownersmarketingservices.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** homeownersmarketingservices.com
 - **Priority: 2.**
 
@@ -12,16 +13,19 @@
 
 ## Steps
 
-1. Email `[named individual]@homeownersmarketingservices.com` (note: registry domain is `homeownersmarketingservices.com`, singular "homeowner" in the company name but plural in the domain — the `dnm` local part suggests this is literally their "do not mail" suppression channel, which is a good sign it's the right route).
-2. Ask for both deletion and permanent suppression, and for identification of list partners who received the record.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://homeownersmarketingservices.com/list-removal-request-new/.**
+2. **Enter your name and address exactly as printed on the mail you receive,** and add earlier addresses.
+3. **Tick the human check** and press Send.
 
 ## Gotchas
 
-- The `dnm@` address (do-not-mail) is a strong signal this is a purpose-built suppression channel rather than a generic inbox — a good address to record as `email_verified_by: privacy_policy` once a reply confirms it's live.
+- They say this form is the only route they honour, and that they match on exact name and address.
 
 ## Verification
 
-No public listing to check. Awaiting reply as of 2026-08-18.
+No receipt is described on the page. Watch whether the mail stops.
 
 ## Who they are, and how to reach them
 

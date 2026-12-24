@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.datatowin.com/privacy-requests
 - **Email:** [named individual]@datatowin.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** datatowin.com
 - **Priority: 2.**
 
@@ -13,18 +13,16 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://www.datatowin.com/privacy-requests.**
+2. **Change the requester to "Myself".** It starts on "Another Individual".
+3. **Tick deletion and both opt-outs,** enter your details and submit.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- If you leave the requester on "Another Individual" the request is treated as one from an agent.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page says the form was submitted successfully.

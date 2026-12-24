@@ -21,6 +21,7 @@
 
 ## Gotchas
 
+- The Consumer Rights Web Form cannot be sent without a cookie ID and an IP address. Do not supply them. Use email.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

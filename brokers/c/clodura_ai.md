@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- On 2026-12-23 the opt-out form answered every submission with a server error (405). Use email.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

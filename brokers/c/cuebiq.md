@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- The opt-out form requires a mobile advertising ID. Do not supply one. Use email.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
