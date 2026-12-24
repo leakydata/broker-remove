@@ -22,6 +22,7 @@
 
 ## Gotchas
 
+- The web form requires a mobile advertising ID. Do not supply it. Use email.
 - **The OneTrust portal's "Mobile Advertising ID (IDFA/GAID)" field is
   mandatory on every request type, including Do Not Sell — with no way to
   skip it.** A consumer who doesn't know or won't disclose their ad ID has to

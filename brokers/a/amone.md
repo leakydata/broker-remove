@@ -45,6 +45,7 @@
 
 ## Gotchas
 
+- The QuinStreet form also makes you declare your state of residence under penalty of perjury.
 - **The state-of-residence dropdown on AmOne's own opt-out form excludes
   [STATE]** (and likely other states) - check the form before relying
   on it; if your state isn't listed, go straight to the email route above.

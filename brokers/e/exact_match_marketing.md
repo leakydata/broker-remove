@@ -23,6 +23,7 @@
 
 ## Gotchas
 
+- Opt-out is applied at once. Deletion is a separate request, and they may extend its deadline to 90 days.
 - **Email is refused as a matter of policy, not a dead address.** `datarequest@exactmatch.io` accepts the mail (no bounce) and replies within seconds with a canned "privacy requests sent by email are not processed." The working route is the web form.
 - **The web form splits one letter's intent into two independently-tracked tickets.** A single submission asking for both deletion and opt-out-of-sale generated two separate reference codes (`PR-54CBDMDG` for delete, `PR-MCD3Q7FK` for opt-out). Opt-out-of-sale is applied immediately, no confirmation step. Deletion gates on a click-to-verify email and can be extended once under CCPA's 45-day rule — track each reference separately rather than assuming one confirmation closes both.
 - **The extension notice carries no new reference number and expects no reply.** It is a status update, not a request for more information.

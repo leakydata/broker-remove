@@ -33,9 +33,9 @@
     "supplemented": true
   },
   "360_media_direct_bperx_adsmith_subco_clicknread_wrss": {
-    "status": "submitted",
-    "changed": "2026-11-15",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "365datasolutions": {
     "status": "submitted",
@@ -417,9 +417,9 @@
     "supplemented": true
   },
   "alphonso": {
-    "status": "manual_required",
-    "changed": "2026-11-27",
-    "via": null
+    "status": "replied",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "alpine_digital": {
     "status": "not_found",
@@ -479,9 +479,9 @@
     "via": "web"
   },
   "amone": {
-    "status": "manual_required",
-    "changed": "2026-12-16",
-    "via": null,
+    "status": "replied",
+    "changed": "2026-12-24",
+    "via": "reply",
     "supplemented": true
   },
   "ampersand_tv": {
@@ -680,9 +680,9 @@
     "via": "web"
   },
   "atmospherik": {
-    "status": "submitted",
-    "changed": "2026-12-18",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "atozacademics": {
     "status": "submitted",
@@ -984,9 +984,9 @@
     "via": "web"
   },
   "blue_action": {
-    "status": "submitted",
-    "changed": "2026-08-17",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "blue_data": {
     "status": "submitted",
@@ -2556,9 +2556,9 @@
     "supplemented": true
   },
   "exact_match_marketing": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "web"
+    "status": "acknowledged",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "exlservice_com": {
     "status": "confirmed",
@@ -2744,8 +2744,8 @@
     "via": "web"
   },
   "finsum": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "replied",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "firearmscalifornia_org": {
@@ -3041,9 +3041,9 @@
     "via": "email"
   },
   "general_motors": {
-    "status": "manual_required",
-    "changed": "2026-11-16",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "genius_media_group": {
     "status": "suppressed",
@@ -3789,8 +3789,8 @@
     "via": "email"
   },
   "iwave": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "j_d_power": {
@@ -3926,8 +3926,8 @@
     "via": "reply"
   },
   "kindsight": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "suppressed",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "klarifi": {
@@ -4385,8 +4385,8 @@
     "via": "email"
   },
   "mapquest": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "marinus_analytics": {
@@ -6167,9 +6167,9 @@
     "via": "reply"
   },
   "quorum_analytics": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": null
+    "status": "acknowledged",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "quorum_data": {
     "status": "not_found",
@@ -6204,8 +6204,8 @@
     "via": "email"
   },
   "rategain_adara": {
-    "status": "submitted",
-    "changed": "2026-11-16",
+    "status": "covered_by_sibling",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "ray_cdp": {
@@ -7047,14 +7047,14 @@
     "via": "email"
   },
   "spectrum_data": {
-    "status": "submitted",
-    "changed": "2026-08-29",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "spectrum_mailing_lists": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "speedeon_data": {
     "status": "confirmed",
@@ -7487,8 +7487,8 @@
     "supplemented": true
   },
   "therapist_com": {
-    "status": "acknowledged",
-    "changed": "2026-12-23",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "think_data": {

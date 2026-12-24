@@ -21,6 +21,7 @@
 
 ## Gotchas
 
+- Broadridge answers for FinSum. Its request form is for people with a direct relationship and for financial advisors listed by AdvisorTarget.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

@@ -17,6 +17,7 @@ Emailed dpo@adara.com. Adara (RateGain) works in travel/hospitality data -- lett
 
 ## Gotchas
 
+- The Sojern privacy team answers for Adara. Its deletion reply covered both.
 No reply yet -- nothing to report.
 
 ## Verification

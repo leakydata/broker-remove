@@ -13,6 +13,7 @@
 
 ## Gotchas
 
+- There is no web form. They say they act only on requests that a state law recognizes. The phone line is 800-655-5635.
 **Divestment note worth flagging in any reply.** If Vericast responds that Valassis was divested in July 2024, ask them directly who it was divested *to* — that answer would let a fresh request go to the right place instead of guessing again.
 
 ## Steps

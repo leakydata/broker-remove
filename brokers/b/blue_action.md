@@ -1,7 +1,8 @@
 # Blue Action
 
+- **Opt-out:** https://blueaction.io/do-not-sell
 - **Email:** privacy@blueaction.io (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** blueaction.io
 - **Priority: 2.**
 
@@ -15,17 +16,18 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `info@blueaction.io`** with a written request for deletion, opt-out of sale and sharing, and suppression.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the form** linked above.
+2. **Choose "Customer"** if you are writing for yourself. The only other choice is "Authorized Agent".
+3. **Send two requests:** one to delete, one to opt out of sale.
+4. **Fill in the fields** and submit. There is no visible human check.
 
 ## Gotchas
 
-- **The request form address now leads to a missing page.** Write by email.
+- The form is run by Ketch. Its emails come from `noreply@m.ketch.com`.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+An answer came by email within the hour. It said they hold no data on the person.
 
 ## Who they are, and how to reach them
 

@@ -22,6 +22,7 @@
 
 ## Gotchas
 
+- The privacy site says no account is needed but then asks you to sign up. Do not. Use email, or the opt-out line 888-401-0387.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

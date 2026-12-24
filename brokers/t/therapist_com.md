@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- PESI answers for Therapist.com. It checks only the address you write from. To cover another email address, write from that address.
 **A privacy deletion request lands on a customer-support Zendesk queue and
 gets answered as an account-support ticket.** The auto-reply offers account
 deletion, promo-list removal, or account merge — three different, narrower

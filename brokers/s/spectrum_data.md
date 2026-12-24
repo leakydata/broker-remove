@@ -1,7 +1,8 @@
 # SPECTRUM DATA
 
+- **Opt-out:** https://forms.gle/mz7hgk95xKaCUCzC9
 - **Email:** privacy@spectrumlists.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** spectrummailinglists.com
 - **Priority: 2.**
 
@@ -15,23 +16,19 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@spectrumlists.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the form** linked above. It is the "Do Not Sell My Information" link on spectrummailinglists.com/privacy-statement/.
+2. **Enter your name, postal address and email.** Every state is listed.
+3. **Answer the small sum** at the bottom and submit.
+4. **Submit again for each old address** and each spelling of your name. The page asks for one form per variation.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The page says it deletes your name and address and adds them to a permanent suppression file.
+- One company runs both Spectrum Mailing Lists and Spectrum Data. One form covers both.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Google Forms shows a "response recorded" page. No email is promised.
 
 ## Who they are, and how to reach them
 

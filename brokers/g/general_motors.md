@@ -22,6 +22,7 @@
 
 ## Gotchas
 
+- Email requests are refused. Use consumerprivacy.gm.com. It sends a code by email. Completion took a month.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

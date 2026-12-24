@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- The opt-out page only covers cookies and devices. Use email for anything tied to your name.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
