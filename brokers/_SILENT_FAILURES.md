@@ -42247,3 +42247,18 @@ Two requests were marked complete within an hour. Neither had done what was want
 **After any fast "completed" message:** ask what was found, what was done, and which
 brands it covers. If the notice comes from a no-reply address, write to the company's
 published address and quote the request number.
+
+## 656. "Nothing found" was a search on the wrong key
+
+Business contact databases hold work email addresses and profile links. A search on a
+personal email address finds nothing there, and the answer reads like an all-clear.
+
+- **RocketReach refused twice** as "unable to verify" while the request held no profile
+  link. Two days after the link was sent, it had deleted the data, without an ID.
+- **Cognism answered "nothing held"** to a list of email addresses. Given the profile link,
+  it found a record.
+- **Enlyft said so itself:** its database does not store personal email addresses.
+
+**When a business contact database reports nothing:** ask which identifier it searched.
+Send your LinkedIn address, ask for a search by it, and ask it to leave records with a
+different address alone. Until then the result is open, not `not_found`.

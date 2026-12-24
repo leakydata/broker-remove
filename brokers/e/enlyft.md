@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-11-30)
-- Note: 2026-11-30: [named individual] replied directly: "We found no matching contact record in Enlyft's business contact database using the information you provided. There was therefore no contact record to remove." and explicitly stated "Enlyft's business contact database does not store personal email addresses from services such as Gmail, Yahoo or Hotmail." This is the B2B-letter-with-only-consumer-emails failure mode CONTRIBUTING.md warns about (Hunter said the same thing) — the four Gmail addresses sent were never going to match a work-contact index. No further search key to offer (no current employer/work email to give them), so recording as a genuine not_found rather than chasing further.
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: the earlier search went by email address only. Asked in the same thread for a second search by profile link, with deletion if it finds anything. It had said its database does not store personal email addresses.
+- Earlier: 2026-11-30: [named individual] replied directly: "We found no matching contact record in Enlyft's business contact database using the information you provided. There was therefore no contact record to remove." and explicitly stated "Enlyft's business contact database does not store personal email addresses from services such as Gmail, Yahoo or Hotmail." This is the B2B-letter-with-only-consumer-emails failure mode CONTRIBUTING.md warns about (Hunter said the same thing) — the four Gmail addresses sent were never going to match a work-contact index. No further search key to offer (no current employer/work email to give them), so recording as a genuine not_found rather than chasing further.
 - Earlier: Opt-out letter sent by email to [named individual]@enlyft.com (delete + opt out of sale/sharing + direct downstream recipients + suppress against future ingestion). All twelve email addresses, sixteen prior addresses and eleven prior phone numbers listed for search. Sent as HTML per letter_html.
 
 ## Steps
@@ -21,13 +22,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **A "nothing found" answer may only mean your email address was not in it.** Business contact databases are organised by work email and profile link. Give your LinkedIn address and ask them to search by it.
 
 ## Verification
 

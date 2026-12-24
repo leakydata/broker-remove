@@ -43,7 +43,7 @@ optoutprescreen,OptOutPrescreen (credit offers),optoutprescreen.com,4,web_form,h
 peekyou,PeekYou,peekyou.com,4,unknown,,,none,brokers/p/peekyou.md
 pipl,Pipl,pipl.com,4,web_form,https://pipl.com/personal-information-removal-request,privacy@pipl.com,published,brokers/p/pipl.md
 plaid,Plaid,my.plaid.com,4,web_form,https://my.plaid.com/data-subject-request-form,,none,brokers/p/plaid.md
-rocketreach,RocketReach,rocketreach.co,4,web_form,https://rocketreach.co/privacy,privacy@rocketreach.co,published,brokers/r/rocketreach.md
+rocketreach,RocketReach,rocketreach.co,4,email,https://rocketreach.co/privacy,privacy@rocketreach.co,published,brokers/r/rocketreach.md
 searchpeoplefree,SearchPeopleFree,searchpeoplefree.com,4,web_form,https://privacy.searchpeoplefree.com/optout,support@searchpeoplefree.com,published,brokers/s/searchpeoplefree.md
 smartbackgroundchecks,SmartBackgroundChecks,smartbackgroundchecks.com,4,web_form,https://privacy.smartbackgroundchecks.com/optout,,none,brokers/s/smartbackgroundchecks.md
 thatsthem,ThatsThem,thatsthem.com,4,web_form,https://thatsthem.com/optout,optout@thatsthem.com,delivered,brokers/t/thatsthem.md

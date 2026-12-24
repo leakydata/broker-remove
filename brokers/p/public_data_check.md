@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: started the suppression form. It sends a code by email, which is left for the person.
 - 2026-12-22: Tried a live check. The site shows results only after agreeing to terms that include an arbitration clause, so the listing was not checked.
 - Reference: `202JDV-Y1PKN`
 - Note: Zendesk ticket 202JDV-Y1PKN issued. Corroborating evidence for the shared-operator inference with publicinfoservices.com: both replied within 27 seconds of each other with WORD-FOR-WORD identical acknowledgements differing only in the brand name - 'Your email has been received and is being reviewed by X support staff'. Same template plus same-minute replies are ranks 7 and 8 in the family signal list, and they corroborate the rank-2 signal that prompted the consolidation (shared Cloudflare nameserver pair). One honest counter-note: they run SEPARATE Zendesk subdomains with unrelated ticket sequences, which is normal for one company running two brands but is not itself evidence of shared ownership.
@@ -17,26 +18,22 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.publicdatacheck.com/help-center/privacy-requests
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacyinfo@publicdatacheck.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the form:** https://www.publicdatacheck.com/help-center/privacy-requests
+2. **Choose "Suppress My Public Records Profile"** and enter your name, city, state, ZIP code and age. The human check usually clears by itself.
+3. **Enter your email address** on the next page. They send a code to it. Type the code to continue.
+4. **If it shows you records, pick only those that match** on age and past towns.
+5. **Repeat with an old address** if nothing is found under the current one.
+6. **Email `privacyinfo@publicdatacheck.com` as well** if you want deletion. The form only hides the profile from search results.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **You cannot check your listing without agreeing to terms** that include arbitration. The suppression form does not ask for that.
+- **Its sister sites use the same form,** and each must be asked separately: SearchPublicRecords, QuickPublicRecords and PublicRecordReports.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Wait for the email that says the request has been processed. The site's own search needs you
+to accept its terms first.
 
 ## Who they are, and how to reach them
 

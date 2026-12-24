@@ -2,33 +2,36 @@
 
 - **Opt-out:** https://rocketreach.co/privacy
 - **Email:** privacy@rocketreach.co (verified)
-- **Method:** web_form — Web form.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** rocketreach.co
 - **Priority: 4.**
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-22: Followed up. Asked them to apply the opt-out, which needs no identity check, and gave a profile link for the search. No ID sent.
+- Current: `confirmed` (updated 2026-12-24)
+- Note: 2026-12-24: two profiles deleted and the identifiers put on a suppression list, two days after a profile link was supplied. No ID was needed. They named the supplier of each item.
+- Earlier: 2026-12-22: Followed up. Asked them to apply the opt-out, which needs no identity check, and gave a profile link for the search. No ID sent.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://rocketreach.co/privacy
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacy@rocketreach.co`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Email `privacy@rocketreach.co`** and ask for access, deletion, opt-out and suppression.
+2. **Include the link to your LinkedIn profile.** Two earlier rounds were refused as "unable to verify" without it. With it, the deletion was done in two days, and no ID was needed.
+3. **Ask where each item came from.** They name the supplier for every email address and phone number, so you know who to write to next.
 
 ## Gotchas
+
+- **You may have more than one profile.** They deleted two and sent a data file for each.
+- **Work email addresses may be guesses.** They say they generate some from the pattern other staff at the same company use.
+- **Suppliers they named:** People Data Labs, MixRank and Modigie. Write to those too, or the data can reach other companies.
 
 - **They ask for a government ID or an email address that shows who you are.** Ask separately for the opt-out, which needs no identity check.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They confirm in writing that the deletion is done and that your identifiers are on a
+suppression list. Search engines drop the old profile page some time later.
 
 ## Who they are, and how to reach them
 

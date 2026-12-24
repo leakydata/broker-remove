@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: RocketReach named it as the source of a phone number. Passed that on in the same thread and asked again for deletion.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 
@@ -20,13 +21,8 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **`privacy@modigie.com` rejects outside mail.** Write to `support@modigie.com`.
+- **It supplies phone numbers to other contact databases.** RocketReach names it as a source, so a request there does not clear the number here.
 
 ## Verification
 

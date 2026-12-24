@@ -8,27 +8,21 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
+- Current: `submitted` (updated 2026-12-24)
 - Reference: `202MEG-KZVV4`
-- Note: WRONG-RECORD CONFIRMATION 2026-08-20 12:57Z: 'we have removed the public record information for [PERSONAL] of BRADFORD, ME, [same age]'. Age matches; Bradford ME matches no address in the request. Almost certainly a stranger's listing suppressed instead of ours. Replied asking them to re-run against the actual addresses and to restore the ME record if it is not ours. Do NOT mark confirmed on this artifact.
+- Note: 2026-12-24: the follow-up ticket was closed with only a survey. Asked them to reopen it. Also started the suppression form; its emailed code is left for the person.
+- Earlier: WRONG-RECORD CONFIRMATION 2026-08-20 12:57Z: 'we have removed the public record information for [PERSONAL] of BRADFORD, ME, [same age]'. Age matches; Bradford ME matches no address in the request. Almost certainly a stranger's listing suppressed instead of ours. Replied asking them to re-run against the actual addresses and to restore the ME record if it is not ours. Do NOT mark confirmed on this artifact.
 
 ## Steps
 
-1. Email `support@searchpublicrecords.com`. No form, no account, no ID needed.
-2. Receipt arrives within minutes from `support@searchpublicrecords.zendesk.com`
-   — their own Zendesk subdomain, not the shared "Privacy" instance several
-   other brokers sit behind.
-3. About ten hours later, **two** messages arrive, from two different systems:
-   - via Zendesk, `support@searchpublicrecords.zendesk.com`, signed
-     "Member Support Representative (Search Public Records)":
-     > "This email is to confirm that the public data provided in your request
-     > has been removed from searchpublicrecords.com"
-   - via `sg.searchpublicrecords.com` (a marketing-automation sender, with
-     click-tracked links and an unsubscribe footer), subject
-     "Search Public Records Opt-Out Confirmation".
+*Written for anyone, not just the person who filed the original request.*
 
-   The second one is the one that matters, because it is the only one that
-   names the record.
+1. **Open the form:** https://www.searchpublicrecords.com/help-center/privacy-requests
+2. **Choose "Suppress My Public Records Profile"** and enter your name, city, state, ZIP code and age. The human check usually clears by itself.
+3. **Enter your email address** on the next page. They send a code to it. Type the code to continue.
+4. **If it shows you records, pick only those that match** on age and past towns.
+5. **Repeat with an old address** if nothing is found under the current one.
+6. **Email `support@searchpublicrecords.com` as well** if you want deletion. The form only hides the profile from search results.
 
 ## Gotchas
 

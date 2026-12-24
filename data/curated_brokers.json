@@ -20998,7 +20998,7 @@
       "name": "RocketReach",
       "domain": "rocketreach.co",
       "priority": 4,
-      "method": "web_form",
+      "method": "email",
       "optout_url": "https://rocketreach.co/privacy",
       "needs_email_confirm": null,
       "category": "b2b_contact",

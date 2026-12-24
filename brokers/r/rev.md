@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-11-18)
-- Note: 2026-11-18 Privacy @ GetRev: searched its systems for the email address, found no personal information in its control, and added the address to its global suppression list (opt-out of sale/sharing, marketing and processing recorded).
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: the earlier search went by email address only. Asked in the same thread for a second search by profile link, with deletion if it finds anything.
+- Earlier: 2026-11-18 Privacy @ GetRev: searched its systems for the email address, found no personal information in its control, and added the address to its global suppression list (opt-out of sale/sharing, marketing and processing recorded).
 - Earlier: 2026-11-15 23:15: the CONFIRM reply to privacy@sg.getrev.ai bounced (that domain has no mail server). The copy sent to privacy@getrev.ai got a generic auto-reply. Wrote again to privacy@getrev.ai explaining the bounce and giving CONFIRM in the body, asking them to treat that as the verification. Their 45-day verification window started 11-15.
 - Earlier: 2026-11-15: after the CONFIRM email, Rev pointed to its web form at getrev.ai/privacy-request-form. Submitted it the same evening for deletion and opt-out; no phone given, and the Cloudflare check passed on its own. The verification email came within minutes and CONFIRM was sent back right away.
 - Earlier: Found 2026-11-15: the 2026-08-19 auto-reply said deletion requests must be verified by replying CONFIRM within 45 days or be denied, and that the offline sale/sharing opt-out was already recorded. The CONFIRM was never sent and the window closed about 2026-10-03. CONFIRM was sent to privacy@getrev.ai on 11-15, asking them to process the deletion or treat the message as a fresh request. GOTCHA: Rev's auto-reply asks for a reply-to-verify step.
@@ -24,13 +25,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **A "nothing found" answer may only mean your email address was not in it.** Business contact databases are organised by work email and profile link. Give your LinkedIn address and ask them to search by it.
 
 ## Verification
 

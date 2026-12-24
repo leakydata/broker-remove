@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-11-15)
-- Note: Found 2026-11-15: a reply from 2026-08-26 (Zendesk #724702) had never been recorded. It said: 'we found no record of an account nor collected data associated with' the request. Not found.
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: the earlier search went by email address only. Asked in the same thread for a second search by profile link, with deletion if it finds anything.
+- Earlier: Found 2026-11-15: a reply from 2026-08-26 (Zendesk #724702) had never been recorded. It said: 'we found no record of an account nor collected data associated with' the request. Not found.
 - Earlier: Recovered from the committed playbook brokers/b/bright_data.md, because the ledger carries no notes and this row's status had no evidence behind it: Statutory opt-out/deletion email sent 2026-08-23, category-tailored.
 
 ## Steps
@@ -25,13 +26,7 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **A "nothing found" answer may only mean your email address was not in it.** Business contact databases are organised by work email and profile link. Give your LinkedIn address and ask them to search by it.
 
 ## Verification
 

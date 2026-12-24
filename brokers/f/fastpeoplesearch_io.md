@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the site is back up. Its search returned an error page and no page was found through the name directory or a sister site's record numbers.
 - 2026-12-22: Second try at 2 AM: stuck on the Cloudflare check, never reached the site.
 - 2026-12-22: The site answered with a Cloudflare 522 (server timed out) today. One reading only, so the status stands; check again before closing.
 - Note: FAMILY CONFIRMED (Cloudflare NS pair coleman+paloma): cocofinder.com, fastpeoplesearch.io, findpeoplefast.net, realpeoplesearch.com, searchpeoplefree.net, truepeoplesearch.net, usphonelookup.com -- seven brokers, one Cloudflare account. All four that have replied sent a BYTE-IDENTICAL template within 25 minutes: 'To ensure we accurately locate your specific record and avoid inadvertently removing another individual's information, we need a few more details to cross-reference our database' followed by the same five bullets (Profile Page URL(s) / Full Name / Associated Address / Associated Phone Number / Associated Email Address). Replied to all four with the full identifier set, declining to make a profile-URL hunt the precondition, and asking them to name the shared operator and treat the request as covering all seven.
@@ -23,6 +24,8 @@
 5. Pre-empt the profile-URL demand.
 
 ## Gotchas
+
+- **Its search box can lead to an error page** while the first tab goes to an advertiser. The name directory lists only some people, so not finding yourself there proves little.
 
 Two asks that routinely go missing from people-search requests, and both leave the
 record substantially intact when they do.

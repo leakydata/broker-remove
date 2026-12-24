@@ -1055,9 +1055,9 @@
     "via": "web"
   },
   "bright_data": {
-    "status": "not_found",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "replied",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "bright_policy": {
     "status": "submitted",
@@ -2474,8 +2474,8 @@
     "via": "reply"
   },
   "enlyft": {
-    "status": "not_found",
-    "changed": "2026-12-03",
+    "status": "replied",
+    "changed": "2026-12-24",
     "via": "email"
   },
   "enp_network": {
@@ -6440,9 +6440,9 @@
     "via": "web"
   },
   "rev": {
-    "status": "not_found",
-    "changed": "2026-11-18",
-    "via": "reply"
+    "status": "replied",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "revcontent": {
     "status": "not_found",
@@ -6570,9 +6570,9 @@
     "via": "reply"
   },
   "rocketreach": {
-    "status": "replied",
-    "changed": "2026-10-10",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "rooftop_digital": {
     "status": "suppressed",
