@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 75 days with no reply; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: read the published columns: employer, job title, salary, place and dates. No worker names are shown, so there is no listing to remove.
+- Earlier: 2026-11-16 CHASED in-thread: over 75 days with no reply; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Recovered from the committed playbook brokers/h/h1bdata_info.md, because the ledger carries no notes and this row's status had no evidence behind it: 2026-09-02: Sent. Address is a general mailbox (admin@h1bdata.info), not a dedicated privacy contact -- registry flags email_verified: false, route_evidence: none. Directory-sourced row (Optery cohort), no direct attestation of broker status. Letter asked them to redirect if wrong address.
 
 ## Steps
@@ -21,11 +22,11 @@
 
 ## What this site actually is
 
-Publishes H1-B visa sponsorship/salary filings (public DOL LCA data), searchable
-by employer and name. Relevant only to someone who was H1-B sponsored — worth a
-quick sanity check before sending if the subject clearly never was, since a
-directory-sourced row like this one carries no attestation that the company
-holds *this person's* data or even qualifies as a broker (`route_evidence: none`).
+Publishes US Department of Labor wage filings for work visas. Each row shows
+employer, job title, base salary, location and dates. **It does not show the worker's
+name**, and the search takes an employer, a job title, a city and a year, not a person.
+For most people there is nothing here to remove, so do not write unless a row points
+to you (for example the only person with that title at a small employer).
 
 ## Gotchas
 

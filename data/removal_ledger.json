@@ -1402,6 +1402,11 @@
     "changed": "2026-10-16",
     "via": "email"
   },
+  "citysquares": {
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
+  },
   "cityzor": {
     "status": "covered_by_sibling",
     "changed": "2026-12-22",
@@ -3040,8 +3045,8 @@
     "via": "web"
   },
   "gale": {
-    "status": "confirmed",
-    "changed": "2026-12-16",
+    "status": "email_pending",
+    "changed": "2026-12-24",
     "via": "reply",
     "supplemented": true
   },
@@ -3254,9 +3259,9 @@
     "via": "reply"
   },
   "h1bdata_info": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "haines": {
     "status": "confirmed",
@@ -5590,9 +5595,9 @@
     "via": "web"
   },
   "peeplookup": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "unreachable",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "peepslocator": {
     "status": "unreachable",

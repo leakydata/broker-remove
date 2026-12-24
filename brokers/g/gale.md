@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `confirmed` (partial — updated 2026-12-10)
-- Note: 2026-12-10: despite the 11-16 channel deflection below (form or phone
+- Current: `email_pending` (updated 2026-12-24)
+- Note: 2026-12-24: do-not-sell request reported complete on 12-10. The separate deletion request needs a confirmation link whose page has been down since 12-23 and which expires after 7 days. Wrote to the privacy office asking it to accept the confirmation by email or send a new link.
+- Earlier: 2026-12-10: despite the 11-16 channel deflection below (form or phone
   only, email "may require resubmission"), a reply landed in the *same* email
   thread: "Your do not sell request is now complete." No ticket number, no
   statement of which identifiers matched, no mention of the form at all — so

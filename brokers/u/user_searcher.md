@@ -25,13 +25,8 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **It says it looks usernames up on other sites when you search,** not that it keeps profiles of its own. If so, a removal here changes little: delete or rename the old account on the site where it lives.
+- The page linked above is only a privacy policy. There is no opt-out form on it.
 
 ## Verification
 

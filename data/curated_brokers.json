@@ -30352,6 +30352,20 @@
       "source": "discovered 2026-12-24",
       "listing_basis": "own_research",
       "notes": "Business directory. Removal is asked for with the \"report\" option on the listing itself; the contact form is the fallback. Search results are hidden behind a robot check."
+    },
+    {
+      "id": "citysquares",
+      "name": "CitySquares",
+      "domain": "citysquares.com",
+      "priority": 2,
+      "method": "email",
+      "email_to": "info@citysquares.com",
+      "email_verified": true,
+      "email_verified_by": "published_general_mailbox",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "Business directory. Its change request page needs an account and can only mark a listing closed, so ask for removal by email."
     }
   ],
   "count": 1517
