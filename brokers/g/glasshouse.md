@@ -8,23 +8,21 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: sent statutory delete/opt-out/suppress request.
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: says the request is processed and complete, but names only the Do Not Call registry and never mentions deletion. Asked whether a record was found, deleted and suppressed.
+- Earlier: 2026-12-21: sent statutory delete/opt-out/suppress request.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Email `privacyrequest@glasshousepro.com`** and ask for deletion, an opt-out of sale, and suppression.
+2. **Ask what was found.** The standard reply does not say.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **"Processed" may not mean deleted.** The reply says the request is complete but
+  names only the Do Not Call registry. Ask whether a record was found and whether it
+  was deleted.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The first answer came three days after the request.

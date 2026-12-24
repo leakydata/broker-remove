@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: asked the privacy policy coordinator for deletion, in the same thread. The opt-out form is filled in and waits for an emailed code.
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: answered by pointing at the Privacy Center, whose deletion form does not offer every state. Asked for the request to be forwarded to the team behind the form, or for that team's address.
+- Earlier: 2026-12-24: asked the privacy policy coordinator for deletion, in the same thread. The opt-out form is filled in and waits for an emailed code.
 - Earlier: 45-day chase sent 2026-11-17 in the original thread: no reply of any kind since the request, so asked one question, whether it arrived and whether any record was found, plus the usual fallback to their published privacy policy.
 - Earlier: Statutory deletion + opt-out emailed from [EMAIL]. Full identifier set: 8 emails, 10 prior addresses, 9 phones, DOB, aliases. Asks them to search hashed email forms and prior identifiers, and pre-empts the residency deflection. PUBLISHER variant: explicitly scoped to subscriber/marketing/event/commercial contact data and NOT editorial content - a publisher can otherwise reject the whole request on press-freedom grounds.
 
@@ -25,6 +26,7 @@
 
 ## Gotchas
 
+- **The coordinator sends everyone to the form.** The standard reply points at the Privacy Center even when your message explains that the form does not list your state. Say it again and ask to have the request forwarded.
 - The erase form requires a state and lists only those with a privacy law. The opt-out form has the same list but does not require it.
 - The company also owns Hemmings, BizEquity and BizGeo.
 

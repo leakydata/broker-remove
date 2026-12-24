@@ -42214,3 +42214,20 @@ value and closed that route.
 - Never state a fact about the person that they did not give you.
 - For business-contact databases a work address is often the only key that matches. Ask
   the person whether it may be used; do not decide for them.
+
+## 654. The mailbox bounced, so the row was closed while the site was still open
+
+Three rows sat closed for weeks or months with a way in that nobody had tried.
+
+- **Three dead addresses, one live form.** Every address in one site's policy bounced and
+  the row became `failed`. Its contact form had no CAPTCHA and took the message.
+- **HTTP 402 read as a closed company.** A site refused scripts, its filed address bounced,
+  and the row became `unreachable`. In a normal browser it opened, and its privacy notice
+  listed a second address.
+- **"Send us your profile link", and no link to be found.** Searching sent the tab to an
+  advertiser, so the site seemed to have no results of its own. They had opened in a
+  second tab, and the profile was there.
+
+**Before closing a row as `failed` or `unreachable`:** open the site in a real browser,
+look for a contact form, read the privacy notice for a second address, and after a search
+check whether another tab opened.

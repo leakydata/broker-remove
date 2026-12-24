@@ -448,8 +448,8 @@
     "via": "reply"
   },
   "american_city_business_journals": {
-    "status": "submitted",
-    "changed": "2026-11-17",
+    "status": "replied",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "american_treasury_tax_solutions": {
@@ -1519,9 +1519,9 @@
     "via": "reply"
   },
   "cocofinder": {
-    "status": "failed",
-    "changed": "2026-08-19",
-    "via": null
+    "status": "submitted",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "cognism": {
     "status": "manual_required",
@@ -2754,9 +2754,9 @@
     "via": "reply"
   },
   "findpeoplefast_net": {
-    "status": "captcha_blocked",
-    "changed": "2026-12-22",
-    "via": "web"
+    "status": "submitted",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "findwhocallsyou": {
     "status": "manual_required",
@@ -3117,9 +3117,9 @@
     "via": "email"
   },
   "glasshouse": {
-    "status": "submitted",
-    "changed": "2026-12-21",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "global_source_data_solutions": {
     "status": "confirmed",
@@ -3177,9 +3177,9 @@
     "via": "reply"
   },
   "grassroots_analytics": {
-    "status": "submitted",
-    "changed": "2026-08-18",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "grata": {
     "status": "submitted",
@@ -4634,8 +4634,8 @@
     "via": "reply"
   },
   "milestone_marketing_solutions": {
-    "status": "acknowledged",
-    "changed": "2026-12-22",
+    "status": "suppressed",
+    "changed": "2026-12-24",
     "via": "reply"
   },
   "mineralholders": {
@@ -5378,7 +5378,7 @@
     "via": "reply"
   },
   "openap": {
-    "status": "manual_required",
+    "status": "submitted",
     "changed": "2026-12-24",
     "via": "web"
   },
@@ -6122,9 +6122,9 @@
     "via": "reply"
   },
   "publicrecordscenter": {
-    "status": "failed",
-    "changed": "2026-12-22",
-    "via": "email"
+    "status": "submitted",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "publicrecordsnow": {
     "status": "unreachable",
@@ -6771,9 +6771,9 @@
     "via": "web"
   },
   "searchpeoplefree_net": {
-    "status": "failed",
-    "changed": "2026-12-23",
-    "via": "reply"
+    "status": "submitted",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "searchpublicrecords_com": {
     "status": "submitted",
@@ -7384,9 +7384,9 @@
     "via": "reply"
   },
   "telefi": {
-    "status": "unreachable",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "submitted",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "telephone_directories": {
     "status": "unreachable",
@@ -7730,9 +7730,9 @@
     "via": "web"
   },
   "truthfinder": {
-    "status": "confirmed",
-    "changed": "2026-08-27",
-    "via": "reply",
+    "status": "suppressed",
+    "changed": "2026-12-24",
+    "via": "web",
     "supplemented": true
   },
   "truthrecord": {

@@ -1,8 +1,8 @@
 # Native American Netroots
 
-- **Opt-out:** https://nativeamericannetroots.net/diary/51
+- **Opt-out:** https://americaexplained.org/opt-out/
 - **Email:** support@nativeamericannetroots.net (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form — Web form.
 - **Domain:** nativeamericannetroots.net
 - **Priority: 1.**
 
@@ -18,12 +18,9 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://nativeamericannetroots.net/diary/51
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `support@nativeamericannetroots.net`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Go to https://americaexplained.org/opt-out/.** The old site now sends you to America Explained.
+2. **Paste the link to your profile page** and enter your email.
+3. **Click the link they email you.** They say removal takes up to 24 hours.
 
 ## Gotchas
 

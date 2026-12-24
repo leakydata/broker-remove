@@ -1,6 +1,8 @@
 # Seethroughny
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://seethroughny.net/contact
+- **Email:** info@empirecenter.org (verified)
+- **Method:** web_form — Web form.
 - **Domain:** seethroughny.net
 - **Priority: 1.**
 

@@ -46,6 +46,25 @@ def find(query, brokers):
     return exact or [b for b in brokers if any(q in k for k in keys[b["id"]])]
 
 
+def find_elsewhere(query, brokers):
+    """Nothing by id, name or domain: a legal name, a parent, the site an
+    address or form is on, then any playbook that mentions the query. Companies
+    rename and sites move, and the new name is often written only there."""
+    q = norm(query)
+    if len(q) < 4:
+        return []
+    fields = ("legal_name", "parent", "family", "optout_url", "email_to", "email_alt")
+    hits = [b for b in brokers if any(q in norm(b.get(k)) for k in fields)]
+    if hits:
+        return hits
+    word = re.compile(r"(?<![a-z0-9])" + re.escape(query.strip().lower()) + r"(?![a-z0-9])")
+    for b in brokers:
+        pb = playbook(b["id"])
+        if pb.exists() and word.search(" ".join(pb.read_text().lower().split())):
+            hits.append(b)
+    return hits
+
+
 def main():
     ap = argparse.ArgumentParser(description="look up a broker")
     ap.add_argument("query", help="id, name or domain (partial is fine)")
@@ -60,6 +79,9 @@ def main():
     mine = load(state("removal_status.json"), {})
 
     hits = find(a.query, reg)
+    indirect = not hits
+    if indirect:
+        hits = find_elsewhere(a.query, reg)
     out = []
     for b in hits[:a.limit]:
         row = {"id": b["id"]}
@@ -75,10 +97,13 @@ def main():
         out.append(row)
 
     if a.json:
-        print(json.dumps({"matches": len(hits), "results": out}, indent=2))
+        print(json.dumps({"matches": len(hits), "indirect": indirect and bool(hits),
+                          "results": out}, indent=2))
     elif not hits:
         print(f"no broker matches {a.query!r}")
     else:
+        if indirect:
+            print(f"no id, name or domain matches {a.query!r}; mentioned by:")
         for row in out:
             print()
             for k, v in row.items():

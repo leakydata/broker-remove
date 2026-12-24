@@ -1,6 +1,7 @@
 # Reverseaustralia
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://www.reverseaustralia.com/contact.php
+- **Method:** web_form — Web form.
 - **Domain:** reverseaustralia.com
 - **Priority: 1.**
 

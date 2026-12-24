@@ -1,7 +1,7 @@
 # The National Directory Of Registered Tax Return Preparers Professionals Ltd
 
-- **Opt-out:** https://www.ptindirectory.com/ccpa.cfm
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://ptindirectory.com/ccpa.cfm
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Priority: 1.**
 
 ## Status

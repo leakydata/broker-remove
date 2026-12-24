@@ -24,13 +24,8 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **There is a form behind the removal page.** "Filling out this form" opens a Google Form asking for name, email and the link to your profile page.
+- **The name search returned a 404** on 2026-12-24, so there was no page to link to. Email support instead.
 
 ## Verification
 

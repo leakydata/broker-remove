@@ -1,6 +1,7 @@
 # Bluaziende
 
-- **Method:** unknown — Route not yet established.
+- **Email:** [named individual]@gmail.com (verified; full address in `data/brokers.csv`)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** bluaziende.com
 - **Priority: 1.**
 

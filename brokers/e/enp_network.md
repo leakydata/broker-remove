@@ -1,6 +1,7 @@
 # Enp Network
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://www.enpnetwork.com/contact
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** enpnetwork.com
 - **Priority: 1.**
 

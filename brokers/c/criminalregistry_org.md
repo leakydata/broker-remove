@@ -1,6 +1,7 @@
 # Criminalregistry Org
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://criminalregistry.org/remove.php
+- **Method:** web_form — Web form.
 - **Domain:** criminalregistry.org
 - **Priority: 1.**
 

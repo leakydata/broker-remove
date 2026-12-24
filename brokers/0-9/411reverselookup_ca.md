@@ -1,6 +1,7 @@
 # 411reverselookup Ca
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://www.411reverselookup.ca/contact.php
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** 411reverselookup.ca
 - **Priority: 1.**
 

@@ -1,6 +1,8 @@
 # Foller Me
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://foller.me/do-not-sell
+- **Email:** support@foller.me (verified)
+- **Method:** web_form — Web form.
 - **Domain:** foller.me
 - **Priority: 1.**
 

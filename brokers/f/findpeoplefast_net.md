@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-21)
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the human check is gone, but the form needs a link to a page there and none was found. Named in the request sent to CocoFinder support.
 - 2026-12-21: The removal page is now behind a Cloudflare "Verify you are human" checkbox that did not clear by itself.
 - Note: 2026-11-16 Retried the removal form in a real browser: Cloudflare passed, then the origin returned 522 (connection timed out). Site is down, not blocking; retry later.
 - Earlier: ADDITIONAL FINDING: their on-site people search is not a search of their own index at all -- submitting it opens AFFILIATE REDIRECTS to third-party brokers, carrying the query in the URL. Observed: truthfinder.com/search/?...utm_campaign=findpeoplefast...firstName=[PERSONAL]&lastName=[PERSONAL] and intelius.com/phone/search/?...utm_campaign=findpeoplefast...phone=<number>. So a consumer trying to find their own profile URL in order to satisfy the removal form's required URL field instead hands their name and phone number to two further brokers as affiliate traffic. The removal route is not merely broken, it is a funnel.
@@ -21,6 +22,13 @@
 4. Ask suppression versus one-time, and for the upstream sources.
 
 ## Gotchas
+
+- **There is a form behind the removal page.** "Filling out this form" opens a Google Form asking for name, email and the link to your profile page.
+- **The form accepts only a link that starts with findpeoplefast.net/person/.** It rejects a results page or a sister site's link. If you cannot find your page, email support instead.
+- **State filters lead to a 404,** and the results page showed only its first page of names, so you may not reach your own page.
+- **The search box also passes your name to advertisers.** Its own results are in the new tab.
+- **Ask about relatives.** Your name can stay on a relative's page after your own is gone.
+- The human check seen on 2026-12-21 was not there on 2026-12-24.
 
 Same shape as `fastpeoplesearch_io.md`, and the same two asks that routinely go
 missing: **former identifiers**, because the index is built from them, and

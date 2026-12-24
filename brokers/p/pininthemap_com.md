@@ -1,6 +1,8 @@
 # Pininthemap Com
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://pininthemap.com/contact
+- **Email:** support@pininthemap.com (verified)
+- **Method:** web_form — Web form.
 - **Domain:** pininthemap.com
 - **Priority: 1.**
 

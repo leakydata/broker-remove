@@ -1,6 +1,7 @@
 # Cuit Online
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://www.cuitonline.com/bajas
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** cuitonline.com
 - **Priority: 1.**
 

@@ -7,9 +7,10 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-21)
+- Current: `suppressed` (updated 2026-12-24)
+- Note: 2026-12-24: says the request was received and processed by adding the details to its suppression file. It did not mention deletion.
 - 2026-12-21: Answered the follow-up: "Your data request is being processed and added to our suppression file." No statement yet that it is finished.
-- Note: List compilation/rental. Suppression-first, plus source and date of acquisition, plus sensitive/modelled attributes to be DELETED rather than suppressed from mailing.
+- Earlier: List compilation/rental. Suppression-first, plus source and date of acquisition, plus sensitive/modelled attributes to be DELETED rather than suppressed from mailing.
 
 ## Steps
 
@@ -21,17 +22,13 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The answer is suppression.** Both replies speak of adding you to a suppression file
+  and neither mentions deletion.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+A first letter went unanswered for four months. A follow-up copied to the filed
+contact was answered the same day and finished three days later.
 
 ## Who they are, and how to reach them
 

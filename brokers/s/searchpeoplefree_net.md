@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `failed` (updated 2026-12-23)
-- Reference: `gmail:1a077ef10fe58982`
-- Note: 2026-09-13: canned replies ask for a profile link; the site sits behind a bot check. The sister site searchpeoplefree.com refuses on state of residence. The family phone line is the remaining route.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: its removal form is gone, so it is named in the request sent to CocoFinder support, which runs the same platform. No own page found in the first results.
+- Earlier: 2026-09-13: canned replies ask for a profile link; the site sits behind a bot check. The sister site searchpeoplefree.com refuses on state of residence. The family phone line is the remaining route.
 
 ## Steps
 
@@ -25,13 +25,9 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The form is gone.** The removal page links to a Google Form that Google has taken down. Use the support address.
+- **State filters lead to a 404,** and the results page showed only its first page of names.
+- The site opened without a human check on 2026-12-24.
 
 ## Verification
 

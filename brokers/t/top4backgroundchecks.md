@@ -1,6 +1,7 @@
 # Top4backgroundchecks
 
-- **Method:** unknown — Route not yet established.
+- **Email:** privacy@funnelmaxmedia.com (verified)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** top4backgroundchecks.com
 - **Priority: 1.**
 

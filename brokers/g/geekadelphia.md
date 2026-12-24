@@ -1,6 +1,7 @@
 # Geekadelphia
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://geekadelphia.com/contact-us/
+- **Method:** web_form — Web form.
 - **Domain:** geekadelphia.com
 - **Priority: 1.**
 

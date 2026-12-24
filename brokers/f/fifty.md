@@ -1,6 +1,8 @@
 # Fifty
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://fifty.io/opt-out
+- **Email:** privacy@fifty.io (verified)
+- **Method:** web_form — Web form.
 - **Domain:** fifty.io
 - **Priority: 1.**
 

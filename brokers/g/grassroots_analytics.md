@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Reference: `13593721`
-- Note: Erasure submitted on its request form and email-verified 2026-12-23.
+- Current: `confirmed` (updated 2026-12-24)
+- Note: 2026-12-24: two notices from the compliance team, one saying the erasure request is completed and one saying the opt-out of data sales is completed. They came four months after the first letter and one day after the web form.
+- Earlier: Erasure submitted on its request form and email-verified 2026-12-23.
 
 ## Steps
 
@@ -22,6 +22,7 @@
 
 ## Gotchas
 
+- **Use the form, not only email.** A letter sat unanswered for four months. The form was finished the day after it was confirmed.
 - **Its form is hosted by Superset.** Leave the mobile advertising ID box empty; name, email and state are enough. Open the emailed link within an hour.
 
 **Political affiliation is a sensitive attribute, and suppression does not remove

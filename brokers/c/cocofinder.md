@@ -1,31 +1,25 @@
 # CocoFinder
 
-- **Opt-out:** https://cocofinder.com/optout
+- **Opt-out:** https://cocofinder.com/remove-my-info
 - **Email:** support@cocofinder.com (verified)
-- **Method:** web_form — Web form.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** cocofinder.com
 - **Priority: 3.**
 
 ## Status
 
-- Current: `failed` (updated 2026-08-19)
-- Reference: `gmail:1a0064b2dcdd7578`
-- Note: NO WORKING REMOVAL ROUTE. Three routes, all dead: (1) the recorded optout URL cocofinder.com/optout returns 404, and the 404 page is monetised with affiliate ads for competing background-check services; (2) the real page /remove-my-info says 'please submit your request by filling out this form' and links to a Google Form which Google has TAKEN DOWN -- 'We're sorry. You can't access this item because it is in violation of our Terms of Service'; (3) support@cocofinder.com is an autoresponder that re-sends the same 'send us a Profile Page URL' template on every inbound message, including one that already contained every field it asked for. Nothing on any page signals the form is gone. Family: Cloudflare pair coleman+paloma.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: found the profile page through the site's own search and sent support the link with the details it asks for, naming the sister sites. Check the page again after 48 hours.
+- Earlier: NO WORKING REMOVAL ROUTE. Three routes, all dead: (1) the recorded optout URL cocofinder.com/optout returns 404, and the 404 page is monetised with affiliate ads for competing background-check services; (2) the real page /remove-my-info says 'please submit your request by filling out this form' and links to a Google Form which Google has TAKEN DOWN -- 'We're sorry. You can't access this item because it is in violation of our Terms of Service'; (3) support@cocofinder.com is an autoresponder that re-sends the same 'send us a Profile Page URL' template on every inbound message, including one that already contained every field it asked for. Nothing on any page signals the form is gone. Family: Cloudflare pair coleman+paloma.
 
 ## Steps
 
-**There is currently no working route.** All three published paths fail — see
-below. What was tried, in order:
+*Written for anyone, not just the person who filed the original request.*
 
-1. `cocofinder.com/optout` (the URL carried in broker directories) — **404**.
-2. `cocofinder.com/remove-my-info` — page loads, links to a Google Form.
-3. The Google Form — **removed by Google for a Terms of Service violation**.
-4. `support@cocofinder.com` — autoresponder loop; re-sends the same
-   "send us a Profile Page URL" template on every inbound message.
-
-If retrying later, check the Google Form destination first: it is the only step
-that can silently come back to life, and the page linking to it will look identical
-either way.
+1. **Find your own page.** Search your name and state on the CocoFinder home page. The site's own results open in a new tab, while the tab you started in goes to an advertiser. Look at the new tab.
+2. **Check that it is you:** age, past addresses and phone numbers, not only the name.
+3. **Email `support@cocofinder.com`** with the link to that page and the fields their standard reply asks for: full name, address, phone and email. Name the sister sites listed below.
+4. **Do not use `/optout` or the form on `/remove-my-info`.** The first is a 404 and Google took the second one down.
 
 ## Gotchas
 
@@ -42,16 +36,7 @@ either way.
 
 ## Verification
 
-Nothing has been submitted, so there is nothing to verify yet — the entry is
-`failed` on route availability, not on a refusal.
-
-Re-check by testing the Google Form link on `/remove-my-info` directly. If it
-loads, the route is back; if it still returns the Terms of Service message, the
-route is still dead regardless of what the page says.
-
-The site's own FAQ describes the intended check: *"go back to CocoFinder's homepage
-and search for your profile ... clear your cache and re-check after 48 hours."*
-That remains the right verification once a submission is actually possible.
+Their page says 24 to 48 hours. Open the profile link again after that, with the browser cache cleared.
 
 ## One Cloudflare account, seven front ends (updated 2026-08-19)
 
@@ -112,6 +97,9 @@ Still open across all four: standing suppression versus point-in-time deletion, 
 whether they store the data or display an upstream partner's results.
 
 ## Every route is dead, and none of them says so (updated 2026-08-19)
+
+*Partly superseded on 2026-12-24: the profile page can be found, so the email route can
+be answered in full. The two web routes below are still dead.*
 
 Three published routes. All three fail, and not one of them fails visibly.
 

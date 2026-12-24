@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-24)
-- Note: 2026-12-23: deletion form filled in; the confirmation box and Submit are left for the person.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: deletion request submitted and the email address verified. They promise an answer within 30 days. The do-not-sell request is a second form.
+- Earlier: 2026-12-23: deletion form filled in; the confirmation box and Submit are left for the person.
 - 2026-12-22: First request sent, name and email addresses only. Asks for any household ID to be deleted too; no device IDs supplied.
 
 ## Steps

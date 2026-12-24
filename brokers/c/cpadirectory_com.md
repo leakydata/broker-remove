@@ -1,7 +1,7 @@
 # Cpadirectory Com Inc
 
 - **Opt-out:** https://cpadirectory.com/opt-out/
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Priority: 1.**
 
 ## Status
