@@ -243,8 +243,8 @@
     "via": "web"
   },
   "advancedbackgroundchecks": {
-    "status": "manual_required",
-    "changed": "2026-09-05",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "aeroleads": {
@@ -1100,9 +1100,9 @@
     "via": "email"
   },
   "builtwith": {
-    "status": "not_found",
-    "changed": "2026-08-25",
-    "via": null
+    "status": "submitted",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "bulldog_media": {
     "status": "acknowledged",
@@ -1861,14 +1861,14 @@
     "via": "web"
   },
   "cyberbackgroundchecks": {
-    "status": "manual_required",
-    "changed": "2026-09-11",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "cyberbackgroundchecks_com_advancedbackgroundchecks_com_fastb": {
-    "status": "manual_required",
-    "changed": "2026-09-11",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "cylex_us": {
     "status": "not_found",
@@ -4680,8 +4680,8 @@
     "via": "web"
   },
   "mississippi_tornado_alley": {
-    "status": "manual_required",
-    "changed": "2026-11-16",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web",
     "supplemented": true
   },
@@ -7694,9 +7694,9 @@
     "via": "email"
   },
   "truepeoplesearch": {
-    "status": "failed",
-    "changed": "2026-12-23",
-    "via": "reply",
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "web",
     "supplemented": true
   },
   "truepeoplesearch_net": {
@@ -7893,8 +7893,8 @@
     "via": "reply"
   },
   "usphonebook": {
-    "status": "manual_required",
-    "changed": "2026-09-11",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "usphonelookup": {

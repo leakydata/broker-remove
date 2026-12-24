@@ -42278,3 +42278,18 @@ or `unreachable` for weeks. A free search settled all five in minutes.
 **When a people-search site refuses or has no route:** use its search box. Watch where the
 search goes, because the site it opens is the one to deal with. Then search each past
 town. A name search alone stops at a fixed number of results and can miss you.
+
+## 658. A count that looked like a match was the whole state
+
+People-search sites do not always say "no result for this town". Two of them quietly widen
+the search and still print the town in the heading.
+
+- **USPhoneBook and TruePeopleSearch** announced 191 records "in" one small town. That was
+  the total for the state and beyond. Nobody on the first page had lived there. For other
+  towns the same sites gave two to four results, which were real answers.
+- **TruePeopleSearch also misread a search** typed over an earlier one. It dropped the last
+  name and listed people whose surname was the first name.
+
+**When you search by town:** compare counts between towns. A small count is an answer for
+that town. A large, repeated count means no match there. Read the names before you trust
+either, and begin each search on a fresh page.

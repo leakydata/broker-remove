@@ -6,6 +6,20 @@
 - **Domain:** usphonebook.com
 - **Priority: 4.**
 
+## Look for yourself before you fight the form (2026-12-24)
+
+The opt-out form is meant for residents of some states only, but the free search works for
+everyone. You may have nothing to remove.
+
+1. **Look up your phone number** on the home page. "Did not return a valid result" means it is
+   not listed.
+2. **Open the Name tab** and enter your full name, a town and its state. Repeat for every town
+   you have lived in.
+3. **Check the count.** A handful of results is a real answer for that town. A count near 200
+   means the town had no match and you are seeing the whole state.
+
+Compare middle name, age, past towns and relatives. A shared name or town is not enough.
+
 ## The opt-out form changed (2026-12-22)
 
 The old opt-out address now redirects to https://privacy.usphonebook.com/optout . **Use these notes in place of
@@ -26,35 +40,27 @@ refused a later request over residence all the same.
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-22)
-- Note: 2026-12-22: /removal now goes to the new state-gated form at privacy.<site>/optout, the same one on which four sister sites refused the state of residence today. Not submitted here. The FastPeopleSearch request sent in November (ticket 19503745) is still running.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched its free listings by current phone number and by full name in the current and four past towns. No matching record. The opt-out form was not needed.
+- Earlier: 2026-12-22: /removal now goes to the new state-gated form at privacy.<site>/optout, the same one on which four sister sites refused the state of residence today. Not submitted here. The FastPeopleSearch request sent in November (ticket 19503745) is still running.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.usphonebook.com/removal
-2. **Expect a CAPTCHA.** Note whether it appears on page load or only at submit — a load-time gate means the whole flow has to be done by hand.
-3. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-4. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-5. **Or email `customercare@usphonebook.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-6. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-7. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search first,** as described above. If you are not listed, you are done.
+2. **If you are listed, open the form:** https://privacy.usphonebook.com/optout . A browser check may run first and usually clears by itself.
+3. **Enter your name, email and true state of residence.** Never pick a state you do not live in. The form may refuse you.
+4. **If it refuses you,** use the phone number on the site's "Do Not Sell" page.
+5. **Watch for a confirmation email** and click its link.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Results mix in advertisers' links** to other people-search sites. Those pages say "Paid Results" and are not this site's records.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
-
+Search your phone number, then your name with each past town.
 
 ## Part of the Mississippi Tornado Alley family
 

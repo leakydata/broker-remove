@@ -1,41 +1,47 @@
 # Advanced Background Checks
 
-- **Opt-out:** https://www.advancedbackgroundchecks.com/removal
+- **Opt-out:** https://privacy.advancedbackgroundchecks.com/optout
 - **Email:** support@advancedbackgroundchecks.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** advancedbackgroundchecks.com
 - **Priority: 4.**
 
+## Look for yourself before you fight the form (2026-12-24)
+
+The opt-out form is meant for residents of some states only, but the free search works for
+everyone. You may have nothing to remove.
+
+1. **Enter first and last name with only the state.** The list runs in order of middle name, 20
+   to 40 people a page, so you can go straight to yours.
+2. **Read "Also known as" and "Used to live"** on each card near your name.
+3. **Use the Phone tab too.** "No Match" means the number is not tied to anyone.
+
+Compare middle name, age, past towns and relatives. A shared name or town is not enough.
+
 ## Status
 
-- Current: `manual_required` (updated 2026-09-11)
-- Note: COVERAGE POINTER ADDED 2026-09-11. The human action for this brand is queued under handoff item 'mississippi_tornado_alley', which is explicitly the route for the WHOLE ESTATE -- ten brands on one filing, starting at fastpeoplesearch.com/removal and then the privacy-rights page on each sibling, this one included by name. The pointer was missing from this note, so scripts/coverage.py listed the row as having nobody assigned; the work was always covered. THE BRAND-SPECIFIC FACT WORTH KEEPING: /removal on this domain returns 403 to a script and, in a real browser, an INTERACTIVE Cloudflare challenge -- a black 'Performing security verification' page with a 'Verify you are human' checkbox that must be clicked, not a passive challenge that clears on its own. So whoever works the estate form should expect to tick a box here, and the standing rule means the loop cannot do it.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: the site opens in a browser again. Searched its statewide list, which runs in order of middle name, and the current phone number. No matching record.
+- Earlier: COVERAGE POINTER ADDED 2026-09-11. The human action for this brand is queued under handoff item 'mississippi_tornado_alley', which is explicitly the route for the WHOLE ESTATE -- ten brands on one filing, starting at fastpeoplesearch.com/removal and then the privacy-rights page on each sibling, this one included by name. The pointer was missing from this note, so scripts/coverage.py listed the row as having nobody assigned; the work was always covered. THE BRAND-SPECIFIC FACT WORTH KEEPING: /removal on this domain returns 403 to a script and, in a real browser, an INTERACTIVE Cloudflare challenge -- a black 'Performing security verification' page with a 'Verify you are human' checkbox that must be clicked, not a passive challenge that clears on its own. So whoever works the estate form should expect to tick a box here, and the standing rule means the loop cannot do it.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.advancedbackgroundchecks.com/removal
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `support@advancedbackgroundchecks.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search first,** as described above. If you are not listed, you are done.
+2. **If you are listed, open the form:** https://privacy.advancedbackgroundchecks.com/optout . A browser check may run first and usually clears by itself.
+3. **Enter your name, email and true state of residence.** Never pick a state you do not live in. The form may refuse you.
+4. **If it refuses you,** use the phone number on the site's "Do Not Sell" page.
+5. **Watch for a confirmation email** and click its link.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The old `/removal` address is a "page not found".** The working link is "Do Not Sell or Share" in the footer, which leads to the form at privacy.advancedbackgroundchecks.com.
+- **The site blocks scripts** but opens normally in a browser.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
-
+Repeat the statewide name search and look at your place in the list.
 
 ## Part of the Mississippi Tornado Alley family
 

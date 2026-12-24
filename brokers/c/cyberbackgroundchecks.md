@@ -1,9 +1,26 @@
 # CyberBackgroundChecks
 
 - **Opt-out:** https://privacy.cyberbackgroundchecks.com/optout
-- **Status: page-load gated.** Cloudflare "Performing security verification"
-  blocks the page before any form is reachable.
 - **Priority: 4.**
+
+## Status
+
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched its free listings statewide by name and middle initial, and by phone, one email address and two addresses. No matching record. The opt-out form was not needed.
+- Earlier: the opt-out form accepts only some states.
+
+## Look for yourself before you fight the form (2026-12-24)
+
+The opt-out form is meant for residents of some states only, but the free search works for
+everyone. You may have nothing to remove.
+
+1. **Search first name, middle initial and last name, with only the state** in the last box.
+   That gives one short list for the whole state, past residents included.
+2. **Use the Phone, Address and Email tabs too.** Few free sites let you search by email. A
+   browser check may appear and clears by itself.
+3. **Address results show ten people at most,** even when the count is higher.
+
+Compare middle name, age, past towns and relatives. A shared name or town is not enough.
 
 ## The opt-out form changed (2026-12-22)
 
@@ -22,22 +39,6 @@ The same form is used by PeopleFinders, SearchPeopleFree, SmartBackgroundChecks,
 PeopleSearchNow, FastPeopleSearch, CyberBackgroundChecks and USPhoneBook.
 TruePeopleSearch still had the older form, which does not ask for a state, but it has
 refused a later request over residence all the same.
-
-## Blocked at the door
-Automation cannot reach the form at all — this is a page-load gate, not a submit
-gate. See `_CLOUDFLARE_GATED.md` for the distinction and why it matters.
-
-**Before writing it off**, try the alternate-route pattern that unblocked three
-other brokers here:
-
-    /privacy-rights   /do-not-sell   /ccpa   /request-my-info
-    /notice-at-collection   + the footer "Do Not Sell or Share My Personal Information"
-
-If none is reachable, use the statutory email route
-(`scripts/make_optout_email.py`) and say in the letter that the self-service form
-is inaccessible — that is a fact worth putting on the record, and several brokers
-have responded to exactly that framing by processing the request directly.
-
 
 ## Part of the Mississippi Tornado Alley family
 
@@ -61,10 +62,11 @@ answers for the estate.
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.cyberbackgroundchecks.com/removal
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search first,** as described above. If you are not listed, you are done.
+2. **If you are listed, open the form:** https://privacy.cyberbackgroundchecks.com/optout . A browser check may run first and usually clears by itself.
+3. **Enter your name, email and true state of residence.** Never pick a state you do not live in. The form may refuse you.
+4. **If it refuses you,** use the phone number on the site's "Do Not Sell" page.
+5. **Watch for a confirmation email** and click its link.
 
 ## If they ignore you
 

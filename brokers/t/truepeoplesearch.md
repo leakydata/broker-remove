@@ -10,9 +10,24 @@
 
 ## Status
 
-- Current: `failed` (updated 2026-12-23)
+- Current: `confirmed` (updated 2026-12-24)
 - Reference: `4GPK50-4VJY4`
-- Note: Reply of 2026-10-16, recorded 2026-12-22: appeal refused. They act only for residents of states whose privacy law covers their data. The first removal, seen on screen in August, still stands.
+- Note: 2026-12-24: the removal made in August still holds: searches by name in two main past towns, by middle initial and by phone number find no matching record.
+- Earlier: Reply of 2026-10-16, recorded 2026-12-22: appeal refused. They act only for residents of states whose privacy law covers their data. The first removal, seen on screen in August, still stands.
+
+## Look for yourself before you fight the form (2026-12-24)
+
+The opt-out form is meant for residents of some states only, but the free search works for
+everyone. You may have nothing to remove.
+
+1. **Enter your name and "Town, ST"** on the home page. Repeat for every town you have lived in.
+2. **Start each new search from the home page.** Typing over an old search can drop your last
+   name and list strangers.
+3. **Check the count.** Two or three results is a real answer for that town. "Too many records"
+   means the town had no match and you are seeing the whole state.
+4. **Search with your middle initial as well,** and by phone number.
+
+Compare middle name, age, past towns and relatives. A shared name or town is not enough.
 
 ## The circular trap — and the way out
 
