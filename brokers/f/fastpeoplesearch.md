@@ -41,6 +41,7 @@ refused a later request over residence all the same.
 
 ## Gotchas
 
+- A form request was refused the moment it was submitted, over state of residence. Two emails came together: "In Progress" went to the inbox and "Processed", the refusal, went to Gmail's Promotions tab. Read both.
 - **Email is refused outright, not just unmonitored.** The reply explicitly
   states they do not process privacy requests by email at all — this isn't a
   wrong-address problem, so there's no alternate mailbox to hunt for.

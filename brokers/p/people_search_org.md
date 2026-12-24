@@ -25,6 +25,7 @@
 
 ## Gotchas
 
+- The record disappeared within two days of the request. The state page dropped it and the old town page returned "not found".
 **Two traps in one contact string.** `support@peoplesearch.org` differs from
 the operating domain by a single hyphen, and neither domain publishes an MX
 record. A letter there would have vanished twice over — wrong domain, and no mail

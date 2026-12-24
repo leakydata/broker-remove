@@ -20,6 +20,7 @@
 
 ## Gotchas
 
+- The opt-out page only sets a cookie in one browser. Use email for deletion.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

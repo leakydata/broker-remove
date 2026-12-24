@@ -842,9 +842,9 @@
     "via": "reply"
   },
   "batchleads": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "bay_collective_ip": {
     "status": "submitted",
@@ -1222,8 +1222,8 @@
     "via": "reply"
   },
   "cappex_com": {
-    "status": "captcha_blocked",
-    "changed": "2026-10-12",
+    "status": "submitted",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "captify_technologies": {
@@ -2648,8 +2648,8 @@
     "via": "email"
   },
   "fastpeoplesearch": {
-    "status": "submitted",
-    "changed": "2026-11-18",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "fastpeoplesearch_io": {
@@ -2694,9 +2694,9 @@
     "via": "web"
   },
   "finalsite": {
-    "status": "submitted",
-    "changed": "2026-09-01",
-    "via": "reply"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "find_us_local": {
     "status": "submitted",
@@ -2875,9 +2875,9 @@
     "via": "reply"
   },
   "forddirect": {
-    "status": "acknowledged",
-    "changed": "2026-12-23",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "forewarn": {
     "status": "submitted",
@@ -4553,9 +4553,9 @@
     "via": "web"
   },
   "merchantcircle": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "email"
+    "status": "manual_required",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "merkle": {
     "status": "submitted",
@@ -5545,9 +5545,9 @@
     "via": "web"
   },
   "pebblepost": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": "email"
+    "status": "captcha_blocked",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "peekyou": {
     "status": "unreachable",
@@ -5596,8 +5596,8 @@
     "via": "web"
   },
   "people_search_org": {
-    "status": "submitted",
-    "changed": "2026-12-22",
+    "status": "confirmed",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "peoplebyname": {

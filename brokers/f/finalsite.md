@@ -1,7 +1,8 @@
 # Finalsite
 
+- **Opt-out:** https://privacyportal.onetrust.com/webform/e2e1b4cd-23c7-4ddc-8f9e-139b3be20412/a396df69-6bf4-4d3c-a882-f5fb06ebb94d
 - **Email:** privacy@finalsite.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** finalsite.com
 - **Priority: 1.**
 
@@ -14,23 +15,17 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@finalsite.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the form** linked above and choose "Other" if you were never a school client or student.
+2. **Choose "Data Deletion".** The form keeps only the last type you pick, so ask for no sale in the details box.
+3. **Enter your name, email, country and state,** tick the robot box and submit.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The privacy mailbox may stay silent. Use the form as well.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The answer comes by email.
 
 ## If they ignore you
 

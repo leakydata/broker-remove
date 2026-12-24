@@ -35,6 +35,7 @@ portal-gated and unreadable from the email itself.
 
 ## Gotchas
 
+- The web form asks for a mobile advertising ID and an IP address. Do not supply them. Use email.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

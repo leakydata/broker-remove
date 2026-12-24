@@ -1,8 +1,8 @@
 # PebblePost, Inc.
 
-- **Opt-out:** https://privacyportal-cdn.onetrust.com/dsarwebform/f3224586-fa40-4b58-822e-e86fec4761ed/39d1f47c-b268-42dc-8009-25d1fd37d305.html
-- **Email:** legal@pebblepost.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://privacyportal.onetrust.com/webform/f3224586-fa40-4b58-822e-e86fec4761ed/39d1f47c-b268-42dc-8009-25d1fd37d305
+- **Email:** privacy@pebblepost.com (verified)
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** pebblepost.com
 - **Priority: 2.**
 
@@ -13,20 +13,21 @@
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open the form** linked above. The company now uses the name Verastance on it.
+2. **Choose your country and state.** The request types only appear after that. Every state is listed.
+3. **Choose "Delete Information Known About Me"** and fill in your name, postal address, email and phone.
+4. **Pick the date from the calendar.** A typed date is rejected.
+5. **Tick the address check, type the picture code** and submit.
+6. **Submit again** for "Do Not Sell or Share" and "Opt Me Out of Receiving Mail". Each form carries one request.
 
 ## Gotchas
 
-- direct-mail/list-rental variant sent (deletion + permanent suppression, list partners/clients, noted independent DMAchoice/optoutprescreen.com registration).
+- This is a direct-mail company, so the postal address matters more than the email address.
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- direct-mail/list-rental variant sent (deletion + permanent suppression, list partners/clients, noted independent DMAchoice/optoutprescreen.com registration).
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The answer comes by email.

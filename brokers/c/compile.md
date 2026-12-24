@@ -22,6 +22,7 @@
 
 ## Gotchas
 
+- The McKesson web form requires a birth date and a certification under penalty of perjury. Email is the lighter route.
 - **Compile is now McKesson Compile.** The old opt-out page is gone. The "Do Not Sell" form on the new site asks for a birth date and a statement under penalty of perjury; the privacy notice accepts deletion requests by email instead. The old Compile privacy mailbox rejects mail from outside the company.
 
 ## Verification

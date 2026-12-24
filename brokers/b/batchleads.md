@@ -1,7 +1,8 @@
 # BatchLeads
 
+- **Opt-out:** https://privacyportal.onetrust.com/webform/23dbbccc-a76c-4410-a68e-f247d70e566c/37b7cf37-7f45-4cac-9ee1-ef6d0ae4f9f2
 - **Email:** ops@equimine.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** batchleads.io
 - **Priority: 2.**
 
@@ -15,23 +16,19 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `[named individual]@equimine.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the form** linked above. It is the "Privacy Request" link on batchleads.io/your-privacy-choices.
+2. **Choose "Consumer" and "Myself",** then both "Request to opt-out" and "Request to delete". It accepts more than one.
+3. **Enter your name, country, state and email.** Every state is listed.
+4. **Tick the robot box** and submit.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- BatchLeads now belongs to Equimine, which runs PropStream. If you already sent PropStream a request, answer "Yes" to the question about earlier requests.
+- PropStream refuses, saying its property records are public. BatchLeads also sells phone and email lookups for owners, so expect to have to name those.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The answer comes by email from the request system.
 
 ## Who they are, and how to reach them
 

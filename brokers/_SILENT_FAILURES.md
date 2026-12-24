@@ -42068,3 +42068,17 @@ that is the question, not the answer. The request text says so plainly and
 supplies all twelve addresses for PMG to search, which is the only honest
 response available: *you tell me which one matched.*
 
+## §645 — The refusal was in the Promotions tab
+
+FastPeopleSearch sent two emails in the same second. "Privacy Request In
+Progress" promised a result within 45 days and landed in the inbox.
+"Privacy Request Processed" was a refusal over state of residence and landed
+in Gmail's Promotions tab. The row read `submitted` for five weeks because
+every mailbox search excluded that tab.
+
+- **Search Promotions separately.** Add `category:promotions` with words such as
+  privacy, request, verify, confirm and removal. Do not rely on a search that
+  contains `-category:promotions`.
+- **Look there for login and verification links too.** Transcend's was filed there.
+- **A refusal does not mean a listing exists.** Search the site before spending
+  more effort on it. Here there was no matching record.

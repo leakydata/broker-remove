@@ -215,7 +215,7 @@ babel_street,"Babel Street, Inc.",babelstreet.com,2,email,https://privacyportal.
 background_hawk,Background Hawk,backgroundhawk.com,2,web_form,https://www.truthfinder.com/opt-out/v2/submit/,,none,brokers/b/background_hawk.md
 backgroundcheckers,Backgroundcheckers,backgroundcheckers.net,2,web_form,https://www.backgroundcheckers.net/api/helper/optOutLight/search,support@backgroundcheckers.net,delivered,brokers/b/backgroundcheckers.md
 baron_app,"Baron App, Inc.",cameo.com,2,email,,safety@cameo.com,filed,brokers/b/baron_app.md
-batchleads,BatchLeads,batchleads.io,2,email,,ops@equimine.com,filed,brokers/b/batchleads.md
+batchleads,BatchLeads,batchleads.io,2,web_form_captcha,https://privacyportal.onetrust.com/webform/23dbbccc-a76c-4410-a68e-f247d70e566c/37b7cf37-7f45-4cac-9ee1-ef6d0ae4f9f2,ops@equimine.com,filed,brokers/b/batchleads.md
 bb_direct,BB Direct Inc,bbdirect.com,2,web_form_captcha,https://www.bbdirect.com/resources/privacy/privacy-compliance.html,melodyrongstad@bbdirect.com,filed,brokers/b/bb_direct.md
 bdex,"BDEX, LLC",bdex.com,2,email,,privacy@bdex.com,filed,brokers/b/bdex.md
 bdo,Bdo,bdo.com,2,web_form,https://form.bdo.com/,,none,brokers/b/bdo.md
@@ -274,7 +274,7 @@ californianursing_org,Californianursing Org,californianursing.org,2,web_form,htt
 californiapharmacists_org,Californiapharmacists Org,californiapharmacists.org,2,web_form,http://www.californiapharmacists.org/about#contact,contact@licensedata.org,delivered,brokers/c/californiapharmacists_org.md
 callersmart,Callersmart,callersmart.com,2,web_form,https://www.callersmart.com/data,feedback@callersmart.com,none,brokers/c/callersmart.md
 campaigner_smtp,Campaigner; SMTP,ziffdavis.com,2,email,,privacy@ziffdavis.com,filed,brokers/c/campaigner_smtp.md
-cappex_com,"Cappex.com, LLC",appily.com,2,email,,legal@eab.com,filed,brokers/c/cappex_com.md
+cappex_com,"Cappex.com, LLC",appily.com,2,web_form,https://www.appily.com/your-privacy-rights,legal@eab.com,filed,brokers/c/cappex_com.md
 captify_technologies,Captify Technologies,captifytechnologies.com,2,email,,data.requests@captify.co.uk,published,brokers/c/captify_technologies.md
 captiv8,Captiv8 Inc.,captiv8.io,2,email,,privacy@captiv8.io,filed,brokers/c/captiv8.md
 car_market_solutions,Car Market Solutions LLC,carmarketsolutions.com,2,email,,,none,brokers/c/car_market_solutions.md
@@ -894,7 +894,7 @@ path2response,Path2response,path2response.com,2,web_form_captcha,https://privacy
 pathway_ventures,"Pathway Ventures, LLC",indivizio.com,2,email,,,none,brokers/p/pathway_ventures.md
 paynet,PayNet,paynet.com,2,email,,usprivacy@equifax.com,filed,brokers/p/paynet.md
 pbi_research,Pbi Research,pbinfo.com,2,web_form_captcha,https://www.pbinfo.com/crf/,ccparequests@pbinfo.com,filed,brokers/p/pbi_research.md
-pebblepost,"PebblePost, Inc.",pebblepost.com,2,email,https://privacyportal-cdn.onetrust.com/dsarwebform/f3224586-fa40-4b58-822e-e86fec4761ed/39d1f47c-b268-42dc-8009-25d1fd37d305.html,legal@pebblepost.com,published,brokers/p/pebblepost.md
+pebblepost,"PebblePost, Inc.",pebblepost.com,2,web_form_captcha,https://privacyportal.onetrust.com/webform/f3224586-fa40-4b58-822e-e86fec4761ed/39d1f47c-b268-42dc-8009-25d1fd37d305,privacy@pebblepost.com,published,brokers/p/pebblepost.md
 penlink,Penlink,penlink.com,2,web_form_captcha,https://privacy.penlink.com/,privacy@penlink.com,filed,brokers/p/penlink.md
 pennsylvania_arrests,Pennsylvania Arrests,pennsylvaniaarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/p/pennsylvania_arrests.md
 pennsylvaniacourtrecords_us,Pennsylvaniacourtrecords Us,pennsylvaniacourtrecords.us,2,web_form,https://pennsylvaniacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/p/pennsylvaniacourtrecords_us.md
@@ -1409,7 +1409,7 @@ fastbase,Fastbase Inc,fastbase.com,1,email,,support@fastbase.com,none,brokers/f/
 fetcher,Fetcher,fetcher.ai,1,web_form,https://juicebox.ai/privacy-center,privacy@fetcher.ai,published,brokers/f/fetcher.md
 fifty,Fifty,fifty.io,1,unknown,,,none,brokers/f/fifty.md
 finalscout,Finalscout,finalscout.com,1,web_form,https://finalscout.com/do-not-sell-my-info,privacy@finalscout.com,published,brokers/f/finalscout.md
-finalsite,Finalsite,finalsite.com,1,email,,privacy@finalsite.com,published,brokers/f/finalsite.md
+finalsite,Finalsite,finalsite.com,1,web_form_captcha,https://privacyportal.onetrust.com/webform/e2e1b4cd-23c7-4ddc-8f9e-139b3be20412/a396df69-6bf4-4d3c-a882-f5fb06ebb94d,privacy@finalsite.com,published,brokers/f/finalsite.md
 find_us_local,Find Us Local,finduslocally.com,1,email,,info@finduslocally.com,published,brokers/f/find_us_local.md
 findglocal,Findglocal Limited,findglocal.com,1,web_form_captcha,https://www.findglocal.com/contact,,none,brokers/f/findglocal.md
 findlaw,Findlaw,findlaw.com,1,email,,privacy@internetbrands.com,none,brokers/f/findlaw.md
@@ -1482,7 +1482,7 @@ mapquest,Mapquest Inc,mapquest.com,1,email,,help@mapquest.com,published,brokers/
 marrieddivorce,Marrieddivorce,marrieddivorce.com,1,unknown,,,none,brokers/m/marrieddivorce.md
 massachusetts_people_records,Massachusetts People Records,massachusettspeoplerecords.org,1,unknown,,,none,brokers/m/massachusetts_people_records.md
 medifind,Medifind,medifind.com,1,email,https://www.medifind.com/privacy,privacy@medifind.com,published,brokers/m/medifind.md
-merchantcircle,Merchantcircle,merchantcircle.com,1,email,,support@merchantcircle.com,published,brokers/m/merchantcircle.md
+merchantcircle,Merchantcircle,merchantcircle.com,1,web_form,https://privacyportal.onetrust.com/webform/27aa5d67-8136-4a08-ae4b-9860992e2375/a419e1e1-4937-4e26-8573-1f2d7fe677c8,support@merchantcircle.com,published,brokers/m/merchantcircle.md
 mississippi_people_records,Mississippi People Records,mississippipeoplerecords.org,1,unknown,https://mississippipeoplerecords.org/privacy-policy,,none,brokers/m/mississippi_people_records.md
 misterwhat,Misterwhat,misterwhat.com,1,email,https://www.misterwhat.com/content/privacy,info@fabulabs.com,published,brokers/m/misterwhat.md
 modern_hire,Modern Hire,modernhire.com,1,web_form,https://hvinterviews.zendesk.com/hc/en-us/requests/new,privacy@hirevue.com,published,brokers/m/modern_hire.md
@@ -1628,7 +1628,7 @@ topline_holdings,Topline Holdings Inc,topline.com,1,email,,help@topline.com,publ
 torre_labs,Torre Labs Inc,torre.ai,1,email,,legal@torre.ai,published,brokers/t/torre_labs.md
 touchsuite,Touchsuite,touchsuite.com,1,email,,info@touchsuite.com,published,brokers/t/touchsuite.md
 traded_media,Traded Media Llc,traded-media.com,1,web_form,https://traded.co/do-not-sell-my-info/,hello@traded.co,published,brokers/t/traded_media.md
-transcend,Transcend Inc,transcend.io,1,email,,support@transcend.io,published,brokers/t/transcend.md
+transcend,Transcend Inc,transcend.io,1,web_form,https://privacy.transcend.io/,privacy@transcend.io,published,brokers/t/transcend.md
 transparent_nevada,Transparent Nevada,transparentnevada.com,1,web_form,https://transparentnevada.com/contact,info@nevadapolicy.org,none,brokers/t/transparent_nevada.md
 trulia,Trulia,trulia.com,1,email,https://support.trulia.com/hc/en-us/articles/221366928-How-do-I-remove-my-agent-s-listing-of-my-home,customerservice@trulia.com,none,brokers/t/trulia.md
 u_s_visa_information_service,U S Visa Information Service,,1,unknown,,,none,
