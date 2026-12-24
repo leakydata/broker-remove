@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: the address published in the privacy policy had never been written to; the request was sent there, in the same thread.
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: answered nine minutes after the letter went to the address in its policy. Nothing found for four email addresses. The phone number was searched with the wrong country code and one address was left out, so a second check was requested.
+- Earlier: 2026-12-24: the address published in the privacy policy had never been written to; the request was sent there, in the same thread.
 - Earlier: 2026-11-16 CHASED in-thread: over 75 days with no reply to the August/September request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Minimised letter, GDPR-FRAMED. Zeotap GmbH is established in Germany, so the request leads on Art 17 (erasure), Art 15 (recipients + source), and Art 21(2)-(3) objection to direct-marketing processing, which is absolute and needs no balancing. Art 12(3) one-month deadline cited. CCPA/CPRA offered in the alternative for any US entity or affiliate, with the ask that they apply whichever gives the fuller result AND say which they applied. Data-minimisation framed under Art 5(1)(c) rather than as a preference. Notes that a hashed email is personal data under GDPR where it can be linked back -- which inside a resolution graph is exactly its purpose. Recital 64 cited against an ID-document demand. Also flags that the CA registration appears for 2024 only: lapsing changes a reporting obligation, it is not a statement that they stopped holding the data (SF 204).
 
@@ -22,6 +23,7 @@
 
 ## Gotchas
 
+- Write phone numbers with the country code (+1 for the United States). They searched a ten-digit number as a German one. Their answer lists what they searched, so compare it with what you sent.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
