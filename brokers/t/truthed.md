@@ -1,7 +1,7 @@
 # Truthed, Inc
 
 - **Opt-out:** https://truthed.com/optout
-- **Email:** privacy@truthed.com (verified)
+- **Email:** [named individual]@truthed.com (verified)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** truthed.com
 - **Priority: 2.**
@@ -17,10 +17,11 @@
 *Written for anyone, not just the person who filed the original request.*
 
 1. **Open https://truthed.com/optout** to remove your public-records listing. A human check comes first.
-2. **Email `privacy@truthed.com`** as well and ask for deletion and suppression.
+2. **Or write to the address in the state register,** `[named individual]@truthed.com`, and ask for deletion and suppression.
 
 ## Gotchas
 
+- **privacy@truthed.com bounces,** although their own site gives it as the privacy address (checked 2026-12-23).
 - Their Privacy Center covers only account data such as your email address and search history. Listings built from public records go through the opt-out page.
 
 ## Verification
