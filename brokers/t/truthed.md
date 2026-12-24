@@ -1,7 +1,8 @@
 # Truthed, Inc
 
-- **Email:** [named individual]@truthed.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://truthed.com/optout
+- **Email:** privacy@truthed.com (verified)
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** truthed.com
 - **Priority: 2.**
 
@@ -13,21 +14,18 @@
 
 ## Steps
 
-1. Email [named individual]@truthed.com with the categorisation question plus the standard ask.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Open https://truthed.com/optout** to remove your public-records listing. A human check comes first.
+2. **Email `privacy@truthed.com`** as well and ask for deletion and suppression.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Their Privacy Center covers only account data such as your email address and search history. Listings built from public records go through the opt-out page.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Search for yourself on the site again after the removal.
 
 ## Who they are, and how to reach them
 

@@ -1,7 +1,8 @@
 # Tl1
 
+- **Opt-out:** https://tl1mkt.com/opt-out/
 - **Email:** privacy@tl1mkt.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** tl1mkt.com
 - **Priority: 2.**
 
@@ -15,23 +16,19 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `[named individual]@tl1mkt.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open https://tl1mkt.com/opt-out/** and enter your email address in the first form.
+2. **Wait for the security check to say Success,** then press "Opt me out".
+3. **Repeat for each email address you use.**
+4. **Email `privacy@tl1mkt.com`** to have records under your name, phone or postal address deleted.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The other two forms on the page cover browser cookies and mobile advertising IDs. They do not touch your email record.
+- The cookie opt-out disappears when you clear your cookies.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page says the opt-out request was sent successfully. There is no email.
 
 ## Who they are, and how to reach them
 

@@ -1,7 +1,8 @@
 # Malvern Media Inc.
 
+- **Opt-out:** https://privacyportal.privacypillar.com/dsar/form?orgid=369c8ff9-8ffb-4308-8362-f01691e77db8&propid=64c8904f-8bac-4dd9-8e6c-d052be1918a2&formid=6e6ff4b8-2296-4589-ae7f-563fa743ec2d&status=publish
 - **Email:** info@malvernmedia.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** malvernmedia.com
 - **Priority: 2.**
 
@@ -14,26 +15,20 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://privacyportal.privacypillar.com/dsar/form?orgid=369c8ff9-8ffb-4308-8362-f01691e77db8&propid=64c8904f-8bac-4dd9-8e6c-d052be1918a2&formid=6e6ff4b8-2296-4589-ae7f-563fa743ec2d&status=publish
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `info@malvernmedia.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open the form** linked above. The link must be complete, with every part after the question mark, or it shows an error.
+2. **Choose "Other US State Resident"** if you live outside California, then "Right to Delete".
+3. **Fill in your details,** press Verify Email and enter the code they send.
+4. **Type the picture code** and submit.
+5. **Submit again** for the opt-out of sale. Each submission takes one request type.
+6. **Or email `info@malvernmedia.com`.**
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The form will not submit until the email code has been accepted.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+They say they answer as soon as possible and give no date.
 
 ## Who they are, and how to reach them
 

@@ -1,7 +1,8 @@
 # Genius Media Group Inc
 
+- **Opt-out:** https://genius.com/static/ccpa
 - **Email:** gdpr@genius.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** web_form — Web form.
 - **Priority: 1.**
 
 ## Status
@@ -13,23 +14,18 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `gdpr@genius.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open https://genius.com/static/ccpa.** It leads to a help-center form with "Do not sell my information" already chosen.
+2. **Enter your email address, name, country and state.** Any state is accepted.
+3. **If you have no account,** write "None known" for the username.
+4. **Email `gdpr@genius.com`** for deletion.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The answer is automatic: it records the opt-out of sale and says no further action will be taken on the ticket. A deletion request written in the same form is not dealt with.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+An email with a ticket number arrives within minutes.
 
 ## If they ignore you
 

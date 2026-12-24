@@ -1,7 +1,8 @@
 # Clickagy
 
+- **Opt-out:** https://www.clickagy.com/privacy-center/no-resell/
 - **Email:** privacy@clickagy.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** clickagy.com
 - **Priority: 2.**
 
@@ -15,23 +16,17 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@clickagy.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Open https://www.clickagy.com/privacy-center/no-resell/** in each browser and on each device you use.
+2. **Answer the California question truthfully** and press Submit. It is open to every location.
+3. **Email `privacy@clickagy.com`** for deletion.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The opt-out is a cookie for that one browser. Clearing cookies removes it.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+The page turns green and says the device is opted out of future tracking.
 
 ## Who they are, and how to reach them
 
