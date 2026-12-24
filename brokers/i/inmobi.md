@@ -8,7 +8,7 @@
 ## Status
 
 - Current: `replied` (updated 2026-12-24)
-- Note: 2026-12-24: answered at last. Wants an affidavit before deleting. Asked for an emailed link or code instead, for a search first, and for the opt-out now.
+- Note: 2026-12-24: an automatic reply asks for an affidavit before deleting, and the same text came back when a lighter check was requested. Also asked for a search first and for the opt-out now. No person has answered yet.
 - Earlier: Recovered from the committed playbook brokers/i/inmobi.md, because the ledger carries no notes and this row's status had no evidence behind it: No note in the playbook; its status line records `submitted` as of 2026-08-18. That is the whole of the evidence for this row.
 
 ## Steps

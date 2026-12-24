@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: the request of 2026-12-22 went to a support mailbox. The privacy policy does give a privacy address, so it was sent there too.
 - 2026-12-22: First request sent to a support mailbox, because no privacy address is published. Now called DaVinci Commerce.
 
 ## Steps
