@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Reference: `ZEYRV1-4731N`
-- Note: Zendesk ticket ZEYRV1-4731N issued. See publicdatacheck for the corroboration: identical acknowledgement wording and replies 27 seconds apart, on top of the shared Cloudflare nameserver pair.
+- Current: `confirmed` (updated 2026-12-24)
+- Note: 2026-12-24: support says it could not find the subject on the site and believes the record has been removed. It answered a day after a request to reopen a ticket that had been closed in August without an answer.
+- Earlier: Zendesk ticket ZEYRV1-4731N issued. See publicdatacheck for the corroboration: identical acknowledgement wording and replies 27 seconds apart, on top of the shared Cloudflare nameserver pair.
 
 ## Steps
 
@@ -25,17 +25,13 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **A closed ticket is not an answer.** The first one was closed with only a satisfaction survey. Replying to the survey thread and asking what was found got an answer the next day.
+- If you still see your record, they want a screenshot, or your name as shown, age, and current and past addresses.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Search your name on publicinfoservices.com again. Support answers at 1-800-617-3169 on
+weekdays, 7 AM to 4 PM Pacific.
 
 ## Who they are, and how to reach them
 
