@@ -8,19 +8,20 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-23)
-- Note: 2026-12-23: The opt-out moved to privacy.spydialer.com and is offered only to residents of states with a comprehensive privacy law. The mailbox refuses privacy requests. The phone line 866-834-2579 is the only route left; optional call queued.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched the current phone number and the name statewide, with and without the middle initial. No matching record. The optional phone call is no longer needed.
+- Earlier: 2026-12-23: The opt-out moved to privacy.spydialer.com and is offered only to residents of states with a comprehensive privacy law. The mailbox refuses privacy requests. The phone line 866-834-2579 is the only route left; optional call queued.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **If your state has a comprehensive privacy law**, use the form:
-   <https://privacy.spydialer.com/optout>. It asks for your name, email and state.
-2. **If it does not**, the form says it is not meant for you. Never pick a state you do not live in.
-   Call the published line instead: 866-834-2579. Ask for an opt-out of your current phone number and
-   name as a courtesy.
-3. Do not email. The mailbox answers that it does not take privacy requests and points to the form.
+1. **Search first.** On the home page, look up your phone number and leave "Name Lookup" selected. Do not choose "Hear Voicemail", which calls the number.
+2. **Open the People tab** and search first name, middle initial, last name and state. Then search again without the initial, because each search gives different people.
+3. **If you are not listed, stop here.**
+4. **If you are listed and your state has a comprehensive privacy law,** use the form: https://privacy.spydialer.com/optout . It asks for your name, email and state.
+5. **If your state has no such law,** never pick another one. Call the published line, 866-834-2579, and ask for an opt-out as a courtesy.
+6. **Do not email.** The mailbox says it does not take privacy requests.
 
 ## Gotchas
 
@@ -32,8 +33,7 @@
 
 ## Verification
 
-Ask on the call when the listing goes away. The site is a public lookup, so checking your own number
-means searching for it there.
+Repeat the phone and People searches. "No record found" means the number shows no name.
 
 ## Who they are, and how to reach them
 

@@ -1515,7 +1515,7 @@ north_data,North Data Gmbh,northdata.com,1,email,,privacy@northdata.com,publishe
 npir_org,Npir Org,npir.org,1,web_form,https://npir.org/privacy,,none,brokers/n/npir_org.md
 numbercom,The Number,thenumber.com,1,email,,privacy@thenumber.com,none,brokers/n/numbercom.md
 numlooker,Numlooker,numlooker.com,1,email,https://numlooker.com/remove-my-info,support@numlooker.com,published,brokers/n/numlooker.md
-ohio_resident_directory,Ohio Resident Directory,ohioresidentdirectory.com,1,unknown,,,none,brokers/o/ohio_resident_directory.md
+ohio_resident_directory,Ohio Resident Directory,ohioresidentdirectory.com,1,web_form_captcha,https://www.ohioresidentdirectory.com/opt-out,,none,brokers/o/ohio_resident_directory.md
 old_friends,Old Friends Co,old-friends.co,1,email,,info@old-friends.co,none,brokers/o/old_friends.md
 oldphonebook_com,Oldphonebook Com,oldphonebook.com,1,unknown,,,none,brokers/o/oldphonebook_com.md
 oms_small_medium_businesses_directory,Oms Small Medium Businesses Directory,softsysinfo.com,1,email,,info@softsysinfo.com,published,brokers/o/oms_small_medium_businesses_directory.md

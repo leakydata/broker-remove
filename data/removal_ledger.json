@@ -5286,7 +5286,7 @@
     "via": "web"
   },
   "ohio_resident_directory": {
-    "status": "manual_required",
+    "status": "not_found",
     "changed": "2026-12-24",
     "via": "web"
   },
@@ -7138,8 +7138,8 @@
     "via": "web"
   },
   "spydialer": {
-    "status": "manual_required",
-    "changed": "2026-12-23",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "spyfly": {

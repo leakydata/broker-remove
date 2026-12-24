@@ -30499,6 +30499,21 @@
       "optery_slug": "enp-network",
       "optery_url": "https://www.optery.com/data-brokers/enp-network/",
       "route_evidence": "none"
+    },
+    {
+      "id": "ohio_resident_directory",
+      "name": "Ohio Resident Directory",
+      "domain": "ohioresidentdirectory.com",
+      "priority": 1,
+      "method": "web_form_captcha",
+      "optout_url": "https://www.ohioresidentdirectory.com/opt-out",
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "ohio-resident-directory",
+      "email_verified": false,
+      "email_verified_by": "no_address_published",
+      "category": "people_search",
+      "listing_basis": "third_party_directory"
     }
   ],
   "count": 1517
