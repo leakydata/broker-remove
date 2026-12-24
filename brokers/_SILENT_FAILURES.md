@@ -42262,3 +42262,19 @@ personal email address finds nothing there, and the answer reads like an all-cle
 **When a business contact database reports nothing:** ask which identifier it searched.
 Send your LinkedIn address, ask for a search by it, and ask it to leave records with a
 different address alone. Until then the result is open, not `not_found`.
+
+## 657. "Refused" and "unreachable" hid the fact that there was nothing to remove
+
+A refused form says nothing about whether the site lists you. Five rows stood as `failed`
+or `unreachable` for weeks. A free search settled all five in minutes.
+
+- **PeopleFinders, SearchPeopleFree and SmartBackgroundChecks** refuse the opt-out form in
+  many states, before any record search. Their public search has no such limit. Searched
+  town by town, none listed the person.
+- **PublicRecordsNow and PrivateEye** have no opt-out, no privacy policy and no mailbox,
+  and were filed as dead ends. A search typed into either one opens PeopleFinders. They
+  hold no records.
+
+**When a people-search site refuses or has no route:** use its search box. Watch where the
+search goes, because the site it opens is the one to deal with. Then search each past
+town. A name search alone stops at a fixed number of results and can miss you.

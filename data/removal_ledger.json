@@ -448,7 +448,7 @@
     "via": "reply"
   },
   "american_city_business_journals": {
-    "status": "replied",
+    "status": "not_found",
     "changed": "2026-12-24",
     "via": "reply"
   },
@@ -5672,8 +5672,8 @@
     "supplemented": true
   },
   "peoplefinders": {
-    "status": "failed",
-    "changed": "2026-12-22",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "peoplefindersdaas": {
@@ -5961,8 +5961,8 @@
     "via": "web"
   },
   "privateeye": {
-    "status": "unreachable",
-    "changed": "2026-08-19",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "privatenumberchecker_com": {
@@ -6066,8 +6066,8 @@
     "via": "email"
   },
   "public_data_check": {
-    "status": "submitted",
-    "changed": "2026-08-19",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "public_information_services": {
@@ -6127,9 +6127,9 @@
     "via": "web"
   },
   "publicrecordsnow": {
-    "status": "unreachable",
-    "changed": "2026-09-18",
-    "via": null
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "publicrecordsreviews": {
     "status": "unreachable",
@@ -6766,8 +6766,8 @@
     "via": "email"
   },
   "searchpeoplefree": {
-    "status": "failed",
-    "changed": "2026-12-22",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "searchpeoplefree_net": {
@@ -6966,8 +6966,8 @@
     "via": "email"
   },
   "smartbackgroundchecks": {
-    "status": "failed",
-    "changed": "2026-12-22",
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "smarte": {

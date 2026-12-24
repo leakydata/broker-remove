@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: its removal tool was opened by emailed code. The first two area searches show only other people and match its sister site. A third search needs a human check, left for the person.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched its removal tool around each main past area. All records shown belong to other people, by middle name, towns and relatives.
+- Earlier: 2026-12-24: its removal tool was opened by emailed code. The first two area searches show only other people and match its sister site. A third search needs a human check, left for the person.
 - Earlier: 2026-12-24: started the suppression form. It sends a code by email, which is left for the person.
 - 2026-12-22: Tried a live check. The site shows results only after agreeing to terms that include an arbitration clause, so the listing was not checked.
 - Reference: `202JDV-Y1PKN`

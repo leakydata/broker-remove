@@ -85,7 +85,7 @@ officialusa,OfficialUSA,officialusa.com,3,email,https://www.officialusa.com/,inf
 oracle_datacloud,Oracle Data Cloud,oracle.com,3,web_form,https://www.oracle.com/legal/privacy/marketing-cloud-data-cloud-privacy-policy.html,oracle-datacloud-privacy_us@oracle.com,none,brokers/o/oracle_datacloud.md
 ownerly,Ownerly,ownerly.com,3,web_form,https://www.ownerly.com/optout,privacy@ownerly.com,delivered,brokers/o/ownerly.md
 peoplesearchnow,PeopleSearchNow,peoplesearchnow.com,3,web_form,https://privacy.peoplesearchnow.com/optout,support@peoplesearchnow.zendesk.com,delivered,brokers/p/peoplesearchnow.md
-publicrecordsnow,PublicRecordsNow,publicrecordsnow.com,3,web_form,https://www.publicrecordsnow.com/optout/,,none,brokers/p/publicrecordsnow.md
+publicrecordsnow,PublicRecordsNow,publicrecordsnow.com,3,web_form,https://privacy.peoplefinders.com/optout,,none,brokers/p/publicrecordsnow.md
 quantcast,Quantcast,quantcast.com,3,web_form,https://www.quantcast.com/privacy-choices/,dpo@quantcast.com,published,brokers/q/quantcast.md
 rehold,ReHold,rehold.com,3,unknown,,,none,brokers/r/rehold.md
 snov_io,Snov.io,snov.io,3,web_form,https://snov.io/do-not-sell-my-personal-information,v.budkevych@snov.io,filed,brokers/s/snov_io.md
@@ -948,7 +948,7 @@ precisely_software_placeiq,Precisely Software/PlaceIQ,placeiq.com,2,web_form,htt
 preferred_communications,Preferred Communications,preferredcommunications.com,2,email,,info@preferredcommunications.com,filed,brokers/p/preferred_communications.md
 preqin,Preqin,preqin.com,2,email,,preqin.dp@blackrock.com,filed,brokers/p/preqin.md
 private_reports_mugshot_look_public_searcher,"Private Reports, Mugshot Look, Public Searcher",privatereports.com,2,email,,support@privatereports.com,filed,brokers/p/private_reports_mugshot_look_public_searcher.md
-privateeye,Privateeye,privateeye.com,2,unknown,https://www.privateeye.com/removal,support@privateeye.com,none,brokers/p/privateeye.md
+privateeye,Privateeye,privateeye.com,2,web_form,https://privacy.peoplefinders.com/optout,support@privateeye.com,none,brokers/p/privateeye.md
 privatenumberchecker_com,Privatenumberchecker Com,privatenumberchecker.com,2,web_form,https://www.privatenumberchecker.com/removalrequest/,,none,brokers/p/privatenumberchecker_com.md
 privaterecords,Privaterecords,privaterecords.net,2,web_form,https://www.privaterecords.net/api/helper/optOutLight/search,support@privaterecords.net,none,brokers/p/privaterecords.md
 privatereports,Privatereports,privatereports.com,2,web_form,https://www.privatereports.com/api/helper/optOutLight/search,support@privatereports.com,none,brokers/p/privatereports.md

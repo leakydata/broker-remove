@@ -7,6 +7,33 @@
   (observed showing "Success!" without interaction). Page itself is not blocked.
 - **Priority: 4.**
 
+## Status
+
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched its free listings by name in each past town, by current phone number and by most addresses. No matching record. The opt-out form itself still refuses the state.
+- Earlier: 2026-12-22: the opt-out form refused the state before any record search.
+
+## Look for yourself before you fight the form (2026-12-24)
+
+The opt-out form refuses many states, but the free search works for everyone. You may
+have nothing to remove.
+
+1. **Search by town, not by name alone.** The plain name search stops at 100 results. Use
+   the "City, State" box, and pick from its list. Typed text can be misread: a two-word
+   town was read as its first word, in another state. The address pattern
+   `searchpeoplefree.com/find/first-last/<state>/<town-name>` avoids that.
+2. **Repeat for every town you have lived in.** If a town page has no "found" count for
+   that town, or shows a total near the whole state's, it has no match there and is
+   listing the wider area.
+3. **Compare middle name, age, past towns and relatives.** A shared town is not enough.
+4. **Look up your phone number and your address too** on SearchPeopleFree. Those find a
+   record filed under a misspelled name. After about ten quick lookups it blocks you for a
+   while.
+
+PeopleFinders, SearchPeopleFree and SmartBackgroundChecks gave the same people for each
+town tested, so one careful search says a lot about all three. Searches typed into
+PublicRecordsNow and PrivateEye open PeopleFinders.
+
 ## The opt-out form changed (2026-12-22)
 
 The old opt-out address now redirects to https://privacy.searchpeoplefree.com/optout . **Use these notes in place of

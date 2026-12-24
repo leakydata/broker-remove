@@ -347,6 +347,30 @@ def _own_lines():
     return None
 
 
+def _wrapped_hits(f, content, pats, mine, allowed):
+    """Hits for a multi-word term that a line break splits in two.
+
+    The main scan reads one line at a time, so a town or street name wrapped
+    across two lines of a playbook passed the gate.
+    """
+    out = []
+    flat = re.sub(r"\s+(?:>\s*)*", " ", content.lower())
+    for t, t_l, _ in pats:
+        if " " not in t_l or t_l not in flat:
+            continue
+        if f in allowed.get(t_l, ()):
+            continue
+        gap = r"\s+(?:>\s*)*"
+        pat = r"(?<![A-Za-z])" + gap.join(map(re.escape, t.split()))
+        for m in re.finditer(pat, content, re.I):
+            first = content.count("\n", 0, m.start()) + 1
+            last = first + m.group(0).count("\n")
+            if last > first and (mine is None
+                                 or any(n in mine for n in range(first, last + 1))):
+                out.append((f, first, t))
+    return out
+
+
 def scan_tracked():
     """Return [(path, lineno, term)] for personal data in files git will publish.
 
@@ -409,8 +433,6 @@ def scan_tracked():
             continue
         low = content.lower()
         cand = [x for x in pats if x[1] in low]
-        if not cand:
-            continue
         for i, line in enumerate(content.splitlines(), 1):
             if mine is not None and i not in mine:
                 continue
@@ -436,6 +458,7 @@ def scan_tracked():
                         continue
                     hits.append((f, i, t))
                     break
+        hits += _wrapped_hits(f, content, pats, mine, allowed)
     if _state_patterns():
         for f in files:
             if not (f.startswith("brokers/") and f.endswith(".md")):

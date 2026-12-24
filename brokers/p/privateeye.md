@@ -1,27 +1,23 @@
 # Privateeye
 
-- **Opt-out:** https://www.privateeye.com/removal
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://privacy.peoplefinders.com/optout
+- **Method:** web_form — Web form.
 - **Domain:** privateeye.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `unreachable` (updated 2026-08-19)
-- Note: No route of any kind, and this one is worse than phonenumberinfo.us because it does not even pretend. Three independent dead ends: (1) privateeye.com publishes NO MX RECORD, so support@privateeye.com and any other address at the domain are undeliverable - did not spend a send. (2) Every URL path returns the homepage, a catch-all 200, so /privacy and /optout 'exist' and are the front page - the trap recorded as _SILENT_FAILURES 41. (3) All three footer legal links - Privacy Policy, Terms, Disclaimers - are href='#'. Not broken links pointing at a missing page; PLACEHOLDER ANCHORS that were never wired up. A live people-search site indexing names, phones and emails, with no privacy policy, no terms, no opt-out and no reachable contact. Nothing to write to and nothing to submit. Recorded unreachable; the only remaining routes would be the domain registrar or a regulator, neither of which is a removal.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: its search box opens PeopleFinders, so it holds no records of its own. PeopleFinders was searched town by town and has no matching record.
+- Earlier: No route of any kind, and this one is worse than phonenumberinfo.us because it does not even pretend. Three independent dead ends: (1) privateeye.com publishes NO MX RECORD, so support@privateeye.com and any other address at the domain are undeliverable - did not spend a send. (2) Every URL path returns the homepage, a catch-all 200, so /privacy and /optout 'exist' and are the front page - the trap recorded as _SILENT_FAILURES 41. (3) All three footer legal links - Privacy Policy, Terms, Disclaimers - are href='#'. Not broken links pointing at a missing page; PLACEHOLDER ANCHORS that were never wired up. A live people-search site indexing names, phones and emails, with no privacy policy, no terms, no opt-out and no reachable contact. Nothing to write to and nothing to submit. Recorded unreachable; the only remaining routes would be the domain registrar or a regulator, neither of which is a removal.
 
 ## Steps
 
-**There is nothing to do.** Recorded so nobody re-derives it.
+*Written for anyone, not just the person who filed the original request.*
 
-1. `dig +short MX privateeye.com` returns **nothing** — the domain cannot receive
-   mail, so `support@privateeye.com` and any other address at it are
-   undeliverable.
-2. Every URL path returns the homepage. `/privacy`, `/optout`, `/do-not-sell` all
-   answer **200** with the front page (see `_SILENT_FAILURES.md` §41 — compare
-   titles, not status codes).
-3. The footer carries **Privacy Policy**, **Terms** and **Disclaimers**. All three
-   are `href="#"`.
+1. **Go to PeopleFinders instead.** A search on this site's home page opens the PeopleFinders results page. It holds no records itself.
+2. **Look for yourself there,** once for each town you have lived in. See `brokers/p/peoplefinders.md`.
+3. **If you find your record,** use https://privacy.peoplefinders.com/optout . One removal there covers this site.
 
 ## Gotchas
 
@@ -55,8 +51,7 @@ them, holding them to a published process — do not exist here.
 
 ## Verification
 
-Re-check the footer links and `dig MX` periodically. If any of the three ever
-resolve to a real page, a route may have appeared.
+Search your name on this site again. It should open PeopleFinders without your record.
 
 ## If they ignore you
 

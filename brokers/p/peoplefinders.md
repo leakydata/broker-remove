@@ -6,8 +6,28 @@
   (`privacy@peoplefinders.com` **hard-bounces with 550** — do not use)
 - **Affiliate:** PeoplefindersDaaS (separate CA registration 191581)
 - **Priority: 5.**
-- Current: `failed` (updated 2026-12-22)
-- Note: 2026-12-22: the opt-out now goes to a new form at privacy.<site>/optout with no CAPTCHA to tick. Filled it in truthfully and pressed Next. Refused at once: requests are only for residents of states with a comprehensive privacy law. No record search took place. The phone line on the Do Not Sell page is the only route left.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched its free listings town by town for the current and past towns. Every match was someone else, by age, towns and relatives. The opt-out form itself still refuses the state.
+- Earlier: 2026-12-22: the opt-out now goes to a new form at privacy.<site>/optout with no CAPTCHA to tick. Filled it in truthfully and pressed Next. Refused at once: requests are only for residents of states with a comprehensive privacy law. No record search took place. The phone line on the Do Not Sell page is the only route left.
+
+## Look for yourself before you fight the form (2026-12-24)
+
+The opt-out form refuses many states, but the free search works for everyone. You may
+have nothing to remove.
+
+1. **Search by town, not by name alone.** The plain name search stops at 100 results. Use
+   the address pattern `peoplefinders.com/people/first-last/<state>/<town-name>`.
+2. **Repeat for every town you have lived in.** If a town page has no "found" count for
+   that town, or shows a total near the whole state's, it has no match there and is
+   listing the wider area.
+3. **Compare middle name, age, past towns and relatives.** A shared town is not enough.
+4. **Look up your phone number and your address too** on SearchPeopleFree. Those find a
+   record filed under a misspelled name. After about ten quick lookups it blocks you for a
+   while.
+
+PeopleFinders, SearchPeopleFree and SmartBackgroundChecks gave the same people for each
+town tested, so one careful search says a lot about all three. Searches typed into
+PublicRecordsNow and PrivateEye open PeopleFinders.
 
 ## The opt-out form changed (2026-12-22)
 
