@@ -8,8 +8,10 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-24)
-- Note: 2026-12-24: privacy form filled in (consumer, opt-out and delete); the human check is left for the person.
+- Current: `acknowledged` (updated 2026-12-24)
+- Reference: `RKVHQ4T8MX`
+- Note: 2026-12-24: form submitted and the email address verified. They will review it, and warn that they only act for residents of states with a privacy law.
+- Earlier: 2026-12-24: privacy form filled in (consumer, opt-out and delete); the human check is left for the person.
 - Earlier: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.
 - Earlier: 2026-08-25: real-estate lead product. Conceded the county deed up front, then asked for the layer built on top: the SKIP-TRACED phone/email append bolted onto the property record (not a public record, and the thing that produces the calls), which customers exported it, and distress/motivated-seller/pre-foreclosure scoring - a signal to contact someone precisely when they are least able to handle being contacted. Sent to ops@ with a forward request.
 
@@ -23,6 +25,8 @@
 4. **Tick the robot box** and submit.
 
 ## Gotchas
+
+- **The acknowledgement warns that they only act for residents of states with a privacy law.** The form still accepts every state.
 
 - BatchLeads now belongs to Equimine, which runs PropStream. If you already sent PropStream a request, answer "Yes" to the question about earlier requests.
 - PropStream refuses, saying its property records are public. BatchLeads also sells phone and email lookups for owners, so expect to have to name those.

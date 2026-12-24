@@ -7,7 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `failed` (updated 2026-12-24)
+- Reference: `FMT7W3NNNR`
+- Note: 2026-12-24: final answer: its systems hold only device advertising IDs and IP addresses, which are never sent, so it cannot search for the person.
 - 2026-12-21: Follow-up sent. They refused on residency on 2026-09-28; asked for a plain yes or no on honouring the request as a matter of policy.
 - Note: 2026-08-24: first contact via the address nominated in the California data broker registration. Tailored per _CATEGORY_VARIANTS.md. 2026-09-28: their OneTrust portal (branded "Sirius XM Holdings, Inc." — AdsWizz's parent) replied "Request cannot be processed because data subject rights apply only to certain residents," with no further detail. Replied asking (a) whether [STATE] appears as an option in their own request form's state-of-residence dropdown, and (b) that they honor the request under their published privacy policy if not statutorily compelled, per the standard fallback clause.
 - Note: 2026-09-29 — that reply was sent to `noreply@m.onetrust.com` (the From: address on the OneTrust notification) and hard-bounced: `550 Mailbox not found`. **That address is outbound-only.** 2026-09-30: resent the identical content directly to `privacy@adswizz.com` (the verified registry contact), quoting Request ID FMT7W3NNNR for continuity. No answer yet.
@@ -35,14 +37,9 @@ portal-gated and unreadable from the email itself.
 
 ## Gotchas
 
+- **It can only search by device advertising ID or IP address.** It says its ad systems hold no names, emails or birth dates. What helps instead: delete or reset the advertising ID in your phone's privacy settings.
+
 - The web form asks for a mobile advertising ID and an IP address. Do not supply them. Use email.
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
 
 ## Verification
 

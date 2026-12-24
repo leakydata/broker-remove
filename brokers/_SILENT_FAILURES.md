@@ -42231,3 +42231,19 @@ Three rows sat closed for weeks or months with a way in that nobody had tried.
 **Before closing a row as `failed` or `unreachable`:** open the site in a real browser,
 look for a contact form, read the privacy notice for a second address, and after a search
 check whether another tab opened.
+
+## 655. "Completed" was true, but for something smaller than you asked
+
+Two requests were marked complete within an hour. Neither had done what was wanted.
+
+- **One brand and one request type.** A publisher closed a request seconds after it was
+  sent. Asked what had been done, it explained: the form was an opt-out, not a deletion,
+  and it covered one of about twenty brands. Each brand and each request type has its own
+  form.
+- **Filed under the wrong subject.** A directory took a personal deletion request for a
+  business listing change and closed it. Its notice said "reply to confirm", from an
+  address that accepts no mail.
+
+**After any fast "completed" message:** ask what was found, what was done, and which
+brands it covers. If the notice comes from a no-reply address, write to the company's
+published address and quote the request number.

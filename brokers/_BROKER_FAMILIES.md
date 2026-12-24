@@ -485,6 +485,8 @@ retro-explain observations that had been recorded separately as coincidences.
                         realpeoplesearch · searchpeoplefree.net
                         truepeoplesearch.net · usphonelookup
 
+    Added 2026-12-24, same pair: peoplefastfind.com · numlooker.com (9 in all)
+
     chloe + ed    (7)   kidslivesafe · publicdatacheck · publicrecordreports
                         publicinfoservices · quickpublicrecords
                         searchpublicrecords · spyfly

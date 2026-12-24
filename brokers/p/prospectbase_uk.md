@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-23: automatic reply: it says it holds no personal email addresses and can only search by a work address. No work address sent.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: a person checked and found no record under the email address supplied. It holds business contacts only.
+- Earlier: 2026-12-23: automatic reply: it says it holds no personal email addresses and can only search by a work address. No work address sent.
 - Earlier: Recovered from the committed playbook brokers/p/prospectbase_uk.md, because the ledger carries no notes and this row's status had no evidence behind it: 2026-08-26: emailed privacy@prospectbase.com. Same B2B variant as rampedup. UK-registered entity; worth noting if a reply raises GDPR/UK-specific process instead of the US letter's CCPA framing.
 
 ## Steps

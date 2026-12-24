@@ -21,6 +21,9 @@
 
 ## Gotchas
 
+- **The privacy form turns away most states** once it detects where you are.
+- **Do not use the contact form for this.** Pressing its button counts as an electronic signature that accepts the terms and marketing calls. That leaves the phone number.
+
 - **Both published addresses reject mail** (December 2026): the privacy address in its privacy policy ("not found") and the contact address in its site footer ("access denied"). That leaves its phone number, +1 212-213-0111, or the contact form on its site.
 
 ## Verification

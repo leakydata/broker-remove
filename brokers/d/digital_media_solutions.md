@@ -8,9 +8,10 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
+- Current: `acknowledged` (updated 2026-12-24)
 - Reference: `YH9B5STCAC`
-- Note: OneTrust form for delete, opt-out of sale and opt-out of targeted ads submitted and email-verified 2026-12-23.
+- Note: 2026-12-24: they added a comment to the request. Reading it needs a picture code in their portal, which is left for the person.
+- Earlier: OneTrust form for delete, opt-out of sale and opt-out of targeted ads submitted and email-verified 2026-12-23.
 
 ## Steps
 
@@ -21,6 +22,8 @@
    suppression rather than one-time deletion.
 
 ## Gotchas
+
+- **Their answers sit in a portal.** The email only says that a comment was added. Reading it takes a picture code and then a code sent to your email.
 
 - **The OneTrust form accepts every state and several request types at once.** Check that all the types you want stay highlighted before submitting, because the page moves as you click. Then open the emailed confirmation link.
 

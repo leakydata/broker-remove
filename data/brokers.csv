@@ -366,7 +366,7 @@ customer_communications,"Customer Communications Group, Inc.",customer.com,2,ema
 customers_ai,Customers.ai,customers.ai,2,web_form_captcha,https://app.mobilemonkey.com/opt-out,invoices@customers.ai,filed,brokers/c/customers_ai.md
 cyberbackgroundchecks_com_advancedbackgroundchecks_com_fastb,CyberBackgroundChecks.com; AdvancedBackgroundChecks.com; FastBackgroundCheck.com; PeopleSearchNow.com; Phonebooks.com; SearchPeopleFree.com; SmartBackgroundChecks.com; USA-People-Search.com; USPhoneBook.com; FastPeopleSearch.com,mtalley.zendesk.com,2,email,,privacy@mtalley.zendesk.com,filed,brokers/c/cyberbackgroundchecks_com_advancedbackgroundchecks_com_fastb.md
 cyndx,Cyndx,cyndx.com,2,email,,privacy@cyndx.com,none,brokers/c/cyndx.md
-d_dots,D Dots,ddotslab.com,2,email,,support@ddotslab.com,published,brokers/d/d_dots.md
+d_dots,D Dots,ddotslab.com,2,postal,https://www.ddotslab.com/,support@ddotslab.com,none,brokers/d/d_dots.md
 dallas_computer_services,"Dallas Computer Services, Inc",dcsinfosys.com,2,email,,privacy@dcsinfosys.com,replied,brokers/d/dallas_computer_services.md
 data247_ezcnam,"Data247,  EZCNAM",logictree.com,2,email,,marc@logictree.com,filed,brokers/d/data247_ezcnam.md
 data_decisions,Data Decisions Group,datadecisionsgroup.com,2,email,,privacy@datadecisionsgroup.com,filed,brokers/d/data_decisions.md
@@ -1540,7 +1540,7 @@ peepslocator,PeepsLocator,peepslocator.com,1,email,,support@peepslocator.com,non
 people_ai,People Ai Inc,people.ai,1,email,https://www.backstory.ai/privacy-management,privacy@backstory.ai,published,brokers/p/people_ai.md
 people_search_expert,People Search Expert,peoplesearchexpert.com,1,unknown,,,none,brokers/p/people_search_expert.md
 peopleconnect,Peopleconnect Inc,,1,unknown,,,none,brokers/p/peopleconnect.md
-peoplefastfind,Peoplefastfind,peoplefastfind.com,1,unknown,,,none,brokers/p/peoplefastfind.md
+peoplefastfind,Peoplefastfind,peoplefastfind.com,1,web_form,https://peoplefastfind.com/remove-my-info,support@peoplefastfind.com,published,brokers/p/peoplefastfind.md
 peoplefinder_info,Peoplefinder Info,peoplefinder.info,1,unknown,,,none,brokers/p/peoplefinder_info.md
 phonecheck_pro,Phonecheck Pro,phonecheck.pro,1,unknown,,,none,brokers/p/phonecheck_pro.md
 phonehistory_com,Phonehistory Com,phonehistory.com,1,unknown,,,none,brokers/p/phonehistory_com.md

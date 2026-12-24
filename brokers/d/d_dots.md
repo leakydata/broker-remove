@@ -1,14 +1,16 @@
 # D Dots
 
-- **Email:** support@ddotslab.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.ddotslab.com/
+- **Email:** support@ddotslab.com (bounces)
+- **Method:** postal — Postal mail only.
 - **Domain:** ddotslab.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `failed` (updated 2026-08-17)
-- Note: Published contact address hard-bounced (550, address not found). No alternative address published on the site — privacy and contact pages carry no email, or carry only the bounced address. Domain and MX resolve, so the domain is live and the mailbox is not. No usable email route; registry marked email_verified=false.
+- Current: `failed` (updated 2026-12-24)
+- Note: 2026-12-24: tried the published address once more; it bounced again. Only the postal address from its state filing is left.
+- Earlier: Published contact address hard-bounced (550, address not found). No alternative address published on the site — privacy and contact pages carry no email, or carry only the bounced address. Domain and MX resolve, so the domain is live and the mailbox is not. No usable email route; registry marked email_verified=false.
 
 ## Steps
 
@@ -21,6 +23,8 @@
    registry so the address is never silently reused.
 
 ## Gotchas
+
+- **The address bounced again in December 2026,** although the privacy notice still lists it. The legal page named in its state filing is gone too. A letter to the filed postal address is the only route left.
 
 A **550 is not the same as a dead domain**, and the difference decides what to do
 next. Here the domain resolves and its MX records answer — mail was accepted for

@@ -7,8 +7,10 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-23: form sent and marked complete five seconds later without saying what was done, so not counted as a removal. Asked RVO Health privacy operations what was found and which sites it covers.
+- Current: `replied` (updated 2026-12-24)
+- Reference: `7G9YX3KZKS`
+- Note: 2026-12-24: the completed request was only an opt-out, for the Healthline brand. Asked them to delete, and to apply both requests to all their brands from one email.
+- Earlier: 2026-12-23: form sent and marked complete five seconds later without saying what was done, so not counted as a removal. Asked RVO Health privacy operations what was found and which sites it covers.
 - Earlier: 2026-11-09 import from Optery seeded `contact@fullspanhealth.com` as
   the contact email, with the domain flagged `offdomain_needs_confirmation`
   because that address does not appear on healthlinemedia.com at all.
@@ -46,6 +48,9 @@
    its reply-to — OneTrust forms frequently gate on a verification click.
 
 ## Gotchas
+
+- **"Complete" covered one request type for one brand.** The form for opting out does not delete anything, and it covers Healthline only. RVO Health runs a separate form for each brand (Medical News Today, Healthgrades, Greatist, Psych Central, Optum Perks and others) and for each type of request.
+- **`privacyoperations@rvohealth.com` answers questions** and will send the full list of forms. Ask it to log one request for every brand.
 
 - **The form is marked complete within seconds,** too fast to show that anything was searched. Ask what was done and for which sites.
 

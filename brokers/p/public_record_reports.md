@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Reference: `ZEYRZX-WNM5M`
-- Note: Zendesk ticket ZEYRZX-WNM5M issued. A small extra corroboration for the shared-operator inference, offered cautiously: publicinfoservices.com's ticket was ZEYRV1-4731N. Both references begin ZEYR - four matching leading characters in a Zendesk reference space. That is suggestive of one Zendesk estate rather than coincidence, but it is weak on its own and publicdatacheck's reference (202JDV-Y1PKN) shares no prefix at all, so the evidence is mixed. The rank-2 signal - all three domains on the same Cloudflare nameserver pair - remains the load-bearing one.
+- Current: `suppressed` (updated 2026-12-24)
+- Note: 2026-12-24: answered a day after being asked to reopen a closed ticket: the data has been suppressed on its site under all aliases. It did not say deleted.
+- Earlier: Zendesk ticket ZEYRZX-WNM5M issued. A small extra corroboration for the shared-operator inference, offered cautiously: publicinfoservices.com's ticket was ZEYRV1-4731N. Both references begin ZEYR - four matching leading characters in a Zendesk reference space. That is suggestive of one Zendesk estate rather than coincidence, but it is weak on its own and publicdatacheck's reference (202JDV-Y1PKN) shares no prefix at all, so the evidence is mixed. The rank-2 signal - all three domains on the same Cloudflare nameserver pair - remains the load-bearing one.
 
 ## Steps
 
@@ -25,17 +25,12 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **A ticket can be closed with only a satisfaction survey.** Reply and ask what was found. That got a written answer the next day.
+- The answer says "suppressed", under all aliases, on this one site. It does not say deleted.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Search your name on publicrecordreports.com again after a few days.
 
 ## If they ignore you
 
