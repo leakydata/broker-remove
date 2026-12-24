@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to support@businessregistry.com (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-24: added details to the open request so that older register entries are searched too. Its own search was not used, because pressing Search accepts the site terms.
+- Earlier: Sent statutory deletion/opt-out letter to support@businessregistry.com (state-registry-verified contact), 2026-12-18. No reply yet.
 
 ## Steps
 

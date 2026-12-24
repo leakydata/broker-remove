@@ -1127,7 +1127,7 @@
   "businessentitysearch_com": {
     "status": "acknowledged",
     "changed": "2026-12-23",
-    "via": "web"
+    "via": "email"
   },
   "businessprofiles": {
     "status": "not_found",
