@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-10-09)
+- Current: `unreachable` (updated 2026-12-24)
+- Note: 2026-12-24: the domain now shows only a court settlement notice. No listings are served and there is no operator to write to.
 - **2026-10-09: the 2026-09-02 guess was right — this is a rename, not a closure, and the renamed owner is a court-appointed custodian with nothing to search.**
   corporationwiki.com now serves a static "Domain Update" notice: *Atlas Data
   Privacy Corporation, et al. v. Sagewire Research, LLC, et al.*, Superior

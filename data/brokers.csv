@@ -21,6 +21,7 @@ truthfinder,TruthFinder,truthfinder.com,5,web_form,https://suppression.peoplecon
 whitepages,Whitepages,whitepages.com,5,web_form,https://www.whitepages.com/suppression-requests,legal@whitepages.com,filed,brokers/w/whitepages.md
 advancedbackgroundchecks,Advanced Background Checks,advancedbackgroundchecks.com,4,web_form,https://www.advancedbackgroundchecks.com/removal,support@advancedbackgroundchecks.com,published,brokers/a/advancedbackgroundchecks.md
 apollo_io,Apollo.io,apollo.io,4,web_form,https://www.apollo.io/privacy-policy/remove,dpo@apollo.io,filed,brokers/a/apollo_io.md
+bizapedia,Bizapedia,bizapedia.com,4,web_form,https://www.bizapedia.com/contact.aspx,,none,brokers/b/bizapedia.md
 bright_data,Bright Data,brightdata.com,4,web_form,https://brightdata.com/privacy,sales@brightdata.com,published,brokers/b/bright_data.md
 clearbit,Clearbit,preferences.clearbit.com,4,web_form,https://preferences.clearbit.com/,privacy@hubspot.com,filed,brokers/c/clearbit.md
 clustrmaps,ClustrMaps,clustrmaps.com,4,web_form,https://clustrmaps.com/bl/opt-out,,none,brokers/c/clustrmaps.md
@@ -77,6 +78,7 @@ infotracer,InfoTracer,infotracer.com,3,web_form,https://infotracer.com/optout/,p
 innovative_data_services,"Innovative Data Services, Inc. (dba Specialists Marketing Solutions)",specialistsmarketingsolutions.com,3,email,,privacy@specialistsdata.com,published,brokers/i/innovative_data_services.md
 l2_data,L2 Data,l2-data.com,3,email,https://www.l2-data.com/optout1-667457/,lauren.pembo@l2political.com,filed,brokers/l/l2_data.md
 locatefamily,LocateFamily,locatefamily.com,3,email,https://locatefamily.com/remove.html,support@locatefamily.com,none,brokers/l/locatefamily.md
+manta,Manta,manta.com,3,email,https://www.manta.com/privacy-policy,optout@manta.com,none,brokers/m/manta.md
 near_kroll_estate,"Near Intelligence (Ch.11 estate, c/o Kroll)",ra.kroll.com,3,email,,nearinfo@ra.kroll.com,none,brokers/n/near_kroll_estate.md
 neighborwho,NeighborWho,neighborwho.com,3,web_form,https://www.neighborwho.com/optout,support@neighborwho.com,delivered,brokers/n/neighborwho.md
 officialusa,OfficialUSA,officialusa.com,3,email,https://www.officialusa.com/,info@officialusa.com,none,brokers/o/officialusa.md
@@ -233,6 +235,7 @@ biointelli,Biointelli Corporation,biointelli.net,2,email,,david.hines@biointelli
 birdeye,Birdeye,birdeye.com,2,web_form,https://birdeye.com/ccpa/,privacy@birdeye.com,delivered,brokers/b/birdeye.md
 biscred,Biscred,biscred.com,2,email,,privacy@biscred.com,filed,brokers/b/biscred.md
 bizarchive,Bizarchive,bizarchive.com,2,web_form,https://www.bizarchive.com/removal,webmaster@bizarchive.com,delivered,brokers/b/bizarchive.md
+bizprofile,Bizprofile,bizprofile.net,2,email,https://www.bizprofile.net/privacy,info@bizprofile.net,none,brokers/b/bizprofile.md
 black_pearl,Black Pearl Group Limited,blackpearl.com,2,email,,richard.doone@blackpearl.com,filed,brokers/b/black_pearl.md
 blackbaud,"Blackbaud, Inc",blackbaud.com,2,email,,privacy@blackbaud.com,filed,brokers/b/blackbaud.md
 blis_global,Blis Global Ltd,blis.com,2,email,,privacy@blis.com,filed,brokers/b/blis_global.md
@@ -260,6 +263,7 @@ bumper,Bumper,bumper.com,2,web_form,https://www.bumper.com/svc/optout/search/com
 bureau_van_dijk_electronic_publishing,Bureau van Dijk Electronic Publishing Ltd.,bvdinfo.com,2,email,,privacy@moodys.com,published,brokers/b/bureau_van_dijk_electronic_publishing.md
 business_watch_network,Business Watch Network,bizwatchnetwork.com,2,email,,support@bizwatchnetwork.com,delivered,brokers/b/business_watch_network.md
 businessentitysearch_com,"BUSINESSENTITYSEARCH.COM, LLC",businessregistry.com,2,web_form,https://businessregistry.com/opt-out/,optout@businessregistry.com,published,brokers/b/businessentitysearch_com.md
+businessprofiles,Business Profiles,businessprofiles.com,2,web_form,https://businessprofiles.com/contact,,none,brokers/b/businessprofiles.md
 buxton,"Buxton Company, LLC",buxtonco.com,2,web_form,https://www.audiense.com/legal/privacy-opt-out/,,none,brokers/b/buxton.md
 buyerlink,Buyerlink Inc.,buyerlink.co,2,email,https://www.buyerlink.co/do-not-sell-or-share-my-personal-information,legal@buyerlink.com,filed,brokers/b/buyerlink.md
 cadent,Cadent,cadent.tv,2,email,,privacy@cadent.tv,delivered,brokers/c/cadent.md
@@ -898,6 +902,7 @@ pebblepost,"PebblePost, Inc.",pebblepost.com,2,web_form_captcha,https://privacyp
 penlink,Penlink,penlink.com,2,web_form_captcha,https://privacy.penlink.com/,privacy@penlink.com,filed,brokers/p/penlink.md
 pennsylvania_arrests,Pennsylvania Arrests,pennsylvaniaarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/p/pennsylvania_arrests.md
 pennsylvaniacourtrecords_us,Pennsylvaniacourtrecords Us,pennsylvaniacourtrecords.us,2,web_form,https://pennsylvaniacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/p/pennsylvaniacourtrecords_us.md
+pennsylvaniadb,PennsylvaniaDB,pennsylvaniadb.com,2,web_form_captcha,https://pennsylvaniadb.com/,,none,brokers/p/pennsylvaniadb.md
 people_search_org,People Search Org,people-search.org,2,web_form,https://www.people-search.org/privacy-policy,support@peoplesearch.org,none,brokers/p/people_search_org.md
 peoplebyname,Peoplebyname,peoplebyname.com,2,web_form,http://www.peoplebyname.com/remove.php,support@peoplebyname.com,published,brokers/p/peoplebyname.md
 peoplefind_com,Peoplefind Com,peoplefind.com,2,web_form,https://www.intelius.com/privacy-center,,none,brokers/p/peoplefind_com.md
@@ -1331,7 +1336,7 @@ apartments_com,Apartments Com,apartments.com,1,unknown,,,none,brokers/a/apartmen
 arizona_corporation_commission,Arizona Corporation Commission,,1,unknown,,,none,
 arrests_org,Arrests Org,arrests.org,1,unknown,,,none,brokers/a/arrests_org.md
 ausibiz,Ausibiz,ausibiz.com,1,web_form,https://www.ausibiz.com/removal,,none,brokers/a/ausibiz.md
-b2bhint,B2bhint,b2bhint.com,1,email,,hello@b2bhint.com,none,brokers/b/b2bhint.md
+b2bhint,B2bhint,b2bhint.com,1,email,,hello@b2bhint.com,replied,brokers/b/b2bhint.md
 background_alert,BackgroundAlert,backgroundalert.com,1,email,,,none,brokers/b/background_alert.md
 background_checks_org,Background Checks Org,backgroundchecks.org,1,unknown,,,none,brokers/b/background_checks_org.md
 backgroundcheckme_org,Backgroundcheckme Org,backgroundcheckme.org,1,unknown,,,none,brokers/b/backgroundcheckme_org.md

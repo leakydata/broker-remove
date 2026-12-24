@@ -2464,9 +2464,9 @@
       "source": "optery",
       "optery_slug": "b2bhint",
       "email_to": "hello@b2bhint.com",
-      "email_verified": false,
-      "email_verified_by": "published_general_mailbox",
-      "notes": "hello@b2bhint.com is the only address published on the site and is a general mailbox, not a rights channel. Re-check for a privacy contact before treating silence as refusal.",
+      "email_verified": true,
+      "email_verified_by": "broker_reply",
+      "notes": "hello@b2bhint.com answers, usually within a day. The site also sells an \"Instant Removal\" for 129 dollars. Ask by email first: they say requests cost nothing.",
       "email_note": "|| 2026-08-29 NO-REGISTRY-YEAR COHORT SCAN (SILENT_FAILURES 173): this row came from a removal-service directory, not from a state register. Route checked: the email domain has LIVE MX. All 72 rows in this cohort did -- directory addresses are maintained because bounces are visible to whoever maintains them, unlike register filings, which rot. CORRECTED 2026-09-01 (SILENT_FAILURES 236): the check was LIVE MX, which proves the DOMAIN accepts mail for some mailbox -- NOT that this mailbox exists. Two of the first 28 rows written to in this cohort returned 550 address-not-found. Treat the DOMAIN as reachable and the ADDRESS as unproven until a send succeeds and re-verify WHAT THE COMPANY IS before writing: no one attested to broker status here.",
       "listing_basis": "third_party_directory"
     },
@@ -5474,7 +5474,7 @@
       "email_verified_by": "domain_seized",
       "listing_basis": "third_party_directory",
       "email_to": "",
-      "notes": "The domain was transferred by court order and shows only a notice. There is no operator to write to.",
+      "notes": "The domain was transferred in a court settlement with Atlas Data Privacy Corporation and shows only a notice. There is no operator to write to.",
       "email_verified_was": "privacy_policy"
     },
     {
@@ -30231,6 +30231,72 @@
       "optery_slug": "washington-company-search",
       "optery_url": "https://www.optery.com/data-brokers/washington-company-search/",
       "notes": "Lists companies and their officers. The site may block home connections with a Cloudflare page, so no removal route has been read yet."
+    },
+    {
+      "id": "bizapedia",
+      "name": "Bizapedia",
+      "domain": "bizapedia.com",
+      "priority": 4,
+      "method": "web_form",
+      "optout_url": "https://www.bizapedia.com/contact.aspx",
+      "needs_email_confirm": true,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "Republishes state business filings with the owner's name and address, including one-person trade names from decades ago. Hides names and addresses on request, one form per listing. The form needs a declaration under penalty of perjury and an emailed confirmation."
+    },
+    {
+      "id": "pennsylvaniadb",
+      "name": "PennsylvaniaDB",
+      "domain": "pennsylvaniadb.com",
+      "priority": 2,
+      "method": "web_form_captcha",
+      "optout_url": "https://pennsylvaniadb.com/",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "A copy of one state's business register, with owner names and addresses. Every company page has a \"Delete this data\" link to a short form with a picture code."
+    },
+    {
+      "id": "manta",
+      "name": "Manta",
+      "domain": "manta.com",
+      "priority": 3,
+      "method": "email",
+      "optout_url": "https://www.manta.com/privacy-policy",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "Business directory. The policy says it sells personal information and gives this address for people without an account.",
+      "email_to": "optout@manta.com",
+      "email_verified": false,
+      "email_verified_by": "privacy_policy"
+    },
+    {
+      "id": "bizprofile",
+      "name": "Bizprofile",
+      "domain": "bizprofile.net",
+      "priority": 2,
+      "method": "email",
+      "optout_url": "https://www.bizprofile.net/privacy",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "Republishes state business filings from some states, with owners and registered agents. The free search shows only part of the results.",
+      "email_to": "info@bizprofile.net",
+      "email_verified": false,
+      "email_verified_by": "privacy_policy"
+    },
+    {
+      "id": "businessprofiles",
+      "name": "Business Profiles",
+      "domain": "businessprofiles.com",
+      "priority": 2,
+      "method": "web_form",
+      "optout_url": "https://businessprofiles.com/contact",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "Company register copies for most US states and many countries. The FAQ says it does not remove profiles; the privacy policy says it does for a company you control, and the FAQ page links to a removal form as a PDF."
     }
   ],
   "count": 1517

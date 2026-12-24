@@ -7,19 +7,19 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: the filed address was silent. The address in the privacy policy opened a support ticket within minutes.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: the data security address answered within the hour: it checked and holds no record beyond the request itself.
+- Earlier: 2026-12-24: the filed address was silent. The address in the privacy policy opened a support ticket within minutes.
 - Earlier: 2026-11-15: tried the Mediaocean form. As a consumer, its only option is 'opt out of tracking technologies on the Mediaocean website', with no deletion or sale opt-out. Replied in the 08-22 thread explaining that and asking them to process the emailed request, or say they hold nothing outside the website.
 - Earlier: Recovered from the committed playbook brokers/0-9/4c_insights.md, because the ledger carries no notes and this row's status had no evidence behind it: Statutory opt-out/deletion email sent 2026-08-22.  [minimal: this is the whole of what the playbook records]
 
 ## Steps
 
-1. Email `ccpa@mediaocean.com` — 4C Insights operates as part of Mediaocean, so
-   the letter was addressed to Mediaocean's registered CCPA contact and named
-   4C Insights explicitly in the subject/body so it isn't filed as unrelated.
-2. Ad-tech letter: asked for hashed-email matching, cookie/MAID coverage, and
-   modelled audience segments, not just an identity record.
-3. No reply yet as of 2026-08-22 (sent same day). Awaiting response.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Email `datasecurity@mediaocean.com`,** the address in the privacy policy. Name 4C Insights, Flashtalking and Innovid in the message, because all of them are now Mediaocean.
+2. **Ask for deletion and opt-out of sale,** and ask whether anything matched. The answer came within the hour.
+3. **Skip the web form.** For a consumer it only offers to opt out of tracking on Mediaocean's own website.
 
 ## Gotchas
 

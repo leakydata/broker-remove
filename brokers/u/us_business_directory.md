@@ -6,8 +6,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-23)
-- Note: 2026-12-23: Searched the site by name (all five result pages), by current and older phone numbers and by street address. Nothing matched; a control search on a listed number worked. It is a directory of businesses, and removal goes through the contact form, which has a reCAPTCHA.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: searched again several ways; nothing matched.
+- Earlier: 2026-12-23: Searched the site by name (all five result pages), by current and older phone numbers and by street address. Nothing matched; a control search on a listed number worked. It is a directory of businesses, and removal goes through the contact form, which has a reCAPTCHA.
 
 ## Steps
 

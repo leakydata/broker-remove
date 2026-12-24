@@ -42132,3 +42132,24 @@ sole traders and licence holders appear in public registers.
   that the search box does not return.
 - **A nil result is only as good as the search behind it.** Write down which forms
   of the name were tried, so the next person can see what was not.
+
+## §649 — An old trade name exposed a home address that no name search had found
+
+Anyone who has run a small sideline under a business name may have filed that name
+with the state, from home, and forgotten it. The filing is public, and register
+copies turn it into a page with the owner's name and home address. A search by
+personal name often misses it, and so does a broker that compares only the current
+address and the birth date: a trade name filing carries neither.
+
+- **Ask one question early: did you ever register a business name?** Include
+  fictitious names, "doing business as" filings and anything abandoned. People
+  forget these because they never thought of them as companies.
+- **Start with one large register copy,** search the person's name in each state
+  where they lived, and check the address on every match against old homes.
+- **Then take the business name and filing number to every other directory.** Some
+  only search company names, and some build the page address from the number.
+- **Reopen earlier nil results** from company directories. They were searched by
+  personal name only.
+- **When a broker says "no match", ask which identifiers it compared.** Then send
+  the exact page address.
+- **Do not pay for removal** until a written request has been refused.
