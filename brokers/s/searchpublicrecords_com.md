@@ -8,9 +8,10 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
+- Current: `not_found` (updated 2026-12-24)
 - Reference: `202MEG-KZVV4`
-- Note: 2026-12-24: the follow-up ticket was closed with only a survey. Asked them to reopen it. Also started the suppression form; its emailed code is left for the person.
+- Note: 2026-12-24: logged in to its removal tool by emailed code and searched around every main past area. All records shown belong to other people, by middle name, towns and relatives.
+- Earlier: 2026-12-24: the follow-up ticket was closed with only a survey. Asked them to reopen it. Also started the suppression form; its emailed code is left for the person.
 - Earlier: WRONG-RECORD CONFIRMATION 2026-08-20 12:57Z: 'we have removed the public record information for [PERSONAL] of BRADFORD, ME, [same age]'. Age matches; Bradford ME matches no address in the request. Almost certainly a stranger's listing suppressed instead of ours. Replied asking them to re-run against the actual addresses and to restore the ME record if it is not ours. Do NOT mark confirmed on this artifact.
 
 ## Steps
@@ -21,7 +22,7 @@
 2. **Choose "Suppress My Public Records Profile"** and enter your name, city, state, ZIP code and age. The human check usually clears by itself.
 3. **Enter your email address** on the next page. They send a code to it. Type the code to continue.
 4. **If it shows you records, pick only those that match** on age and past towns.
-5. **Repeat with an old address** if nothing is found under the current one.
+5. **If you are not in the list, change the town** in the "Narrow Results" box to each place you have lived. Results cover the area around that town and an age range of a few years.
 6. **Email `support@searchpublicrecords.com` as well** if you want deletion. The form only hides the profile from search results.
 
 ## Gotchas

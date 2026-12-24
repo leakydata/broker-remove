@@ -9,7 +9,8 @@
 ## Status
 
 - Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: started the suppression form. It sends a code by email, which is left for the person.
+- Note: 2026-12-24: its removal tool was opened by emailed code. The first two area searches show only other people and match its sister site. A third search needs a human check, left for the person.
+- Earlier: 2026-12-24: started the suppression form. It sends a code by email, which is left for the person.
 - 2026-12-22: Tried a live check. The site shows results only after agreeing to terms that include an arbitration clause, so the listing was not checked.
 - Reference: `202JDV-Y1PKN`
 - Note: Zendesk ticket 202JDV-Y1PKN issued. Corroborating evidence for the shared-operator inference with publicinfoservices.com: both replied within 27 seconds of each other with WORD-FOR-WORD identical acknowledgements differing only in the brand name - 'Your email has been received and is being reviewed by X support staff'. Same template plus same-minute replies are ranks 7 and 8 in the family signal list, and they corroborate the rank-2 signal that prompted the consolidation (shared Cloudflare nameserver pair). One honest counter-note: they run SEPARATE Zendesk subdomains with unrelated ticket sequences, which is normal for one company running two brands but is not itself evidence of shared ownership.
@@ -22,7 +23,7 @@
 2. **Choose "Suppress My Public Records Profile"** and enter your name, city, state, ZIP code and age. The human check usually clears by itself.
 3. **Enter your email address** on the next page. They send a code to it. Type the code to continue.
 4. **If it shows you records, pick only those that match** on age and past towns.
-5. **Repeat with an old address** if nothing is found under the current one.
+5. **If you are not in the list, change the town** in the "Narrow Results" box to each place you have lived. Results cover the area around that town and an age range of a few years.
 6. **Email `privacyinfo@publicdatacheck.com` as well** if you want deletion. The form only hides the profile from search results.
 
 ## Gotchas

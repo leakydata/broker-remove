@@ -6776,9 +6776,9 @@
     "via": "email"
   },
   "searchpublicrecords_com": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
   },
   "searchsystems_public_records": {
     "status": "unreachable",
