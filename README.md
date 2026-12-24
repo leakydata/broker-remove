@@ -30,6 +30,7 @@ other than this particular person's data:
 |---|---|
 | [`brokers/_SILENT_FAILURES_INDEX.md`](brokers/_SILENT_FAILURES_INDEX.md) | Index by theme to more than 600 findings on requests that appear to succeed and do not (`_SILENT_FAILURES.md`). The core artifact. |
 | `brokers/_CATEGORY_VARIANTS.md` | How the letter has to change by broker type — adtech, credit triggers, voter files, skip-trace, list managers, content licensing. |
+| [`brokers/_FRONT_DOORS.md`](brokers/_FRONT_DOORS.md) | Small people-search sites that only forward to a bigger one. Opt out at the bigger site and skip the rest. |
 | `brokers/_FAMILIES.md` | Multi-brand operators, and the fingerprints that expose the ones that do not declare themselves. |
 | `data/dead_addresses.json` | 100 contact addresses that are dead, and *how* each is dead — the failure mode determines what to do next. |
 

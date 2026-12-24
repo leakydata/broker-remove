@@ -8,17 +8,17 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `covered_by_sibling` (updated 2026-12-24)
+- Note: 2026-12-24: its search box opens TruthFinder results through an affiliate link, so it shows no records of its own. The TruthFinder suppression already on file is what counts.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. The California-registry address jeff@ does not exist (550 5.1.1); privacy@ did not bounce.
 - Note: People-search. Every former address and disconnected number; relatives-and-associates listings; suppression vs one-time; upstream sources; and a request to name any sibling property sharing the index. Pre-empted the profile-URL, account and ID demands.
 
 ## Steps
 
-1. Email `privacy@gladiknow.com`.
-2. Search every former address and disconnected number.
-3. Ask about relatives-and-associates listings.
-4. Ask suppression versus one-time, and for upstream sources.
-5. Ask them to name any sibling property sharing the index.
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Opt out at TruthFinder,** not here. The search box on this site opens TruthFinder's results: see `truthfinder`.
+2. **Still write to `privacy@gladiknow.com`** if you have used the site, to have your own searches and contact details deleted.
 
 ## Gotchas
 
@@ -35,8 +35,7 @@ to name related properties costs one sentence and finds families that
 
 ## Verification
 
-Re-run the public search on each former address and each old number separately, and
-check a relative's listing for the subject's name in the related-persons block.
+Search your name on this site. It opens TruthFinder in a new tab, so what matters is whether you are listed there.
 
 ## Who they are, and how to reach them
 

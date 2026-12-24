@@ -53,6 +53,7 @@ private directory and put `data/profile.json` there instead.
 | A broker is marked `unreachable` or `failed` | `scripts/recheck_unreachable.py` every month or two; sites get rebuilt and publish new addresses |
 | Tailor a letter by broker type | search `brokers/_CATEGORY_VARIANTS.md` |
 | Something "succeeded" but did not | `brokers/_SILENT_FAILURES_INDEX.md`, then open only the line it points to |
+| A small people-search site | `brokers/_FRONT_DOORS.md` first: many only forward to a bigger site, so one opt-out covers them |
 | Shared operators and sister sites | `brokers/_FAMILIES.md`, `brokers/_BROKER_FAMILIES.md` |
 | Add or fix a broker | `data/curated_brokers.json`, see `CONTRIBUTING.md` |
 | What each data file holds | `data/README.md` |

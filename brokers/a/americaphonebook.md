@@ -1,37 +1,35 @@
 # Americaphonebook
 
-- **Opt-out:** http://www.americaphonebook.com/contact.php
+- **Opt-out:** https://www.americaphonebook.com/
 - **Method:** web_form — Web form.
 - **Domain:** americaphonebook.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-11-17)
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: the site opens normally again. Searched by name in each relevant state, by surname in past towns and by phone number. No matching listing.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** http://www.americaphonebook.com/contact.php
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Search first** at https://www.americaphonebook.com/ : first name, surname and state. The whole statewide list appears on one page.
+2. **Search again with only your surname and town,** since you may be listed by an initial or under a relative's name.
+3. **Look up your phone number** in the lower box.
+4. **If you find your listing,** press the "Remove Listing" button beside it. Check the address and phone number before you press it.
 
 ## Gotchas
 
+- **Results are old phone-book entries.** Search every state you have lived in.
+- **An initial in the results can belong to somebody else,** for example a middle initial in front of the surname. Read the whole name.
+- The contact page sometimes shows a human check. Searching does not.
+
 - 2026-11-01: `verify_emails.py` could not fetch the site's privacy/contact pages to look for a fallback email — blocked (bot protection or a non-200 response), not confirmed dead. Worth a manual look before assuming no email route exists.
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Repeat the same searches. "There is no" listing means nothing matched.
 
 ## If they ignore you
 

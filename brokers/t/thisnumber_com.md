@@ -7,16 +7,17 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-02)
-- Note: Emailed hello@thisnumber.com 2026-09-02. Reverse phone lookup, 'formerly Numberway', international aggregator. THE FINDING (SILENT_FAILURES 262): their privacy policy -- last revised 29 Sep 2018, pre-CCPA -- covers cookies, Google Analytics, DoubleClick, Cloudflare, IP anonymisation and comment metadata, and contains ZERO mention of the phone listings: not the sources, not retention, not sharing, not how a person named in one gets it removed. The policy governs the VISITOR DOING THE LOOKUP and says nothing about the PERSON BEING LOOKED UP. Practical bite: my standard fallback ask -- 'if you are not subject to these statutes, honour this under your published policy' -- has nothing to attach to. THE LEVER I USED INSTEAD: they declare in terms 'ThisNumber.com is the Data Controller of your personal data provided to, or collected by or for, or processed in connection with, our Service.' Data collected FOR and processed IN CONNECTION WITH the Service plainly includes the directory -- the listings are not incidental to the Service, they ARE it. So they have declared themselves controller of the listing data by their own words, and the controller duties their own GDPR-shaped policy recites (erasure, rectification, objection, access INCLUDING SOURCE) attach without me having to establish which statute binds an international site. Asked for: name-to-number association removed but NOT the numbers delisted (11 prior numbers are reassigned -- suppress the link, not the value, per 193); source of each listing; suppression against re-import; no account, no ID. Also told them there is no removal route anywhere on the site, so the requests they get are only from people persistent enough to hunt for an address.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: looked up the current phone number. It shows only area and carrier. The owner box is an advertisement.
+- Earlier: Emailed hello@thisnumber.com 2026-09-02. Reverse phone lookup, 'formerly Numberway', international aggregator. THE FINDING (SILENT_FAILURES 262): their privacy policy -- last revised 29 Sep 2018, pre-CCPA -- covers cookies, Google Analytics, DoubleClick, Cloudflare, IP anonymisation and comment metadata, and contains ZERO mention of the phone listings: not the sources, not retention, not sharing, not how a person named in one gets it removed. The policy governs the VISITOR DOING THE LOOKUP and says nothing about the PERSON BEING LOOKED UP. Practical bite: my standard fallback ask -- 'if you are not subject to these statutes, honour this under your published policy' -- has nothing to attach to. THE LEVER I USED INSTEAD: they declare in terms 'ThisNumber.com is the Data Controller of your personal data provided to, or collected by or for, or processed in connection with, our Service.' Data collected FOR and processed IN CONNECTION WITH the Service plainly includes the directory -- the listings are not incidental to the Service, they ARE it. So they have declared themselves controller of the listing data by their own words, and the controller duties their own GDPR-shaped policy recites (erasure, rectification, objection, access INCLUDING SOURCE) attach without me having to establish which statute binds an international site. Asked for: name-to-number association removed but NOT the numbers delisted (11 prior numbers are reassigned -- suppress the link, not the value, per 193); source of each listing; suppression against re-import; no account, no ID. Also told them there is no removal route anywhere on the site, so the requests they get are only from people persistent enough to hunt for an address.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `hello@thisnumber.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Look up your number** at https://www.thisnumber.com/ , with +1 in front. Wait about 20 seconds for the result.
+2. **If only the area and carrier appear, stop here.** The "owner's name" box below is an advertisement for another site.
+3. **If a name or a comment about you appears,** email `hello@thisnumber.com`.
 
 ## Gotchas
 
@@ -30,7 +31,7 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Look the number up again.
 
 ## If they ignore you
 

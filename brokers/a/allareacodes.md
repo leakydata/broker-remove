@@ -7,32 +7,26 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-11-16)
-- Note: TRIED 2026-11-16: the removal page (remove_name.htm) returns an 'Access is temporarily restricted - unusual activity' bot wall to the automated browser before any form renders. Needs a person on an ordinary connection. Handed off.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: the removal page now opens and says the site no longer keeps names or addresses. A lookup of the current number showed none.
+- Earlier: TRIED 2026-11-16: the removal page (remove_name.htm) returns an 'Access is temporarily restricted - unusual activity' bot wall to the automated browser before any form renders. Needs a person on an ordinary connection. Handed off.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.allareacodes.com/remove_name.htm
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **There is nothing to remove.** The site's removal page says it no longer keeps names or addresses for phone numbers.
+2. **The name on its results page is a BeenVerified advertisement.** Opt out there instead: see `beenverified`.
 
 ## Gotchas
 
+- **The page for your number stays up.** It shows the area, carrier and line type of the number range, not who owns it.
+
 - 2026-11-01: `verify_emails.py` could not fetch the site's privacy/contact pages to look for a fallback email — blocked (bot protection or a non-200 response), not confirmed dead. Worth a manual look before assuming no email route exists.
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Look your number up. The name and address lines should only say "See Results".
 
 ## If they ignore you
 

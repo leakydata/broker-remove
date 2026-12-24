@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-21)
+- Current: `covered_by_sibling` (updated 2026-12-24)
+- Note: 2026-12-24: its search box opens TruthFinder results through an affiliate link, so it shows no records of its own. The TruthFinder suppression already on file is what counts.
 - 2026-12-21: TruthFinder applied a suppression on 2026-08-18 to the sites it controls but did not say whether this site is one of them.
 - Note: Covered by ONE consolidated letter to privacy@truthfinder.com naming all three sites that publish a truthfinder.com address as their privacy contact. Asked TruthFinder to confirm whether they operate them, and if not to name who does - either answer is useful.
 

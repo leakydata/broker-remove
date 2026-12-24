@@ -7,24 +7,26 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: Request sent to support@idcaller.com on 2026-12-03 and not returned. The unreachable status was wrong. Corrected 2026-12-22.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: looked up the current phone number. The page no longer identifies owners, and new memberships are closed.
+- Earlier: Request sent to support@idcaller.com on 2026-12-03 and not returned. The unreachable status was wrong. Corrected 2026-12-22.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `support@idcaller.com`,** the address in their privacy policy. There is no opt-out form.
-2. **Give the phone numbers you want searched.** The site is organised by number.
-3. **Ask them to say what they found.**
+1. **Look up your number** on https://www.idcaller.com/ . It now only repeats the number in different formats and says it does not identify the owner.
+2. **If a name does appear,** email `support@idcaller.com`, the address in the privacy policy, with the number and what is shown.
 
 ## Gotchas
+
+- **New memberships are closed,** so the older paid reports can be opened only by existing members. What those reports hold cannot be checked from outside.
 
 - **The site is sometimes down.** It returned an error in November and worked again in December.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Look the number up again. No name should appear.
 
 ## If they ignore you
 

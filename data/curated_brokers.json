@@ -1285,7 +1285,8 @@
       "category": "people_search",
       "source": "privacyinsightsolutions",
       "category_source": " | normalised from 'phone' 2026-09-01",
-      "listing_basis": "third_party_directory"
+      "listing_basis": "third_party_directory",
+      "notes": "The removal page says the site no longer keeps names or addresses."
     },
     {
       "id": "alliant",
@@ -1443,7 +1444,7 @@
       "domain": "americaphonebook.com",
       "priority": 2,
       "method": "web_form",
-      "optout_url": "http://www.americaphonebook.com/contact.php",
+      "optout_url": "https://www.americaphonebook.com/",
       "needs_email_confirm": null,
       "source": "optery_scrape",
       "optery_slug": "americaphonebook",
@@ -11107,7 +11108,8 @@
       "email_verified_by": "privacy_policy",
       "category_source": " | normalised from 'phone' 2026-09-01",
       "listing_basis": "third_party_directory",
-      "email_to": "support@idcaller.com"
+      "email_to": "support@idcaller.com",
+      "notes": "Since late 2026 a lookup only formats the number and does not identify its owner."
     },
     {
       "id": "idcrawl",

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-23: the follow-up to priorityoptout@intelius.com was blocked by their mail system. Not confirmed whether this site is Intelius-owned or an affiliate that only links to it; the Intelius suppression already on file is the best cover available.
+- Current: `covered_by_sibling` (updated 2026-12-24)
+- Note: 2026-12-24: its search box opens TruthFinder results through an affiliate link, so it shows no records of its own. The TruthFinder suppression already on file is what counts.
+- Earlier: 2026-12-23: the follow-up to priorityoptout@intelius.com was blocked by their mail system. Not confirmed whether this site is Intelius-owned or an affiliate that only links to it; the Intelius suppression already on file is the best cover available.
 
 ## Steps
 
@@ -26,6 +27,8 @@
    dead mailbox — the front is up, the funnel is just server-side.
 
 ## Gotchas
+
+**Checked 2026-12-24:** the search form on this site sends visitors straight to TruthFinder, so a listing is removed at `truthfinder`, not here.
 
 The bounce is the visible problem; the more useful finding is underneath it.
 

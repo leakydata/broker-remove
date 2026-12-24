@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `covered_by_sibling` (updated 2026-12-24)
+- Note: 2026-12-24: its search box opens TruthFinder results through an affiliate link, so it shows no records of its own. The TruthFinder suppression already on file is what counts.
 - 2026-12-22: The name search on persopo.com forwards straight to TruthFinder results through an affiliate link, so what a visitor sees there is the TruthFinder listing. A TruthFinder suppression is what counts. The request to Persopo itself is still unanswered.
 - Note: People search. Standard four asks plus the five this category never volunteers: suppression vs one-time removal, EVERY matching record rather than one (16 addresses across three states under five name spellings routinely produce records a matching engine cannot reconcile), relatives-and-associates scope, the FCRA position reconciled against their own not-a-CRA disclaimer, and sources/recipients. Also asked whether the site shares an index with any sibling property.
 
@@ -16,12 +17,8 @@
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** http://info.persopo.com/opt-out.html
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `privacy@persopo.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Opt out at TruthFinder,** not here. The search box on this site opens TruthFinder's results: see `truthfinder`.
+2. **If you have an account here or have searched here,** email `privacy@persopo.com` to have your own account and search details deleted.
 
 ## Gotchas
 

@@ -7,17 +7,16 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: FILED 2026-11-16 through the site's own CCPA web form (/ccpaOptOut/): Myself, Delete my information (single-choice radio), name, reply address, age, current city/state, past cities and states; the free-text box adds do-not-sell and suppression and says a null answer is fine. No residency certification on the form. Cloudflare Turnstile passed automatically; Contact Form 7 returned 'Thank you for your message. It has been sent.' No confirmation email is sent by this form, so the next signal is a reply or nothing.
+- Current: `covered_by_sibling` (updated 2026-12-24)
+- Note: 2026-12-24: its search box opens InfoTracer, so it shows no records of its own. InfoTracer has already confirmed no records and a lasting suppression.
+- Earlier: FILED 2026-11-16 through the site's own CCPA web form (/ccpaOptOut/): Myself, Delete my information (single-choice radio), name, reply address, age, current city/state, past cities and states; the free-text box adds do-not-sell and suppression and says a null answer is fine. No residency certification on the form. Cloudflare Turnstile passed automatically; Contact Form 7 returned 'Thank you for your message. It has been sent.' No confirmation email is sent by this form, so the next signal is a reply or nothing.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://www.californiaarrests.org/ccpaOptOut/
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Opt out at InfoTracer,** not here. The search box on this site opens InfoTracer's results: see `infotracer`.
+2. **If a page on this site itself names you,** use its own form: https://www.californiaarrests.org/ccpaOptOut/
 
 ## Gotchas
 
@@ -32,7 +31,7 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Search your name on this site. It opens InfoTracer, so what matters is whether InfoTracer holds a record.
 
 ## If they ignore you
 
