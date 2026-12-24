@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-12-22)
+- Current: `manual_required` (updated 2026-12-24)
+- Note: 2026-12-24: status corrected: the emailed request was held back and never delivered. The deletion form needs two boxes ticked by the person.
 - 2026-12-22: Mail to the published Data Protection Officer address lands in a help desk that holds it back until the sender confirms the address, and confirming means creating a support password. So the request has NOT been delivered. The other route is the help-centre form "Please forget my Fandom Inc. account" (linked from the policy as Right of Deletion): name, email, country, a description and two acknowledgement boxes the person must tick.
 - 2026-12-22: First request, to the Data Protection Officer address in the current policy (revised 2026-11-24). The policy also has a Right of Deletion form, which is built around accounts. The registry domain was wrong and is now fandom.com.
 

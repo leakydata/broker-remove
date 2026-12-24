@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to privacy@datarate.ai (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: 2026-12-23: the deletion form is filled in; it needs a person to read and tick seven statements before it can be sent.
+- Earlier: Sent statutory deletion/opt-out letter to privacy@datarate.ai (state-registry-verified contact), 2026-12-18. No reply yet.
 
 ## Steps
 

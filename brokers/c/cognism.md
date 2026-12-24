@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-08) — awaiting their answer, see below.
+- Current: `manual_required` (updated 2026-12-24)
+- Note: 2026-12-24: status corrected: the earlier nil no longer holds. They found a profile through the LinkedIn address on 12-07 but want a work email or business phone before acting. Asked on 12-08 for deletion without disclosure; no answer yet. The next step is the person's decision.
 - 2026-12-08: Cognism replied confirming a profile WAS located matched to the LinkedIn
   URL, but declined to delete or disclose it pending further identity verification,
   framed as the same Art 12(6) concern as before. Worth naming the distinction
@@ -29,8 +30,7 @@
   more match keys, and by this point the request already carries name +
   variants, DOB, nine phone numbers, eight personal emails, eleven addresses
   and a LinkedIn URL — well past what's normally needed to confirm a person is
-  who they say they are. Declined to invent a business phone/work email that
-  doesn't exist. Re-asked the two unanswered questions: (1) was the LinkedIn
+  who they say they are. No business phone or work email was supplied. Re-asked the two unanswered questions: (1) was the LinkedIn
   URL actually searched and with what result, and (2) is the suppression entry
   for that URL in place regardless of the search outcome. Worth watching for
   next time: a B2B data company moving from "not found" straight to an

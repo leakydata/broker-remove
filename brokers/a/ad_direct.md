@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Reference: `gmail:1a00c69818dde021`
-- Note: Processor deflection, but a USEFUL one - they named their upstream. 'Ad Direct Inc. is a direct mail production company. Ad Direct Inc. does not compile or maintain data on consumers... we obtain consumer mailing lists on behalf of our clients from a third party, Acxiom.' They also added a Do Not Mail entry: 'we will add your information to our Do Not Mail file, which will remove your personal information from our clients' Solicitations that we mail.' Pointed onward to acxiom.com/privacy.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: confirmed in writing that the details were added to its Do Not Mail file. It mails from lists rented from Acxiom and keeps no consumer file of its own.
+- Earlier: Processor deflection, but a USEFUL one - they named their upstream. 'Ad Direct Inc. is a direct mail production company. Ad Direct Inc. does not compile or maintain data on consumers... we obtain consumer mailing lists on behalf of our clients from a third party, Acxiom.' They also added a Do Not Mail entry: 'we will add your information to our Do Not Mail file, which will remove your personal information from our clients' Solicitations that we mail.' Pointed onward to acxiom.com/privacy.
 
 ## Steps
 

@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to awilliams@haines.com (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
+- Current: `confirmed` (updated 2026-12-21)
+- Note: 2026-12-21: added to internal suppression file (up to 10 days). Declined deletion: licensed public-record data that would repopulate.
+- Earlier: Sent statutory deletion/opt-out letter to awilliams@haines.com (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
 
 
 ## Steps

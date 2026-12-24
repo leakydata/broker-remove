@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
-- Note: Artifact received 2026-08-20 10:16 UTC, about 20 seconds after sending: privacy+noreply@warmly.ai - 'Thank you for submitting your request. Your request will be processed and completed within the next 30 days.' A dated commitment rather than a bare acknowledgement, so it is worth holding them to: due 2026-09-19. Note the sending address is a +noreply variant, the same shape as Unearth Campaigns' privacy+noreply@ - replies go nowhere, so any follow-up must go to the base privacy@ address rather than to the thread.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: new automatic receipt; promises completion within 30 days, so by 2027-01-22.
+- Earlier: Artifact received 2026-08-20 10:16 UTC, about 20 seconds after sending: privacy+noreply@warmly.ai - 'Thank you for submitting your request. Your request will be processed and completed within the next 30 days.' A dated commitment rather than a bare acknowledgement, so it is worth holding them to: due 2026-09-19. Note the sending address is a +noreply variant, the same shape as Unearth Campaigns' privacy+noreply@ - replies go nowhere, so any follow-up must go to the base privacy@ address rather than to the thread.
 
 ## Steps
 

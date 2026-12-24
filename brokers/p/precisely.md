@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Auto-acknowledged, and the acknowledgement is itself a finding: the reply to privacy@precisely.com came from Privacy@SYNCSORT.COM. Precisely was formed from Syncsort and Pitney Bowes Software, and the privacy desk still answers on the acquired company's domain - which is the _BROKER_FAMILIES signal about rights-contact hostnames naming the parent, here running backwards to name a predecessor. It also corroborates the scope concern the letter was built around: if the privacy function still lives on a legacy domain, the data stores probably do too, and a search of the current platform could come back clean and truthful while an acquired system holds the record.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: followed up. Its automatic reply handles opt-out from sale by email directly, but takes deletion only through its form or by phone.
+- Earlier: Auto-acknowledged, and the acknowledgement is itself a finding: the reply to privacy@precisely.com came from Privacy@SYNCSORT.COM. Precisely was formed from Syncsort and Pitney Bowes Software, and the privacy desk still answers on the acquired company's domain - which is the _BROKER_FAMILIES signal about rights-contact hostnames naming the parent, here running backwards to name a predecessor. It also corroborates the scope concern the letter was built around: if the privacy function still lives on a legacy domain, the data stores probably do too, and a search of the current platform could come back clean and truthful while an acquired system holds the record.
 
 ## Steps
 

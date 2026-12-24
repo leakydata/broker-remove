@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Auto-reply carrying an unusual carve-out worth noting: it distinguishes 'a state privacy right request other than a request by a NEVADA RESIDENT to opt out of the sale of their information' from everything else. Nevada's opt-out sits in a separate statute from the CCPA-style rights and is handled by a different route at some processors - so a letter that only cites CCPA can be filed under the wrong process. Worth watching for in replies from BPOs and processors generally.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Consumer Privacy Office notice of 2026-09-01: information not found; contact details added to its internal suppression list.
+- Earlier: Auto-reply carrying an unusual carve-out worth noting: it distinguishes 'a state privacy right request other than a request by a NEVADA RESIDENT to opt out of the sale of their information' from everything else. Nevada's opt-out sits in a separate statute from the CCPA-style rights and is handled by a different route at some processors - so a letter that only cites CCPA can be filed under the wrong process. Worth watching for in replies from BPOs and processors generally.
 
 ## Steps
 

@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Auto-reply: 'KYC Data is a compiler of public records' - a self-declaration worth keeping, since a compiler of public records cannot later argue the compilation is not theirs to delete (_DEFLECTIONS.md 24).
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: Holds property records only; asked about name suppression; followed up in the same thread; past the 45-day period.
+- Earlier: Auto-reply: 'KYC Data is a compiler of public records' - a self-declaration worth keeping, since a compiler of public records cannot later argue the compilation is not theirs to delete (_DEFLECTIONS.md 24).
 
 ## Steps
 

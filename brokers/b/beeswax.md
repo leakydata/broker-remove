@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Reference: `308033`
-- Note: 2026-08-25: privacy@beeswax.com routes to ccpa-consumer@freewheel.zendesk.com - request #308033. Beeswax was acquired by FreeWheel (Comcast/NBCUniversal), so the DSP request is handled by the parent's CCPA desk. Ticket confirms access AND deletion scope.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: Only a ticket receipt so far; asked together with FreeWheel; followed up in the same thread; past the 45-day period.
+- Earlier: 2026-08-25: privacy@beeswax.com routes to ccpa-consumer@freewheel.zendesk.com - request #308033. Beeswax was acquired by FreeWheel (Comcast/NBCUniversal), so the DSP request is handled by the parent's CCPA desk. Ticket confirms access AND deletion scope.
 
 ## Steps
 

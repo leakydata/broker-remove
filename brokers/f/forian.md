@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
-- Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-23: deletion form filled to the review page; the human check is left for a person.
+- Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
 
 ## Steps
 

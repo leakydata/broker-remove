@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: sent statutory delete/opt-out/suppress request.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: removal form sent; request saved. They remove matching records from future files and tell earlier recipients within 10 business days.
+- Earlier: 2026-12-21: sent statutory delete/opt-out/suppress request.
 
 ## Steps
 

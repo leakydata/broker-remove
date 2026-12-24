@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-22)
-- Note: 2026-12-22: The emailed appeal got a stock answer pointing back to the web form. The form has a separate opt-out of sale, which its privacy notice says it tries to apply to contact details as a courtesy. That form is filled in and needs the person to certify it and submit.
+- Current: `not_found` (updated 2026-12-22)
+- Note: 2026-12-22: The opt-out of sale was searched and they were unable to locate any information. Replied with former addresses asking for a second look, because the form takes only one.
+- Earlier: 2026-12-22: The emailed appeal got a stock answer pointing back to the web form. The form has a separate opt-out of sale, which its privacy notice says it tries to apply to contact details as a courtesy. That form is filled in and needs the person to certify it and submit.
 
 ## Steps
 

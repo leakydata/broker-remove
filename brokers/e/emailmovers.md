@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-23: Emailmovers searched three of the older email addresses and holds nothing for them. The reply did not mention the other addresses in the letter, so asked in the same thread for those to be searched too.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: searched its systems for nine addresses and holds no personal data for any of them.
+- Earlier: 2026-12-23: Emailmovers searched three of the older email addresses and holds nothing for them. The reply did not mention the other addresses in the letter, so asked in the same thread for those to be searched too.
 
 ## Steps
 

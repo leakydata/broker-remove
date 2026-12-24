@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: 2026-12-23: Two OneTrust forms filled in (deletion, do not sell), no cookie or device ID given. Waiting for the person to answer the affirmation and tick the reCAPTCHA.
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-23: automatic reply to the appeal; it only points back to the web form that already refused. Awaiting an answer from the compliance mailbox.
+- Earlier: 2026-12-23: Two OneTrust forms filled in (deletion, do not sell), no cookie or device ID given. Waiting for the person to answer the affirmation and tick the reCAPTCHA.
 
 ## Steps
 

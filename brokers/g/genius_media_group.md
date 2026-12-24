@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `suppressed` (updated 2026-12-24)
+- Note: 2026-12-23: help-center form submitted. The automatic answer says the opt-out of sale is recorded and no further action will be taken on the ticket.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

@@ -59,7 +59,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-from paths import state, outbox  # noqa: E402
+from paths import state, outbox, playbook  # noqa: E402
 PRIVATE = state("removal_status.json")
 LEDGER = ROOT / "data" / "removal_ledger.json"
 PLAYBOOKS = ROOT / "brokers"
@@ -120,6 +120,16 @@ def last_change(rec):
         if h.get("status") and h["status"] != prev:
             when, prev = h.get("at", when), h["status"]
     return (when or "")[:10]
+
+
+def playbook_status(bid):
+    """(status, date) from the playbook's `- Current:` line, or (None, "")."""
+    try:
+        text = playbook(bid).read_text()
+    except OSError:
+        return None, ""
+    m = re.search(r"(?m)^- Current: `([a-z_]+)`(?: \(updated (\d{4}-\d\d-\d\d))?", text)
+    return (m.group(1), m.group(2) or "") if m else (None, "")
 
 
 def build(private):
@@ -431,8 +441,27 @@ def main():
         # progress scale as `status`. Whichever side becomes `merged[bid]`,
         # don't let it silently drop a `True` the other side already had.
         supplemented = bool(rec.get("supplemented") or prev.get("supplemented"))
-        if d_new > d_old or (
-                d_new == d_old
+        # THE PLAYBOOK SETTLES A DISPUTE. Dates have no time of day, so on one day
+        # `not_found` followed by `failed` looked like a tie and the better-sounding
+        # one won. And some thirty rows sat wrong for three months because a fresh clone had
+        # guessed `submitted` from a playbook merely existing, dated it that day, and
+        # so looked newer than the real finding. The playbook is committed and names
+        # the current status, so it is evidence both agents can see. See
+        # _SILENT_FAILURES §652.
+        #
+        # Only a line at least as new as the entry it overrules counts, because a
+        # playbook can lag behind too. An entry with no `via` is one of those
+        # guesses, and any playbook line beats it.
+        book, book_date = playbook_status(bid)
+        if book_date < d_old and prev.get("via"):
+            book = None
+        ours = book == rec["status"] != prev.get("status")
+        theirs = book == prev.get("status") != rec["status"]
+        if ours:
+            # Keep the later date, or an old guess elsewhere would win again.
+            merged[bid] = {**rec, "changed": max(d_new, d_old)}
+        elif d_new > d_old or (
+                d_new == d_old and not theirs
                 and rank(rec["status"]) >= rank(prev.get("status", "pending"))):
             merged[bid] = rec
         if supplemented:
@@ -442,6 +471,12 @@ def main():
 
     LEDGER.write_text(json.dumps(merged, indent=2, ensure_ascii=False) + "\n")
     print(f"\nwrote {LEDGER.relative_to(ROOT)} ({len(merged)} entries, no personal data)")
+    behind = sorted(b for b, r in fresh.items()
+                    if playbook_status(b)[0] not in (None, r["status"]))
+    if behind:
+        print(f"  {len(behind)} playbook(s) whose `- Current:` line disagrees with the "
+              f"tracker; bring them up to date: {', '.join(behind[:12])}"
+              + (" ..." if len(behind) > 12 else ""))
     if kept:
         print(f"  {kept} entry(ies) preserved from the other agent rather than "
               f"overwritten -- run --merge to adopt them locally")

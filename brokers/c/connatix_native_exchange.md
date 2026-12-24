@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: 2026-08-25: the _DEFLECTIONS.md 54 pattern again, one tick after LoopMe - 'Connatix does not hold any consumer's name, email, phone, address or other directly-identifiable information. Therefore, we cannot identify you.' Two independent instances in an hour confirms this is the industry's standard formulation, not one company's phrasing. Replied with the same structure: accept the sentence, then ask the three questions it does not answer - do you hold HASHED forms of the twelve addresses (hash them yourself, you have the function and I supplied the inputs), are they linked to cookie/device/CTV IDs and will the LINKS go, and if a hash is retained for suppression which list does it sit on. Plus the processor-fallback line: if you hold nothing in your own right, say so AND say whether the opt-out will be propagated, because a processor that cannot delete can usually still suppress.
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Automatic reply of 2026-08-25: holds no names, emails, phones or addresses; cookie data only through its own web form.
+- Earlier: 2026-08-25: the _DEFLECTIONS.md 54 pattern again, one tick after LoopMe - 'Connatix does not hold any consumer's name, email, phone, address or other directly-identifiable information. Therefore, we cannot identify you.' Two independent instances in an hour confirms this is the industry's standard formulation, not one company's phrasing. Replied with the same structure: accept the sentence, then ask the three questions it does not answer - do you hold HASHED forms of the twelve addresses (hash them yourself, you have the function and I supplied the inputs), are they linked to cookie/device/CTV IDs and will the LINKS go, and if a hash is retained for suppression which list does it sit on. Plus the processor-fallback line: if you hold nothing in your own right, say so AND say whether the opt-out will be propagated, because a processor that cannot delete can usually still suppress.
 
 ## Steps
 

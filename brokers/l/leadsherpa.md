@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-22)
-- Note: 2026-12-22: Same company as PropertyReach. The emailed appeal was not taken up; the separate opt-out-of-sale form is filled in and waiting for the person to certify it.
+- Current: `not_found` (updated 2026-12-22)
+- Note: 2026-12-22: Same company as PropertyReach, whose opt-out search found nothing. A second look with former addresses has been requested.
+- Earlier: 2026-12-22: Same company as PropertyReach. The emailed appeal was not taken up; the separate opt-out-of-sale form is filled in and waiting for the person to certify it.
 
 ## Steps
 

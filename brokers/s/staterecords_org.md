@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
-- Reference: `540287`
-- Note: Zendesk receipt 540287 issued 2026-08-20 04:44 UTC via the same 'Privacy' Zendesk instance as statecourts.org (540288, 29 seconds later). Sequential ticket numbers on one queue; see statecourts note. Site returns 308 on every path probed, which makes the URL-path family test useless here - the ticket sequence is the substitute signal.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. InfoPay answered on 2026-09-01 for every brand on its registration (InfoTracer, GoodCar, PropertyChecker, EntityCheck, Sentinex, CourtCaseFinder, StateCourts, ThePublicIndex, IDStrong, CourtRecords, StateRecords, RecordsFinder): full identifier search, zero records, one shared opt-out index, and a standing suppression re-applied on each data import.
+- Earlier: Zendesk receipt 540287 issued 2026-08-20 04:44 UTC via the same 'Privacy' Zendesk instance as statecourts.org (540288, 29 seconds later). Sequential ticket numbers on one queue; see statecourts note. Site returns 308 on every path probed, which makes the URL-path family test useless here - the ticket sequence is the substitute signal.
 
 ## Steps
 

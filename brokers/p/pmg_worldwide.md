@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: 2026-12-23: email is refused and the portal comments cannot be read, so PMG's /dsr-form was refilled as a deletion request that quotes the open request ID and answers their question about email addresses. The reCAPTCHA box is left for the user.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: deletion form sent and email verified; mail comes from Momentum Platform LLC.
+- Earlier: 2026-12-23: email is refused and the portal comments cannot be read, so PMG's /dsr-form was refilled as a deletion request that quotes the open request ID and answers their question about email addresses. The reCAPTCHA box is left for the user.
 
 ## Steps
 

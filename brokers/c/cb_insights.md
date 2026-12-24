@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- Note: 2026-12-22: new deletion request submitted and the email address verified the same day. Page says: Your deletion request will now be processed. This replaces the September request that never ran.
+- Current: `confirmed` (updated 2026-12-24)
+- Note: 2026-12-23: written confirmation that the personal data was deleted, following the verified request of 2026-12-22.
+- Earlier: 2026-12-22: new deletion request submitted and the email address verified the same day. Page says: Your deletion request will now be processed. This replaces the September request that never ran.
 
 ## Steps
 

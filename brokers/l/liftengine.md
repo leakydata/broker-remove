@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `manual_required` (updated 2026-12-24)
+- Note: 2026-12-23: form filled in; the declaration and Submit are left for the person.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Emailed dataprivacy@liftbasedata.com 2026-08-28. Recorded by RECONCILIATION, not by the sending session: this letter was sent from [EMAIL] at ~10:19-10:36 UTC on 2026-08-28 by an agent running outside this session, and was never written to the tracker. Reconstructed from the Sent folder by matching the recipient against the registry's email_to. The letter body was not read, so its contents are unverified here -- treat the thread in Gmail as the authoritative copy. Recorded so queue_batch stops re-serving this broker and a duplicate letter is not sent.
 
 ## Steps

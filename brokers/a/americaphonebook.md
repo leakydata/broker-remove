@@ -7,7 +7,7 @@
 
 ## Status
 
-- Current: `pending`
+- Current: `captcha_blocked` (updated 2026-11-17)
 
 ## Steps
 

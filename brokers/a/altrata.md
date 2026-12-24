@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-22)
-- Note: 2026-12-22: Searched every email address and found no profile, then asked for a profile link. The link was sent the same week with a request to suppress it across all five brands. No answer since.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: privacy team acknowledged the renewed request and will write if it needs more.
+- Earlier: 2026-12-22: Searched every email address and found no profile, then asked for a profile link. The link was sent the same week with a request to suppress it across all five brands. No answer since.
 
 ## Steps
 

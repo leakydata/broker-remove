@@ -7,7 +7,7 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-29)
+- Current: `failed` (updated 2026-10-16)
 - Note: 2026-08-29 sent support@enformion.com (177 second-address; compliance@enformion.com already contacted for the Enformion parent row). Both tracers.com and enformion.com returned 403 bot-protection, so the letter STATES ITS ASSUMPTION about the product rather than writing as though I had verified it, and invites correction. Category-specific ask that no compiler can answer: a search platform logs every lookup as a discrete billable event for billing, audit and permissible-purpose compliance -- so asked HAS ANYONE SEARCHED FOR ME, how many times, on what dates, under what subscriber category and stated permissible purpose. Explicitly did NOT ask for individual subscriber identities and named the obvious reason to refuse (ongoing investigation), asking only for counts/dates/categories, with an invitation to refuse plainly so it records as an answer. Also asked which relatives and associates are linked (other living people who did not ask to be in my file), sources, and the 174 FCRA fork per-product. Separately asked -- explicitly NOT for myself, and saying so -- whether a distinct protected-person safety suppression exists that is faster, permanent and INVISIBLE rather than merely empty, since a suppressed record is itself a signal to a subscriber.
 
 ## Steps

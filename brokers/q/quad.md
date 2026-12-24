@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-23: opt-out form filled in; the picture code is left for the person. The emailed request is still unanswered.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Marketing-services group combining direct-mail PRODUCTION with audience, list and analytics services - and the letter turns on that combination. A printer holds a mailing file because a client supplied it; a marketing-services business builds and appends audiences in its own right. Asked which describes them, then made the ask a production business is uniquely able to honour: a permanent DO-NOT-MAIL SUPPRESSION APPLIED ACROSS ALL CLIENT CAMPAIGNS THEY EXECUTE, not only across records they own. That suppression sits at the point where files are processed regardless of who supplied them, so it is the single most effective thing this category can do - and if they cannot do it across client work, that is itself worth having in writing. Sensitive selects named individually with the delete-not-flag distinction.
 

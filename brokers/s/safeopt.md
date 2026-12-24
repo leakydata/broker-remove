@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-23: automatic reply points to the self-service page manage.safeopt.com/manage for deletion and opt-out. It has a reCAPTCHA box, so the page is filled in and left for the user. The full letter sent the same day still stands for the other addresses.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: 2026-12-23: email link opened from their preferences page; the site now shows 'Your data has been deleted'.
+- Earlier: 2026-12-23: automatic reply points to the self-service page manage.safeopt.com/manage for deletion and opt-out. It has a reCAPTCHA box, so the page is filled in and left for the user. The full letter sent the same day still stands for the other addresses.
 
 ## Steps
 

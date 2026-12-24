@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Zendesk request #306876 opened via ccpa-consumer@freewheel.zendesk.com - so the California-named mailbox DID accept a request from a non-California resident. The scope claim in the mailbox name was not a scope decision.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: Only a ticket receipt so far; followed up in the same thread; past the 45-day period.
+- Earlier: Zendesk request #306876 opened via ccpa-consumer@freewheel.zendesk.com - so the California-named mailbox DID accept a request from a non-California resident. The scope claim in the mailbox name was not a scope decision.
 
 ## Steps
 

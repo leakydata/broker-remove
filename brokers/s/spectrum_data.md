@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-24: same company and form as Spectrum Mailing Lists; filled in, a small sum and Submit are left for the person.
 - 2026-12-22: Second follow-up in the same thread: no reply to the August letter or the November one.
 - Note: 2026-08-29 COVERED BY CANONICAL (SILENT_FAILURES 177). duplicate_of=spectrum_mailing_lists, and both rows carry the identical address privacy@spectrumlists.com -- so a letter was sent to this exact address for the canonical row 'spectrum_mailing_lists' (submitted). Not a separate send: the mailbox has the request, and whether the company files it under one brand name or the other is internal to them. Status set here so the queue stops offering a second letter to an address that already has one. NOT marked confirmed -- no confirmation was received for this row.
 

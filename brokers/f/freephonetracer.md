@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-10-11)
-- Note: REGRESSING FROM confirmed: THERE IS NO REPLY. The only mail in this row's name is OUR OWN LETTER, sent 2026-08-18 to privacy@beenverified.com, because freephonetracer.com is a BeenVerified property. Nothing has come back. So confirmed was not merely unverified, it was contradicted by the absence of any answer at all. Recording submitted, which is what actually happened. RELEVANT: the beenverified row was itself regressed in the 468 audit for the same reason, so this is the second row in that family resting on nothing. If a reply ever arrives it will arrive in the BeenVerified thread, not here -- check there before writing to them again, and do not send a second letter in freephonetracer's name, which would make one company answer the same request twice.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Support removed the listed phone numbers from search results on 2026-09-30. The site is now NumberGuru, owned by Lifetime Value Co.; one opt-out covers all its sites.
+- Earlier: REGRESSING FROM confirmed: THERE IS NO REPLY. The only mail in this row's name is OUR OWN LETTER, sent 2026-08-18 to privacy@beenverified.com, because freephonetracer.com is a BeenVerified property. Nothing has come back. So confirmed was not merely unverified, it was contradicted by the absence of any answer at all. Recording submitted, which is what actually happened. RELEVANT: the beenverified row was itself regressed in the 468 audit for the same reason, so this is the second row in that family resting on nothing. If a reply ever arrives it will arrive in the BeenVerified thread, not here -- check there before writing to them again, and do not send a second letter in freephonetracer's name, which would make one company answer the same request twice.
 
 ## Gotchas
 

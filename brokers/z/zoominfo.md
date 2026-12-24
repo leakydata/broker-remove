@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-15)
-- Note: 2026-11-15 CHASE: past the 45-day period with no reply of any kind. Asked in the original thread whether the request arrived and, if this is the wrong mailbox, where to send it.
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-23: the privacy team answered that the record was added to the removal queue, to be completed within 24 to 72 hours. Check for the listing after 2026-12-27.
+- Earlier: 2026-11-15 CHASE: past the 45-day period with no reply of any kind. Asked in the original thread whether the request arrived and, if this is the wrong mailbox, where to send it.
 - Earlier: 2026-08-20: first contact, sent to the address discovered by the verify_emails sweep. Tailored per _CATEGORY_VARIANTS.md.
 
 ## Steps

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Government-market publisher/research. Covered all properties (Government Technology, Governing, Center for Digital Government) and asked for subscriber, event-registration and whitepaper-download records by name. Also asked them to search for a record held because of a former public-sector role, since public-sector audience data is often compiled from government directories rather than submitted, and may sit under a title or official address rather than personal details.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: erasure form sent; they confirmed receipt by email and will write again when it is processed.
+- Earlier: Government-market publisher/research. Covered all properties (Government Technology, Governing, Center for Digital Government) and asked for subscriber, event-registration and whitepaper-download records by name. Also asked them to search for a record held because of a former public-sector role, since public-sector audience data is often compiled from government directories rather than submitted, and may sit under a title or official address rather than personal details.
 
 ## Steps
 

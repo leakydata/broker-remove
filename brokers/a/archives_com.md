@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: 2026-12-23: opt-out form filled in and left open. The policy box and the reCAPTCHA are left for the user. The current address was not in its address list, so it went in the notes box.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: opt-out form sent; support searched and found no matching record. They do not opt out vital records.
+- Earlier: 2026-12-23: opt-out form filled in and left open. The policy box and the reCAPTCHA are left for the user. The current address was not in its address list, so it went in the notes box.
 
 ## Steps
 

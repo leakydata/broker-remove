@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-09-22 reply: received and will be processed as soon as possible (inquiry 446524). Nothing since.
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: found in a mailbox audit. PESI reviewed the request on 2026-11-11 and found nothing under the contact address. It wants a message from each other address before checking it.
+- Earlier: 2026-09-22 reply: received and will be processed as soon as possible (inquiry 446524). Nothing since.
 
 ## Steps
 

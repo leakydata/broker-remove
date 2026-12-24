@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-26)
-- Reference: `gmail:1a037e570e703515`
-- Note: 2026-08-26: named in a scope addendum on the existing BoardEx/Altrata thread (gmail:1a037e570e703515). Four further Altrata businesses register as data brokers on privacy@altrata.com. Asked whether the request reaches all five or only BoardEx. Two arguments specific to wealth- and relationship-intelligence: the subject matter is LINKS between people, so the individual may be held as an EDGE under someone else's profile rather than as a profile - a search for a record about him can return nothing while the graph still contains him, so asked to be searched as a LINKED PARTY. And wealth figures are MODELLED not observed, so any net-worth estimate, giving-capacity score or philanthropic propensity should be DELETED rather than suppressed from outbound use - it is acted on whether or not it is correct.
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-23: Altrata found no profile for the email addresses (2026-10-14) and asked for a profile link, sent 2026-10-16 with no answer. Asked again, and whether one answer covers all five of its businesses.
+- Earlier: 2026-08-26: named in a scope addendum on the existing BoardEx/Altrata thread (gmail:1a037e570e703515). Four further Altrata businesses register as data brokers on privacy@altrata.com. Asked whether the request reaches all five or only BoardEx. Two arguments specific to wealth- and relationship-intelligence: the subject matter is LINKS between people, so the individual may be held as an EDGE under someone else's profile rather than as a profile - a search for a record about him can return nothing while the graph still contains him, so asked to be searched as a LINKED PARTY. And wealth figures are MODELLED not observed, so any net-worth estimate, giving-capacity score or philanthropic propensity should be DELETED rather than suppressed from outbound use - it is acted on whether or not it is correct.
 
 ## Steps
 

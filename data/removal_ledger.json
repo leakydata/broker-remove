@@ -218,8 +218,8 @@
   },
   "adsquare": {
     "status": "replied",
-    "changed": "2026-10-07",
-    "via": "email",
+    "changed": "2026-12-24",
+    "via": "reply",
     "supplemented": true
   },
   "adstra": {
@@ -405,9 +405,9 @@
     "via": "web"
   },
   "allpeople_biz": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-09-18",
-    "via": null,
+    "via": "web",
     "supplemented": true
   },
   "alpha_data_labs": {
@@ -786,7 +786,7 @@
     "via": "reply"
   },
   "b2bhint": {
-    "status": "not_found",
+    "status": "failed",
     "changed": "2026-12-24",
     "via": "reply"
   },
@@ -817,9 +817,9 @@
     "via": "reply"
   },
   "backgroundcheck_run": {
-    "status": "manual_required",
+    "status": "unreachable",
     "changed": "2026-11-17",
-    "via": null
+    "via": "web"
   },
   "backgroundcheckers": {
     "status": "confirmed",
@@ -1115,9 +1115,9 @@
     "via": "reply"
   },
   "bureau_van_dijk_electronic_publishing": {
-    "status": "submitted",
+    "status": "failed",
     "changed": "2026-10-01",
-    "via": "email"
+    "via": "reply"
   },
   "business_cheshire": {
     "status": "submitted",
@@ -1525,7 +1525,7 @@
   },
   "cognism": {
     "status": "manual_required",
-    "changed": "2026-11-07",
+    "changed": "2026-12-24",
     "via": "reply",
     "supplemented": true
   },
@@ -1647,9 +1647,9 @@
     "supplemented": true
   },
   "connecticutarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "connecticutcourtrecords_us": {
     "status": "confirmed",
@@ -1708,8 +1708,8 @@
   },
   "coresignal": {
     "status": "confirmed",
-    "changed": "2026-11-16",
-    "via": "email"
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "corporationwiki": {
     "status": "unreachable",
@@ -1795,9 +1795,9 @@
     "via": "web"
   },
   "criminalregistry_org": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-09-18",
-    "via": null,
+    "via": "web",
     "supplemented": true
   },
   "crisil_irevna_us_llc": {
@@ -1846,9 +1846,9 @@
     "via": "web"
   },
   "customer_communications": {
-    "status": "failed",
+    "status": "unreachable",
     "changed": "2026-09-03",
-    "via": "email"
+    "via": "web"
   },
   "customers_ai": {
     "status": "captcha_blocked",
@@ -2050,8 +2050,8 @@
     "via": "email"
   },
   "date_detective": {
-    "status": "submitted",
-    "changed": "2026-12-08",
+    "status": "manual_required",
+    "changed": "2026-12-24",
     "via": "email"
   },
   "dateas": {
@@ -2146,9 +2146,9 @@
     "via": "web"
   },
   "delawarearrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "delawarecourtrecords_us": {
     "status": "confirmed",
@@ -2272,9 +2272,9 @@
     "via": "reply"
   },
   "dobsearch_com": {
-    "status": "manual_required",
+    "status": "not_found",
     "changed": "2026-09-15",
-    "via": "email"
+    "via": "web"
   },
   "docplayer": {
     "status": "unreachable",
@@ -2596,9 +2596,9 @@
     "via": "reply"
   },
   "experian_marketing": {
-    "status": "submitted",
-    "changed": "2026-08-21",
-    "via": null,
+    "status": "manual_required",
+    "changed": "2026-12-24",
+    "via": "reply",
     "supplemented": true
   },
   "experience": {
@@ -2658,8 +2658,8 @@
     "via": "reply"
   },
   "fandom": {
-    "status": "submitted",
-    "changed": "2026-12-22",
+    "status": "manual_required",
+    "changed": "2026-12-24",
     "via": "email"
   },
   "faraday": {
@@ -2713,9 +2713,9 @@
     "via": "email"
   },
   "fifty": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-09-18",
-    "via": null,
+    "via": "web",
     "supplemented": true
   },
   "finalscout": {
@@ -2865,9 +2865,9 @@
     "supplemented": true
   },
   "floridaarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "floridacourtrecords_us": {
     "status": "confirmed",
@@ -2895,9 +2895,9 @@
     "via": "reply"
   },
   "foller_me": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "forager_ai": {
     "status": "confirmed",
@@ -2955,7 +2955,7 @@
     "via": "email"
   },
   "free_people_directory": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-09-18",
     "via": null
   },
@@ -3400,9 +3400,9 @@
     "via": "web"
   },
   "homemetry": {
-    "status": "manual_required",
+    "status": "unreachable",
     "changed": "2026-11-17",
-    "via": null,
+    "via": "web",
     "supplemented": true
   },
   "homeowner_marketing_services": {
@@ -3541,9 +3541,9 @@
     "via": "reply"
   },
   "idtrue": {
-    "status": "manual_required",
+    "status": "unreachable",
     "changed": "2026-11-17",
-    "via": null
+    "via": "web"
   },
   "iheartmedia": {
     "status": "replied",
@@ -3656,7 +3656,7 @@
     "via": "email"
   },
   "infotracer": {
-    "status": "submitted",
+    "status": "confirmed",
     "changed": "2026-10-21",
     "via": "email",
     "supplemented": true
@@ -4074,7 +4074,7 @@
     "via": "web"
   },
   "leadership_connect": {
-    "status": "manual_required",
+    "status": "confirmed",
     "changed": "2026-09-15",
     "via": "email"
   },
@@ -4495,9 +4495,9 @@
     "via": "web"
   },
   "massachusettsarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "match_and_append": {
     "status": "unreachable",
@@ -4686,9 +4686,9 @@
     "supplemented": true
   },
   "mississippiarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "mississippicourtrecords_us": {
     "status": "confirmed",
@@ -4752,7 +4752,7 @@
     "via": "email"
   },
   "monevo": {
-    "status": "manual_required",
+    "status": "submitted",
     "changed": "2026-10-02",
     "via": "reply"
   },
@@ -5016,9 +5016,9 @@
     "via": "web"
   },
   "newhampshirearrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "newhampshirecourtrecords_us": {
     "status": "confirmed",
@@ -5031,9 +5031,9 @@
     "via": "web"
   },
   "newjerseyarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "newjerseycourtrecords_us": {
     "status": "confirmed",
@@ -5041,9 +5041,9 @@
     "via": "reply"
   },
   "newmexicoarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "newmexicocourtrecords_us": {
     "status": "confirmed",
@@ -5051,9 +5051,9 @@
     "via": "reply"
   },
   "newyorkarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "newyorkcourtrecords_us": {
     "status": "confirmed",
@@ -5164,9 +5164,9 @@
     "via": "email"
   },
   "northcarolinaarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "northcarolinacourtrecords_us": {
     "status": "confirmed",
@@ -5179,9 +5179,9 @@
     "via": "web"
   },
   "northdakotaarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "northdakotacourtrecords_us": {
     "status": "confirmed",
@@ -5286,8 +5286,8 @@
     "via": "web"
   },
   "ohio_resident_directory": {
-    "status": "submitted",
-    "changed": "2026-09-18",
+    "status": "manual_required",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "ohio_residents": {
@@ -5413,9 +5413,9 @@
     "via": "web"
   },
   "openpublicrecords": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "opensend": {
     "status": "confirmed",
@@ -5453,9 +5453,9 @@
     "via": "email"
   },
   "orbitly": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "email"
   },
   "oregon_arrests": {
     "status": "covered_by_sibling",
@@ -5463,9 +5463,9 @@
     "via": "web"
   },
   "oregonarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "oregoncourtrecords_us": {
     "status": "confirmed",
@@ -5687,9 +5687,9 @@
     "via": "reply"
   },
   "peoplesearch": {
-    "status": "confirmed",
+    "status": "covered_by_sibling",
     "changed": "2026-09-19",
-    "via": "reply",
+    "via": "email",
     "supplemented": true
   },
   "peoplesearch123": {
@@ -5886,7 +5886,7 @@
     "via": "email"
   },
   "poshmark": {
-    "status": "replied",
+    "status": "manual_required",
     "changed": "2026-12-22",
     "via": "reply"
   },
@@ -6096,9 +6096,9 @@
     "via": "email"
   },
   "publicrecordcenter_com": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "publicrecordcom": {
     "status": "confirmed",
@@ -6127,7 +6127,7 @@
     "via": "email"
   },
   "publicrecordsnow": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
     "via": null
   },
@@ -6525,9 +6525,9 @@
     "via": "web"
   },
   "rhodeislandarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "rhodeislandcourtrecord_us": {
     "status": "confirmed",
@@ -6786,7 +6786,7 @@
     "via": null
   },
   "searchusapeople": {
-    "status": "submitted",
+    "status": "covered_by_sibling",
     "changed": "2026-09-18",
     "via": null
   },
@@ -6921,9 +6921,9 @@
     "via": "reply"
   },
   "simplecontacts": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "email"
   },
   "simunix": {
     "status": "submitted",
@@ -7052,9 +7052,9 @@
     "via": "web"
   },
   "southcarolinaarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "southcarolinacourtrecords_us": {
     "status": "confirmed",
@@ -7067,9 +7067,9 @@
     "via": "reply"
   },
   "southdakotaarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "southdakotacourtrecords_us": {
     "status": "confirmed",
@@ -7654,7 +7654,7 @@
     "via": "email"
   },
   "transparent_nevada": {
-    "status": "submitted",
+    "status": "not_found",
     "changed": "2026-09-11",
     "via": null
   },
@@ -7848,9 +7848,9 @@
     "via": "web"
   },
   "us_search": {
-    "status": "submitted",
+    "status": "covered_by_sibling",
     "changed": "2026-09-18",
-    "via": null
+    "via": "email"
   },
   "usa_people_search": {
     "status": "not_found",
@@ -8010,7 +8010,7 @@
     "via": "email"
   },
   "verinext": {
-    "status": "submitted",
+    "status": "manual_required",
     "changed": "2026-12-23",
     "via": "email"
   },
@@ -8031,9 +8031,9 @@
     "via": "reply"
   },
   "vermontarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "vermontcourtrecords_us": {
     "status": "confirmed",
@@ -8126,9 +8126,9 @@
     "via": "email"
   },
   "visual_visitor": {
-    "status": "acknowledged",
+    "status": "submitted",
     "changed": "2026-12-23",
-    "via": "reply"
+    "via": "web"
   },
   "vizio_services": {
     "status": "replied",
@@ -8241,9 +8241,9 @@
     "via": "web"
   },
   "westvirginiaarrests_org": {
-    "status": "submitted",
+    "status": "unreachable",
     "changed": "2026-09-18",
-    "via": null
+    "via": "web"
   },
   "westvirginiacourtrecords_us": {
     "status": "confirmed",
@@ -8413,7 +8413,7 @@
     "via": "reply"
   },
   "yobi_ventures": {
-    "status": "submitted",
+    "status": "covered_by_sibling",
     "changed": "2026-09-03",
     "via": "email"
   },

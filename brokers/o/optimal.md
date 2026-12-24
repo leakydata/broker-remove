@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: 2026-12-23: DSPolitical's OneTrust form refilled, this time as a deletion request. Birth date, address and phone are required because they match on voter records. The reCAPTCHA box is left for the user.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: deletion form sent and logged; asked for a search of voter-file and audience records. No email verification step.
+- Earlier: 2026-12-23: DSPolitical's OneTrust form refilled, this time as a deletion request. Birth date, address and phone are required because they match on voter records. The reCAPTCHA box is left for the user.
 
 ## Steps
 

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
-- Note: List broker / list rental. Tailored letter built on the two things that make rental different: (1) THE COPIES ARE THE PROBLEM -- a list is rented to many end users who each hold their own copy, so deleting the master does nothing to the copies already delivered, and those generate the mail; asked for recipients individually or by category and NUMBER, and said that 'our rental terms give us no right to require deletion' is a meaningful answer I would rather have than a general assurance. (2) The record is address-keyed, so asked for address-level suppression across all sixteen addresses, and asked whether suppression is keyed to address, name, or the pair -- pair-keyed fails on any variant spelling, and there are five. Also asked which SELECTS are attached (income, homeownership, children, donor history, ailment/interest categories) since those inferences are why a list rents at a premium, and which compilers supply the underlying data.
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-24: suppression form filled in; a small sum and Submit are left for the person.
+- Earlier: List broker / list rental. Tailored letter built on the two things that make rental different: (1) THE COPIES ARE THE PROBLEM -- a list is rented to many end users who each hold their own copy, so deleting the master does nothing to the copies already delivered, and those generate the mail; asked for recipients individually or by category and NUMBER, and said that 'our rental terms give us no right to require deletion' is a meaningful answer I would rather have than a general assurance. (2) The record is address-keyed, so asked for address-level suppression across all sixteen addresses, and asked whether suppression is keyed to address, name, or the pair -- pair-keyed fails on any variant spelling, and there are five. Also asked which SELECTS are attached (income, homeownership, children, donor history, ailment/interest categories) since those inferences are why a list rents at a premium, and which compilers supply the underlying data.
 
 ## Steps
 

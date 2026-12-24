@@ -8,9 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
-- Reference: `04YVZX-6DK0Z`
-- Note: 2026-08-20: ticket #3421287 closed without answering follow-up (CSAT fired). Reopened. Sequential Zendesk ticket IDs 3421272/3/81/87 across four sibling subdomains = one Zendesk account = one operator; put that to them as settled and asked only whether removal spans all four properties.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Support stated on 2026-08-19 that the data was removed under all aliases. Its sister websites must each be asked separately.
+- Earlier: 2026-08-20: ticket #3421287 closed without answering follow-up (CSAT fired). Reopened. Sequential Zendesk ticket IDs 3421272/3/81/87 across four sibling subdomains = one Zendesk account = one operator; put that to them as settled and asked only whether removal spans all four properties.
 
 ## Steps
 

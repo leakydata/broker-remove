@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: followed up at privacy@bombora.com asking for the email addresses to be added to its suppression list and any match deleted. No answer yet.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: accepted the list of email addresses for suppression and is handling it as a new request, to finish in about 45 days (2027-02-06).
+- Earlier: 2026-12-22: followed up at privacy@bombora.com asking for the email addresses to be added to its suppression list and any match deleted. No answer yet.
 
 ## Steps
 

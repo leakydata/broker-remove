@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-30)
-- Note: 2026-08-30 sent a SCOPE follow-up to info@stirista.com on ticket #139443, closing the 189 multi-brand set. The stirista row is not_found and deservedly so -- their reply was the best form of nil result received anywhere: not found PLUS an unprompted forward-looking CCPA opt-out entry, and the letter says so explicitly and credits it. But the original request named only Stirista and Andrews Wharton, and the register entry names THIRTEEN brands. So the one question: did the search and the opt-out apply across all thirteen or only to the two named. If unified, nothing more is needed; if separate files, this message extends the request to the remaining eleven. Added the reason it matters in their own interest as much as mine -- a person who removes themselves from two of thirteen and believes they are done is worse off than one who knows they are not. Deliberately did NOT touch the stirista row's terminal not_found (161a).
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Ticket reply of 2026-08-19: not found in its system and added to its opt-outs. A question about whether that covers all listed brands was never answered.
+- Earlier: 2026-08-30 sent a SCOPE follow-up to info@stirista.com on ticket #139443, closing the 189 multi-brand set. The stirista row is not_found and deservedly so -- their reply was the best form of nil result received anywhere: not found PLUS an unprompted forward-looking CCPA opt-out entry, and the letter says so explicitly and credits it. But the original request named only Stirista and Andrews Wharton, and the register entry names THIRTEEN brands. So the one question: did the search and the opt-out apply across all thirteen or only to the two named. If unified, nothing more is needed; if separate files, this message extends the request to the remaining eleven. Added the reason it matters in their own interest as much as mine -- a person who removes themselves from two of thirteen and believes they are done is worse off than one who knows they are not. Deliberately did NOT touch the stirista row's terminal not_found (161a).
 
 ## Steps
 

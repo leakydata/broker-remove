@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Co-operative/consortium structure. Asked the question that structure raises: if data is contributed by members and pooled, does the deletion apply to the pooled copy, the member contributions, or only their own records - pooled data being exactly the case where deleting at one node leaves the record intact everywhere else. Plus onward recipients and source.
+- Current: `manual_required` (updated 2026-12-23)
+- Note: 2026-12-23: two emails unanswered and the old form is gone. New opt-out form on its new domain filled in for deletion; Submit confirms a statement, so it is left to the user.
+- Earlier: Co-operative/consortium structure. Asked the question that structure raises: if data is contributed by members and pooled, does the deletion apply to the pooled copy, the member contributions, or only their own records - pooled data being exactly the case where deleting at one node leaves the record intact everywhere else. Plus onward recipients and source.
 
 ## Steps
 

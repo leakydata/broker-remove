@@ -7,7 +7,7 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-20)
+- Current: `confirmed` (updated 2026-10-20)
 - 2026-10-20: A second, separate ticket (RITM0400047) answered the DELETION
   arm of the original 17 August letter: "After conducting a search of our
   records, we have not found any personal information processed by Deluxe

@@ -6,7 +6,7 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-08-17)
+- Current: `unreachable` (updated 2026-10-12)
 - Note: Extension permission denied for clustrmaps.com even with 'allow on all sites' enabled - verified twice, including in a fresh tab, while truepeoplesearch.com worked in the same session. Domain-specific block, not a global setting problem. Route to email or complete by hand.
 
 ## What it exposes

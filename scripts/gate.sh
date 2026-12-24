@@ -33,6 +33,9 @@ L=$(python3 scripts/sync_status.py 2>&1) || {
 # Say so when nothing was published: two agents that rely on the ledger must not
 # find out weeks later that a profile had quietly switched it off.
 case "$L" in "shared ledger is off"*) echo "$L";; esac
+# A playbook whose status line trails the tracker misleads readers of the public
+# guide. 204 had fallen behind before anything said so.
+grep 'playbook(s) whose' <<<"$L" || true
 
 # Rebuild the generated registry first: brokers.csv depends on which playbooks
 # exist and which addresses are dead, both of which change in ordinary work, and

@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-10-10)
-- Reference: `3222d7d5-5def-4aa0-9dd8-669821207349`
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Note: 2026-12-23: same portal as Verisk Marketing Solutions, which closed the do-not-sell request on 2026-10-30. The deletion question is being followed up there.
 - 2026-10-30: Securiti sent a closure notice for this exact reference —
   "Thank you for your Do Not Sell Request. We have processed and responded
   to your inquiry. We now consider this matter closed." Submitted

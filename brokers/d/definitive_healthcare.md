@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: Refuses email. Deletion form at preferences.definitivehc.com accepts every state; filled in 2026-12-22 and waiting on a human check before Submit.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: deletion form sent and email verified; they confirmed receipt and will write again when it is processed.
+- Earlier: Refuses email. Deletion form at preferences.definitivehc.com accepts every state; filled in 2026-12-22 and waiting on a human check before Submit.
 
 ## Steps
 

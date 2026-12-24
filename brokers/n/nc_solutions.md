@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Purchase and shopping behaviour linked to households. The letter's centre of gravity is the INFERRED ATTRIBUTES, which a routine deletion is least likely to reach: a classification derived from what a household buys - health condition, dietary restriction, financial pressure, new baby - is an inference about identifiable people, it is what is actually licensed, and it survives deletion of a bare contact record. Also asked for every prior address, since a purchase history attaches to where a household lived at the time.
+- Current: `covered_by_sibling` (updated 2026-12-24)
+- Note: 2026-12-23: now part of Circana. Circana's privacy officer wrote on 2026-08-31 that its search covered acquired companies and found no records.
+- Earlier: Purchase and shopping behaviour linked to households. The letter's centre of gravity is the INFERRED ATTRIBUTES, which a routine deletion is least likely to reach: a classification derived from what a household buys - health condition, dietary restriction, financial pressure, new baby - is an inference about identifiable people, it is what is actually licensed, and it survives deletion of a bare contact record. Also asked for every prior address, since a purchase history attaches to where a household lived at the time.
 
 ## Steps
 

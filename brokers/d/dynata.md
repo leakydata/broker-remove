@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Ticket 7565455: replied 'upon checking no records or data found connected to this account'. NOT recorded as not_found - the wording is account-scoped, and at a panel business that is the wrong key: panel records are held against a panellist ID with identifying details in a separate table, and they also hold third-party-acquired data about people who never registered. Pressed for a search on each identifier in its own right, plus panellist/respondent records, hashed email forms, and third-party-acquired profile data. Offered to close it on a plain 'no record under any identifier'.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. After a push-back, a person confirmed on 2026-08-18 that it checked its records and holds no personal data for this person.
+- Earlier: Ticket 7565455: replied 'upon checking no records or data found connected to this account'. NOT recorded as not_found - the wording is account-scoped, and at a panel business that is the wrong key: panel records are held against a panellist ID with identifying details in a separate table, and they also hold third-party-acquired data about people who never registered. Pressed for a search on each identifier in its own right, plus panellist/respondent records, hashed email forms, and third-party-acquired profile data. Offered to close it on a plain 'no record under any identifier'.
 
 ## Steps
 

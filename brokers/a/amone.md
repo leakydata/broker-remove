@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-16)
-- Note: 2026-12-16: QuinStreet's `ConsumerCompliance@quinstreet.com` replied
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: found in a mailbox audit. The 2026-12-16 answer only links to QuinStreet forms that list certain states and require a residency declaration. No deletion offered by email.
+- Earlier: 2026-12-16: QuinStreet's `ConsumerCompliance@quinstreet.com` replied
   "Confirmation of Delete Request" but did not actually confirm anything -
   it declines to action the emailed request directly and instead hands back
   four tokenized `privacy-central.securiti.ai` DSR portal links (Request to

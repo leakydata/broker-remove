@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-11-14)
+- Current: `confirmed` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. RRD privacy team replied on 2026-11-12 that the consumer data request was completed.
 - 2026-11-12/13: DataPrivacy@rrd.com answered the controller/processor and
   systems-searched questions, but only partly: "we have confirmed that your
   consumer data request was completed," plus a pointer to their privacy

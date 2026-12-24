@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to [named individual]@customers.ai (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-23: opt-out form filled in; the human check is left for a person.
+- Earlier: Sent statutory deletion/opt-out letter to [named individual]@customers.ai (state-registry-verified contact), 2026-12-18. No reply yet.
 
 ## Steps
 

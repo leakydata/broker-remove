@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-12-22)
-- Note: 2026-12-22: Same company as Adstra and same request, submitted in its new request center. Email confirmed; a text-message code is the last step.
+- Current: `submitted` (updated 2026-12-22)
+- Note: 2026-12-22: Covered by the Adstra request, whose email and text-message checks are complete.
+- Earlier: 2026-12-22: Same company as Adstra and same request, submitted in its new request center. Email confirmed; a text-message code is the last step.
 
 ## Steps
 

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: Rotto found no profile under the email address and asked for a LinkedIn link by reply, but its sender noreply@rotto.com hard-bounces. Sent the link to privacy@rotto.com, the address in their privacy policy. They hold the request open until 2027-01-04.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: 2026-12-23: Rotto confirmed the deletion is complete: details removed from its search and kept only on a block list.
+- Earlier: 2026-12-21: Rotto found no profile under the email address and asked for a LinkedIn link by reply, but its sender noreply@rotto.com hard-bounces. Sent the link to privacy@rotto.com, the address in their privacy policy. They hold the request open until 2027-01-04.
 - Earlier: 2026-12-21: sent statutory delete/opt-out/suppress request.
 
 ## Steps

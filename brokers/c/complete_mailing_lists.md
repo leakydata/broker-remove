@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-26)
-- Reference: `gmail:1a038189e384cf81`
-- Note: 2026-08-26: replied 'YOUR REQUEST HAS BEEN RECEIVED AND WILL BE PROCESSED ACCORDINGLY' - received, not processed, and nothing checkable. Left as submitted; worth one follow-up asking deletion-vs-suppression and whether anything was found, but not worth a chase before the statutory window elapses.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: It said on 2026-08-26 the request would be processed, then nothing; followed up in the same thread; past the 45-day period.
+- Earlier: 2026-08-26: replied 'YOUR REQUEST HAS BEEN RECEIVED AND WILL BE PROCESSED ACCORDINGLY' - received, not processed, and nothing checkable. Left as submitted; worth one follow-up asking deletion-vs-suppression and whether anything was found, but not worth a chase before the statutory window elapses.
 
 ## Steps
 

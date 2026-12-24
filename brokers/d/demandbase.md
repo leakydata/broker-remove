@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: ACTED 2026-08-31 10:01: 'As requested, we have entered your details in our system to check for the email address [EMAIL]. You will receive an email confirmation at [EMAIL].' They are searching the WORK address -- the identifier they asked for and the one their Business Profiles are keyed to. Outcome pending. Still open from my reply: whether 'do not process personal email addresses' means they never hold one or only that they do not match on one, and whether they searched any DERIVED first.last@employer address I could not supply.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: It promised a confirmation email on 2026-08-31 that never came; followed up in the same thread; past the 45-day period.
+- Earlier: ACTED 2026-08-31 10:01: 'As requested, we have entered your details in our system to check for the email address [EMAIL]. You will receive an email confirmation at [EMAIL].' They are searching the WORK address -- the identifier they asked for and the one their Business Profiles are keyed to. Outcome pending. Still open from my reply: whether 'do not process personal email addresses' means they never hold one or only that they do not match on one, and whether they searched any DERIVED first.last@employer address I could not supply.
 
 ## Steps
 

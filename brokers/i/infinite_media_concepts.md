@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `manual_required` (updated 2026-12-24)
+- Note: 2026-12-23: covered by the MailingLists.com form, which is filled in and waiting for the person.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Emailed [named individual]@mlxp.com 2026-08-28 (route as filed on the CA registry). Standard letter incl. retention clause.
 
 ## Steps

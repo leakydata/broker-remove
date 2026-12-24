@@ -42184,3 +42184,33 @@ script, the page looks like a clean nil result.
 - **Record it as blocked, not as `not_found`,** and leave the check to the person.
 - The opposite also happens: a directory that never says "nothing found" and fills
   the page with near matches. Read the names before treating it as a hit.
+
+## §652 — The shared ledger preferred the nicer answer when two landed on one day
+
+A broker first said it held nothing, then found the listing, then refused to remove
+it, all on one day. The ledger stores dates without a time, treated the two entries
+as a tie, and broke the tie by rank. `not_found` outranks `failed`, so the public
+file kept saying nothing was held.
+
+Looking for other rows like it turned up about fifty disagreements. Most came from a
+fresh clone that had found a playbook for a broker, guessed `submitted`, and dated the
+guess that day. The guess was newer than the real finding, so it won and stayed for
+three months. Three rows were wrong in the other direction: the private tracker still
+said "nothing found" for a company that had since located a profile.
+
+- **The playbook's `- Current:` line now settles a dispute.** `sync_status.py` reads it
+  before comparing dates. Update that line whenever you record a status.
+- **Compare the two files now and then.** A row that never matches is not a sync delay.
+- **A guess must not look like a finding.** An entry inferred from a file existing has
+  no date of its own.
+
+## §653 — "I do not have one" is not the same as "I would rather not say"
+
+A company asked for a further identifier to confirm a match. The reply said no such
+identifier existed. Nobody had asked the person first. The company took it at face
+value and closed that route.
+
+- If an identifier is being withheld, say so: "I prefer not to send a work address."
+- Never state a fact about the person that they did not give you.
+- For business-contact databases a work address is often the only key that matches. Ask
+  the person whether it may be used; do not decide for them.

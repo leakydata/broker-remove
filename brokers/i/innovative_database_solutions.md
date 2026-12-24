@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-28)
-- Note: CORRECTION to the earlier note. The 47-second reply was NOT a human answer -- it is an autoresponder. A follow-up sent 33 minutes later drew a BYTE-IDENTICAL reply, same three paragraphs, quoting a completely different letter. See _SILENT_FAILURES 143 and its correction.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: new automatic receipt; it says the request will be processed under the California rules.
+- Earlier: CORRECTION to the earlier note. The 47-second reply was NOT a human answer -- it is an autoresponder. A follow-up sent 33 minutes later drew a BYTE-IDENTICAL reply, same three paragraphs, quoting a completely different letter. See _SILENT_FAILURES 143 and its correction.
 
 What this changes: the architectural claim ('reselling intermediary... we do not maintain a persistent database... we will exclude your information from future distribution and direct the data source(s)') is TEMPLATE TEXT, true of every requester. It may well be accurate -- a pass-through reseller is a real business shape and nothing contradicts it -- but it is a POLICY STATEMENT, not a confirmation that anything was done for this request. The exclusion and the upstream direction are not evidenced.
 

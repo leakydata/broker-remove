@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Contact corrected before sending: their published address is privacy@persistent.id, not the info@ the registry held. Identity-resolution letter built around the company's own premise - a persistent identifier is valuable precisely because it outlives the identifiers a person can change, so a deletion scoped to the name row leaves the part that matters. Asked for the minted ID itself and every mapping to it, hashed emails, cookie/MAID/CTV IDs, IP-household links, derived segments, and THE EDGES. Four questions: which identifier types they matched on; whether an ID already distributed to customers is REVOKED downstream or merely not reissued (only the first is a removal); processor vs controller; and whether reappearing under the same email would mint a fresh ID and rebuild the profile - if so, a permanent do-not-resolve entry is what is actually needed.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: erasure form sent and the emailed link confirmed; the page says the request is verified and will be processed.
+- Earlier: Contact corrected before sending: their published address is privacy@persistent.id, not the info@ the registry held. Identity-resolution letter built around the company's own premise - a persistent identifier is valuable precisely because it outlives the identifiers a person can change, so a deletion scoped to the name row leaves the part that matters. Asked for the minted ID itself and every mapping to it, hashed emails, cookie/MAID/CTV IDs, IP-household links, derived segments, and THE EDGES. Four questions: which identifier types they matched on; whether an ID already distributed to customers is REVOKED downstream or merely not reissued (only the first is a removal); processor vs controller; and whether reappearing under the same email would mint a fresh ID and rebuild the profile - if so, a permanent do-not-resolve entry is what is actually needed.
 
 ## Steps
 

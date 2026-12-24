@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to [named individual]@bulldogmedia.com (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-23: deletion form submitted and the email address verified. They wrote that it was passed to the privacy team.
+- Earlier: Sent statutory deletion/opt-out letter to [named individual]@bulldogmedia.com (state-registry-verified contact), 2026-12-18. No reply yet.
 
 ## Steps
 

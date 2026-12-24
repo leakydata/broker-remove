@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: sent statutory delete/opt-out/suppress request.
+- Current: `confirmed` (updated 2026-12-21)
+- Note: 2026-12-21: automated notice: opted out and on suppression list, ref PR-4C56CC.
+- Earlier: 2026-12-21: sent statutory delete/opt-out/suppress request.
 
 ## Steps
 

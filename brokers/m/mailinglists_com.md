@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `manual_required` (updated 2026-12-24)
+- Note: 2026-12-23: do-not-sell form filled in; the confirmation box and Submit are left for the person.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Recovered from the committed playbook brokers/m/mailinglists_com.md, because the ledger carries no notes and this row's status had no evidence behind it: 2026-08-30 No dedicated privacy contact found on mailinglists.com; sent to their published unsubscribe@ address (marketing-unsubscribe, not privacy) and cc'd a guessed privacy@ address in case one exists undocumented. Flagged in the letter itself that this isn't a marketing unsubscribe. Worth a human check of whether either address is monitored for privacy requests -- see Gotchas.
 
 ## Steps

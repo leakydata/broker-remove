@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: 2026-08-25: emailed privacy@ziffdavis.com - the contact in Campaigner's registry filing is the parent's, so the letter is scoped to the whole Ziff Davis group and asks which entities were actioned. Conceded the service-provider role for mail Campaigner sends on a customer's behalf, then asked about what ZD holds in its own right, and argued that ENGAGEMENT DATA (opens, clicks, deliverability signals, IP at open time) is itself behavioural personal information that outlives the list it came from.
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Note: 2026-12-23: Ziff Davis, its parent, wrote on 2026-10-22 that the group's requests were processed and completed on 2026-09-16.
+- Earlier: 2026-08-25: emailed privacy@ziffdavis.com - the contact in Campaigner's registry filing is the parent's, so the letter is scoped to the whole Ziff Davis group and asks which entities were actioned. Conceded the service-provider role for mail Campaigner sends on a customer's behalf, then asked about what ZD holds in its own right, and argued that ENGAGEMENT DATA (opens, clicks, deliverability signals, IP at open time) is itself behavioural personal information that outlives the list it came from.
 
 ## Steps
 

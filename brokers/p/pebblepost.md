@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
-- Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-24: deletion form filled in; the address check and picture code are left for the person. The company now uses the name Verastance on its form.
+- Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
 
 ## Steps
 

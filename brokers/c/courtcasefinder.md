@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
-- Note: Zendesk request 538631 acknowledged.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. InfoPay answered on 2026-09-01 for every brand on its registration (InfoTracer, GoodCar, PropertyChecker, EntityCheck, Sentinex, CourtCaseFinder, StateCourts, ThePublicIndex, IDStrong, CourtRecords, StateRecords, RecordsFinder): full identifier search, zero records, one shared opt-out index, and a standing suppression re-applied on each data import.
+- Earlier: Zendesk request 538631 acknowledged.
 
 ## Steps
 

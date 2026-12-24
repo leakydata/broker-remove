@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: the site now has a privacy address, a request form and a policy that lets anyone opt out wherever they live. Request sent to privacy@rpmleader.com.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: searched its lead and call records and found nothing. Phone and email addresses added to its suppression list, not to be marketed to, sold or shared.
+- Earlier: 2026-12-22: the site now has a privacy address, a request form and a policy that lets anyone opt out wherever they live. Request sent to privacy@rpmleader.com.
 
 ## Steps
 

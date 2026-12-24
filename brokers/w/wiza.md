@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: no reply to the September or October letter, so a follow-up went out in the same thread.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: the opt-out form is filled in; the robot check and Submit are left for a person. Emails to the opt-out address were not answered.
+- Earlier: 2026-12-22: no reply to the September or October letter, so a follow-up went out in the same thread.
 
 ## Steps
 

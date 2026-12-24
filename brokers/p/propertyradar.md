@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: Auto-acknowledged twice by privacy@propertyradar.com - once as an 'Automatic reply' and once as a threaded 'Re:', both the same text, which is a mail-rule artifact rather than two readers. Under review by their privacy team; no deflection and no form redirect, so the emailed request stands as filed with the skip-trace and event-alert asks intact.
+- Current: `captcha_blocked` (updated 2026-12-23)
+- Note: 2026-12-23: do-not-sell form filled in; it honors those requests in every state. It ends in a picture code, left to the user.
+- Earlier: Auto-acknowledged twice by privacy@propertyradar.com - once as an 'Automatic reply' and once as a threaded 'Re:', both the same text, which is a mail-rule artifact rather than two readers. Under review by their privacy team; no deflection and no form redirect, so the emailed request stands as filed with the skip-trace and event-alert asks intact.
 
 ## Steps
 

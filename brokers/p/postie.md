@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: opt-out form sent; the page says opted out of future mailings, apart from mail already in transit. The deletion letter is still unanswered.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

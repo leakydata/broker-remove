@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-09-03)
-- Reference: `tracking code on file`
-- Note: THE LOOP IS NOW DEMONSTRATED RATHER THAN INFERRED (SILENT_FAILURES 290). Sequence: 17 Aug portal request dies at a 24-hour verification window -> 2 Sep re-filed by email -> autoresponder points at the same verify-email form -> 3 Sep letter explaining the loop and asking only for the no-verification 1798.120 opt-out -> THE IDENTICAL AUTORESPONSE AGAIN, pointing at the same form. Four steps, two of them mine, and the machine returned the same sentence to a letter that was entirely about that sentence. Nothing here suggests bad faith: an autoresponder cannot distinguish an argument from a request, which is exactly why a company whose only route is a form needs one human-monitored address for correspondence ABOUT the process. Form queued for handoff with the operative instruction -- do not start unless you can click the confirmation within the hour.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: automatic reply only, pointing to the form that was already completed on 2026-10-12 with a tracking code. Not submitted again.
+- Earlier: THE LOOP IS NOW DEMONSTRATED RATHER THAN INFERRED (SILENT_FAILURES 290). Sequence: 17 Aug portal request dies at a 24-hour verification window -> 2 Sep re-filed by email -> autoresponder points at the same verify-email form -> 3 Sep letter explaining the loop and asking only for the no-verification 1798.120 opt-out -> THE IDENTICAL AUTORESPONSE AGAIN, pointing at the same form. Four steps, two of them mine, and the machine returned the same sentence to a letter that was entirely about that sentence. Nothing here suggests bad faith: an autoresponder cannot distinguish an argument from a request, which is exactly why a company whose only route is a form needs one human-monitored address for correspondence ABOUT the process. Form queued for handoff with the operative instruction -- do not start unless you can click the confirmation within the hour.
 
 ## Steps
 

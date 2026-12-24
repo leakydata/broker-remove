@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-23: Thryv's form accepts every state, then refuses at once as out of scope. It says print listings come from the phone company. Appealed by email and asked for a voluntary removal.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. Goes to Thryv, the parent.
 - Note: Thryv (DexKnows' operator) asked for the listing URL - the same deflection LicenseFiles used. Pushed back with the asymmetry point plus one specific to their products: DexKnows is a BUSINESS directory and Thryv syndicates listings onward, so a record may be filed under a business or trading name and a diligent self-search under a personal name would miss exactly the listing most likely to exist. Asked them to search every prior TELEPHONE NUMBER in particular, since a directory listing is keyed to a phone rather than a person. Also asked which partners the listing was syndicated to, and for suppression as well as deletion. Offered the benign reading if their tool genuinely requires a URL.
 

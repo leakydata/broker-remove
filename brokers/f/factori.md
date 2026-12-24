@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Auto-acknowledged; they state a deletion request has been noted.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: automatic reply: received, and the details have been noted for deletion.
+- Earlier: Auto-acknowledged; they state a deletion request has been noted.
 
 ## Steps
 

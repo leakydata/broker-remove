@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Auto-reply asks for the individual's state of residence before responding - the residency gate again, this time as a precondition to any answer.
+- Current: `replied` (updated 2026-12-23)
+- Note: 2026-12-23: the form lists every state, then closes the request at once where there is no state privacy law. Asked by email whether any identifiable record exists and for a voluntary suppression.
+- Earlier: Auto-reply asks for the individual's state of residence before responding - the residency gate again, this time as a precondition to any answer.
 
 ## Steps
 

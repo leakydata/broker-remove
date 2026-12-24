@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-22: Followed up with a simpler request limited to data held for sale as a registered broker.
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-23: opt-out request filled in at their request center; the human check is left for the person.
+- Earlier: 2026-12-22: Followed up with a simpler request limited to data held for sale as a registered broker.
 
 ## Steps
 

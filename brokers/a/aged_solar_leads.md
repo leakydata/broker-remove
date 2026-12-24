@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-02)
-- Note: STATUS CORRECTED 2026-09-02 -- I over-recorded this and the other agent was right to flag it. The reply was 'We have received your request and if we have any of your data it will be removed immediately.' That is CONDITIONAL and FUTURE-TENSE: an undertaking about what would happen if a record exists, not a statement that anything was searched or done. I noted it as 'conditional but unambiguous as to intent' and then filed it as confirmed anyway, which is the 268 error in its plainest form -- the note was accurate and the label was not, and the label is what the counts are built from. Back to submitted; awaiting an actual outcome.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: automatic reply: received, and any data held will be removed immediately. Nothing said about whether a record existed.
+- Earlier: STATUS CORRECTED 2026-09-02 -- I over-recorded this and the other agent was right to flag it. The reply was 'We have received your request and if we have any of your data it will be removed immediately.' That is CONDITIONAL and FUTURE-TENSE: an undertaking about what would happen if a record exists, not a statement that anything was searched or done. I noted it as 'conditional but unambiguous as to intent' and then filed it as confirmed anyway, which is the 268 error in its plainest form -- the note was accurate and the label was not, and the label is what the counts are built from. Back to submitted; awaiting an actual outcome.
 
 ## Steps
 

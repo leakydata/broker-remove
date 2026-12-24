@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to [named individual]@senioroi.com (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-23: request sent to the general privacy address; a ticket was opened at once. They promise an acknowledgement in 10 business days, opt-out in 15 business days and deletion in 45 days.
+- Earlier: Sent statutory deletion/opt-out letter to [named individual]@senioroi.com (ca_data_broker_registry-verified contact), 2026-12-19. No reply yet.
 
 
 ## Steps

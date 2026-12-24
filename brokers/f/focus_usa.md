@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: STRONG ARTIFACT. They confirmed 'a record was present on the database' - the conditional 'if present' resolved. And they committed in writing: 'Your full mailing addresses, email addresses and name(s) will be added to the delete/opt-out process and added to our permanent suppression list and suppressed in rebuilds, so if you choose not to continue with verification, those requests will be unaffected.' So deletion/opt-out/suppression are NOT gated on ID; only the access answers are. User uploaded a utility bill to their Dropbox file-request link. Asked them to delete the document and state retention, and pressed the three unblocked questions.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Reply of 2026-08-18: opt-out processed and removal from the database within 24 hours. A copy of the data would need an ID, which was not sent.
+- Earlier: STRONG ARTIFACT. They confirmed 'a record was present on the database' - the conditional 'if present' resolved. And they committed in writing: 'Your full mailing addresses, email addresses and name(s) will be added to the delete/opt-out process and added to our permanent suppression list and suppressed in rebuilds, so if you choose not to continue with verification, those requests will be unaffected.' So deletion/opt-out/suppression are NOT gated on ID; only the access answers are. User uploaded a utility bill to their Dropbox file-request link. Asked them to delete the document and state retention, and pressed the three unblocked questions.
 
 ## Steps
 

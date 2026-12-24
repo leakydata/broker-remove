@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-09-12)
-- Note: Letter to [named individual]@idnotify.com 2026-09-12 (Experian-affiliated identity monitoring). Three departures from the standard letter: (1) asked them to search identifiers rather than 'do we have an account', since these products arrive via employers, insurers and breach settlements and people do not always know they are enrolled; (2) asked specifically about MONITORING data held about the subject -- dark-web and breach-exposure findings -- which a subscriber-account search will not surface; (3) stated up front that nothing required for fraud prevention or retention is being asked for, and asked them to say which parts those are rather than answer over-broadly. Refused an SSN in advance and asked them to say plainly if their records cannot be located without one.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Member services said on 2026-09-14 that no membership was found; anything further needs a phone call.
+- Earlier: Letter to [named individual]@idnotify.com 2026-09-12 (Experian-affiliated identity monitoring). Three departures from the standard letter: (1) asked them to search identifiers rather than 'do we have an account', since these products arrive via employers, insurers and breach settlements and people do not always know they are enrolled; (2) asked specifically about MONITORING data held about the subject -- dark-web and breach-exposure findings -- which a subscriber-account search will not surface; (3) stated up front that nothing required for fraud prevention or retention is being asked for, and asked them to say which parts those are rather than answer over-broadly. Refused an SSN in advance and asked them to say plainly if their records cannot be located without one.
 
 ## Steps
 

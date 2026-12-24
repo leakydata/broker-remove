@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Note: 2026-08-25: emailed [named individual]@deeprootanalytics.com. Political audience measurement. Conceded [STATE] registration and vote history as public records, then asked for the three things the concession does not cover: modelled political scores (partisanship, ideology, issue support, persuadability - no election authority holds a persuadability score), commercial append with suppliers named, and media/identity linkage including CTV and household viewership. ALSO ASKED ONE FACTUAL QUESTION ABOUT THE 2017 EXPOSURE: whether any record about me was among the data exposed, and what it contained - framed explicitly as not relitigating the incident and not scoring a point, just a question a person whose political profile may have been exposed has no other way to answer. Pre-accepted 'we cannot determine this at individual level' as a real answer.
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Note: 2026-12-23: Deep Root is now Tunnl, whose privacy center confirmed a completed deletion on 2026-08-17.
+- Earlier: 2026-08-25: emailed [named individual]@deeprootanalytics.com. Political audience measurement. Conceded [STATE] registration and vote history as public records, then asked for the three things the concession does not cover: modelled political scores (partisanship, ideology, issue support, persuadability - no election authority holds a persuadability score), commercial append with suppliers named, and media/identity linkage including CTV and household viewership. ALSO ASKED ONE FACTUAL QUESTION ABOUT THE 2017 EXPOSURE: whether any record about me was among the data exposed, and what it contained - framed explicitly as not relitigating the incident and not scoring a point, just a question a person whose political profile may have been exposed has no other way to answer. Pre-accepted 'we cannot determine this at individual level' as a real answer.
 
 ## Steps
 

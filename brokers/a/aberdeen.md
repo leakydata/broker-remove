@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-22)
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Note: 2026-12-23: Ziff Davis, its parent, wrote on 2026-10-22 that the requests were processed and completed on 2026-09-16.
 - Reply (2026-10-22, answering the chase below): the Ziff Davis Privacy Team
   wrote that the requests were "processed and completed on 9/16" and that
   correspondence comes through OneTrust, possibly in spam. This is an

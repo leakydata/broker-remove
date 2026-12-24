@@ -4,6 +4,11 @@
 - **Opt-out:** https://infotracer.com/optout/
 - **Priority: 3.** People search + **48 state arrest-record properties**.
 
+## Status
+
+- Current: `confirmed` (updated 2026-12-24)
+- Note: Answered in ticket 544087 with a full reply on 2026-09-01. A supplementary letter followed in October.
+
 ## This is a family, not a site
 
 `privacy@infotracer.com` is the contact for InfoTracer **and ~47 state

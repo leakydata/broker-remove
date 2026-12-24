@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: opt-out form sent; they confirmed it is being processed and may take up to 5 days. The opt-out works per name-and-address pair, so older addresses need their own request.
 - 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched.
 - Note: Letter sent 2026-08-20, tailored to category.
 

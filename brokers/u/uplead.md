@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: 2026-12-22 follow-up emailed in the existing thread; opt-out form also filled in and waiting on a robot box.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: opt-out form sent and the emailed link opened. The completion email is titled 'successfully deleted' but its summary says no matching data was found.
+- Earlier: 2026-12-22 follow-up emailed in the existing thread; opt-out form also filled in and waiting on a robot box.
 
 ## Steps
 

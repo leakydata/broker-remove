@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: sent statutory delete/opt-out/suppress request.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: searched its databases, customer accounts, billing and subscriber list for every identifier; none matched. The email addresses are on its do-not-contact list.
+- Earlier: 2026-12-21: sent statutory delete/opt-out/suppress request.
 
 ## Steps
 

@@ -6,7 +6,8 @@
   (`privacy@peoplefinders.com` **hard-bounces with 550** — do not use)
 - **Affiliate:** PeoplefindersDaaS (separate CA registration 191581)
 - **Priority: 5.**
-- Current: `captcha_blocked` (updated 2026-08-19) — `/opt-out` stage 1 staged; reCAPTCHA handed off, then a 24-hour emailed link to stage 2
+- Current: `failed` (updated 2026-12-22)
+- Note: 2026-12-22: the opt-out now goes to a new form at privacy.<site>/optout with no CAPTCHA to tick. Filled it in truthfully and pressed Next. Refused at once: requests are only for residents of states with a comprehensive privacy law. No record search took place. The phone line on the Do Not Sell page is the only route left.
 
 ## The opt-out form changed (2026-12-22)
 

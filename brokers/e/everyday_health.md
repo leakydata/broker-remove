@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted`
-- Note: COVERED BY THE ZIFF DAVIS GROUP LETTER, not sent separately. The 2026-08-30 letter to legal@ziffdavis.com consolidated three registry rows that all resolve to Ziff Davis and NAMED everyday_health explicitly as one of them. Sending a second letter to info@everydayhealthgroup.com would make the same organisation answer the same request twice, which is the duplicate this project keeps warning other people about. Status set to submitted on the strength of the group letter; if Ziff Davis replies disclaiming coverage of Everyday Health, write separately then.
+- Current: `covered_by_sibling` (updated 2026-12-23)
+- Note: 2026-12-23: Ziff Davis, its parent, wrote on 2026-10-22 that the group's requests were processed and completed on 2026-09-16.
+- Earlier: COVERED BY THE ZIFF DAVIS GROUP LETTER, not sent separately. The 2026-08-30 letter to legal@ziffdavis.com consolidated three registry rows that all resolve to Ziff Davis and NAMED everyday_health explicitly as one of them. Sending a second letter to info@everydayhealthgroup.com would make the same organisation answer the same request twice, which is the duplicate this project keeps warning other people about. Status set to submitted on the strength of the group letter; if Ziff Davis replies disclaiming coverage of Everyday Health, write separately then.
 
 ## Steps
 

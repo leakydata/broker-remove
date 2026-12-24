@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-19)
-- Note: Sent statutory deletion/opt-out letter to [named individual]@outkeep.com,
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: do-not-sell and deletion form sent and received; they email once it is processed.
+- Earlier: Sent statutory deletion/opt-out letter to [named individual]@outkeep.com,
   2026-12-19. Auto-reply back within 3 minutes, from the same individual's
   address with a "+canned.response" tag: "We accept them through one
   method only, and that is our web form: https://app.outkeep.com/dont-sell-my-info

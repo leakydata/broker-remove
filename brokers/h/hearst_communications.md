@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: 2026-12-23: the privacy notice names a deletion form (accessprivacy.hearstmags.com) and a separate contact-level opt-out form. Both filled in and waiting on a robot box.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: magazine deletion request sent and email verified; the page says it is confirmed and they will respond.
+- Earlier: 2026-12-23: the privacy notice names a deletion form (accessprivacy.hearstmags.com) and a separate contact-level opt-out form. Both filled in and waiting on a robot box.
 
 ## Steps
 

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `email_pending` (updated 2026-12-22)
-- Note: 2026-12-22: Its site now links a new request center, which takes a deletion request from any state. Submitted with former details in the comments box, and the email address was confirmed. A text-message code to the phone given is the last step before it starts.
+- Current: `submitted` (updated 2026-12-22)
+- Note: 2026-12-22: Email and text-message checks completed. The page says the identity is verified and the deletion request will now be processed.
+- Earlier: 2026-12-22: Its site now links a new request center, which takes a deletion request from any state. Submitted with former details in the comments box, and the email address was confirmed. A text-message code to the phone given is the last step before it starts.
 
 ## Steps
 

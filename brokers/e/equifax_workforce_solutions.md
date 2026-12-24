@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-09)
-- Reference: `gmail:1a0266496cbc22ad`
-- Note: 2026-08-26: named in a scope addendum on the existing Equifax thread (gmail:1a0266496cbc22ad). Five entities register as data brokers using usprivacy@equifax.com and are not Equifax, Inc. itself. Asked one question - does the request reach them, or is each a separate controller filing under a shared group address - because a request recorded against the parent while the record sits with a subsidiary is one nobody will ever action. Also flagged that EQUIFAX WORKFORCE SOLUTIONS LLC registers as a data broker in its own name, which sits awkwardly beside their reply describing The Work Number as a processor acting for employers: broker registration describes a controller collecting and selling data about consumers it has no relationship with, not a processor. Raised as a factual inconsistency to resolve, not a point to win.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Equifax confirmed on 2026-12-21 that a permanent opt-out is in effect. A freeze of the employment file has to be set by the person on its website.
+- Earlier: 2026-08-26: named in a scope addendum on the existing Equifax thread (gmail:1a0266496cbc22ad). Five entities register as data brokers using usprivacy@equifax.com and are not Equifax, Inc. itself. Asked one question - does the request reach them, or is each a separate controller filing under a shared group address - because a request recorded against the parent while the record sits with a subsidiary is one nobody will ever action. Also flagged that EQUIFAX WORKFORCE SOLUTIONS LLC registers as a data broker in its own name, which sits awkwardly beside their reply describing The Work Number as a processor acting for employers: broker registration describes a controller collecting and selling data about consumers it has no relationship with, not a processor. Raised as a factual inconsistency to resolve, not a point to win.
 - Update (2026-11-09): Resolved, 75 days later. "Equifax Workforce Solutions
   is a Data Broker for manual verifications, but does not retain any data
   used for processing requests. Your request has been processed." So the

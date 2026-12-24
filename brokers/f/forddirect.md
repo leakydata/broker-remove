@@ -7,7 +7,7 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
+- Current: `confirmed` (updated 2026-12-24)
 - Note: 2026-12-22: they confirmed the sale opt-out in August and the deletion form was completed the same day. No completion notice since, so asked for the outcome.
 
 ## Steps

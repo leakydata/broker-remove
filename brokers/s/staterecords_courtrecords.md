@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-30)
-- Note: 2026-08-29 sent compliance@intermedia.team. SELF-DECLARED MULTI-BRAND row (SILENT_FAILURES 189): the register entry names StateRecords AND CourtRecords, and the filed contact is at a THIRD name, intermedia.team -- so the letter opens by asking which entity actually holds the data, whether one request reaches both named brands, and asking them to NAME any further sites on the same file. Court/criminal specific asks: match on the full identifier set never the name, because a court record attached to the wrong common-name person costs someone a job rather than misdirecting a catalogue, and 'no match found' is explicitly preferred to a mistaken edit; and TELL ME WHAT IS ATTACHED BEFORE REMOVING IT, since the removal destroys the only evidence of what was there and a person cannot correct a record they have never seen.
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. InfoPay answered on 2026-09-01 for every brand on its registration (InfoTracer, GoodCar, PropertyChecker, EntityCheck, Sentinex, CourtCaseFinder, StateCourts, ThePublicIndex, IDStrong, CourtRecords, StateRecords, RecordsFinder): full identifier search, zero records, one shared opt-out index, and a standing suppression re-applied on each data import.
+- Earlier: 2026-08-29 sent compliance@intermedia.team. SELF-DECLARED MULTI-BRAND row (SILENT_FAILURES 189): the register entry names StateRecords AND CourtRecords, and the filed contact is at a THIRD name, intermedia.team -- so the letter opens by asking which entity actually holds the data, whether one request reaches both named brands, and asking them to NAME any further sites on the same file. Court/criminal specific asks: match on the full identifier set never the name, because a court record attached to the wrong common-name person costs someone a job rather than misdirecting a catalogue, and 'no match found' is explicitly preferred to a mistaken edit; and TELL ME WHAT IS ATTACHED BEFORE REMOVING IT, since the removal destroys the only evidence of what was there and a person cannot correct a record they have never seen.
 
 ## Steps
 

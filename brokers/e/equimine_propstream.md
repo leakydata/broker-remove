@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-23)
-- Note: 2026-12-23: privacy form filled in (consumer, opt-out and delete) and waiting on the robot box. Their page says they treat property records as public and do not act on consumer requests, so a refusal is possible.
+- Current: `failed` (updated 2026-12-23)
+- Note: 2026-12-23: form sent and verified, then refused within an hour: they say they hold only public property records, collected nothing from the person directly, and do not sell owners' personal information. No appeal route offered.
+- Earlier: 2026-12-23: privacy form filled in (consumer, opt-out and delete) and waiting on the robot box. Their page says they treat property records as public and do not act on consumer requests, so a refusal is possible.
 
 ## Steps
 

@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-25)
-- Reference: `28963990`
-- Note: 2026-08-25: privacy@ltvco.com auto-forwarded into the BeenVerified consumer support queue, ticket 28963990, with a template calling a statutory rights request 'comments and suggestions'. Acknowledgement only, 2 business day SLA quoted. Watch for the CSAT-close pattern (SILENT_FAILURES 70) - reply into this acknowledgement thread if it closes without an answer.
+- Current: `suppressed` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. Support confirmed on 2026-11-13: extra emails and phones on the suppression list, opt-out applied to all search products, and a standing entry on name plus date of birth. Property pages stay, without the name.
+- Earlier: 2026-08-25: privacy@ltvco.com auto-forwarded into the BeenVerified consumer support queue, ticket 28963990, with a template calling a statutory rights request 'comments and suggestions'. Acknowledgement only, 2 business day SLA quoted. Watch for the CSAT-close pattern (SILENT_FAILURES 70) - reply into this acknowledgement thread if it closes without an answer.
 
 ## Steps
 

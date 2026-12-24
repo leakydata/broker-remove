@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-19, ticket acknowledged)
-- Note: Automated acknowledgment same day from `privacy@quorumanalytics.atlassian.net`
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-24: found in a mailbox audit. The request was received and given a ticket.
+- Earlier: Automated acknowledgment same day from `privacy@quorumanalytics.atlassian.net`
   (an Atlassian-ticketing address, not their own domain): "We received your
   privacy request on December 19, 2026. Our reference number is SEC-531;
   please include it in any follow-up... If we locate records matching the

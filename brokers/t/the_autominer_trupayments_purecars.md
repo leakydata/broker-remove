@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-10-29)
+- Current: `not_found` (updated 2026-12-23)
+- Note: 2026-12-23: logged late. PureCars replied on 2026-10-29: diligent search, no data found, opt-out honored for at least 12 months.
 - 2026-10-29: **Correction to this row's own history, and to SILENT_FAILURES
   §205/§425 as applied to PureCars: `privacy@purecars.com` is not dead.**
   Both the original 2026-09-11 letter (sent to `hello@purecars.com` because

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-18)
-- Note: Recovered from the committed playbook brokers/h/homeowner_marketing_services.md, because the ledger carries no notes and this row's status had no evidence behind it: No note in the playbook; its status line records `submitted` as of 2026-08-18. That is the whole of the evidence for this row.
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-23: removal form filled in; the human check is left for the person.
+- Earlier: Recovered from the committed playbook brokers/h/homeowner_marketing_services.md, because the ledger carries no notes and this row's status had no evidence behind it: No note in the playbook; its status line records `submitted` as of 2026-08-18. That is the whole of the evidence for this row.
 
 ## Steps
 

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-23)
-- Note: Their reply sends every request to app.fullcontact.com/your-privacy-choices, open to all individuals. It emails a code to each address. Email typed in 2026-12-22, code not requested.
+- Current: `confirmed` (updated 2026-12-23)
+- Note: 2026-12-23: second confirmation: data held under the additional email addresses was also deleted (same ticket).
+- Earlier: Their reply sends every request to app.fullcontact.com/your-privacy-choices, open to all individuals. It emails a code to each address. Email typed in 2026-12-22, code not requested.
 
 ## Steps
 

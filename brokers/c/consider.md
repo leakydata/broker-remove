@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-17)
-- Note: Zendesk request 25728 acknowledged.
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: Only a ticket receipt so far; followed up in the same thread; past the 45-day period.
+- Earlier: Zendesk request 25728 acknowledged.
 
 ## Steps
 

@@ -7,7 +7,8 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-10-20; no change from the 10-06 note below)
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: status corrected to match the playbook. They cannot search by location and ask for an advertising ID, which is never sent.
 - 2026-10-20: "(Request ID: TJJGDWK79K) Your privacy-related request has been
   completed" -- purely a OneTrust ticket-closure notice for the duplicate
   automated ticket already identified in the 10-06 note, no substantive

@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-11-10)
-- Note: 2026-11-09 import from Optery seeded `contact@fullspanhealth.com` as
+- Current: `acknowledged` (updated 2026-12-23)
+- Note: 2026-12-23: form sent and marked complete five seconds later without saying what was done, so not counted as a removal. Asked RVO Health privacy operations what was found and which sites it covers.
+- Earlier: 2026-11-09 import from Optery seeded `contact@fullspanhealth.com` as
   the contact email, with the domain flagged `offdomain_needs_confirmation`
   because that address does not appear on healthlinemedia.com at all.
 - Update (2026-11-10): Confirmed the address is wrong, not an acquisition.
