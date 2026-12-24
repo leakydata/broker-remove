@@ -1,6 +1,6 @@
 # Firmfuel
 
-- **Email:** privacy@benefitsbunny.com — **unverified, may bounce**
+- **Email:** info@firmfuel.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** benefitsbunny.com
 - **Priority: 2.**

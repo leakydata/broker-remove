@@ -1,7 +1,7 @@
 # Blue Action
 
 - **Opt-out:** https://blueaction.io/do-not-sell
-- **Email:** privacy@blueaction.io (verified)
+- **Email:** info@blueaction.io (verified)
 - **Method:** web_form — Web form.
 - **Domain:** blueaction.io
 - **Priority: 2.**

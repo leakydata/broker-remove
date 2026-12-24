@@ -1,6 +1,6 @@
 # North American Media LLC
 
-- **Email:** [named individual]@namericanmedia.com (verified)
+- **Email:** [named individual]@namericanmedia.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** namericanmedia.com
 - **Priority: 2.**

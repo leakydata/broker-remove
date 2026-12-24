@@ -1,6 +1,6 @@
 # MobileFuse
 
-- **Email:** [named individual]@mobilefuse.com (verified)
+- **Email:** [named individual]@mobilefuse.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** mobilefuse.com
 - **Priority: 2.**

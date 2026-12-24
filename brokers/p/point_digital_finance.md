@@ -1,7 +1,7 @@
 # Point Digital Finance Inc
 
-- **Email:** [named individual]@point.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Email:** policies@point.com (verified)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

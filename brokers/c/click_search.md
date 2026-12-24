@@ -1,7 +1,7 @@
 # Click Search Llc
 
 - **Email:** info@clicksearchsolutions.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** clicksearch.us
 - **Priority: 1.**
 

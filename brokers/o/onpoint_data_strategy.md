@@ -1,7 +1,7 @@
 # OnPoint Data Strategy
 
 - **Opt-out:** https://onpointdatastrategy.com/opt-out/
-- **Email:** [named individual]@onpointdatastrategy.com (verified)
+- **Email:** [named individual]@onpointdatastrategy.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** onpointdatastrategy.com
 - **Priority: 2.**

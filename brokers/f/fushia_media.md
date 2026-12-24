@@ -1,6 +1,6 @@
 # Fushia Media
 
-- **Email:** Support@fushiamedia.com — **unverified, may bounce**
+- **Email:** [named individual]@fushiamedia.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** fushiamedia.com
 - **Priority: 2.**

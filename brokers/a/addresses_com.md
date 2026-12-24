@@ -1,7 +1,7 @@
 # Addresses.com
 
 - **Opt-out:** https://www.peopleconnect.us/optout/ (PeopleConnect's shared tool)
-- **Email:** privacy@peopleconnect.us
+- **Email:** support@intelius.com (verified)
 - **Method:** email — a statutory request by email was accepted and actioned
 - **Domain:** addresses.com
 - **Priority: 2.**

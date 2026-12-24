@@ -1,5 +1,6 @@
 # Koddi, Inc
 
+- **Opt-out:** https://koddi.com/do-not-sell-my-personal-information/
 - **Email:** dataprivacy@koddi.com — accepts mail but the replies are an autoresponder.
 - **Method:** web_form — `koddi.com/dsr-form` is the only route that reaches a human.
 - **Domain:** koddi.com

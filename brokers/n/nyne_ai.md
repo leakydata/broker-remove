@@ -1,7 +1,7 @@
 # Nyne.ai Corp
 
 - **Opt-out:** https://nyne.ai/privacy-choices/
-- **Email:** [named individual]@nyne.ai (verified)
+- **Email:** [named individual]@nyne.ai (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** nyne.ai
 - **Priority: 2.**

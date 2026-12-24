@@ -1,6 +1,7 @@
 # LexisNexis
 
 - **Opt-out:** https://optout.lexisnexis.com/
+- **Email:** privacy.inquiries@lexisnexis.com (verified)
 - **Method:** multi-step wizard, **no CAPTCHA**, fully automatable
 - **Privacy hotline:** 1-800-831-2578
 - **Priority: 5.** Major risk-data aggregator.

@@ -42153,3 +42153,19 @@ address and the birth date: a trade name filing carries neither.
 - **When a broker says "no match", ask which identifiers it compared.** Then send
   the exact page address.
 - **Do not pay for removal** until a written request has been refused.
+
+## §650 — A row said "a letter already went to this exact address", and none had
+
+A large company was listed twice, once under its own name and once under a brand it
+owns. Both rows carried the same contact address in the registry. When the brand was
+written to, the parent was marked as covered by that letter. But the letter had been
+sent to a different mailbox, the brand's own, found on its website. The parent sat as
+"submitted" for four months, and nobody there had been asked.
+
+- **The registry says where a letter should go. Only the mailbox says where it went.**
+  Search sent mail for the address before marking a second row as covered.
+- **Check covered rows once in bulk.** List every row whose contact address appears in
+  no letter, then read the reason each was closed. A written reply from the parent, or
+  a form that names the brand, is a good reason. A matching address is not.
+- **A promise from a sales desk to "take it up" with the parent is not a request.**
+  Write to the parent's own privacy office as well.

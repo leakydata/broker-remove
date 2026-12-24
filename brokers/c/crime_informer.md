@@ -1,7 +1,7 @@
 # Crime Informer
 
 - **Email:** support@crimeinformer.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** crimeinformer.com
 - **Priority: 1.**
 

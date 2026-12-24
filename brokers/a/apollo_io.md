@@ -1,7 +1,7 @@
 # Apollo.io
 
 - **Opt-out:** https://www.apollo.io/privacy-policy/remove
-- **Email:** privacy@apollo.io (verified)
+- **Email:** dpo@apollo.io (verified)
 - **Method:** web_form — Web form.
 - **Domain:** apollo.io
 - **Priority: 4.**

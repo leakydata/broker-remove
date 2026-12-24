@@ -7,9 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-11-17)
-- Reference: `gmail:1a06cd1d061e74db`
-- Note: 2026-11-17 Via the GetEmail.io thread (getemailsales@dnb.com), D&B offered to handle removal from D&B data. Accepted: asked for deletion, opt-out and suppression across D&B Hoovers, D&B Direct, D&B Connect and similar contact products, using the same identifiers, or a pointer to the D&B privacy office.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: CORRECTED: a mailbox check found that the privacy officer had never been written to. Earlier letters went to two of its brands. Full request sent to the privacy officer today, covering all brands and business records.
+- Earlier: 2026-11-17 Via the GetEmail.io thread (getemailsales@dnb.com), D&B offered to handle removal from D&B data. Accepted: asked for deletion, opt-out and suppression across D&B Hoovers, D&B Direct, D&B Connect and similar contact products, using the same identifiers, or a pointer to the D&B privacy office.
 - Earlier: HUMAN ACKNOWLEDGEMENT WITH A PROMISE OF SUBSTANCE, 2026-09-04, two days after the request. From getemailsales@dnb.com: 'I'm checking this with my team - I'll get back to you on this.' Not an answer, but a person rather than a macro, and it commits them to coming back. Status moved from submitted to acknowledged. NOT CHASED: the request went 2026-09-02 and the GDPR clock is one month, so the answer is due around 2026-10-02. Diarise for the first days of October. Chasing before then would be wrong and would cost credibility on every later letter (SILENT_FAILURES 393). WHAT THEY OWE AN ANSWER TO, so the chase writes itself: the letter's central ask is A SUPPRESSION THAT FIRES BEFORE GENERATION, NOT AFTER STORAGE. GetEmail.io's own policy calls the product a tool that 'intelligently guesses the professional email address of anyone on earth' -- so the thing a deletion would remove may not exist until somebody queries for it. They could truthfully report holding no record AND a customer could obtain a derived work address five minutes later, both correct at once. A deletion of stored records does not touch a generator. Asked for a pre-lookup block keyed to the name, the LinkedIn URL and the employment history it shows, since those are the inputs the guess is built from -- and noted that they already run the mechanism, their policy offering to keep 'a single record of your data on a suppression list', with one scope change: their text limits it to direct marketing, and the ask is that it cover generation and disclosure generally. Also sent: an Article 21 objection to legitimate-interest processing, with Article 3(1) applying because SAS Prestaleads is established in Rennes; THE B2B ARGUMENT, which is the important part -- their exclusion filter keys on the DOMAIN OF THE MAILBOX, not the identity of the person, so it can never catch the output of first.last@employer, which is a business address by construction, and the GDPR has never had a B2B carve-out while the CCPA's B2B exemption expired on 1 January 2023; and the boundary question -- does a suppression at GetEmail.io reach D&B's own contact files, has data flowed either way, and where should a separate D&B request be sent. One courtesy note was included with no reply needed: their policy routes data protection enquiries to a SALES mailbox, where a rights request is likely to be triaged as a lead rather than a legal deadline.
 
 ## Steps
@@ -22,13 +22,11 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The online form ("Your Privacy Choices") has a required box saying they may use what you enter to update their records, and may share it with a company that checks identity. Email avoids both.
+- In the letter, say that its contents may be used only to find and remove your information.
+- Some brands have their own mailboxes, and a letter to one of those has not reached this office. Write here as well.
+- Ask about business records too. A one-person business can hold your home address.
+- The public Business Directory can be searched by company name. When nothing matches, similar names appear above the "no results" line.
 
 ## Verification
 

@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://assets.neighborhoodalerts.com/public/policies/privacy-policy.pdf
 - **Email:** Privacy@HomeSolutions.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

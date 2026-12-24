@@ -1,6 +1,6 @@
 # Upwork, Inc.
 
-- **Email:** [named individual]@upwork.com (verified)
+- **Email:** marketingtechnology@upwork.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** upwork.com
 - **Priority: 2.**

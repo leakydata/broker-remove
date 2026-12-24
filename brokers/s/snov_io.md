@@ -1,7 +1,7 @@
 # Snov.io
 
 - **Opt-out:** https://snov.io/do-not-sell-my-personal-information
-- **Email:** [named individual]@snov.io (verified)
+- **Email:** [named individual]@snov.io (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** snov.io
 - **Priority: 3.**

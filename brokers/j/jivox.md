@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://davincicommerce.ai/contact/
 - **Email:** privacy@davincicommerce.ai (verified)
-- **Method:** web_form — Web form.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** jivox.com
 - **Priority: 2.**
 

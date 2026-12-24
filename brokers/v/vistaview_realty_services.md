@@ -1,7 +1,7 @@
 # VISTAVIEW REALTY SERVICES LLC
 
 - **Opt-out:** https://www.vistaview.ai/privacy/consumer-rights
-- **Email:** [named individual]@vistaview.ai (verified)
+- **Email:** [named individual]@vistaview.ai (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** vistaview.ai
 - **Priority: 2.**

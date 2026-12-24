@@ -1,6 +1,7 @@
 # ThatsThem
 
 - **Opt-out:** https://thatsthem.com/optout
+- **Email:** optout@thatsthem.com (verified)
 - **Method:** web_form with a Cloudflare check that usually passes by itself.
 
 ## Status

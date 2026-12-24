@@ -1,7 +1,7 @@
 # Adttribution
 
 - **Opt-out:** https://www.adttribution.com/opt-out/
-- **Email:** info@adttribution.com (verified)
+- **Email:** hello@adttribution.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** adttribution.com
 - **Priority: 2.**

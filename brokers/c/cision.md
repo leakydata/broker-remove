@@ -1,6 +1,6 @@
 # Cision
 
-- **Email:** privacy@cision.com (verified)
+- **Email:** dpo@cision.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** cision.com
 - **Priority: 2.**

@@ -2,6 +2,7 @@
 
 - **Status: CONFIRMED DELETED** — *"your information has already been deleted from
   nuwber.com."*
+- **Opt-out:** https://nuwber.com/removal/link
 - **Email:** support@nuwber.com (Zendesk; responsive, human replies)
 - **Self-serve:** https://nuwber.com/removal/link  ·  **Phone:** +1 (844) 912-1292
   (Mon–Fri, 9am–9pm ET)

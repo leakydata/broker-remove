@@ -1,6 +1,7 @@
 # Spokeo
 
 - **Opt-out:** https://www.spokeo.com/optout
+- **Email:** legal@spokeo.com (verified)
 - **Method:** web_form + reCAPTCHA
 - **Email fallback:** privacy@spokeo.com
 

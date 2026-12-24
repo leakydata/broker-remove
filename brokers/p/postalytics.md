@@ -1,7 +1,7 @@
 # Postalytics, Inc.
 
 - **Opt-out:** https://www.postalytics.com/legal/privacy-policy/
-- **Email:** [named individual]@postalytics.com (verified)
+- **Email:** [named individual]@postalytics.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** postalytics.com
 - **Priority: 2.**

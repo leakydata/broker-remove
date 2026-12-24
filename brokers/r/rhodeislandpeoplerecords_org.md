@@ -1,7 +1,7 @@
 # Rhodeislandpeoplerecords Org
 
 - **Email:** privacy@peoplerecords.org (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** unknown — Route not yet established.
 - **Domain:** rhodeislandpeoplerecords.org
 - **Priority: 1.**
 

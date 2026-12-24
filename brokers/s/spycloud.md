@@ -1,7 +1,8 @@
 # Spycloud
 
-- **Email:** legal@spycloud.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://spycloud.com/legal/dsar/
+- **Email:** privacy@spycloud.com (verified)
+- **Method:** web_form — Web form.
 - **Domain:** spycloud.com
 - **Priority: 2.**
 

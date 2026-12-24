@@ -4,6 +4,8 @@
   not accept privacy requests via email."*
 - **Working route:** OneTrust web form, linked from
   <https://www.affinity.solutions/data-privacy-notice/>
+- **Opt-out:** https://affinitysolutions-privacy.my.onetrust.com/webform/a564cfa1-53bf-4c10-bf95-cd907432d7e8/7e4e6bf3-6562-454e-8c73-6a7bd1f4b336
+- **Email:** privacy@affinitysolutions.com (verified)
 - **Method:** web form + **text CAPTCHA** at submit, then email verification
 - **Priority: 2.** Consumer purchase / card transaction data via bank partners.
 

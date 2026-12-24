@@ -1,7 +1,7 @@
 # Propertyrecord Com
 
 - **Opt-out:** https://dashboard.propertyrecord.com/opt-out
-- **Email:** andy@Propertyrecord.com — **unverified, may bounce**
+- **Email:** support@propertyrecord.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** propertyrecord.com
 - **Priority: 2.**

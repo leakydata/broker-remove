@@ -1,5 +1,6 @@
 # Reality Media, Inc.
 
+- **Opt-out:** https://realitydebtsolutions.com/do-not-sell-my-personal-information/
 - **Email:** [named individual]@realitymediainc.com — **hard-bounced repeatedly; realitymediainc.com has no MX record at all.** Do not resend to this domain.
 - **Opt-out page (no form):** https://realitydebtsolutions.com/do-not-sell-my-personal-information/
 - **Method:** phone — the do-not-sell page has no form, only the dead address and a voicemail line.

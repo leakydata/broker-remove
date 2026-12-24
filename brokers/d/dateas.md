@@ -1,7 +1,7 @@
 # Dateas
 
-- **Email:** [named individual]@dateas.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Email:** consultas.es@dateas.com (verified)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** dateas.com
 - **Priority: 1.**
 

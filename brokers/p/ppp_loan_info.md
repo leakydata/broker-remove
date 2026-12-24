@@ -1,7 +1,7 @@
 # Ppp Loan Info
 
 - **Opt-out:** https://www.sbaloandata.org/privacy
-- **Email:** [named individual]@sbaloandata.org (verified)
+- **Email:** removals@sbaloandata.org (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** sbaloandata.org
 - **Priority: 1.**

@@ -1,7 +1,7 @@
 # Accurate Append Inc.
 
 - **Opt-out:** https://clients.accurateappend.com/Public/OptOut
-- **Email:** [named individual]@accurateappend.com (verified)
+- **Email:** [named individual]@accurateappend.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** accurateappend.com
 - **Priority: 2.**

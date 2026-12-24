@@ -1,6 +1,6 @@
 # Lionshare
 
-- **Email:** webmaster@lionsharemarketing.com — **unverified, may bounce**
+- **Email:** [named individual]@lionsharemarketing.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** lionsharemarketing.com
 - **Priority: 2.**

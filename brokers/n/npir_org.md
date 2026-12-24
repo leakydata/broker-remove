@@ -1,7 +1,7 @@
 # Npir Org
 
 - **Opt-out:** https://npir.org/privacy
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** npir.org
 - **Priority: 1.**
 

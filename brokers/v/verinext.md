@@ -1,6 +1,7 @@
 # Verinext
 
 - **Phone:** +1-844-790-3952
+- **Opt-out:** https://arctiq.com/notice-of-right-to-opt-out-of-sale/sharing-of-personal-information
 - **Method:** phone. Their mail system blocks privacy requests.
 - **Domain:** verinext.com (now redirects to arctiq.com)
 - **Priority: 2.**

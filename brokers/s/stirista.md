@@ -1,7 +1,7 @@
 # Stirista
 
 - **Opt-out:** https://unsubscribe.stirista.com/
-- **Email:** privacy@stirista.com (verified)
+- **Email:** info@stirista.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** stirista.com
 - **Priority: 2.**

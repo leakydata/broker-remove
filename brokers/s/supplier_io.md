@@ -1,6 +1,6 @@
 # Supplier.io
 
-- **Email:** [named individual]@supplier.io (verified)
+- **Email:** [named individual]@supplier.io (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** supplier.io
 - **Priority: 2.**

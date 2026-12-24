@@ -1,7 +1,8 @@
 # T-Mobile USA, Inc.
 
+- **Opt-out:** https://www.t-mobile.com/privacy-center/personal-data-request.html
 - **Email:** mmp-privacy@t-mobile.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** t-mobile.com
 - **Priority: 2.**
 

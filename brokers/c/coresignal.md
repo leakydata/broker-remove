@@ -1,6 +1,7 @@
 # Coresignal
 
 - **Opt-out:** https://coresignal.com/privacy-rights/
+- **Email:** sales@coresignal.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** coresignal.com
 - **Priority: 3.**

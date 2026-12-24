@@ -1,6 +1,6 @@
 # VenPath
 
-- **Opt-out:** —
+- **Opt-out:** https://www.venpath.net/legal/opt-out
 - **Email:** privacy@venpath.net — **a Google Group closed to external posting.**
   Not a mailbox.
 - **Method:** email

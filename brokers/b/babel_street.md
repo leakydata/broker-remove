@@ -1,5 +1,6 @@
 # Babel Street, Inc.
 
+- **Opt-out:** https://privacyportal.onetrust.com/webform/43f52ed9-df36-44dc-94b6-ce2f8458ca29/2ddc0d62-7d6a-4de2-b5c4-9f9f68116970
 - **Email:** privacy@babelstreet.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** babelstreet.com

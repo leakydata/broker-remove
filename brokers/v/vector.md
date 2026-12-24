@@ -1,7 +1,7 @@
 # Vector
 
 - **Opt-out:** https://privacy.vector.co
-- **Email:** [named individual]@vector.co (verified)
+- **Email:** [named individual]@vector.co (verified; full address in `data/brokers.csv`)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** vector.co
 - **Priority: 2.**

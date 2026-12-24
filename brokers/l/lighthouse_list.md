@@ -1,6 +1,6 @@
 # Lighthouse List
 
-- **Email:** privacy@lighthouselist.com — **unverified, may bounce**
+- **Email:** [named individual]@lighthouselist.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** lighthouselist.com
 - **Priority: 2.**

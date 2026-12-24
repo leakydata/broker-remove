@@ -1,7 +1,7 @@
 # Lis Cross National Data Center In Luxembourg
 
 - **Email:** admin@lisdatacenter.org (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

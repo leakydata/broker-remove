@@ -1,7 +1,7 @@
 # American City Business Journals
 
 - **Opt-out:** https://privacy.acbj.com/
-- **Email:** PrivacyPolicyCoordinator@bizjournals.com (verified)
+- **Email:** legal@bizjournals.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** bizjournals.com
 - **Priority: 2.**

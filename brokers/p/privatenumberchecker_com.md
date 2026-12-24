@@ -1,6 +1,6 @@
 # Privatenumberchecker Com
 
-- **Opt-out:** https://www.privatenumberchecker.com/removal-request/
+- **Opt-out:** https://www.privatenumberchecker.com/removalrequest/
 - **Email:** support@privatenumberchecker.com — **unverified, may bounce**
 - **Method:** web_form — Web form.
 - **Domain:** privatenumberchecker.com

@@ -1,7 +1,7 @@
 # Instant Checkmate
 
 - **Opt-out:** https://suppression.peopleconnect.us
-- **Email:** privacy@InstantCheckmate.com (verified)
+- **Email:** help@instantcheckmate.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** instantcheckmate.com
 - **Priority: 5.**

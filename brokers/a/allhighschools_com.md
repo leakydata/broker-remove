@@ -1,6 +1,7 @@
 # Allhighschools Com
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://www.allhighschools.com/remove-name/
+- **Method:** web_form — Web form.
 - **Domain:** allhighschools.com
 - **Priority: 1.**
 

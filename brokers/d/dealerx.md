@@ -1,6 +1,7 @@
 # Dealerx
 
 - **Opt-out:** https://dealerx.com/privacy-options/
+- **Email:** privacy@dealerx.com (verified)
 - **Method:** web_form — Web form with an emailed confirmation link.
 - **Domain:** dealerx.com
 - **Priority: 2.**

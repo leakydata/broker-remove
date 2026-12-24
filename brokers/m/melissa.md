@@ -1,6 +1,7 @@
 # Melissa (Melissa Data)
 
 - **Privacy:** https://www.melissa.com/company/data-privacy
+- **Opt-out:** https://www.melissa.com/privacy
 - **Email:** consumerrequest@melissa.com (verified — a real request address, not
   a guessed `privacy@`)
 - **Method:** email

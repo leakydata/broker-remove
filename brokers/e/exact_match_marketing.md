@@ -1,5 +1,6 @@
 # Exact Match Marketing Inc
 
+- **Opt-out:** https://exactmatch.io/legal/opt-out
 - **Email:** datarequest@exactmatch.io (does not process privacy requests — see Method)
 - **Method:** web_form — `https://exactmatch.io/legal/opt-out`. Email is explicitly rejected by their own canned reply; this is not a case of a dead address, it's a company policy against email requests. Phone fallback 1-855-768-4668.
 - **Domain:** exactmatch.io

@@ -1,6 +1,6 @@
 # South Dakota Arrests
 
-- **Method:** web_form — Web form.
+- **Method:** unknown — Route not yet established.
 - **Domain:** southdakotaarrests.org
 - **Priority: 2.**
 

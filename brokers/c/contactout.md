@@ -1,6 +1,6 @@
 # Contactout
 
-- **Email:** [named individual]@contactout.io (verified)
+- **Email:** [named individual]@contactout.io (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** contactout.com
 - **Priority: 1.**

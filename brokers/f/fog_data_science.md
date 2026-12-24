@@ -1,6 +1,6 @@
 # Fog Data science LLC
 
-- **Email:** info@fogdatascience.com (verified)
+- **Email:** privacy@fogdatascience.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** fogdatascience.com
 - **Priority: 2.**

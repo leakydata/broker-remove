@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://portal.idnotify.com/privacy-policy
 - **Email:** [named individual]@idnotify.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

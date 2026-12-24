@@ -1,6 +1,6 @@
 # Response Solutions Group LLC
 
-- **Email:** [named individual]@alescodata.com (verified)
+- **Email:** [named individual]@alescodata.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** responsesoulutionsllc.com
 - **Priority: 2.**

@@ -1,6 +1,6 @@
 # PGM Solutions; Porch Group Media
 
-- **Email:** lchiodo@porchgroupmedia.com (verified)
+- **Email:** privacy@porchgroupmedia.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** porchgroupmedia.com
 - **Priority: 2.**

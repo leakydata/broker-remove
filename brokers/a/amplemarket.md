@@ -1,6 +1,6 @@
 # Amplemarket
 
-- **Email:** privacy@amplemarket.com (verified)
+- **Email:** legal@amplemarket.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** amplemarket.com
 - **Priority: 2.**

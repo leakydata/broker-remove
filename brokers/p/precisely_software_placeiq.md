@@ -1,7 +1,8 @@
 # Precisely Software/PlaceIQ
 
+- **Opt-out:** https://privacyportal-eu.onetrust.com/webform/d88b298e-1f7e-420f-949c-fedc475c1e77/83126462-6c9f-4d90-9077-f029b129a2a6
 - **Email:** privacy@placeiq.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** placeiq.com
 - **Priority: 2.**
 

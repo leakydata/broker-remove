@@ -1,7 +1,7 @@
 # Hitta Se
 
-- **Email:** [named individual]@hitta.se (verified)
-- **Method:** unknown — Route not yet established.
+- **Email:** kundservice@hitta.se (verified)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** hitta.se
 - **Priority: 1.**
 

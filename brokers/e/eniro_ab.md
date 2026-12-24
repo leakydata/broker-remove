@@ -1,7 +1,7 @@
 # Eniro Ab
 
 - **Email:** [named individual]@eniro.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** eniro.se
 - **Priority: 1.**
 

@@ -1,5 +1,6 @@
 # NextRoll (AdRoll, RollWorks)
 
+- **Opt-out:** https://app.adroll.com/optout
 - **Email:** dpo@nextroll.com — delivers; auto-reply does **not** foreclose it
 - **Method:** email, plus two self-service routes on `app.adroll.com`
 - **Domain:** nextroll.com

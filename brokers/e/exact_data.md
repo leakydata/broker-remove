@@ -1,6 +1,6 @@
 # Exact Data
 
-- **Email:** privacyteam@data-axle.com — **unverified, may bounce**
+- **Email:** privacy@exactdata.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** data-axle.com
 - **Priority: 2.**

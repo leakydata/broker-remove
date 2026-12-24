@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.bizprofile.net/privacy
 - **Email:** info@bizprofile.net — **unverified, may bounce**
-- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** bizprofile.net
 - **Priority: 2.**
 

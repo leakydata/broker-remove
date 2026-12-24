@@ -1,5 +1,6 @@
 # MULTIMEDIA LISTS, INC.
 
+- **Opt-out:** https://privacyportal.privacypillar.com/dsar/form?orgid=3b24c635-e1a9-4e8c-8e61-9f5fa0024f9c&propid=d3da91fd-2750-4534-9436-f29b3e513fe5&formid=4106bc86-1ddf-461b-b7f6-a5f53b0977b3&status=publish
 - **Email:** compliance@multimedialists.com — **hard-bounced 550 the same day it was marked verified; see correction**
 - **Email fallback (unconfirmed):** daniel@multimedialists.com
 - **Method:** email — Statutory request by email. No web form needed.

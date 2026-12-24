@@ -1,7 +1,8 @@
 # Transparent Nevada
 
+- **Opt-out:** https://transparentnevada.com/contact
 - **Email:** info@nevadapolicy.org — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** transparentnevada.com
 - **Priority: 1.**
 

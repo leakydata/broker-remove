@@ -1,7 +1,7 @@
 # Freepeoplesearch Io
 
 - **Email:** contact@freepeoplesearch.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** freepeoplesearch.io
 - **Priority: 1.**
 

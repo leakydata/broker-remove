@@ -1,6 +1,6 @@
 # L.S Mobile Apps Holdings LTD
 
-- **Email:** [named individual]@lsmapps.com (verified)
+- **Email:** [named individual]@lsmapps.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** lsmapps.com
 - **Priority: 2.**

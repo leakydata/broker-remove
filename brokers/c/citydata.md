@@ -1,7 +1,7 @@
 # Citydata
 
 - **Opt-out:** https://www.citydata.ai/privacy/
-- **Email:** privacy@citydata.ai (verified)
+- **Email:** [named individual]@citydata.ai (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** citydata.ai
 - **Priority: 2.**

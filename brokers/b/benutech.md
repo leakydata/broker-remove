@@ -1,6 +1,6 @@
 # Benutech Inc
 
-- **Email:** [named individual]@benutech.com (verified)
+- **Email:** [named individual]@benutech.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** benutech.com
 - **Priority: 2.**

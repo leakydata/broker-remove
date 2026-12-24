@@ -1,5 +1,6 @@
 # Aidentified
 
+- **Opt-out:** https://www.aidentified.com/delete-my-data
 - **Email:** privacy@aidentified.com  (verified — acknowledges and processes)
 - **Forms:** `/do-not-sell-my-data/` and `/see-my-data/`
 - **Method:** email accepted; forms optional

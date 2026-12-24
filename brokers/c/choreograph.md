@@ -1,7 +1,7 @@
 # Choreograph
 
 - **Opt-out:** https://amer-cpp.choreograph.com/manage-your-data/do-not-sell
-- **Email:** privacy@choreograph.com (verified)
+- **Email:** [named individual]@choreograph.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** choreograph.com
 - **Priority: 2.**

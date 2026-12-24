@@ -1,28 +1,28 @@
 # Opencorpdata
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://opencorpdata.com/contact
+- **Method:** web_form — Web form.
 - **Domain:** opencorpdata.com
 - **Priority: 1.**
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-22)
+- Current: `not_found` (updated 2026-12-24)
+- Note: 2026-12-24: no search was needed, because it covers none of the relevant states. Its contact form does take removal requests from people who are listed.
 - 2026-12-22: Lists company registers for Colorado, Iowa, New York, Oregon, Virginia and Washington, plus some countries. Search it only if you have lived or run a company in one of those states.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+*Written for anyone, not just the person who filed the original request.*
+
+1. **Search** opencorpdata.com for any business name you registered. Not every state is covered.
+2. **If you are listed, open** https://opencorpdata.com/contact
+3. **Choose "Remove Information",** paste the page address, and say briefly why. They email a confirmation.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- There is no email address on the site. The form is the only route.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Open the page again after a few days.

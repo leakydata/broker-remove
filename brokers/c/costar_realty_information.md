@@ -1,6 +1,7 @@
 # CoStar Realty Information, Inc.
 
 - **Opt-out:** https://privacy.costar.com/DSAR-submission
+- **Email:** globalprivacyinbox@costar.com (verified)
 - **Method:** web_form — Web form with an emailed confirmation link.
 - **Domain:** costar.com
 - **Priority: 2.**

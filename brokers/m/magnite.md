@@ -1,6 +1,6 @@
 # Magnite
 
-- **Email:** dpo@magnite.com — **unverified, may bounce**
+- **Email:** privacy@magnite.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** magnite.com
 - **Priority: 2.**

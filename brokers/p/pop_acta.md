@@ -1,6 +1,6 @@
 # Pop Acta
 
-- **Email:** contact@popacta.com — **unverified, may bounce**
+- **Email:** legal@popacta.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** popacta.com
 - **Priority: 2.**

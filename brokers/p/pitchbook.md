@@ -1,6 +1,6 @@
 # Pitchbook
 
-- **Email:** donotsell@pitchbook.com — **unverified, may bounce**
+- **Email:** legal@pitchbook.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** pitchbook.com
 - **Priority: 2.**

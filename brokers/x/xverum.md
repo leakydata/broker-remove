@@ -1,5 +1,6 @@
 # Xverum (Operia)
 
+- **Opt-out:** https://www.xverum.com/dontusemydata/
 - **Email:** privacy@xverum.us (verified — found on their published privacy policy)
 - **Opt-out (fallback):** https://www.xverum.com/dontusemydata/
 - **Method:** email — statutory request by email, avoiding the browser-gated form.

@@ -1,7 +1,7 @@
 # Ace Agents
 
 - **Opt-out:** https://www.aceagents.ai/privacy-policy
-- **Email:** admin@aceagents.ai (verified)
+- **Email:** admin@academixdirect.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** aceagents.ai
 - **Priority: 2.**

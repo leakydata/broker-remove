@@ -1,6 +1,6 @@
 # Nova List Company
 
-- **Email:** [named individual]@novalist.com (verified)
+- **Email:** [named individual]@novalist.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** novalist.com
 - **Priority: 2.**

@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://privacy.usphonebook.com/optout
 - **Email:** customercare@usphonebook.com (verified)
-- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
+- **Method:** web_form — Web form.
 - **Domain:** usphonebook.com
 - **Priority: 4.**
 

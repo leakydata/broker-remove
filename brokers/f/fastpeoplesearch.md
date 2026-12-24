@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://privacy.fastpeoplesearch.com/optout
 - **Email:** support@fastpeoplesearch.com (verified)
-- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
+- **Method:** web_form — Web form.
 - **Domain:** fastpeoplesearch.com
 - **Priority: 5.**
 

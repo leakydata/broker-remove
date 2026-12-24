@@ -1,6 +1,6 @@
 # Exact Customer
 
-- **Email:** privacy@exactcustomer.com — **unverified, may bounce**
+- **Email:** info@exactcustomer.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** exactcustomer.com
 - **Priority: 2.**

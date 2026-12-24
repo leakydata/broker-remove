@@ -1,7 +1,7 @@
 # Reunion Com
 
 - **Opt-out:** https://www.mylife.com/ccpa/index.pubview
-- **Method:** unknown — 
+- **Method:** web_form — Web form.
 - **Domain:** reunion.com
 - **Priority: ?.**
 

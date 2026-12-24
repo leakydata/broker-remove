@@ -1,7 +1,7 @@
 # Minerva BI Inc
 
 - **Opt-out:** https://preferences.minerva.io
-- **Email:** [named individual]@minerva.io (verified)
+- **Email:** [named individual]@minerva.io (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** minerva.io
 - **Priority: 2.**

@@ -1,5 +1,6 @@
 # Sourceit
 
+- **Opt-out:** https://www.sourceitmarketing.com/privacy
 - **Email:** dataprivacy@sourceitmarketing.com — verified against their own published page
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** sourceitmarketing.com

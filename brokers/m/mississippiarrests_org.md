@@ -1,6 +1,6 @@
 # Mississippi Arrests
 
-- **Method:** web_form — Web form.
+- **Method:** unknown — Route not yet established.
 - **Domain:** mississippiarrests.org
 - **Priority: 2.**
 

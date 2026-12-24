@@ -174,6 +174,7 @@ removes the "which Python / which venv" problem entirely.
 | `make_protected_person_request.py` | Removal request for current/former law enforcement, judges, public officials. |
 | `queue_batch.py` | Next batch of emails to send, respecting a daily cap. |
 | `scaffold_playbook.py` | Creates `brokers/<x>/<id>.md` from registry + status data. |
+| `sync_playbook_headers.py` | Copies corrected addresses, links and methods from the registry to the top of each playbook. `gate.sh` runs it. |
 | `validate.py` | Schema, duplicate, dead-address and missing-playbook checks. |
 | `gate.sh` | Pre-commit gate: runs redact + validate and **exits non-zero** on failure. Run it before every commit. |
 | `redact.py` | Refuses to let personal data reach a public commit. |

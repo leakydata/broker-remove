@@ -1,6 +1,6 @@
 # Iwave
 
-- **Email:** privacy@kindsight.io (verified)
+- **Email:** privacy+california@iwave.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** iwave.com
 - **Priority: 2.**

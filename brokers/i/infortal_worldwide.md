@@ -1,6 +1,6 @@
 # Infortal Worldwide
 
-- **Email:** [named individual]@infortal.com (verified)
+- **Email:** [named individual]@infortal.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** infortal.com
 - **Priority: 2.**

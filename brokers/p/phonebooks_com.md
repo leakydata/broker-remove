@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.phonebooks.com/opt-out
 - **Email:** support@phonebooks.com — **unverified, may bounce**
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** phonebooks.com
 - **Priority: 2.**
 

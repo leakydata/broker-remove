@@ -1,6 +1,6 @@
 # Enlyft
 
-- **Email:** [named individual]@enlyft.com (verified)
+- **Email:** [named individual]@enlyft.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** enlyft.com
 - **Priority: 2.**

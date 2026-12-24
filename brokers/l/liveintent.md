@@ -1,6 +1,6 @@
 # Liveintent
 
-- **Email:** privacy@liveintent.com — **unverified, may bounce**
+- **Email:** privacy@zetaglobal.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** liveintent.com
 - **Priority: 2.**

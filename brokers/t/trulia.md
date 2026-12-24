@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://support.trulia.com/hc/en-us/articles/221366928-How-do-I-remove-my-agent-s-listing-of-my-home
 - **Email:** customerservice@trulia.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

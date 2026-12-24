@@ -1,6 +1,6 @@
 # Astoria Company
 
-- **Email:** bizdev@astoriacompany.com (verified)
+- **Email:** privacy@astoriacompany.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** astoriacompany.com
 - **Priority: 2.**

@@ -1,7 +1,7 @@
 # Customers.ai
 
 - **Opt-out:** https://app.mobilemonkey.com/opt-out
-- **Email:** [named individual]@customers.ai (verified)
+- **Email:** invoices@customers.ai (verified)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** customers.ai
 - **Priority: 2.**

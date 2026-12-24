@@ -1,6 +1,6 @@
 # Harmon Research Group, LLC
 
-- **Email:** [named individual]@harmonresearch.com (verified)
+- **Email:** [named individual]@harmonresearch.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** harmonresearch.com
 - **Priority: 2.**

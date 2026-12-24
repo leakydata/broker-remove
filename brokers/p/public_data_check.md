@@ -1,7 +1,7 @@
 # Public Data Check
 
 - **Opt-out:** https://www.publicdatacheck.com/help-center/privacy-requests
-- **Email:** support@publicdatacheck.com — **unverified, may bounce**
+- **Email:** privacyinfo@publicdatacheck.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** publicdatacheck.com
 - **Priority: 2.**

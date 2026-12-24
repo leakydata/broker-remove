@@ -1,6 +1,6 @@
 # Terminus
 
-- **Opt-out:** https://portal.privacyengine.io/app/0CEB4BAE-BBE7-4DD9-BD70-4E2DBB01D64D/4F5BED3F-8BFB-4BF4-A1F8-8A2261BDE0CE
+- **Opt-out:** https://home.terminusplatform.com/data-deletion-request
 - **Email:** privacy@terminus.com — no address published on any reachable page
 - **Method:** web_form (third-party portal, reCAPTCHA v2 at submit)
 - **Domain:** terminus.com → demandscience.com

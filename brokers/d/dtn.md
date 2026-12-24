@@ -1,6 +1,7 @@
 # Dtn
 
 - **Opt-out:** https://www.dtn.com/do-not-sell-my-information-form/
+- **Email:** legal@dtn.com (verified)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** dtn.com
 - **Priority: 2.**

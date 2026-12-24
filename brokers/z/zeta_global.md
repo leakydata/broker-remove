@@ -1,7 +1,7 @@
 # Zeta Global
 
 - **Email:** privacy@zetaglobal.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** zetaglobal.com
 - **Priority: 3.**
 

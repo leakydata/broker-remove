@@ -1,5 +1,6 @@
 # Privateeye
 
+- **Opt-out:** https://www.privateeye.com/removal
 - **Method:** unknown — Route not yet established.
 - **Domain:** privateeye.com
 - **Priority: 2.**

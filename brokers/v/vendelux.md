@@ -1,6 +1,6 @@
 # Vendelux
 
-- **Email:** [named individual]@vendelux.com (verified)
+- **Email:** [named individual]@vendelux.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** vendelux.com
 - **Priority: 2.**

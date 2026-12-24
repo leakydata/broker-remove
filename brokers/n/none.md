@@ -1,5 +1,6 @@
 # None (FinThrive)
 
+- **Opt-out:** https://privacyportal.onetrust.com/webform/e2abd578-6539-47f6-9895-b18d23b76ac4/c3d22390-d038-4464-83d3-3f0c91c76a01
 - **Email:** privacy@finthrive.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** finthrive.com

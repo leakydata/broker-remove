@@ -1,6 +1,6 @@
 # TovoData
 
-- **Email:** [named individual]@ileads.com (verified)
+- **Email:** remove@ileads.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** ileads.com
 - **Priority: 2.**

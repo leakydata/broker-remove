@@ -1,7 +1,7 @@
 # Gateway Data
 
 - **Opt-out:** https://www.gatewaydata.io/opt-out
-- **Email:** [named individual]@gatewaydata.io (verified)
+- **Email:** systems@gatewaydata.io (verified)
 - **Method:** web_form — Web form.
 - **Domain:** gatewaydata.io
 - **Priority: 2.**

@@ -1,7 +1,7 @@
 # Bay Collective Ip Llc
 
 - **Email:** info@baycollective.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** bayparcels.com
 - **Priority: 1.**
 

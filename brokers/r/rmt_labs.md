@@ -1,7 +1,7 @@
 # RMT Labs
 
 - **Opt-out:** https://rmtlabs.ai/privacy
-- **Email:** [named individual]@rmtlabs.ai (verified)
+- **Email:** [named individual]@rmtlabs.ai (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** rmtlabs.ai
 - **Priority: 2.**

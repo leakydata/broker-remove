@@ -1,7 +1,7 @@
 # Reallygreatrate
 
 - **Opt-out:** https://privacyportal-eu-cdn.onetrust.com/dsarwebform/942fbf02-bbfe-4a5d-808d-080b06c5651c/3fdf8f1d-7ab3-4a99-bb4e-24965500290d.html
-- **Email:** ccpa@rgrmarketing.com — **unverified, may bounce**
+- **Email:** [named individual]@rgrmarketing.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** rgrmarketing.com
 - **Priority: 2.**

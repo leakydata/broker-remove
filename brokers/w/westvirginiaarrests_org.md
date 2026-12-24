@@ -1,6 +1,6 @@
 # West Virginia Arrests
 
-- **Method:** web_form — Web form.
+- **Method:** unknown — Route not yet established.
 - **Domain:** westvirginiaarrests.org
 - **Priority: 2.**
 

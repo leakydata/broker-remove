@@ -1,6 +1,6 @@
 # Modigie
 
-- **Email:** privacy@modigie.com — **unverified, may bounce**
+- **Email:** support@modigie.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** modigie.com
 - **Priority: 2.**

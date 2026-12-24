@@ -1,6 +1,7 @@
 # List Service Direct
 
 - **Opt-out:** https://listservicedirect.com/opt-out/
+- **Email:** [named individual]@listservicedirect.com (verified; full address in `data/brokers.csv`)
 - **Method:** web form, with an "I'm not a robot" box
 - **Email fallback:** info@listservicedirect.com
 - **Domain:** listservicedirect.com

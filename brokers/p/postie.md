@@ -1,7 +1,7 @@
 # Postie
 
 - **Opt-out:** https://optout.postie.com/
-- **Email:** info@postie.com — **unverified, may bounce**
+- **Email:** legal@postie.com (verified)
 - **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** postie.com
 - **Priority: 2.**

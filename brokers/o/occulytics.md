@@ -1,7 +1,7 @@
 # Occulytics Inc.
 
 - **Opt-out:** https://www.occulytics.com/dnspd
-- **Email:** [named individual]@occulytics.com (verified)
+- **Email:** [named individual]@occulytics.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** occulytics.com
 - **Priority: 2.**

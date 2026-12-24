@@ -1,7 +1,7 @@
 # BLUE DATA, LLC
 
 - **Opt-out:** https://bluedatalead.com/privacy-policy
-- **Email:** [named individual]@aol.com (verified)
+- **Email:** [named individual]@aol.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** bluedatalead.com
 - **Priority: 2.**

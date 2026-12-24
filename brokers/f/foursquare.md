@@ -1,6 +1,6 @@
 # Foursquare
 
-- **Email:** privacy@foursquare.com — **unverified, may bounce**
+- **Email:** privacyteam@foursquare.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** foursquare.com
 - **Priority: 2.**

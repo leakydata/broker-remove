@@ -1,7 +1,7 @@
 # Giant Partners
 
 - **Opt-out:** https://giantpartners.com/do-not-sell-my-personal-info-all-other-states/
-- **Email:** compliancesupport@giantpartners.com (verified)
+- **Email:** [named individual]@giantpartners.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** giantpartners.com
 - **Priority: 2.**

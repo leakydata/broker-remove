@@ -1,7 +1,7 @@
 # Dexknows Com
 
 - **Opt-out:** https://privacyportal-cdn.onetrust.com/dsarwebform/dd6500c7-03cb-45b0-8bed-97ece55a892d/cfcefb69-41db-4aee-bd00-c702df72ee0f.html
-- **Email:** clientcareemail@thryv.com — **unverified, may bounce**
+- **Email:** support@thryv.com (verified)
 - **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** dexknows.com
 - **Priority: 2.**

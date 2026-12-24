@@ -1,7 +1,7 @@
 # Sovra AI, Inc.
 
 - **Opt-out:** https://app.sovra.ai/privacy-policy
-- **Email:** [named individual]@sovra.ai (verified)
+- **Email:** [named individual]@sovra.ai (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** sovrainsight.com
 - **Priority: 2.**

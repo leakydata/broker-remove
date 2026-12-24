@@ -1,7 +1,7 @@
 # Market Approach Consulting LLC
 
 - **Opt-out:** https://www.marketapproach.net/Privacy
-- **Email:** [named individual]@marketapproach.net (verified)
+- **Email:** [named individual]@marketapproach.net (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** marketapproach.net
 - **Priority: 2.**

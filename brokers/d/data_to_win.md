@@ -1,7 +1,7 @@
 # Data to Win LLC
 
 - **Opt-out:** https://www.datatowin.com/privacy-requests
-- **Email:** [named individual]@datatowin.com (verified)
+- **Email:** [named individual]@datatowin.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** datatowin.com
 - **Priority: 2.**

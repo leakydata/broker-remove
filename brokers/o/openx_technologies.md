@@ -1,5 +1,6 @@
 # OpenX Technologies, Inc.
 
+- **Opt-out:** https://app.sixfifty.com/request-easy/611c-1551/questions/5310164
 - **Email:** privacy@openx.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** openx.com

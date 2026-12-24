@@ -1,7 +1,7 @@
 # Oms Small Medium Businesses Directory
 
 - **Email:** info@softsysinfo.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

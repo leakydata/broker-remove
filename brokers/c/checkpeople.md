@@ -1,5 +1,6 @@
 # CheckPeople
 
+- **Opt-out:** https://checkpeople.com/opt-out
 - **Email:** support@checkpeople.com  (verified — they reply and act)
 - **Phone:** 1-800-267-2122
 - **Method:** email, with a follow-up information request

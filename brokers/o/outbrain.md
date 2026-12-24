@@ -1,6 +1,6 @@
 # Outbrain
 
-- **Email:** ob-privacy@teads.com (verified)
+- **Email:** privacy@teads.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** outbrain.com
 - **Priority: 2.**

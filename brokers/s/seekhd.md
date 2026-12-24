@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.seekhd.com/optout
 - **Email:** contact@seekhd.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** seekhd.com
 - **Priority: 1.**
 

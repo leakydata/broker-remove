@@ -1,6 +1,6 @@
 # Fusion92
 
-- **Email:** [named individual]@fusion92.com (verified)
+- **Email:** databroker@fusion92.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** fusion92.com
 - **Priority: 2.**

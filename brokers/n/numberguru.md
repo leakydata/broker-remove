@@ -1,5 +1,6 @@
 # NumberGuru
 
+- **Opt-out:** https://www.numberguru.com/svc/optout/search/optouts
 - **Email:** `privacy@numberguru.com` — published in their opt-out FAQ. Better
   than the `support@` the registry originally held.
 - **Method:** email, plus a self-service opt-out that removes exactly one record

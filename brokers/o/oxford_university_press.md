@@ -1,13 +1,14 @@
 # Oxford University Press
 
 - **Email:** privacy@oup.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `replied` (updated 2026-12-24)
+- Note: 2026-12-24: the privacy team found no account for the contact email and asked which address an account would use. Sent the other addresses and asked them to check marketing lists too.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

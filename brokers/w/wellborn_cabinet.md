@@ -1,7 +1,7 @@
 # Wellborn Cabinet Inc
 
 - **Opt-out:** https://www.wellborn.com/privacy-policy/
-- **Email:** [named individual]@wellborn.com (verified)
+- **Email:** webcm@wellborn.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 

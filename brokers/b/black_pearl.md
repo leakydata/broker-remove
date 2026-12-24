@@ -1,6 +1,6 @@
 # Black Pearl Group Limited
 
-- **Email:** [named individual]@blackpearl.com (verified)
+- **Email:** [named individual]@blackpearl.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** blackpearl.com
 - **Priority: 2.**

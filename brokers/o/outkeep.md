@@ -1,7 +1,7 @@
 # Outkeep LLC
 
 - **Opt-out:** https://outkeep.com/dont-sell-my-info/
-- **Email:** [named individual]@outkeep.com (verified)
+- **Email:** [named individual]@outkeep.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** outkeep.com
 - **Priority: 2.**

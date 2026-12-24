@@ -1,7 +1,7 @@
 # Courtrecordfinder Com
 
 - **Email:** privacy@cisnationwide.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** courtrecordfinder.com
 - **Priority: 1.**
 

@@ -1,6 +1,6 @@
 # Disco Network
 
-- **Email:** support@disconetwork.com — **unverified, may bounce**
+- **Email:** privacy@disconetwork.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** disconetwork.com
 - **Priority: 2.**

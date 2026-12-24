@@ -1,7 +1,7 @@
 # Leadpost
 
 - **Opt-out:** https://leadpost.com/PrivacyRequest
-- **Email:** delete_mydata@leadpost.com — **unverified, may bounce**
+- **Email:** [named individual]@leadpost.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** leadpost.com
 - **Priority: 2.**

@@ -1,7 +1,7 @@
 # Information Com
 
 - **Opt-out:** https://information.com/opt-out
-- **Email:** contact@information.com (verified)
+- **Email:** compliance@information.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** information.com
 - **Priority: 2.**

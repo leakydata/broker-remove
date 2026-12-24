@@ -1,6 +1,6 @@
 # LOTaDATA, Inc.
 
-- **Email:** [named individual]@lotadata.com (verified)
+- **Email:** [named individual]@lotadata.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** lotadata.com
 - **Priority: 2.**

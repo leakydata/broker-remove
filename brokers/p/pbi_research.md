@@ -1,7 +1,8 @@
 # Pbi Research
 
+- **Opt-out:** https://www.pbinfo.com/crf/
 - **Email:** CCPARequests@pbinfo.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** pbinfo.com
 - **Priority: 2.**
 

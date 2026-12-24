@@ -1,6 +1,7 @@
 # Growbots
 
 - **Opt-out:** https://forms.gle/S7vW6zXPwgtnZ9ZF9
+- **Email:** privacy@growbots.com (verified)
 - **Method:** web_form — Web form with an emailed confirmation link.
 - **Domain:** growbots.com
 - **Priority: 2.**

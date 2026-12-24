@@ -1,5 +1,6 @@
 # Dstillery, Inc.
 
+- **Opt-out:** https://privacyportal-eu.onetrust.com/webform/246426b7-49c6-4bf5-879b-d3fdd4cbc15d/35502283-7b19-4b67-b3e0-ede06d3820c5
 - **Email:** privacy@dstillery.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** dstillery.com

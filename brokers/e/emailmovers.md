@@ -1,6 +1,6 @@
 # Emailmovers
 
-- **Email:** compliance@emailmovers.com — **unverified, may bounce**
+- **Email:** compliance+ccpa@emailmovers.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** emailmovers.com
 - **Priority: 2.**

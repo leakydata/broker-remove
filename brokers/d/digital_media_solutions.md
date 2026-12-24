@@ -1,7 +1,7 @@
 # Digital Media Solutions
 
 - **Opt-out:** https://dms-privacy.my.onetrust.com/webform/506f8b15-11ff-4f18-95fa-48ff903e623f/4268d0f0-bd98-4afb-b33a-a7a922ae182a
-- **Email:** autodelete@dmsgroup.com — **unverified, may bounce**
+- **Email:** compliancedept@dmsgroup.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** dmsgroup.com
 - **Priority: 2.**

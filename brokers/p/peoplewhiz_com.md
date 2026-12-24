@@ -1,7 +1,7 @@
 # Peoplewhiz Com
 
 - **Opt-out:** https://www.peoplewhiz.com/optout
-- **Email:** support@peoplewhiz.com — **unverified, may bounce**
+- **Email:** [named individual]@peoplewhiz.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** peoplewhiz.com
 - **Priority: 2.**

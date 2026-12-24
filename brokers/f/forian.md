@@ -1,7 +1,7 @@
 # Forian Holdings, LLC
 
 - **Opt-out:** https://privacy.forian.com
-- **Email:** [named individual]@forian.com (verified)
+- **Email:** [named individual]@forian.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** forian.com
 - **Priority: 2.**

@@ -1,7 +1,7 @@
 # IDMAP Inc
 
 - **Opt-out:** https://idmap.ai/email-optout/
-- **Email:** [named individual]@idmap.ai (verified)
+- **Email:** [named individual]@idmap.ai (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** idmap.ai
 - **Priority: 2.**

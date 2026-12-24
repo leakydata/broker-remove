@@ -1,6 +1,6 @@
 # ID Analytics LLC
 
-- **Email:** [named individual]@lexisnexisrisk.com (verified)
+- **Email:** consumer.documents@lexisnexisrisk.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** idanalytics.com
 - **Priority: 2.**

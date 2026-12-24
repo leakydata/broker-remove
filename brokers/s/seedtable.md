@@ -1,6 +1,6 @@
 # Seedtable
 
-- **Email:** hello@seedtable.com — **unverified, may bounce**
+- **Email:** helloteam@seedtable.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** seedtable.com
 - **Priority: 2.**

@@ -1,7 +1,7 @@
 # Streetdirectory Pte Ltd
 
 - **Email:** carecenter@streetdirectory.com (verified by delivery evidence + published privacy policy; corrected 2026-09-20)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

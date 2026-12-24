@@ -1,7 +1,7 @@
 # Greenstein Property Tax LLC
 
 - **Opt-out:** https://www.atxteaparty.com/privacy
-- **Email:** [named individual]@atxteaparty.com (verified)
+- **Email:** [named individual]@atxteaparty.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** atxteaparty.com
 - **Priority: 2.**

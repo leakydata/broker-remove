@@ -1,6 +1,7 @@
 # SearchPeopleFREE
 
 - **Opt-out:** https://privacy.searchpeoplefree.com/optout
+- **Email:** support@searchpeoplefree.com (verified)
 - **Method:** two-stage — name+email → emailed link → full form
 - **Gate:** Cloudflare Turnstile on the first stage, but it **auto-passes**
   (observed showing "Success!" without interaction). Page itself is not blocked.

@@ -1,6 +1,6 @@
 # Client Command
 
-- **Email:** privacy@ClientCommand.com (verified)
+- **Email:** legal@clientcommand.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** clientcommand.com
 - **Priority: 2.**

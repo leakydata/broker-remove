@@ -1,6 +1,6 @@
 # Vermont Arrests
 
-- **Method:** web_form — Web form.
+- **Method:** unknown — Route not yet established.
 - **Domain:** vermontarrests.org
 - **Priority: 2.**
 

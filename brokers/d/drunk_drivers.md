@@ -1,7 +1,7 @@
 # Drunk Drivers
 
 - **Opt-out:** https://drunkdrivers.org/remove-my-info/
-- **Email:** [named individual]@aol.com (verified)
+- **Email:** drunkdrivers.org@aol.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** drunkdrivers.org
 - **Priority: 1.**

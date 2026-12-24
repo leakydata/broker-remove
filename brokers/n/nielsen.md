@@ -1,5 +1,6 @@
 # Nielsen
 
+- **Opt-out:** https://sites.nielsen.com/legal/privacy-statement/exelate-privacy-policy/opt-in-opt-out/
 - **Email:** privacy.department@nielsen.com — delivers, auto-replies with a menu
 - **Method:** email, then a OneTrust webform (the German tenant, `privacyportal-de`)
 - **Domain:** nielsen.com

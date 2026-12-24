@@ -1,5 +1,6 @@
 # PublicNSA LLC dba BIGDBM
 
+- **Opt-out:** https://optout.bigdbm.com/
 - **Email:** privacy@bigdbm.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** bigdbm.com

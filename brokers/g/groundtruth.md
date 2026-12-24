@@ -1,6 +1,6 @@
 # Groundtruth
 
-- **Email:** requests@groundtruth.com (verified)
+- **Email:** legal@groundtruth.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** groundtruth.com
 - **Priority: 2.**

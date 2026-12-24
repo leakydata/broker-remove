@@ -1,7 +1,7 @@
 # Truthed, Inc
 
 - **Opt-out:** https://truthed.com/optout
-- **Email:** [named individual]@truthed.com (verified)
+- **Email:** [named individual]@truthed.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** truthed.com
 - **Priority: 2.**

@@ -1,6 +1,6 @@
 # Data247,  EZCNAM
 
-- **Email:** [named individual]@logictree.com (verified)
+- **Email:** [named individual]@logictree.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** logictree.com
 - **Priority: 2.**

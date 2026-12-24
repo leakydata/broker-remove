@@ -1,6 +1,6 @@
 # LP Brokering LLC
 
-- **Email:** [named individual]@lpbrokering.com (verified)
+- **Email:** [named individual]@lpbrokering.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** lpbrokering.com
 - **Priority: 2.**

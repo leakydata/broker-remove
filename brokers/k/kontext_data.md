@@ -1,5 +1,6 @@
 # Kontext Data
 
+- **Opt-out:** https://kontextdata.com/opt_out
 - **Email:** privacy@kontextdata.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** kontextdata.com

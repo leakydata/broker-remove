@@ -1,7 +1,7 @@
 # Analyze Corporation
 
 - **Opt-out:** https://www.analyzecorp.com/privacy-policy/
-- **Email:** [named individual]@analyzecorp.com (verified)
+- **Email:** [named individual]@analyzecorp.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** analyzecorp.com
 - **Priority: 2.**

@@ -1,6 +1,8 @@
 # Granicus Llc
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://granicus.com/trust-center/us-privacy-notices/
+- **Email:** privacy@granicus.com (verified)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** granicus.co
 - **Priority: 1.**
 

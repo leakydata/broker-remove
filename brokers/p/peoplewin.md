@@ -1,6 +1,7 @@
 # Peoplewin
 
 - **Opt-out:** https://peoplewin.com/optout
+- **Email:** help@peoplewin.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** peoplewin.com
 - **Priority: 2.**

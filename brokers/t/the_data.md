@@ -1,5 +1,6 @@
 # The Data Group, LLC
 
+- **Opt-out:** https://thedatagroup.com/privacy/consumer-optout-request-form/
 - **Email:** compliance@thedatagroup.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** thedatagroup.com

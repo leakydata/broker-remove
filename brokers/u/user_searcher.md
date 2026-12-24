@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://blog.user-searcher.com/policy
 - **Email:** admin@user-searcher.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** user-searcher.com
 - **Priority: 1.**
 

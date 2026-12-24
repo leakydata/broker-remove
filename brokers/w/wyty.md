@@ -1,6 +1,6 @@
 # Wyty
 
-- **Opt-out:** —
+- **Opt-out:** https://www.wyty.com/remove/
 - **Email:** support@wyty.com (CONFIRMED — published and matched exactly)
 - **Method:** email
 - **Domain:** wyty.com

@@ -1,5 +1,6 @@
 # Machintel Inc.
 
+- **Opt-out:** https://machintel.com/do-not-sell-my-information/
 - **Email:** dpo@machintel.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** machintel.com

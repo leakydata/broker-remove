@@ -1,7 +1,8 @@
 # Flashintel
 
-- **Email:** privacy@myflashcloud.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.flashlabs.ai/dont-sell-my-information
+- **Email:** legal@myflashcloud.com (verified)
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** myflashcloud.com
 - **Priority: 2.**
 

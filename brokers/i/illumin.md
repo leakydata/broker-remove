@@ -1,7 +1,8 @@
 # Illumin
 
+- **Opt-out:** https://support.illumin.com/privacyrequest?id=privacy_request_intake
 - **Email:** privacy@illumin.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** illumin.com
 - **Priority: 2.**
 

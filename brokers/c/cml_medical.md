@@ -1,7 +1,7 @@
 # Cml Medical
 
 - **Opt-out:** https://www.completemedicallists.com/ccpa.php
-- **Email:** info@completemedicallists.com (verified)
+- **Email:** [named individual]@completemedicallists.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** completemedicallists.com
 - **Priority: 2.**

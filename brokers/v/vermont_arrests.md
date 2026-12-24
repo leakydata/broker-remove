@@ -1,6 +1,6 @@
 # Vermont Arrests (vtarrests.org)
 
-- **Opt-out:** https://www.infotracer.com/optout/
+- **Opt-out:** https://members.infotracer.com/removeMyData
 - **Email:** privacy@infotracer.com (published on the InfoTracer opt-out page)
 - **Method:** email
 - **Domain:** vtarrests.org — operated by InfoTracer

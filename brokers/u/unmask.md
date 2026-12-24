@@ -1,6 +1,6 @@
 # Unmask
 
-- **Opt-out:** —
+- **Opt-out:** https://unmask.com/opt-out/
 - **Email:** contact@unmask.com — unverified. Their privacy policy returns
   **403** to a scripted fetch, so no dedicated privacy address could be read.
 - **Method:** email

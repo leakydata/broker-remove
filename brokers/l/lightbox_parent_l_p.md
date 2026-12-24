@@ -1,5 +1,6 @@
 # LightBox Parent, L.P.
 
+- **Opt-out:** https://my.datasubject.com/16BXQXSvkBnuN4W2w/51306
 - **Email:** privacyinfo@lightboxre.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** lightboxre.com

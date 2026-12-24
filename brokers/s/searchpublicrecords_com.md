@@ -1,7 +1,7 @@
 # Searchpublicrecords Com
 
 - **Opt-out:** https://www.searchpublicrecords.com/help-center/privacy-requests
-- **Email:** support@searchpublicrecords.com
+- **Email:** privacyinfo@searchpublicrecords.com (verified)
 - **Method:** email (their own Zendesk instance, plus a separate marketing-platform sender)
 - **Domain:** searchpublicrecords.com
 - **Priority: 2.**

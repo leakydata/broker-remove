@@ -1,7 +1,7 @@
 # Homeyou Inc
 
 - **Opt-out:** https://www.homeyou.com/opt-out
-- **Email:** [named individual]@homeyou.com (verified)
+- **Email:** corp@homeyou.com (verified)
 - **Method:** web_form — Web form.
 - **Priority: 1.**
 

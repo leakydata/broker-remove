@@ -1,7 +1,8 @@
 # Leadership Connect
 
+- **Opt-out:** https://leadershipconnect.io/opt-out/
 - **Email:** privacy@leadershipconnect.io — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** leadershipconnect.io
 - **Priority: 2.**
 

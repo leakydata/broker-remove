@@ -1,6 +1,6 @@
 # Buildertrend Solutions, Inc.
 
-- **Email:** legal@buildertrend.com (verified)
+- **Email:** privacy@buildertrend.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** buildertrend.com
 - **Priority: 2.**

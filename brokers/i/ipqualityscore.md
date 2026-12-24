@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.ipqualityscore.com/domain-reputation/optout.networkadvertising.org
 - **Email:** Support@IPQualityScore.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

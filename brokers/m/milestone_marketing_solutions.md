@@ -1,6 +1,6 @@
 # Milestone Marketing Solutions
 
-- **Email:** privacy@milestonemarketingsolutions.com — **unverified, may bounce**
+- **Email:** [named individual]@milestonemarketingsolutions.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** milestonemarketingsolutions.com
 - **Priority: 2.**

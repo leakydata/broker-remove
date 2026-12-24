@@ -1,6 +1,7 @@
 # AudienceFirst Media
 
-- **Method:** unknown — Route not yet established.
+- **Email:** privacy@simiocloud.com (verified)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 2.**
 
 ## Status

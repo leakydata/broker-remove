@@ -1,6 +1,6 @@
 # Secretinfo
 
-- **Email:** support@secretinfo.org
+- **Email:** support@peoplesearcher.com (verified)
 - **Opt-out:** https://www.secretinfo.org/api/helper/optOutLight/search
 - **Method:** email, with a bot-gated self-service form as the documented alternative
 - **Domain:** secretinfo.org

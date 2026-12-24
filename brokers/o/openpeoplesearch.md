@@ -1,5 +1,6 @@
 # Open People Search
 
+- **Opt-out:** https://www.openpeoplesearch.com/Consumer
 - **Email:** none that works. `info@openpeoplesearch.com` is the only address they
   publish and it hard-bounces.
 - **Method:** self-service opt-out at `/Consumer` — no email, no account, no CAPTCHA

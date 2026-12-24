@@ -1,6 +1,6 @@
 # Delaware Arrests
 
-- **Method:** web_form — Web form.
+- **Method:** unknown — Route not yet established.
 - **Domain:** delawarearrests.org
 - **Priority: 2.**
 

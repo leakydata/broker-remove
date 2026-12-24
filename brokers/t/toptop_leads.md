@@ -1,6 +1,6 @@
 # TopTop Leads
 
-- **Email:** [named individual]@adswapper.co (verified)
+- **Email:** ops@adswapper.co (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** adswapper.co
 - **Priority: 2.**

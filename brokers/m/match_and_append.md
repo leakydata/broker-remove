@@ -1,7 +1,8 @@
 # Match And Append
 
+- **Opt-out:** https://www.matchandappend.com/do-not-sell-my-data/
 - **Email:** privacy@matchandappend.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** matchandappend.com
 - **Priority: 2.**
 

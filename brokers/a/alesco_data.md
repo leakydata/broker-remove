@@ -1,6 +1,6 @@
 # Alesco Data
 
-- **Email:** info@alescodata.com (verified)
+- **Email:** legal@alescodata.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** alescodata.com
 - **Priority: 2.**

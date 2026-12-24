@@ -1,5 +1,6 @@
 # Mississippi People Records
 
+- **Opt-out:** https://mississippipeoplerecords.org/privacy-policy
 - **Method:** unknown — The site is offline and no working contact is known.
 - **Domain:** mississippipeoplerecords.org
 - **Priority: 1.**

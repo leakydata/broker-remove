@@ -1,6 +1,6 @@
 # Wholesale Mail
 
-- **Email:** [named individual]@helmerprinting.com (verified)
+- **Email:** [named individual]@helmerprinting.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** domymail.com
 - **Priority: 2.**

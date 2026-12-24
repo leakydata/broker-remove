@@ -1,6 +1,7 @@
 # DatabaseUSA
 
 - **Opt-out:** https://privacycompliance.biz/other-dbusa/
+- **Email:** info@databaseusa.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** databaseusa.com
 - **Priority: 4.**

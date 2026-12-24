@@ -1,7 +1,7 @@
 # Peoplesearch
 
 - **Opt-out:** https://www.whitepages.com/privacy/ccpa
-- **Email:** support@whitepages.com — **unverified, may bounce**
+- **Email:** privacyrequest@whitepages.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** peoplesearch.com
 - **Priority: 2.**

@@ -1,6 +1,6 @@
 # Freewheel
 
-- **Email:** FW_California_Consumers_CCPA_Data_Requests@freewheel.com (verified)
+- **Email:** legalnotices@freewheel.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** freewheel.com
 - **Priority: 2.**

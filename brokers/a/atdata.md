@@ -1,7 +1,7 @@
 # Atdata
 
 - **Opt-out:** https://instantdata.atdata.com/optout
-- **Email:** privacy@atdata.com (verified)
+- **Email:** privacy_support@atdata.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** atdata.com
 - **Priority: 2.**

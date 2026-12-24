@@ -1,6 +1,6 @@
 # Structure (structure.ac)
 
-- **Opt-out:** —
+- **Opt-out:** https://www.structure.ac/opt_outs/new
 - **Email:** support@structure.ac (KEEP_BETTER — no dedicated privacy address
   published)
 - **Method:** email

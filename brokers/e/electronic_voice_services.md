@@ -1,6 +1,6 @@
 # Electronic Voice Services, Inc.
 
-- **Email:** [named individual]@evs7.com (verified)
+- **Email:** [named individual]@evs7.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** evs7.com
 - **Priority: 2.**

@@ -1,5 +1,6 @@
 # Live Data Technologies
 
+- **Opt-out:** https://www.livedatatech.com/opt-out
 - **Email:** remove@livedatatechnologies.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** livedatatechnologies.com

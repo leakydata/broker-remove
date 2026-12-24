@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://callapp.com/support/can-i-wipe-my-information-from-callapp-2
 - **Email:** support@callapp.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

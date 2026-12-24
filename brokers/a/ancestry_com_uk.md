@@ -1,5 +1,6 @@
 # Ancestry Com Uk Limited
 
+- **Opt-out:** https://www.ancestry.com/c/legal/privacystatement
 - **Email:** privacy@ancestry.com (US), dpo@ancestry.com (outside the US)
 - **Method:** email — addresses named in their privacy statement.
 - **Priority: 1.**

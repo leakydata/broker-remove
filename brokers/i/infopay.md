@@ -1,7 +1,7 @@
 # Infopay
 
 - **Opt-out:** https://www.infopay.com/contact
-- **Email:** privacy@infopay.com (verified)
+- **Email:** compliance@infopay.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** infopay.com
 - **Priority: 2.**

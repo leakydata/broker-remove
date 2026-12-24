@@ -1,6 +1,7 @@
 # Awl
 
 - **Opt-out:** https://dnc.allwebleads.com/Unsubscribe
+- **Email:** [named individual]@awl.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** awl.com
 - **Priority: 2.**

@@ -1,7 +1,7 @@
 # Infinite Media Concepts Inc
 
 - **Opt-out:** https://41b1vr.share-na2.hsforms.com/2mF48cI-GSjaSTP9FG8gkjA
-- **Email:** [named individual]@mlxp.com (verified)
+- **Email:** [named individual]@mlxp.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** mlxp.com
 - **Priority: 2.**

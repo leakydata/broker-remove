@@ -1,6 +1,6 @@
 # saleSEER, Inc.
 
-- **Email:** [named individual]@saleseer.com (verified)
+- **Email:** [named individual]@saleseer.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** saleseer.com
 - **Priority: 2.**

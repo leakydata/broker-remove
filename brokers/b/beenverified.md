@@ -1,7 +1,7 @@
 # BeenVerified
 
-- **Opt-out:** https://www.beenverified.com/app/optout/search
-- **Email:** privacy@beenverified.com
+- **Opt-out:** https://www.beenverified.com/svc/optout/search/optouts
+- **Email:** legal@ltvco.com (verified)
 - **Method:** web form (search → select record → email confirm); email also accepted
 - **Priority: 5.**
 

@@ -1383,6 +1383,7 @@ criminalregistry_org,Criminalregistry Org,criminalregistry.org,1,unknown,,,none,
 ct_company_directory,Ct Company Directory,ctcompanydir.com,1,unknown,,,none,brokers/c/ct_company_directory.md
 cuit_online,Cuit Online,cuitonline.com,1,unknown,,,none,brokers/c/cuit_online.md
 cybba,Cybba,cybba.com,1,email,,privacy@cybba.com,filed,brokers/c/cybba.md
+cylex_us,Cylex US,cylex.us.com,1,email,https://www.cylex.us.com/info/privacy_policy.html,info@cylex-usa.com,none,brokers/c/cylex_us.md
 dark_reading,Dark Reading,darkreading.com,1,email,,editors@darkreading.com,published,brokers/d/dark_reading.md
 datagma,Datagma,datagma.com,1,email,,gdpr@datagma.com,published,brokers/d/datagma.md
 datalead,Datalead,datalead.io,1,email,,hello@fruits.co,none,brokers/d/datalead.md
@@ -1450,6 +1451,7 @@ hitta_se,Hitta Se,hitta.se,1,email,,kundservice@hitta.se,published,brokers/h/hit
 home_media,HomeSolutions (Home Media),homesolutions.com,1,email,https://assets.neighborhoodalerts.com/public/policies/privacy-policy.pdf,Privacy@homesolutions.com,none,brokers/h/home_media.md
 homes_com,Homes Com,homes.com,1,unknown,,,none,brokers/h/homes_com.md
 homeyou,Homeyou Inc,homeyou.com,1,web_form,https://www.homeyou.com/opt-out,corp@homeyou.com,published,brokers/h/homeyou.md
+hotfrog,Hotfrog,hotfrog.com,1,web_form,https://support.hotfrog.com/contact-us/,,none,brokers/h/hotfrog.md
 houston_association_of_realtors,Houston Association Of Realtors,har.com,1,email,,privacy@har.com,published,brokers/h/houston_association_of_realtors.md
 hunter,Hunter,hunter.io,1,email,,privacy@hunter.io,published,brokers/h/hunter.md
 hunter_web_services,Hunter Web Services Inc,,1,unknown,,,none,brokers/h/hunter_web_services.md
@@ -1518,7 +1520,7 @@ oms_small_medium_businesses_directory,Oms Small Medium Businesses Directory,soft
 onetrust,Onetrust Llc,onetrust.com,1,email,,dpo@onetrust.com,published,brokers/o/onetrust.md
 onlinesearches_com,Onlinesearches Com,onlinesearches.com,1,unknown,,,none,brokers/o/onlinesearches_com.md
 opencallerlistings_com,Opencallerlistings Com,opencallerlistings.com,1,unknown,,,none,brokers/o/opencallerlistings_com.md
-opencorpdata,Opencorpdata,opencorpdata.com,1,unknown,,,none,brokers/o/opencorpdata.md
+opencorpdata,Opencorpdata,opencorpdata.com,1,web_form,https://opencorpdata.com/contact,,none,brokers/o/opencorpdata.md
 opencorporates,Opencorporates Ltd,opencorporates.com,1,email,,data.protection@opencorporates.com,published,brokers/o/opencorporates.md
 opendatausa,Opendatausa,opendatausa.com,1,email,,contact_us@certlaw.com,none,brokers/o/opendatausa.md
 opengov,Opengov,opengov.com,1,email,https://opengov.com/privacy-policy/,privacy@opengov.com,published,brokers/o/opengov.md
@@ -1591,6 +1593,7 @@ seekhd,SeekHD,seekhd.com,1,email,https://www.seekhd.com/optout,contact@seekhd.co
 seethroughny,Seethroughny,seethroughny.net,1,unknown,,,none,brokers/s/seethroughny.md
 shadow,Shadow Inc,shadowinc.io,1,email,,hello@shadowinc.io,none,brokers/s/shadow.md
 shortlyst,Shortlyst,shortlyst.io,1,unknown,,,none,brokers/s/shortlyst.md
+showmelocal,ShowMeLocal,showmelocal.com,1,email,https://www.showmelocal.com/privacy.aspx,support@showmelocal.com,none,brokers/s/showmelocal.md
 signalhire,Signalhire,signalhire.com,1,email,,support@signalhire.com,published,brokers/s/signalhire.md
 simplecontacts,Simplecontacts,simplecontacts.com,1,unknown,https://www.simplecontacts.com/opt-out,support@simplecontacts.com,published,brokers/s/simplecontacts.md
 simunix,Simunix Ltd,simunix.com,1,email,,dpo@simunix.com,published,brokers/s/simunix.md

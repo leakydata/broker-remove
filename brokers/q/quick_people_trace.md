@@ -1,7 +1,8 @@
 # Quick People Trace
 
-- **Email:** clients@quickpeopletrace.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://www.usatrace.com/your-privacy/
+- **Email:** [named individual]@usatrace.com (verified; full address in `data/brokers.csv`)
+- **Method:** web_form — Web form.
 - **Domain:** quickpeopletrace.com
 - **Priority: 2.**
 

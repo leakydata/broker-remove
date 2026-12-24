@@ -1,7 +1,7 @@
 # Zosearch
 
 - **Email:** support@zosearch.com (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** zosearch.com
 - **Priority: 1.**
 

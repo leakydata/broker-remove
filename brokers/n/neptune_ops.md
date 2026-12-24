@@ -1,6 +1,6 @@
 # Neptune Ops LLC
 
-- **Email:** [named individual]@neptuneops.com (verified)
+- **Email:** [named individual]@neptuneops.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** neptuneops.com
 - **Priority: 2.**

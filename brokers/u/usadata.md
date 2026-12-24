@@ -1,6 +1,6 @@
 # Usadata
 
-- **Email:** privacy@usadata.com (verified)
+- **Email:** support@usadata.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** usadata.com
 - **Priority: 2.**

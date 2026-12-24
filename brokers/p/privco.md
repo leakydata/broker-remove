@@ -1,6 +1,6 @@
 # Privco
 
-- **Email:** privacy@privco.com — **unverified, may bounce**
+- **Email:** legal@privco.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** privco.com
 - **Priority: 2.**

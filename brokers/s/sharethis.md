@@ -1,7 +1,7 @@
 # Sharethis
 
 - **Opt-out:** https://sharethis.com/do-not-sell-my-data-page/
-- **Email:** privacy@sharethis.com — **unverified, may bounce**
+- **Email:** privacy@predactiv.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** sharethis.com
 - **Priority: 2.**

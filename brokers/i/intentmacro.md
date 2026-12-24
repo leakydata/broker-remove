@@ -1,6 +1,6 @@
 # Intentmacro
 
-- **Email:** [named individual]@intentmacro.com (verified)
+- **Email:** privacy@pharosiq.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** intentmacro.com
 - **Priority: 1.**

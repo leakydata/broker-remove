@@ -1,5 +1,6 @@
 # Verve for Advertisers
 
+- **Opt-out:** http://www.jungroup.com/ccpa
 - **Email:** ccpa@jungroup.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** jungroup.com

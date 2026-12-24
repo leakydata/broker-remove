@@ -1,6 +1,6 @@
 # ModFx Labs
 
-- **Email:** [named individual]@modfxlabs.com (verified)
+- **Email:** [named individual]@modfxlabs.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** modfxlabs.com
 - **Priority: 2.**

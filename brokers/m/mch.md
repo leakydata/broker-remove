@@ -1,5 +1,6 @@
 # Mch
 
+- **Opt-out:** https://www.mchdata.com/about/ccpaemail
 - **Email:** privacy@mchdata.com — **unverified, may bounce**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** mchdata.com

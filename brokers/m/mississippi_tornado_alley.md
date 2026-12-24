@@ -3,6 +3,7 @@
 - **Contact:** `privacy@mtalley.zendesk.com` (the address named in their
   California data broker registration)
 - **Registry id:** `cyberbackgroundchecks_com_advancedbackgroundchecks_com_fastb`
+- **Email:** privacy@mtalley.zendesk.com (verified)
 - **Method:** email
 - **Priority: 4.** Ten consumer-facing people-search properties.
 

@@ -1,7 +1,8 @@
 # Onemata
 
+- **Opt-out:** https://www.onemata.com/do-not-sell-my-personal-info
 - **Email:** privacy@onemata.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** phone — the do-not-sell page has no form, only the dead address and a voicemail line.
 - **Domain:** onemata.com
 - **Priority: 2.**
 

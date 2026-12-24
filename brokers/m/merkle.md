@@ -1,7 +1,7 @@
 # Merkle
 
 - **Opt-out:** https://www.merkle.com/en/privacy-policy/data-product-privacy-notice/control-your-personal-information.html
-- **Email:** americas.dpo@dentsu.com — **unverified, may bounce**
+- **Email:** dpous@merkleinc.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** dentsu.com
 - **Priority: 2.**

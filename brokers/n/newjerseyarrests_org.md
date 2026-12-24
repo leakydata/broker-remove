@@ -1,6 +1,6 @@
 # New Jersey Arrests
 
-- **Method:** web_form — Web form.
+- **Method:** unknown — Route not yet established.
 - **Domain:** newjerseyarrests.org
 - **Priority: 2.**
 

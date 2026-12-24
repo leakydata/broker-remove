@@ -1,7 +1,7 @@
 # Pages Jaunes Solutions Numeriques Et Medias Limitee
 
 - **Email:** privacy@yp.ca (verified)
-- **Method:** unknown — Route not yet established.
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

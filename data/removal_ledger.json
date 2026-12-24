@@ -1860,6 +1860,11 @@
     "changed": "2026-09-11",
     "via": "email"
   },
+  "cylex_us": {
+    "status": "not_found",
+    "changed": "2026-12-24",
+    "via": "web"
+  },
   "cyndx": {
     "status": "submitted",
     "changed": "2026-08-17",
@@ -2343,9 +2348,9 @@
     "via": "web"
   },
   "dun_and_bradstreet": {
-    "status": "replied",
-    "changed": "2026-11-17",
-    "via": "reply"
+    "status": "submitted",
+    "changed": "2026-12-24",
+    "via": "email"
   },
   "dun_bradstreet": {
     "status": "covered_by_sibling",
@@ -3403,6 +3408,11 @@
   "homeyou": {
     "status": "submitted",
     "changed": "2026-09-18",
+    "via": "web"
+  },
+  "hotfrog": {
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "houston_association_of_realtors": {
@@ -5510,9 +5520,9 @@
     "supplemented": true
   },
   "oxford_university_press": {
-    "status": "submitted",
-    "changed": "2026-09-18",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-24",
+    "via": "reply"
   },
   "pacificeast": {
     "status": "submitted",
@@ -6878,6 +6888,11 @@
   "shortlyst": {
     "status": "unreachable",
     "changed": "2026-12-22",
+    "via": "web"
+  },
+  "showmelocal": {
+    "status": "not_found",
+    "changed": "2026-12-24",
     "via": "web"
   },
   "signalhire": {

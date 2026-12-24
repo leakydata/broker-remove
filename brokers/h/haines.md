@@ -1,6 +1,6 @@
 # Haines
 
-- **Email:** [named individual]@haines.com (verified)
+- **Email:** [named individual]@haines.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** haines.com
 - **Priority: 2.**

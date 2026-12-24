@@ -1,6 +1,6 @@
 # VoterRecords.com
 
-- **Opt-out:** —
+- **Opt-out:** https://voterrecords.com/faq
 - **Email:** admin@voterrecords.com (BLOCKED at verification — their page would
   not load for a scripted check, so the address is unconfirmed rather than wrong)
 - **Method:** email

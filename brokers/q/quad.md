@@ -1,7 +1,7 @@
 # Quad
 
 - **Opt-out:** https://privacyportal.onetrust.com/webform/9bbdeb31-9ca4-4397-b421-b165438ad177/1ca01042-21a7-4307-8b42-a6c7439c9685
-- **Email:** Compliancedept@quad.com — **unverified, may bounce**
+- **Email:** databroker@quad.com (verified)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** quad.com
 - **Priority: 2.**

@@ -1,5 +1,6 @@
 # Growing Libraries, LLC
 
+- **Opt-out:** https://growinglibraries.com/do-not-sell
 - **Email:** privacyteam@growinglibraries.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** growinglibraries.com

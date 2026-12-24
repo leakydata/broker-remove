@@ -1,7 +1,7 @@
 # Jhonata Menezes Dos Santos Desenvolvimento
 
-- **Email:** [named individual]@jmsdev.com.br (verified)
-- **Method:** unknown — Route not yet established.
+- **Email:** [named individual]@jmsdev.com.br (verified; full address in `data/brokers.csv`)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 
 ## Status

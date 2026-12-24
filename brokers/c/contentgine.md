@@ -1,6 +1,6 @@
 # Contentgine Inc.
 
-- **Email:** paul@contentgine.com (verified)
+- **Email:** privacy@pharosiq.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** contentgine.com
 - **Priority: 2.**

@@ -1,7 +1,7 @@
 # Possiblenow
 
 - **Opt-out:** https://www.possiblenow.com/do-not-sell-my-personal-information
-- **Email:** privacy@possiblenow.com — **unverified, may bounce**
+- **Email:** [named individual]@possiblenowmarketing.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** possiblenow.com
 - **Priority: 2.**

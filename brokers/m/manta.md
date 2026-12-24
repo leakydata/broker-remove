@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.manta.com/privacy-policy
 - **Email:** optout@manta.com — **unverified, may bounce**
-- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** manta.com
 - **Priority: 3.**
 

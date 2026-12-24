@@ -1,6 +1,7 @@
 # Madison Logic, Inc.
 
 - **Opt-out:** https://madisonlogic-privacy.my.onetrust.com/webform/b7449bea-44c6-4823-a2ac-30a8f33047d0/9a375b0c-9030-44ce-bfd3-217fd7a71993
+- **Email:** privacy@madisonlogic.com (verified)
 - **Method:** web_form_captcha — Web form with a human check.
 - **Domain:** madisonlogic.com
 - **Priority: 2.**

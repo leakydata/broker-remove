@@ -1,6 +1,6 @@
 # DisplayLogix LLC
 
-- **Email:** [named individual]@display-logix.com (verified)
+- **Email:** [named individual]@display-logix.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** display-logix.com
 - **Priority: 2.**

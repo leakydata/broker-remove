@@ -1,6 +1,6 @@
 # New Mexico Arrests
 
-- **Method:** web_form — Web form.
+- **Method:** unknown — Route not yet established.
 - **Domain:** newmexicoarrests.org
 - **Priority: 2.**
 

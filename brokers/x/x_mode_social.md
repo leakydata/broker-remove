@@ -1,6 +1,6 @@
 # X Mode Social
 
-- **Email:** privacy@xmodesocial.com — **unverified, may bounce**
+- **Email:** privacy@outlogic.io (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** xmodesocial.com
 - **Priority: 2.**

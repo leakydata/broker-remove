@@ -1,7 +1,8 @@
 # Mightyrep
 
+- **Opt-out:** https://www.mightyrep.com/contact
 - **Email:** privacy@MightyRep.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** mightyrep.com
 - **Priority: 2.**
 

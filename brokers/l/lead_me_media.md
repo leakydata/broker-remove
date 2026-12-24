@@ -1,7 +1,7 @@
 # Lead Me Media
 
 - **Opt-out:** https://policy.leadmemedia.com/States/privacyrequestform.html
-- **Email:** ccpa@leadmemedia.com — **unverified, may bounce**
+- **Email:** [named individual]@leadmemedia.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** leadmemedia.com
 - **Priority: 2.**

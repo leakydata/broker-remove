@@ -7590,7 +7590,7 @@
       ],
       "legal_name": "Dun and Bradstreet Inc.",
       "duplicate_of": "netwise",
-      "notes": "Resolves to dnb.com, the same site as netwise. Same company registered twice under different domains and contact addresses. Held out of the send queue; raise any sibling question inside the netwise thread rather than opening a second request.",
+      "notes": "Write to the privacy officer. The online form makes you agree that what you enter may be used to update their records.",
       "listing_basis": "state_register"
     },
     {
@@ -29558,13 +29558,13 @@
       "name": "Opencorpdata",
       "domain": "opencorpdata.com",
       "priority": 1,
-      "method": "unknown",
-      "optout_url": "",
+      "method": "web_form",
+      "optout_url": "https://opencorpdata.com/contact",
       "needs_email_confirm": null,
       "source": "optery",
       "optery_slug": "opencorpdata",
       "email_to": null,
-      "notes": "Company registers of six US states (CO, IA, NY, OR, VA, WA) and some countries."
+      "notes": "Company registers of six US states (CO, IA, NY, OR, VA, WA) and some countries. The contact form has a \"Remove Information\" choice."
     },
     {
       "id": "phonecheck_pro",
@@ -30297,6 +30297,48 @@
       "source": "discovered 2026-12-24",
       "listing_basis": "own_research",
       "notes": "Company register copies for most US states and many countries. The FAQ says it does not remove profiles; the privacy policy says it does for a company you control, and the FAQ page links to a removal form as a PDF."
+    },
+    {
+      "id": "cylex_us",
+      "name": "Cylex US",
+      "domain": "cylex.us.com",
+      "priority": 1,
+      "method": "email",
+      "optout_url": "https://www.cylex.us.com/info/privacy_policy.html",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "US edition of a business directory run by a Romanian company, so European data protection rules apply to it.",
+      "email_to": "info@cylex-usa.com",
+      "email_verified": false,
+      "email_verified_by": "privacy_policy"
+    },
+    {
+      "id": "hotfrog",
+      "name": "Hotfrog",
+      "domain": "hotfrog.com",
+      "priority": 1,
+      "method": "web_form",
+      "optout_url": "https://support.hotfrog.com/contact-us/",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "Business directory run by Locafy. The contact form has a \"Remove profile\" choice."
+    },
+    {
+      "id": "showmelocal",
+      "name": "ShowMeLocal",
+      "domain": "showmelocal.com",
+      "priority": 1,
+      "method": "email",
+      "optout_url": "https://www.showmelocal.com/privacy.aspx",
+      "needs_email_confirm": null,
+      "source": "discovered 2026-12-24",
+      "listing_basis": "own_research",
+      "notes": "Business directory. The privacy policy says the owner may remove a business listing or ask for it to be removed.",
+      "email_to": "support@showmelocal.com",
+      "email_verified": false,
+      "email_verified_by": "privacy_policy"
     }
   ],
   "count": 1517

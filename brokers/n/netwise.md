@@ -1,6 +1,6 @@
 # Netwise
 
-- **Email:** privacy@netwisedata.com — **unverified, may bounce**
+- **Email:** privacyofficer@dnb.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** netwisedata.com
 - **Priority: 2.**

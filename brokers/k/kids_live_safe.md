@@ -1,7 +1,7 @@
 # Kids Live Safe
 
 - **Opt-out:** https://www.kidslivesafe.com/help-center/privacy-requests
-- **Email:** support@kidslivesafe.com — **unverified, may bounce**
+- **Email:** privacyinfo@kidslivesafe.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** kidslivesafe.com
 - **Priority: 2.**

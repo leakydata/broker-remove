@@ -1,7 +1,7 @@
 # DataShark
 
 - **Opt-out:** https://www.countshark.net/grid_privacy/
-- **Email:** [named individual]@datashark.net (verified)
+- **Email:** [named individual]@datashark.net (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** countshark.net
 - **Priority: 2.**

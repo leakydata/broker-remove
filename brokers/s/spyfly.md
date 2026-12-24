@@ -1,7 +1,7 @@
 # Spyfly
 
 - **Opt-out:** https://www.spyfly.com/help-center/privacy-requests
-- **Email:** deletemyinfo@spyfly.com — **unverified, may bounce**
+- **Email:** privacyinfo@spyfly.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** spyfly.com
 - **Priority: 2.**

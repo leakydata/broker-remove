@@ -1,5 +1,6 @@
 # Path2response
 
+- **Opt-out:** https://privacyportal-cdn.onetrust.com/dsarwebform/2de26f06-de6f-45a7-8e1d-7d1148a3f301/draft/7a5dc7d1-cc7e-43a8-9f24-702807deb65b.html
 - **Email:** privacyinfo@path2response.com (verified)
 - **Method:** web_form_captcha — OneTrust form, reCAPTCHA at submit.
 - **Domain:** path2response.com

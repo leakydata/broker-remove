@@ -1,6 +1,6 @@
 # Brightquery Inc
 
-- **Email:** [named individual]@brightquery.com (verified)
+- **Email:** [named individual]@brightquery.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** brightquery.com
 - **Priority: 2.**

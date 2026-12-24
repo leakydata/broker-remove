@@ -1,6 +1,6 @@
 # Oregon Arrests
 
-- **Method:** web_form — Web form.
+- **Method:** unknown — Route not yet established.
 - **Domain:** oregonarrests.org
 - **Priority: 2.**
 

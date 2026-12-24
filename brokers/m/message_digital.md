@@ -1,5 +1,6 @@
 # Message Digital LLC
 
+- **Opt-out:** https://messagedigital.com/my-data
 - **Email:** privacy@messagedigital.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** messagedigital.com

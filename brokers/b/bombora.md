@@ -1,7 +1,7 @@
 # Bombora
 
 - **Opt-out:** https://bombora.com/privacy-philosophy/
-- **Email:** dsars@bombora.com (verified)
+- **Email:** legal@bombora.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** bombora.com
 - **Priority: 3.**

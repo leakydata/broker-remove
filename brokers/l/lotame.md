@@ -1,7 +1,7 @@
 # Lotame
 
 - **Opt-out:** https://www.lotame.com/privacy/
-- **Email:** info@lotame.com (verified)
+- **Email:** privacy@lotame.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** lotame.com
 - **Priority: 4.**

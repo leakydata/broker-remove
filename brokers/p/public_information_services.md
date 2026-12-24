@@ -1,7 +1,7 @@
 # Public Information Services
 
 - **Opt-out:** https://www.publicinfoservices.com/help-center/privacy-requests
-- **Email:** support@publicinfoservices.com — **unverified, may bounce**
+- **Email:** privacyinfo@publicinfoservices.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** publicinfoservices.com
 - **Priority: 2.**

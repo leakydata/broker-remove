@@ -1,7 +1,7 @@
 # TruthFinder
 
 - **Opt-out:** https://suppression.peopleconnect.us
-- **Email:** privacy@truthfinder.com (verified)
+- **Email:** help@truthfinder.com (verified)
 - **Method:** web_form — Web form, email also accepted.
 - **Domain:** truthfinder.com
 - **Priority: 5.**

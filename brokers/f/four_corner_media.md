@@ -1,6 +1,6 @@
 # Four Corner Media Corp
 
-- **Email:** [named individual]@fourcornerhome.com (verified)
+- **Email:** [named individual]@fourcornerhome.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** fourcornerhome.com
 - **Priority: 2.**

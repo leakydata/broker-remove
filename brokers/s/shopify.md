@@ -1,6 +1,6 @@
 # Shopify
 
-- **Opt-out:** https://privacy.shopify.com/en/erasure_requests/shopify_buyer/new
+- **Opt-out:** https://privacy.shopify.com/en/dsr_submission/subject_types?selected=erasure
 - **Email:** support@shopify.com — **unmonitored, creates no ticket.** Use the portal.
 - **Method:** web_form (self-service privacy portal; CAPTCHA + email verification)
 - **Domain:** shopify.com

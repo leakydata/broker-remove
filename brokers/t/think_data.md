@@ -1,6 +1,6 @@
 # Think Data Group
 
-- **Email:** [named individual]@thinkdatagroup.com (verified)
+- **Email:** [named individual]@thinkdatagroup.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** thinkdatagroup.com
 - **Priority: 2.**

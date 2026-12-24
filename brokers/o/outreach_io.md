@@ -1,7 +1,7 @@
 # Outreach Io
 
 - **Opt-out:** https://preferences.outreach.io/form/opt_out?locationCode=US
-- **Email:** security@outreach.io — **unverified, may bounce**
+- **Email:** privacy@outreach.io (verified)
 - **Method:** web_form — Web form.
 - **Domain:** outreach.io
 - **Priority: 2.**

@@ -1,6 +1,6 @@
 # Fourthwall
 
-- **Email:** privacypolicy@fourthwall.tv — **unverified, may bounce**
+- **Email:** [named individual]@fourthwall.tv (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** fourthwall.tv
 - **Priority: 2.**

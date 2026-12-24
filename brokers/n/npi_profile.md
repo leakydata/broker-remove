@@ -1,5 +1,6 @@
 # NPI Profile
 
+- **Opt-out:** https://npiprofile.com/opt-out
 - **Email:** none published anywhere. Contact form only.
 - **Method:** web form — an opt-out tool keyed to a 10-digit NPI number
 - **Domain:** npiprofile.com

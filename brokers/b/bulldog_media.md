@@ -1,7 +1,7 @@
 # Bulldog Media Group
 
 - **Opt-out:** https://my.datasubject.com/AzykfeTlFAmOa2u7R/77548
-- **Email:** [named individual]@bulldogmedia.com (verified)
+- **Email:** [named individual]@bulldogmedia.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** bulldogmediagroup.com
 - **Priority: 2.**

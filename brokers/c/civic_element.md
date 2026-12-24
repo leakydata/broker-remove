@@ -1,7 +1,7 @@
 # Civic Element LLC
 
 - **Opt-out:** https://www.civicelement.com/privacy-policy
-- **Email:** [named individual]@civicelement.com (verified)
+- **Email:** ops@civicelement.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** civicelement.com
 - **Priority: 2.**

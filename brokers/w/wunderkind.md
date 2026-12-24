@@ -1,6 +1,6 @@
 # Wunderkind
 
-- **Email:** privacyrequests@wunderkind.co — **unverified, may bounce**
+- **Email:** legal@wunderkind.co (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** wunderkind.co
 - **Priority: 2.**

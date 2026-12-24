@@ -1,6 +1,7 @@
 # Brandwatch
 
-- **Email:** privacy@brandwatch.com (verified)
+- **Opt-out:** https://www.brandwatch.com/legal/data-subject-access-request
+- **Email:** dpo@cision.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** brandwatch.com
 - **Priority: 2.**

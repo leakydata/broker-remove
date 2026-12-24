@@ -1,7 +1,8 @@
 # Everleads; ListsOnline; Internet Directory Publishers; Stanford Direct
 
+- **Opt-out:** https://everleads.com/do-not-sell
 - **Email:** privacy@everleads.com (verified)
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** everleads.com
 - **Priority: 2.**
 

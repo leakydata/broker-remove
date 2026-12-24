@@ -21,13 +21,11 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The online form ("Your Privacy Choices") has a required box saying they may use what you enter to update their records, and may share it with a company that checks identity. Email avoids both.
+- In the letter, say that its contents may be used only to find and remove your information.
+- Some brands have their own mailboxes, and a letter to one of those has not reached this office. Write here as well.
+- Ask about business records too. A one-person business can hold your home address.
+- The public Business Directory can be searched by company name. When nothing matches, similar names appear above the "no results" line.
 
 ## Verification
 

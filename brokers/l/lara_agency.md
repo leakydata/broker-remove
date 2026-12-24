@@ -1,7 +1,7 @@
 # Lara Agency Inc
 
 - **Opt-out:** https://agents.farmers.com/tx/houston/jose-lara/
-- **Email:** [named individual]@gmail.com (verified)
+- **Email:** [named individual]@gmail.com (verified; full address in `data/brokers.csv`)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** farmers.com
 - **Priority: 2.**

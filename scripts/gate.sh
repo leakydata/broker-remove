@@ -40,6 +40,11 @@ case "$L" in "shared ledger is off"*) echo "$L";; esac
 python3 scripts/build_registry.py >/dev/null || {
     echo "GATE FAILED: could not rebuild the registry" >&2; exit 1; }
 
+# Copy corrected addresses from the registry to the top of each playbook, which is
+# the part people read. Before this step 341 pages had fallen behind.
+python3 scripts/sync_playbook_headers.py --apply || {
+    echo "GATE FAILED: could not update the playbook headers" >&2; exit 1; }
+
 R=$(python3 scripts/redact.py 2>&1 | grep 'personal-data occurrence')
 V=$(python3 scripts/validate.py 2>&1 | grep 'curated brokers')
 echo "$R"

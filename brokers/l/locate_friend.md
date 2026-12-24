@@ -1,6 +1,7 @@
 # Locate Friend
 
-- **Method:** unknown — Route not yet established.
+- **Opt-out:** https://www.locate-friend.com/optout
+- **Method:** web_form — Web form.
 - **Domain:** locate-friend.com
 - **Priority: 1.**
 

@@ -1,6 +1,7 @@
 # M+R Strategic Services
 
 - **Opt-out:** —
+- **Email:** privacy@mrss.com (verified)
 - **Method:** email
 - **Email fallback:** privacy@mrss.com (also reachable via a named staff member who
   replies personally)

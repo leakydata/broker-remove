@@ -1,7 +1,7 @@
 # National Public Data
 
 - **Opt-out:** https://nationalpublicdata.com/optout.html
-- **Email:** support@nationalpublicdata.com — **unverified, may bounce**
+- **Email:** sales@nationalpublicdata.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** nationalpublicdata.com
 - **Priority: 2.**

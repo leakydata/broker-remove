@@ -1,5 +1,6 @@
 # Matchbook
 
+- **Opt-out:** https://www.matchbookdata.com/your-privacy-choices/
 - **Email:** privacy@matchbookdata.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** matchbookdata.com

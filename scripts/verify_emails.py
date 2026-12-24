@@ -136,6 +136,10 @@ def is_role_address(addr):
         "enquiries", "enquiry", "inquiries", "inquiry", "team", "office",
         "mail", "email", "general", "noreply", "no-reply", "abuse", "postmaster",
         "unsubscribe", "optin", "care", "service", "services", "helpdesk",
+        "editors", "corp", "remove", "removals", "leads", "ops", "databroker",
+        "policies", "memberservices", "kundservice", "consultases", "systems",
+        "invoices", "marketingtechnology", "consumerdocuments", "callername",
+        "drunkdriversorg", "webcm", "us", "cform",
     }
 
 

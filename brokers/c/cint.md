@@ -1,6 +1,6 @@
 # Cint
 
-- **Email:** privacy@Cint.com (verified)
+- **Email:** compliance@cint.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** cint.com
 - **Priority: 2.**

@@ -1,6 +1,6 @@
 # Lucid Holdings, LLC
 
-- **Email:** compliance@luc.id (verified)
+- **Email:** privacy@cint.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** luc.id
 - **Priority: 2.**

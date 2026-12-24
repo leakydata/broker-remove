@@ -1,7 +1,7 @@
 # Intentgine
 
 - **Opt-out:** https://intentgine.com/ccpa-privacy/
-- **Email:** privacy@pharosiq.com (verified)
+- **Email:** [named individual]@intentgine.com (verified; full address in `data/brokers.csv`)
 - **Method:** web_form — Web form.
 - **Domain:** intentgine.com
 - **Priority: 2.**
