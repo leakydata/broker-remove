@@ -1,7 +1,7 @@
 # Diablomedia
 
 - **Opt-out:** https://diablomedia.com/privacy-request/
-- **Email:** [named individual]@diablomedia.com (verified; full address in `data/brokers.csv`)
+- **Email:** privacy@diablomedia.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** diablomedia.com
 - **Priority: 2.**

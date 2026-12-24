@@ -64,6 +64,12 @@ done, and the validator check that keys off it passed silently on all of them.
 Four of the first thirteen such addresses hard-bounced. Three of those brokers
 published no alternative address anywhere on their site.
 
+**An address that has answered outranks one that was filed.** The contact on a state
+registration is often one employee, the accounts desk or the tax department. If a
+privacy mailbox has replied, keep it in `email_to` with `broker_reply` (or
+`delivery_evidence` for an automatic reply) and put the filed one in `email_alt`.
+`import_state_registries.py` leaves such rows alone.
+
 Two bounce classes are worth knowing because neither means the address is wrong:
 
 - `550 5.7.133 SenderNotAuthenticatedForGroup` (Microsoft 365) and *"the group you

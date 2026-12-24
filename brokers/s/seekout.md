@@ -1,7 +1,7 @@
 # Seekout
 
 - **Opt-out:** https://www.seekout.com/privacy/choices
-- **Email:** legal@seekout.com (verified)
+- **Email:** privacy@seekout.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** seekout.com
 - **Priority: 2.**

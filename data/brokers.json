@@ -154,11 +154,11 @@
    "method": "web_form",
    "optout_url": "https://suppression.peopleconnect.us",
    "needs_email_confirm": true,
-   "email_to": "help@instantcheckmate.com",
+   "email_to": "privacy@instantcheckmate.com",
    "email_verified": true,
    "optery_slug": "instantcheckmate",
-   "email_alt": "privacy@InstantCheckmate.com",
-   "email_verified_by": "ca_data_broker_registry",
+   "email_alt": "help@instantcheckmate.com",
+   "email_verified_by": "broker_reply",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -168,7 +168,7 @@
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
    "source": "curated",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "intelius",
@@ -397,11 +397,11 @@
    "method": "web_form",
    "optout_url": "https://suppression.peopleconnect.us",
    "needs_email_confirm": true,
-   "email_to": "help@truthfinder.com",
+   "email_to": "privacy@truthfinder.com",
    "email_verified": true,
    "optery_slug": "truthfinder",
-   "email_alt": "privacy@truthfinder.com",
-   "email_verified_by": "ca_data_broker_registry",
+   "email_alt": "help@truthfinder.com",
+   "email_verified_by": "broker_reply",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -411,7 +411,7 @@
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
    "source": "curated",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "whitepages",
@@ -783,11 +783,11 @@
    "method": "web_form",
    "optout_url": "https://www.melissa.com/privacy",
    "needs_email_confirm": false,
-   "email_to": "compliance@melissa.com",
+   "email_to": "consumerrequest@melissa.com",
    "email_verified": true,
    "optery_slug": "melissa",
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "consumerrequest@melissa.com",
+   "email_verified_by": "delivery_evidence",
+   "email_alt": "compliance@melissa.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -798,7 +798,7 @@
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
    "source": "curated",
-   "route_evidence": "filed"
+   "route_evidence": "delivered"
   },
   {
    "id": "nuwber",
@@ -3266,10 +3266,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "amplemarket",
-   "email_to": "legal@amplemarket.com",
+   "email_to": "privacy@amplemarket.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@amplemarket.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "legal@amplemarket.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -3279,7 +3279,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "ampliz",
@@ -5997,10 +5997,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "choreograph",
-   "email_to": "datagovernance@choreograph.com",
+   "email_to": "privacy@choreograph.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@choreograph.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "datagovernance@choreograph.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -6008,7 +6008,7 @@
     "2026"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "chris_holbert",
@@ -6341,17 +6341,17 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "client-command",
-   "email_to": "legal@clientcommand.com",
+   "email_to": "privacy@clientcommand.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@ClientCommand.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "legal@clientcommand.com",
    "registry_years": [
     "2024",
     "2025",
     "2026"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "cloudlead",
@@ -8321,10 +8321,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "deluxe",
-   "email_to": "nicole.rasbury@deluxe.com",
+   "email_to": "privacy@deluxe.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@deluxe.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "nicole.rasbury@deluxe.com",
    "registry_years": [
     "2020-2023",
     "2024"
@@ -8332,7 +8332,7 @@
    "category": "compiler",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "demandbase",
@@ -8425,10 +8425,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "diablomedia",
-   "email_to": "data@diablomedia.com",
+   "email_to": "privacy@diablomedia.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@diablomedia.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "data@diablomedia.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -8437,7 +8437,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "dice_com",
@@ -9561,9 +9561,9 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "exact-customer",
-   "email_to": "info@exactcustomer.com",
+   "email_to": "privacy@exactcustomer.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "broker_reply",
    "email_alt": "info@exactcustomer.com",
    "notes": "Site publishes info@exactcustomer.com; privacy@exactcustomer.com is more privacy-specific but appears nowhere on the site. Try the alternate if this goes unanswered. Registry keeps privacy@exactcustomer.com (purpose-built for this request type); the site publishes info@exactcustomer.com, retained as a fallback.",
    "registry_years": [
@@ -9575,7 +9575,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "exact_match_marketing",
@@ -9973,15 +9973,15 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "firmfuel",
-   "email_to": "info@firmfuel.com",
+   "email_to": "privacy@benefitsbunny.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@benefitsbunny.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "info@firmfuel.com",
    "registry_years": [
     "2024"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "first_direct_national_list_services",
@@ -10265,10 +10265,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "focus-usa",
-   "email_to": "michaelu@focus-usa.com",
+   "email_to": "privacy@focus-usa.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@focus-usa.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "michaelu@focus-usa.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -10278,7 +10278,7 @@
    "category": "list_broker",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "fog_data_science",
@@ -10627,17 +10627,17 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "freewheel",
-   "email_to": "legalnotices@freewheel.com",
+   "email_to": "FW_California_Consumers_CCPA_Data_Requests@freewheel.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "FW_California_Consumers_CCPA_Data_Requests@freewheel.com",
+   "email_verified_by": "delivery_evidence",
+   "email_alt": "legalnotices@freewheel.com",
    "registry_years": [
     "2024",
     "2025",
     "2026"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "delivered"
   },
   {
    "id": "fusable",
@@ -13800,18 +13800,18 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "lead411",
-   "email_to": "tom@lead411.io",
+   "email_to": "lead411_privacy@l4mail.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "broker_reply",
    "notes": "Previously flagged site_unreachable, but DNS resolves - the site refuses automated requests rather than being gone. The address is simply unverified, not dead.",
-   "email_alt": "lead411_privacy@l4mail.com",
+   "email_alt": "tom@lead411.io",
    "registry_years": [
     "2020-2023",
     "2024",
     "2025"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "lead_enhance",
@@ -13935,10 +13935,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "leadpost",
-   "email_to": "amanda@leadpost.com",
+   "email_to": "delete_mydata@leadpost.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@leadpost.com",
+   "email_verified_by": "delivery_evidence",
+   "email_alt": "amanda@leadpost.com, privacy@leadpost.com",
    "notes": "Registry keeps delete_mydata@leadpost.com (purpose-built for this request type); the site publishes privacy@leadpost.com, retained as a fallback.",
    "registry_years": [
     "2020-2023",
@@ -13950,7 +13950,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "delivered"
   },
   {
    "id": "leadsherpa",
@@ -17000,10 +17000,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "nextroll",
-   "email_to": "legal@nextroll.com",
+   "email_to": "dpo@nextroll.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "dpo@nextroll.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "legal@nextroll.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -17011,7 +17011,7 @@
     "2026"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "nexxa",
@@ -17449,12 +17449,12 @@
    "source": "optery_scrape",
    "optery_slug": "numlookup",
    "email_to": "hello@numlookup.com",
-   "email_verified": false,
-   "email_verified_by": "no_address_published",
+   "email_verified": true,
+   "email_verified_by": "broker_reply",
    "category": "people_search",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "third_party_directory",
-   "route_evidence": "none"
+   "route_evidence": "replied"
   },
   {
    "id": "nymblr",
@@ -19153,11 +19153,11 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "possiblenow",
-   "email_to": "californiadrop@possiblenowmarketing.com",
+   "email_to": "privacy@possiblenow.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "delivery_evidence",
    "notes": "Consent and preference management - a blanket deletion request is the WRONG instrument here; ask them to KEEP suppression records and stop selling everything else. Their autoresponder links to a dead page; the working form is on www. Its security check usually passes by itself. They ask for a SEPARATE submission per address and per email address.",
-   "email_alt": "privacy@possiblenow.com",
+   "email_alt": "californiadrop@possiblenowmarketing.com",
    "registry_years": [
     "2020-2023",
     "2025",
@@ -19166,7 +19166,7 @@
    "category": "b2b_contact",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "delivered"
   },
   {
    "id": "postalytics",
@@ -19247,10 +19247,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "precisely",
-   "email_to": "placeiq.privacy@precisely.com",
+   "email_to": "privacy@precisely.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@precisely.com",
+   "email_verified_by": "delivery_evidence",
+   "email_alt": "placeiq.privacy@precisely.com",
    "registry_years": [
     "2024",
     "2025",
@@ -19260,7 +19260,7 @@
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
    "notes": "2026-12: opt-out from sale is accepted by email. Deletion is only accepted through the form linked in its privacy notice (its state list leaves out states without a privacy law) or by phone at 1-866-249-1670.",
-   "route_evidence": "filed"
+   "route_evidence": "delivered"
   },
   {
    "id": "precisely_software_placeiq",
@@ -21494,9 +21494,9 @@
    "needs_email_confirm": null,
    "source": "ca_data_broker_registry",
    "optery_slug": null,
-   "email_to": "jagdip.sekhon@samba.tv",
+   "email_to": "privacy@samba.tv",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
+   "email_verified_by": "delivery_evidence",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -21505,7 +21505,8 @@
    ],
    "legal_name": null,
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "email_alt": "jagdip.sekhon@samba.tv",
+   "route_evidence": "delivered"
   },
   {
    "id": "sawyer_lists",
@@ -21562,10 +21563,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "scanbuy",
-   "email_to": "chai.outmezguine@scanbuy.com",
+   "email_to": "privacy@scanbuy.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@scanbuy.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "chai.outmezguine@scanbuy.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -21574,7 +21575,7 @@
    "listing_basis": "state_register",
    "legal_name": "Kezzler Holdings LLC",
    "notes": "|| 2026-09-01: replied as 'Scanbuy, now KEZZLER HOLDINGS LLC'. The CA register still carries the filing under Scanbuy, so the rename is invisible to anyone working from the register. privacy@scanbuy.com still reaches them. || 2026-09-01: THE DATA BUSINESS IS NOT HERE. Scanbuy Inc split -- Kezzler Holdings LLC took the Smart Packaging & QR Engagement business and the NAME; the former corporate entity and DATA business became BECAUSAL, INC (privacy@becausal.com), which is the current registrant. Route data requests to becausal. This row answers accurately and holds nothing. See SILENT_FAILURES 257.",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "scileads",
@@ -21847,17 +21848,17 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "seekout",
-   "email_to": "legal@seekout.com",
+   "email_to": "privacy@seekout.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@seekout.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "legal@seekout.com",
    "registry_years": [
     "2024",
     "2025",
     "2026"
    ],
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "semantiq",
@@ -24783,10 +24784,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "usadata",
-   "email_to": "support@usadata.com",
+   "email_to": "privacy@usadata.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@usadata.com",
+   "email_verified_by": "broker_reply",
+   "email_alt": "support@usadata.com",
    "registry_years": [
     "2020-2023",
     "2025",
@@ -24795,7 +24796,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "replied"
   },
   {
    "id": "usatrace",
@@ -25210,10 +25211,10 @@
    "needs_email_confirm": null,
    "source": "optery_scrape",
    "optery_slug": "veraset",
-   "email_to": "tax@veraset.com",
+   "email_to": "privacy@veraset.com",
    "email_verified": true,
-   "email_verified_by": "ca_data_broker_registry",
-   "email_alt": "privacy@veraset.com",
+   "email_verified_by": "delivery_evidence",
+   "email_alt": "tax@veraset.com",
    "registry_years": [
     "2020-2023",
     "2024",
@@ -25223,7 +25224,7 @@
    "category": "adtech",
    "category_source": "site_classifier 2026-08-31",
    "listing_basis": "state_register",
-   "route_evidence": "filed"
+   "route_evidence": "delivered"
   },
   {
    "id": "verifypublicrecords_com",

@@ -257,6 +257,11 @@ def brands(regs):
     return sorted(out)
 
 
+# Evidence that beats a filing: the route worked, or the broker published it.
+KEEP_OVER_FILED = {"broker_reply", "delivery_evidence", "broker_autoresponder",
+                   "privacy_policy", "published_policy"}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -311,9 +316,14 @@ def main():
                     or by_email.get((r["email"] or "").lower()))
         if existing:
             matched += 1
-            # A statutory contact address outranks a scraped one. Only propose
-            # the swap when we actually have an address to swap in.
-            if r["email"] and (existing.get("email_to") or "").lower() != r["email"]:
+            # A statutory contact address outranks a scraped one, but not one
+            # that has answered or that the broker publishes for requests: the
+            # filed contact is often a single employee or the tax department.
+            # Only propose the swap when we have an address to swap in.
+            proven = existing.get("email_verified") and existing.get(
+                "email_verified_by") in KEEP_OVER_FILED
+            if (r["email"] and not proven
+                    and (existing.get("email_to") or "").lower() != r["email"]):
                 upgrade.append((existing["id"], existing.get("email_to") or "-", r))
         else:
             new.append((slug_of(r["dba"] or r["name"]), r))

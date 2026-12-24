@@ -1,6 +1,6 @@
 # Veraset
 
-- **Email:** [named individual]@veraset.com (verified; full address in `data/brokers.csv`)
+- **Email:** privacy@veraset.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** veraset.com
 - **Priority: 2.**

@@ -1,7 +1,7 @@
 # Focus Usa
 
 - **Opt-out:** https://www.focus-usa.com/optout-form/
-- **Email:** [named individual]@focus-usa.com (verified; full address in `data/brokers.csv`)
+- **Email:** privacy@focus-usa.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** focus-usa.com
 - **Priority: 2.**

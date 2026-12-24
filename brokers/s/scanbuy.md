@@ -1,6 +1,6 @@
 # Scanbuy
 
-- **Email:** [named individual]@scanbuy.com (verified; full address in `data/brokers.csv`)
+- **Email:** privacy@scanbuy.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** scanbuy.com
 - **Priority: 2.**

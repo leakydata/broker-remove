@@ -1,6 +1,6 @@
 # Precisely
 
-- **Email:** placeiq.privacy@precisely.com (verified)
+- **Email:** privacy@precisely.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** precisely.com
 - **Priority: 2.**

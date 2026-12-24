@@ -1,6 +1,6 @@
 # Lead411
 
-- **Email:** [named individual]@lead411.io (verified; full address in `data/brokers.csv`)
+- **Email:** lead411_privacy@l4mail.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** l4mail.com
 - **Priority: 2.**

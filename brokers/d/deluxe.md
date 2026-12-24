@@ -1,6 +1,6 @@
 # Deluxe
 
-- **Email:** [named individual]@deluxe.com (verified; full address in `data/brokers.csv`)
+- **Email:** privacy@deluxe.com (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** deluxe.com
 - **Priority: 2.**
