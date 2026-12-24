@@ -8,7 +8,8 @@
 ## Status
 
 - Current: `replied` (updated 2026-12-24)
-- Note: 2026-12-24: the earlier search went by email address only. Asked in the same thread for a second search by profile link, with deletion if it finds anything.
+- Note: 2026-12-24: the request to search by profile link drew an automatic reply pointing to the web form. A person answered in November after the same automatic reply, so wait for one.
+- Earlier: 2026-12-24: the earlier search went by email address only. Asked in the same thread for a second search by profile link, with deletion if it finds anything.
 - Earlier: 2026-11-18 Privacy @ GetRev: searched its systems for the email address, found no personal information in its control, and added the address to its global suppression list (opt-out of sale/sharing, marketing and processing recorded).
 - Earlier: 2026-11-15 23:15: the CONFIRM reply to privacy@sg.getrev.ai bounced (that domain has no mail server). The copy sent to privacy@getrev.ai got a generic auto-reply. Wrote again to privacy@getrev.ai explaining the bounce and giving CONFIRM in the body, asking them to treat that as the verification. Their 45-day verification window started 11-15.
 - Earlier: 2026-11-15: after the CONFIRM email, Rev pointed to its web form at getrev.ai/privacy-request-form. Submitted it the same evening for deletion and opt-out; no phone given, and the Cloudflare check passed on its own. The verification email came within minutes and CONFIRM was sent back right away.

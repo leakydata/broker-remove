@@ -3117,7 +3117,7 @@
     "via": "email"
   },
   "glasshouse": {
-    "status": "replied",
+    "status": "failed",
     "changed": "2026-12-24",
     "via": "reply"
   },
@@ -6442,7 +6442,7 @@
   "rev": {
     "status": "replied",
     "changed": "2026-12-24",
-    "via": "email"
+    "via": "reply"
   },
   "revcontent": {
     "status": "not_found",
