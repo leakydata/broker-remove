@@ -42294,16 +42294,20 @@ the search and still print the town in the heading.
 that town. A large, repeated count means no match there. Read the names before you trust
 either, and begin each search on a fresh page.
 
-## 659. The address search was clean because the list did not exist
+## 659. Three lists on one site, and only one was complete
 
-LocateFamily keeps public lists by ZIP code and by phone number. Every past street address
-was looked up and none showed the person. One ZIP code had returned "page not found", and
-that was read as "nothing there". The listing was in the phone lists all along, under an old
-number, with an address in the missing ZIP code.
+LocateFamily publishes the same people by ZIP code, by phone number and by surname. The
+lists do not agree. For one person, checked on one evening:
+
+- **ZIP code lists** showed nothing. One ZIP code had no page at all, and that was first
+  read as "nothing there". Another list left out an entry that did exist at that address.
+- **Phone number lists** showed one listing and missed the others, although the numbers
+  were searched one by one.
+- **Surname pages** showed five, copied from different sources between 2013 and 2024.
 
 A letter sent in August had stalled for four months because neither side could say which
 listing it was about.
 
-**When a directory can be searched more than one way:** use every way. A missing page is not
-an empty result, so write it down as unchecked. Try old phone numbers as well as old
-addresses. Then quote the listing's own ID when you write.
+**When a directory can be browsed more than one way:** a clean result in one list proves
+nothing about the others. Use every one, and finish with the list of names. Treat a missing
+page as unchecked. Look for repeats, because removing one copy leaves the rest.

@@ -1524,7 +1524,7 @@
    "domain": "locatefamily.com",
    "priority": 3,
    "method": "web_form_captcha",
-   "optout_url": "https://www.locatefamily.com/TN",
+   "optout_url": "https://www.locatefamily.com/",
    "email_to": "info@locatefamily.com",
    "needs_email_confirm": false,
    "email_verified": true,
