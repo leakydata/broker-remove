@@ -28381,9 +28381,9 @@
       "needs_email_confirm": null,
       "source": "tx_data_broker_registry",
       "optery_slug": null,
-      "email_to": "rahul@occulytics.com",
+      "email_to": "privacy@occulytics.com",
       "email_verified": true,
-      "email_verified_by": "tx_data_broker_registry",
+      "email_verified_by": "broker_reply",
       "registry_states": [
         "TX"
       ],

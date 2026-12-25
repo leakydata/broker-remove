@@ -4883,9 +4883,9 @@
     "supplemented": true
   },
   "mypropertyrecs": {
-    "status": "submitted",
-    "changed": "2026-09-16",
-    "via": "email"
+    "status": "confirmed",
+    "changed": "2026-12-25",
+    "via": "reply"
   },
   "names_and_facts": {
     "status": "confirmed",
@@ -5285,9 +5285,9 @@
     "via": null
   },
   "occulytics": {
-    "status": "submitted",
-    "changed": "2026-12-20",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-25",
+    "via": "email"
   },
   "ocean_global": {
     "status": "submitted",

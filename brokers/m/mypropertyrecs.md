@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `confirmed` (updated 2026-12-25)
+- Note: 2026-12-25: support answered in the thread about this site that the information was removed, and to allow 48 to 72 hours. The reply did not name the site, so check it again after 2026-12-28.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 
@@ -24,6 +25,12 @@
 
 ## Gotchas
 
+- The first letter got no answer for three months. A short follow-up in the same
+  thread, asking whether the PropertyRecs removal also covered this site, was
+  answered in under three days.
+- One support desk handles this site, PropertyRecs, CourtRec and PublicRecords.info.
+  Ask about each site by name.
+
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
@@ -33,6 +40,9 @@
      - Any upsell to a paid removal service? -->
 
 ## Verification
+
+The reply says to allow 48 to 72 hours and to clear the browser's cache before
+searching again. It does not name the site, so look yourself up afterwards.
 
 <!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
 

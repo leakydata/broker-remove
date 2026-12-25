@@ -1,15 +1,16 @@
 # Occulytics Inc.
 
 - **Opt-out:** https://www.occulytics.com/dnspd
-- **Email:** [named individual]@occulytics.com (verified; full address in `data/brokers.csv`)
+- **Email:** privacy@occulytics.com (verified)
 - **Method:** web_form — Web form.
 - **Domain:** occulytics.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
-- Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
+- Current: `confirmed` (updated 2026-12-25)
+- Note: 2026-12-25: its privacy team says any data matching the details sent was deleted and will not be sold or shared. It keeps emails and phone on a suppression list and told the parties it had sold or shared data with.
+- Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
 
 ## Steps
 
@@ -21,8 +22,13 @@
 ## Gotchas
 
 - The page describes the right as one for California residents, but the form takes any state. Give your real one.
-- The form covers sale only. Ask for deletion by email.
+- The form covers sale only. Ask for deletion by email, at privacy@occulytics.com.
+  That is the address its privacy team answers from.
 
 ## Verification
 
 The page says "Your submission has been received". No reference number is given.
+
+The answer to both the email and the form came by email, as a new message, five
+days after the letter. It reported deletion but did not say whether a record had
+been found. To disagree, reply with "Privacy Request Appeal" in the subject line.
