@@ -4201,9 +4201,9 @@
     "via": "reply"
   },
   "liftengine": {
-    "status": "manual_required",
-    "changed": "2026-12-24",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-25",
+    "via": "email"
   },
   "lightbox_parent_l_p": {
     "status": "submitted",
