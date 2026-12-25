@@ -1009,9 +1009,9 @@
     "via": "email"
   },
   "blue_fire_leads_home_upgrade_professionals_home_upgrade_pros": {
-    "status": "submitted",
-    "changed": "2026-11-16",
-    "via": "reply"
+    "status": "replied",
+    "changed": "2026-12-25",
+    "via": "email"
   },
   "blueprint_audiences": {
     "status": "not_found",
@@ -5403,9 +5403,9 @@
     "via": "reply"
   },
   "openap": {
-    "status": "submitted",
-    "changed": "2026-12-24",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-25",
+    "via": "email"
   },
   "opencallerlistings_com": {
     "status": "unreachable",
