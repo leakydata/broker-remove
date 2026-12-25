@@ -15,7 +15,7 @@
 *Written for anyone, not just the person who filed the original request.*
 
 1. **Open the form** linked at the top. It is the one the company's own privacy policy links to.
-2. **Choose your state first.** The rest of the form appears after that. The deletion option was offered for a state that has no privacy law of its own.
+2. **Choose your state first.** The rest of the form appears after that. The privacy policy says deletion is open to people in any state.
 3. **Choose "Data Subject", then "USA TODAY Network".** Only one product can be picked. This one covers USA TODAY and all the local newspaper sites and apps.
 4. **Choose "Request to Delete Personal Data"** and fill in your name, email and mobile number.
 5. **Type the picture code and press Submit yourself.** Have your phone nearby, because the form says a code is sent by text message.

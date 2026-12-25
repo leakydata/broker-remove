@@ -802,6 +802,20 @@
       "listing_basis": "state_register"
     },
     {
+      "id": "advance_local",
+      "name": "Advance Local (PennLive, NJ.com, OregonLive, MLive, Cleveland.com, AL.com, MassLive, SILive, Syracuse.com)",
+      "domain": "advancelocal.com",
+      "priority": 2,
+      "method": "email",
+      "optout_url": "https://privacy.advancelocal.com/",
+      "needs_email_confirm": null,
+      "source": "manual",
+      "email_to": "privacy_inquiry@advancelocal.com",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
+      "notes": "Its privacy policy describes list rental, data co-ops and sharing with data suppliers, resellers and brokers. The privacy center accepts requests from 19 named states only. In a listed state, use the privacy center or call 1-855-593-3588. Anywhere else, write to the address and ask them to do it voluntarily."
+    },
+    {
       "id": "advancedbackgroundchecks",
       "name": "Advanced Background Checks",
       "domain": "advancedbackgroundchecks.com",
@@ -18012,6 +18026,20 @@
       "email_to": "privacy@backstory.ai",
       "email_verified": true,
       "email_verified_by": "privacy_policy"
+    },
+    {
+      "id": "people_inc",
+      "name": "People Inc. (formerly Dotdash Meredith; Time Inc. and Meredith magazines)",
+      "domain": "people.inc",
+      "priority": 2,
+      "method": "web_form_captcha",
+      "optout_url": "https://privacyportal-de.onetrust.com/webform/2159c482-749a-49db-916b-475017a9efa5/119ca844-23bb-43dd-8c91-102588487dda",
+      "needs_email_confirm": null,
+      "source": "manual",
+      "email_to": "customersupport@people.inc",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
+      "notes": "Its privacy policy says it sells or rents names and postal addresses to other companies. To come off those lists, email customersupport@people.inc with the subject line \"Opt-Out Postal\". No state limit is given for that. The deletion form is separate, asks whether you are a magazine subscriber, and ends with a robot box."
     },
     {
       "id": "people_search_expert",

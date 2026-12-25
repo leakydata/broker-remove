@@ -131,6 +131,7 @@ adsquare,Adsquare,adsquare.com,2,email,,privacy@adsquare.com,filed,brokers/a/ads
 adstra,Adstra LLC,adstradata.com,2,web_form,https://privacy.adstradata.com/?multibrand-group=adstra-llc,privacy.officer@adstradata.com,filed,brokers/a/adstra.md
 adswizz,"AdsWizz, Inc.",adswizz.com,2,email,,privacy@adswizz.com,filed,brokers/a/adswizz.md
 adttribution,Adttribution,adttribution.com,2,web_form,https://www.adttribution.com/opt-out/,hello@adttribution.com,published,brokers/a/adttribution.md
+advance_local,"Advance Local (PennLive, NJ.com, OregonLive, MLive, Cleveland.com, AL.com, MassLive, SILive, Syracuse.com)",advancelocal.com,2,email,https://privacy.advancelocal.com/,privacy_inquiry@advancelocal.com,published,brokers/a/advance_local.md
 affinity,Affinity,affinity.co,2,email,,privacy@affinity.co,filed,brokers/a/affinity.md
 affinity_answers,Affinity Answers,affinityanswers.com,2,web_form,https://www.affinityanswers.com/your-privacy-choices/,dataprivacy@affinityanswers.com,published,brokers/a/affinity_answers.md
 affinity_solutions,Affinity Solutions,affinitysolutions.com,2,web_form,https://affinitysolutions-privacy.my.onetrust.com/webform/a564cfa1-53bf-4c10-bf95-cd907432d7e8/7e4e6bf3-6562-454e-8c73-6a7bd1f4b336,privacy@affinitysolutions.com,delivered,brokers/a/affinity_solutions.md
@@ -905,6 +906,7 @@ penlink,Penlink,penlink.com,2,web_form_captcha,https://privacy.penlink.com/,priv
 pennsylvania_arrests,Pennsylvania Arrests,pennsylvaniaarrests.org,2,web_form,https://infotracer.com/optout/,privacy@infotracer.com,delivered,brokers/p/pennsylvania_arrests.md
 pennsylvaniacourtrecords_us,Pennsylvaniacourtrecords Us,pennsylvaniacourtrecords.us,2,web_form,https://pennsylvaniacourtrecords.us/optout/,privacy@courtrecords.us,published,brokers/p/pennsylvaniacourtrecords_us.md
 pennsylvaniadb,PennsylvaniaDB,pennsylvaniadb.com,2,web_form_captcha,https://pennsylvaniadb.com/,,none,brokers/p/pennsylvaniadb.md
+people_inc,People Inc. (formerly Dotdash Meredith; Time Inc. and Meredith magazines),people.inc,2,web_form_captcha,https://privacyportal-de.onetrust.com/webform/2159c482-749a-49db-916b-475017a9efa5/119ca844-23bb-43dd-8c91-102588487dda,customersupport@people.inc,published,brokers/p/people_inc.md
 people_search_org,People Search Org,people-search.org,2,web_form,https://www.people-search.org/privacy-policy,support@peoplesearch.org,none,brokers/p/people_search_org.md
 peoplebyname,Peoplebyname,peoplebyname.com,2,web_form,http://www.peoplebyname.com/remove.php,support@peoplebyname.com,published,brokers/p/peoplebyname.md
 peoplefind_com,Peoplefind Com,peoplefind.com,2,web_form,https://www.intelius.com/privacy-center,,none,brokers/p/peoplefind_com.md
