@@ -8,24 +8,32 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
+- Current: `replied` (updated 2026-12-25)
 - Reference: `1281130`
-- Note: 2026-12-23: support says the review should be finished next week and that it will write again. Nothing needed until then.
+- Note: 2026-12-25: an automatic reminder said the ticket would be closed in a few days without a reply, although the review is still running on its side. Answered to keep it open and ask for the outcome.
+- Earlier: 2026-12-23: support says the review should be finished next week and that it will write again. Nothing needed until then.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. **Email privacy@iheartmedia.com.** Ask for deletion and an opt-out of sale and
+   sharing. List every email address and phone number to search on.
+2. **Say that the request also covers data not tied to an iHeartRadio account:**
+   contest entries, station marketing lists, and advertising or audience data.
+3. **Turn off sales, sharing and targeted advertising at iheart.com/ccpa** in each
+   browser you use. It only covers cookies in that browser.
+4. **Answer any "pending request" reminder**, even if you are waiting on them.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The first answer checks only for accounts under your email addresses, and says
+  there is nothing to delete if there are none. Ask again about other data.
+- The form at iheart.com/privacycontrols is only for residents of listed states.
+  Do not claim to live in one of them; keep to email instead.
+- **The ticket closes itself.** Its help desk sends a reminder that the request
+  "awaits your feedback" and will be closed within days, even when its own staff
+  have said they are still reviewing it. A short reply asking to keep it open is
+  enough.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Wait for a message that says what was found. A closed ticket is not an answer.
