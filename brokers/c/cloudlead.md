@@ -8,15 +8,16 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
+- Current: `confirmed` (updated 2026-12-25)
 - Reference: `gmail:1a2a3b3e3ef22948`
-- Note: 2026-12-23: found its new deletion form and sent it. The site logged the request and an automatic email confirmed receipt. It says it handles these by hand and writes when done.
+- Note: 2026-12-25: they emailed that the personal data is deleted, that they hold nothing more, and that the details will not be used or shared. Asked whether this covered every email address in the first letter, since the form takes only one.
+- Earlier: 2026-12-23: found its new deletion form and sent it. The site logged the request and an automatic email confirmed receipt. It says it handles these by hand and writes when done.
 
 ## Steps
 
 1. **Open <https://cloudlead.co/delete-my-data>.** It asks for first name, last name and email address.
 2. **Use the email address most likely to be in a sales database.** It finds records by email, so send the form again for each other address.
-3. **Wait for the confirmation email.** A receipt comes within minutes; it says it handles deletions by hand and writes when finished.
+3. **Wait for the confirmation email.** A receipt comes within minutes; it says it handles deletions by hand and writes when finished. In one case that took two days.
 
 ## Gotchas
 
@@ -24,7 +25,7 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+An email titled "Your data has been deleted" says they hold nothing more. It does not say which email addresses were searched, so ask if you sent the form for only one.
 
 ## If they ignore you
 

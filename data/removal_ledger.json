@@ -1499,9 +1499,9 @@
     "via": "reply"
   },
   "cloudlead": {
-    "status": "acknowledged",
-    "changed": "2026-12-23",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-25",
+    "via": "reply"
   },
   "clustrmaps": {
     "status": "unreachable",
