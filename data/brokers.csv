@@ -1198,7 +1198,7 @@ truthviewer,Truthviewer,truthviewer.com,2,web_form,https://www.truthviewer.com/a
 tunnl,Tunnl,tunnldata.com,2,web_form,https://privacy.tunnldata.com/,notice@tunnldata.com,published,brokers/t/tunnl.md
 tymax_media,Tymax Media,datacomplianceportal.com,2,email,,,none,brokers/t/tymax_media.md
 ubermedia,Ubermedia,ubermedia.com,2,email,,privacy@ubermedia.com,filed,brokers/u/ubermedia.md
-ufind_name,Ufind Name,ufind.name,2,web_form,https://ufind.name/opt-out,support@ufind.name,none,brokers/u/ufind_name.md
+ufind_name,Ufind Name,ufind.name,2,web_form_captcha,https://ufind.name/opt-out,support@ufind.name,none,brokers/u/ufind_name.md
 unacast,Unacast,unacast.com,2,email,,privacy@unacast.com,filed,brokers/u/unacast.md
 unearth_campaigns,Unearth Campaigns,unearthcampaigns.com,2,email,,Privacy@UnearthCampaigns.com,none,brokers/u/unearth_campaigns.md
 unify_ai_business,Unify AI Business Corporation,unifygtm.com,2,email,,privacy@unifygtm.com,published,brokers/u/unify_ai_business.md

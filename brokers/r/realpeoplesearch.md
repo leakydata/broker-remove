@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-19)
-- Note: FAMILY CONFIRMED (Cloudflare NS pair coleman+paloma): cocofinder.com, fastpeoplesearch.io, findpeoplefast.net, realpeoplesearch.com, searchpeoplefree.net, truepeoplesearch.net, usphonelookup.com -- seven brokers, one Cloudflare account. All four that have replied sent a BYTE-IDENTICAL template within 25 minutes: 'To ensure we accurately locate your specific record and avoid inadvertently removing another individual's information, we need a few more details to cross-reference our database' followed by the same five bullets (Profile Page URL(s) / Full Name / Associated Address / Associated Phone Number / Associated Email Address). Replied to all four with the full identifier set, declining to make a profile-URL hunt the precondition, and asking them to name the shared operator and treat the request as covering all seven.
+- Current: `submitted` (updated 2026-12-24)
+- Note: 2026-12-24: its name search still fails, so there is no page to link to. Named in the request sent to CocoFinder support, which runs the same platform.
+- Earlier: FAMILY CONFIRMED (Cloudflare NS pair coleman+paloma): cocofinder.com, fastpeoplesearch.io, findpeoplefast.net, realpeoplesearch.com, searchpeoplefree.net, truepeoplesearch.net, usphonelookup.com -- seven brokers, one Cloudflare account. All four that have replied sent a BYTE-IDENTICAL template within 25 minutes: 'To ensure we accurately locate your specific record and avoid inadvertently removing another individual's information, we need a few more details to cross-reference our database' followed by the same five bullets (Profile Page URL(s) / Full Name / Associated Address / Associated Phone Number / Associated Email Address). Replied to all four with the full identifier set, declining to make a profile-URL hunt the precondition, and asking them to name the shared operator and treat the request as covering all seven.
 
 ## Steps
 

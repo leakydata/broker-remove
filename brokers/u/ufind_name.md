@@ -2,23 +2,24 @@
 
 - **Opt-out:** https://ufind.name/opt-out
 - **Email:** support@ufind.name — **unverified, may bounce**
-- **Method:** web_form — Web form.
+- **Method:** web_form_captcha — Web form with a CAPTCHA — see where it sits (page load vs submit).
 - **Domain:** ufind.name
 - **Priority: 2.**
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-08-20)
-- Note: Form staged 2026-08-20 08:05 UTC, blocked on CAPTCHA. Route: ufind.name/opt-out, which takes ONLY a page URL - no name, no email, no message field - plus a CAPTCHA. The page loads BOTH an hCaptcha and a reCAPTCHA widget (two textareas, h-captcha-response and g-recaptcha-response), which is unusual and may mean either will satisfy it or that one is vestigial. NO PUBLISHED EMAIL ANYWHERE on the site, so this form is the only route. THE SUBSTANTIVE FIND IS THE PAGE ITSELF: ufind.name/[PERSONAL]+[PERSONAL] is a name-aggregate carrying 331 records across many unrelated people of the same name, and it republishes HISTORICAL WHOIS REGISTRATION DATA - 30 domains with registrant name, contact address and phone as recorded before registrar redaction became standard. One of those entries carries a prior address from the profile. That is a data source not represented anywhere else in this project: pre-GDPR WHOIS snapshots are archived and resold by domain-intelligence firms, and a removal here does nothing about the upstream archives.
+- Current: `captcha_blocked` (updated 2026-12-24)
+- Note: 2026-12-24: searched the name page. One entry on it matches the subject. The opt-out form is filled in with the page address; the human check and Send are left for the person.
+- Earlier: Form staged 2026-08-20 08:05 UTC, blocked on CAPTCHA. Route: ufind.name/opt-out, which takes ONLY a page URL - no name, no email, no message field - plus a CAPTCHA. The page loads BOTH an hCaptcha and a reCAPTCHA widget (two textareas, h-captcha-response and g-recaptcha-response), which is unusual and may mean either will satisfy it or that one is vestigial. NO PUBLISHED EMAIL ANYWHERE on the site, so this form is the only route. THE SUBSTANTIVE FIND IS THE PAGE ITSELF: ufind.name/[PERSONAL]+[PERSONAL] is a name-aggregate carrying 331 records across many unrelated people of the same name, and it republishes HISTORICAL WHOIS REGISTRATION DATA - 30 domains with registrant name, contact address and phone as recorded before registrar redaction became standard. One of those entries carries a prior address from the profile. That is a data source not represented anywhere else in this project: pre-GDPR WHOIS snapshots are archived and resold by domain-intelligence firms, and a removal here does nothing about the upstream archives.
 
 ## Steps
 
-`https://ufind.name/opt-out` is the only route — **the site publishes no email
-address anywhere**.
+*Written for anyone, not just the person who filed the original request.*
 
-The form takes a **page URL and nothing else**: no name, no email, no message
-field, no way to identify individual records. Paste the aggregate page URL,
-solve the CAPTCHA, submit.
+1. **Search your first and last name** at https://ufind.name/. You get one long page for everyone with that name. Leave out the middle name, because that only shows Google results.
+2. **Look for yourself on it.** Use your browser's find command for your past streets, phone numbers and email addresses. Read to the very end: the last section lists domain names, with the owner's email address and home address as they stood years ago.
+3. **Copy the page address** and open https://ufind.name/opt-out.
+4. **Paste the address, tick "I am human" and press Send URL.** The form asks for nothing else.
 
 ## Gotchas
 
@@ -26,7 +27,7 @@ solve the CAPTCHA, submit.
   textareas, `h-captcha-response` and `g-recaptcha-response`. Unusual; either
   one may satisfy it or one may be vestigial. Hand off regardless.
 - **The page is a name-aggregate, not a profile.** `/{First}+{Last}` returns
-  every record the site holds for that name — in this case 331 records across
+  every record the site holds for that name, which can be hundreds of records across
   many unrelated people. Because the opt-out form operates on a URL, removal is
   necessarily at page granularity. That is the site's own design, not a choice
   the requester makes, but it is worth telling the human before they submit:
@@ -36,17 +37,14 @@ solve the CAPTCHA, submit.
   carries CV and social-profile entries, vehicle and real-estate records, and —
   the find worth the whole exercise — a block of **historical WHOIS
   registrations** with registrant addresses and phone numbers (§67).
-- **Do not confuse an aggregate hit with a match.** Most of the 331 records
+- **Do not confuse an aggregate hit with a match.** Most of the records
   belong to other people with the same name. Establish which are actually the
   subject's by matching against known prior addresses before claiming any of
   them; see §60 on not asserting more than the evidence supports.
 
 ## Verification
 
-Re-fetch `https://ufind.name/{First}+{Last}` cold and check whether the specific
-records identified as the subject's are gone — matching on the prior addresses
-that identified them, not on the name, since the name will still return other
-people.
+Open the same page again after a week or two. The form works on the whole page, so the page may be gone altogether. If it is still there, look for the entries that were yours.
 
 ## If they ignore you
 

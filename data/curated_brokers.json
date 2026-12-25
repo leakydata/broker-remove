@@ -24844,7 +24844,7 @@
       "name": "Ufind Name",
       "domain": "ufind.name",
       "priority": 2,
-      "method": "web_form",
+      "method": "web_form_captcha",
       "optout_url": "https://ufind.name/opt-out",
       "needs_email_confirm": null,
       "source": "optery_scrape",
