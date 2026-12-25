@@ -48,7 +48,7 @@ private directory and put `data/profile.json` there instead.
 | Pick what to do next | `scripts/tracker.py next 10`, `scripts/queue_batch.py` |
 | Draft a request | `scripts/make_optout_email.py <id>` (writes to `outbox/`, sends nothing) |
 | A broker pushed back | search `brokers/_DEFLECTIONS.md` |
-| A broker never answered | Check Gmail's Promotions tab (`category:promotions`) and have the user check their spam folder (Gmail empties it after 30 days), then check the address: `scripts/verify_emails.py --ids <id>`. If the privacy policy names a different one, write there. Otherwise follow up in the same thread |
+| A broker never answered | Check Gmail's Promotions tab (`category:promotions`) and have the user check their spam folder (Gmail empties it after 30 days). Search `from:<their domain>`: if the Gmail tool reports `omittedContent`, a message is there that only the user can open. Then check the address: `scripts/verify_emails.py --ids <id>`. If the privacy policy names a different one, write there. Otherwise follow up in the same thread |
 | Several people-search sites say "you have been blocked" | It is your internet connection, not the broker. Do not work around it: have the user open the page on a phone using mobile data |
 | A broker is marked `unreachable` or `failed` | `scripts/recheck_unreachable.py` every month or two; sites get rebuilt and publish new addresses |
 | Tailor a letter by broker type | search `brokers/_CATEGORY_VARIANTS.md` |

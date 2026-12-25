@@ -42311,3 +42311,19 @@ listing it was about.
 **When a directory can be browsed more than one way:** a clean result in one list proves
 nothing about the others. Use every one, and finish with the list of names. Treat a missing
 page as unchecked. Look for repeats, because removing one copy leaves the rest.
+
+## 660. The reply that the mail tool counted but would not show
+
+LiftEngine seemed to have ignored two emails. A later search for its domain returned the
+expected messages and one extra line: `omittedContent`, count 1, reason
+`SUSPICIOUS_SENDER`. Gmail had received something from them in November, just after the
+follow-up, and kept it out of the results. Earlier searches had been read as "no reply".
+
+The same search across the mail domains of about 280 other brokers that had not answered
+reported nothing hidden, so this is rare. It is also not proof: Gmail can filter a message
+without counting it.
+
+**Before you write that a broker never answered:** search `from:<their domain>` and read the
+whole result, including any count of omitted messages. An agent cannot open those messages.
+Have the user run the same search in Gmail, and in the spam folder. Narrow the dates with
+`after:` and `before:` so they know where to look.

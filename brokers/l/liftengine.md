@@ -26,8 +26,10 @@
 
 - The declaration is made under penalty of perjury, so the person the data is about has to tick it.
 - The security check expires if the page sits open. Reload if Submit fails.
-- Use the form, not only email. Two emails to the filed address went unanswered for
-  almost four months; the form was answered within days.
+- Use the form. It was answered within days, while two earlier emails to the filed address
+  seemed to get no answer.
+- Search your mail for `from:liftengine.com`. Gmail marked one message from November as
+  suspicious, so a mail tool did not show it, and its contents are still unread.
 - Deletion does not reach copies already sold to clients. Those companies need their own requests.
 
 ## Verification
