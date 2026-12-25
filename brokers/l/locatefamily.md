@@ -8,9 +8,10 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
+- Current: `captcha_blocked` (updated 2026-12-25)
 - Reference: `gmail:1a04033bb700af98`
-- Note: 2026-12-24: found five listings in the site's surname pages and sent all five IDs in the existing thread, asking for removal. Each listing's own removal form is filled in and waiting for the robot box.
+- Note: 2026-12-25: they answered the emailed listing IDs with an automated message: requests must go through the removal form. The email route is closed. Each listing's form is filled in and waiting for the robot box.
+- Earlier: 2026-12-24: found five listings in the site's surname pages and sent all five IDs in the existing thread, asking for removal. Each listing's own removal form is filled in and waiting for the robot box.
 - Earlier: 2026-12-24: found the listing through the site's phone index and sent its ID in the existing thread, asking for removal. The listing's own removal form is filled in and waiting for the robot box.
 - Earlier: REVERTED 2026-09-11 to manual_required, COMPLETING A CORRECTION I SAID WAS FINISHED AND WAS NOT. An adoption on 2026-08-28 overwrote a deliberate downgrade and set this row to submitted, where it has read ever since as though a request went in. It did not -- the company refused the email route, which is why the downgrade was made. _SILENT_FAILURES 434 recorded this for seventeen rows and claimed all seventeen were corrected; only seven were, and this is one of the ten that was left reading 'submitted' for another hour. A handoff item is open under this same id [decision]. THE EVIDENCE THE ADOPTION ERASED, from 2026-08-26: 2026-08-26: identity-validation step, ref 526154, and their template's name merge-field came through EMPTY - four occurrences of 'information pertaining to ""'. So the message asks the recipient to prove they are nobody. Replied as a fault report rather than a complaint, and asked the question that follows from it: which listing is this, and what address is displayed on it. That matters practically - they require the
 
@@ -28,15 +29,10 @@
 ## Gotchas
 
 - **The three kinds of list do not agree.** The site also has lists by phone number ("By Telephone") and by ZIP code ("Street Lists"). In one test the surname pages showed five listings, the phone lists one and the ZIP lists none. Only the surname pages are safe to rely on.
-- **A letter without the listing goes nowhere.** Their reply to one left the name blank and asked for proof of an address it did not state. Quote each listing's ID, which is in the link behind the icon.
+- **Email does not work, even with the listing IDs.** Naming every listing by ID in the existing thread brought an automated reply about 14 hours later that only pointed back to the removal form. Go straight to the form.
+- **Some ZIP codes have no list,** so an address search can look clean while you are still listed.
 - **The search box is a Google search of the site** and misses most listings.
 - **Load pages slowly.** The site answers "too many requests" (429) after about 25 quick page loads.
-
-- **A letter without the listing goes nowhere.** Their reply to one left the name blank and asked for proof of an address it did not state. Find the listing first and quote its ID, which is in the link behind the icon.
-- **Some ZIP codes have no list,** so an address search can look clean while you are still listed. The phone lists show those people too.
-- **The search box is a Google search of the site** and misses most listings.
-- **Load pages slowly.** The site answers "too many requests" (429) after about 25 quick page loads.
-
 - **Wants proof-of-address, not proof-of-identity**, and is explicit that a driver's licence or similar would be inappropriate here — one of the more proportionate verification asks in the registry. Still requires the subject personally, since no assistant can produce a photo of their own mail.
 
 ## Verification
