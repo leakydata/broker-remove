@@ -6116,9 +6116,9 @@
     "via": "reply"
   },
   "publicinfoservices_family": {
-    "status": "submitted",
-    "changed": "2026-08-20",
-    "via": null
+    "status": "covered_by_sibling",
+    "changed": "2026-12-25",
+    "via": "email"
   },
   "publicnsa_llc_dba_bigdbm": {
     "status": "suppressed",

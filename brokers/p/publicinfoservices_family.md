@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-08-20)
-- Note: Adopted from a committed playbook: brokers/p/publicinfoservices_family.md exists in git but this tracker had nothing, so another agent acted and did not publish a ledger entry. Status is a floor, not a finding — read the playbook and the broker's own reply before relying on it.
+- Current: `covered_by_sibling` (updated 2026-12-25)
+- Note: 2026-12-25: closed as a combined entry. Its four sites are settled separately: Public Information Services and Quick Public Records confirmed removal, Public Record Reports suppressed the data, and a search of Public Data Check found nothing.
+- Earlier: Adopted from a committed playbook: brokers/p/publicinfoservices_family.md exists in git but this tracker had nothing, so another agent acted and did not publish a ledger entry. Status is a floor, not a finding — read the playbook and the broker's own reply before relying on it.
 
 ## Steps
 
@@ -62,9 +63,18 @@ answer, and the removal does not depend on it (`_DEFLECTIONS.md` §40).
 
 ## Verification
 
-A CSAT survey is not a confirmation. Leave all three `submitted`, record the
-ticket numbers, and let either the reply or the next verification sweep decide.
-Re-run a name search on each of the three sites directly rather than trusting a
+A CSAT survey is not a confirmation. Leave each site `submitted` until it
+answers, and record the ticket numbers.
+
+**Asking them to reopen the ticket works.** In December 2026 a short reply in the
+old acknowledgement thread, giving the closed ticket number and asking whether a
+record was found and removed, got a real answer from Public Information Services
+and Public Record Reports within about a day. A new survey followed a day after
+each answer; that one needs no reply.
+
+Track each site under its own entry: `public_information_services`,
+`public_record_reports`, `public_data_check` and `quick_public_records`.
+Re-run a name search on each of the four sites directly rather than trusting a
 search-engine result.
 
 
