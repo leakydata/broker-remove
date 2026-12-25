@@ -15674,6 +15674,18 @@
       "listing_basis": "third_party_directory"
     },
     {
+      "id": "mycentraljersey_com",
+      "name": "USA TODAY Co. (formerly Gannett; MyCentralJersey, USA TODAY and local newspapers)",
+      "domain": "mycentraljersey.com",
+      "priority": 2,
+      "method": "web_form_captcha",
+      "optout_url": "https://privacyportal.onetrust.com/webform/5b4b73e5-9c9c-4c5c-82c1-9389c9e42f1c/d84d4d00-13f5-4c09-8eb4-f06a70660967",
+      "needs_email_confirm": null,
+      "source": "optery",
+      "optery_slug": "mycentraljersey-com",
+      "notes": "One form covers USA TODAY and all of the company's local newspaper sites. Its privacy policy says it may sell the data it collects, combined with data from others, and that anyone may ask for deletion wherever they live. The form ends with a picture code, and a code is sent by text message. Requests sent by bots are not honored, so press Submit yourself. Newspaper articles are not removed."
+    },
+    {
       "id": "mylife",
       "name": "MyLife",
       "domain": "mylife.com",

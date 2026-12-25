@@ -4851,6 +4851,11 @@
     "changed": "2026-08-19",
     "via": "reply"
   },
+  "mycentraljersey_com": {
+    "status": "captcha_blocked",
+    "changed": "2026-12-25",
+    "via": "web"
+  },
   "mylife": {
     "status": "confirmed",
     "changed": "2026-08-25",
