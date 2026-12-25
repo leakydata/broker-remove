@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to [named individual]@communityimpact.com (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `submitted` (updated 2026-12-23)
+- Note: 2026-12-23: the web form failed, so the request went to privacy@communityimpact.com. No reply yet for this company. Its publishing affiliate, JG Media, answered its own request on 2026-12-25 and said it holds no data.
+- Earlier: Sent statutory deletion/opt-out letter to [named individual]@communityimpact.com (state-registry-verified contact), 2026-12-18. No reply yet.
 
 ## Steps
 
@@ -21,7 +22,7 @@
 
 - The form at https://ciprinting.com/privacy-request/ returned "Something went wrong" on 2026-12-23 and named the privacy address instead.
 - The form is written for Texas residents. Say plainly where you live and ask whether they will act anyway.
-- JG Media (communityimpact.com) is the same business. One request can name both.
+- JG Media (communityimpact.com) is the same business. One request can name both. The answer from JG Media covered only JG Media's own request, so do not count it for the printing company.
 
 ## Verification
 

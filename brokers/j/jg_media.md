@@ -27,4 +27,4 @@ Local-news publisher (Community Impact). Letter scoped the request to subscriber
 
 ## Verification
 
-Reply came to the exact address the letter was sent to, named the request date and cited a ticket reference — enough to treat as the broker's considered answer rather than an auto-reply. No further action unless a listing surfaces later.
+The letter went to dev@communityimpact.com and the answer came from privacy@communityimpact.com. It named the request date and cited a ticket reference — enough to treat as the broker's considered answer rather than an auto-reply. No further action unless a listing surfaces later.
