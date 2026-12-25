@@ -60,6 +60,7 @@ anywho,AnyWho,anywho.com,3,web_form,https://www.anywho.com/optout,,none,brokers/
 arounddeal,AroundDeal,arounddeal.com,3,web_form,https://www.arounddeal.com/remove-profile,support@arounddeal.com,published,brokers/a/arounddeal.md
 backgroundcheck_run,BackgroundCheck.run,backgroundcheck.run,3,web_form,https://backgroundcheck.run/optout,,none,brokers/b/backgroundcheck_run.md
 bombora,Bombora,bombora.com,3,web_form,https://bombora.com/privacy-philosophy/,legal@bombora.com,filed,brokers/b/bombora.md
+bonnier,Bonnier LLC,bonniercorp.com,3,email,https://www.bonniercorp.com/privacy-policy/,privacy@bonniercorp.com,published,brokers/b/bonnier.md
 checkpeople,CheckPeople,checkpeople.com,3,web_form,https://checkpeople.com/opt-out,compliance@checkpeople.com,filed,brokers/c/checkpeople.md
 cocofinder,CocoFinder,cocofinder.com,3,email,https://cocofinder.com/remove-my-info,support@cocofinder.com,none,brokers/c/cocofinder.md
 coresignal,Coresignal,coresignal.com,3,web_form,https://coresignal.com/privacy-rights/,sales@coresignal.com,published,brokers/c/coresignal.md
@@ -333,6 +334,7 @@ compact_information_systems,Compact Information Systems,compactlists.com,2,email
 compile,Compile,compile.com,2,email,,privacy@mckesson.com,published,brokers/c/compile.md
 complementics,Complementics,complementics.com,2,email,,privacy@complementics.com,published,brokers/c/complementics.md
 complete_mailing_lists,Complete Mailing Lists LLC,completemailinglists.com,2,email,,ewoolf@completemailinglists.com,filed,brokers/c/complete_mailing_lists.md
+conde_nast,"Condé Nast (WIRED, The New Yorker, Vogue, GQ, Vanity Fair, Bon Appétit, Ars Technica)",condenast.com,2,email,https://privacy.condenastdigital.com/,privacy_administration@condenast.com,published,brokers/c/conde_nast.md
 confidentialphonelookup,Confidentialphonelookup,gmail.com,2,email,,confidentialphonelookup@gmail.com,delivered,brokers/c/confidentialphonelookup.md
 connatix_native_exchange,Connatix Native Exchange Inc.,jwx.com,2,email,,privacy@connatix.com,filed,brokers/c/connatix_native_exchange.md
 connect_computer,Connect Computer LLC,calltruth.com,2,email,,,none,brokers/c/connect_computer.md
@@ -1193,6 +1195,7 @@ true_opulence,True Opulence Corporation,trueopulence.com,2,email,,info@trueopule
 truedata,TrueData,truedata.co,2,email,,privacy@truedata.co,filed,brokers/t/truedata.md
 truepeoplesearch_net,Truepeoplesearch Net,truepeoplesearch.net,2,web_form,https://truepeoplesearch.net/remove-my-info,support@truepeoplesearch.net,published,brokers/t/truepeoplesearch_net.md
 trust_will,Trust & Will,trustandwill.com,2,email,,optout@trustandwill.com,published,brokers/t/trust_will.md
+trusted_media_brands,"Trusted Media Brands (Reader's Digest, Taste of Home, Family Handyman)",trustedmediabrands.com,2,email,https://privacy.trustedmediabrands.com/privacy-request-form/,customercare@rd.com,published,brokers/t/trusted_media_brands.md
 trustoria,Trustoria,trustoria.com,2,unknown,,,none,brokers/t/trustoria.md
 truth_now,Truth Now LLC,checksecrets.com,2,email,,support@checksecrets.com,filed,brokers/t/truth_now.md
 truthed,"Truthed, Inc",truthed.com,2,web_form_captcha,https://truthed.com/optout,anita@truthed.com,filed,brokers/t/truthed.md

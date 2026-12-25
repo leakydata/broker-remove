@@ -1039,6 +1039,11 @@
     "via": "reply",
     "supplemented": true
   },
+  "bonnier": {
+    "status": "submitted",
+    "changed": "2026-12-25",
+    "via": "email"
+  },
   "bookyourdata": {
     "status": "not_found",
     "changed": "2026-08-27",
@@ -1105,9 +1110,9 @@
     "via": "email"
   },
   "builtwith": {
-    "status": "submitted",
-    "changed": "2026-12-24",
-    "via": "email"
+    "status": "suppressed",
+    "changed": "2026-12-25",
+    "via": "reply"
   },
   "bulldog_media": {
     "status": "acknowledged",
@@ -1618,6 +1623,11 @@
   "comscore": {
     "status": "not_found",
     "changed": "2026-10-15",
+    "via": "email"
+  },
+  "conde_nast": {
+    "status": "submitted",
+    "changed": "2026-12-25",
     "via": "email"
   },
   "confidentialphonelookup": {
@@ -7727,6 +7737,11 @@
   "trust_will": {
     "status": "submitted",
     "changed": "2026-11-16",
+    "via": "email"
+  },
+  "trusted_media_brands": {
+    "status": "submitted",
+    "changed": "2026-12-25",
     "via": "email"
   },
   "trustoria": {

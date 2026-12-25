@@ -8,35 +8,27 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: corrected a sentence in the August letter that their "nothing held" answer partly relied on. Asked them to search contact and registrant fields by name, email and phone.
-- Earlier: 2026-08-25: resolved over three exchanges. First reply: 'We do not hold data about social accounts like gmail etc..' I pushed back that I was not asking about social accounts. Second reply: 'I would need information about the domains you own to remove them if that helps.' That is the answer - BuiltWith's index is keyed to DOMAINS, not to people. A person only appears in it if they own or are listed on a domain's records. I own no domains, so there is nothing keyed to me. Recorded as not_found rather than confirmed because nothing was deleted; the correct finding is that the record class does not exist for me. Generalises: for any domain-keyed broker, the right question is 'what is your key?' not 'do you have me?'.
+- Current: `suppressed` (updated 2026-12-24)
+- Note: 2026-12-24: they answered that the details have been suppressed and cannot be added again. They did not say whether anything had been held.
+- Earlier: 2026-12-24: asked them to search the contact and registrant fields by name, email and phone, without sending a list of websites.
+- Earlier: 2026-08-25: they said they look records up by website address, and that without a website there is no record keyed to a person.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the opt-out page:** https://builtwith.com/privacy
-2. **Search for yourself first if the page asks you to.** Match on more than the name: use age, current city, and at least one previous address. A common name will return other people, and removing their listing instead of yours helps nobody.
-3. **Submit the form**, then watch for a confirmation email. Many brokers treat the request as void until a link in it is clicked.
-4. **Or email `support@builtwith.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
-5. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
-6. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
+1. **Email support@builtwith.com** and ask for your details to be deleted and suppressed.
+2. **Ask them to search the contact and registrant fields** by your name, email address and phone number, and to match on more than the name.
+3. **Decide whether to name a website.** They look records up by website address and will ask for one. Naming one ties it to you, so you can decline and still ask for suppression.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Their first answer may be that they do not hold data about Gmail and similar accounts. That covers webmail addresses only, not contact details shown on a website.
+- Their final answer was that the details "have been suppressed, they cannot be added or removed from our system". That is a block, not proof that anything was found or deleted.
 
 ## Verification
 
-They answer by email within days. Ask whether their contact and registrant fields can be
-searched by name, email or phone, because they normally look records up by website.
+They answer by email within days. Look for the word "suppressed" in the reply.
 
 ## If they ignore you
 

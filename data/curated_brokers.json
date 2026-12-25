@@ -3277,6 +3277,20 @@
       "listing_basis": "state_register"
     },
     {
+      "id": "bonnier",
+      "name": "Bonnier LLC",
+      "domain": "bonniercorp.com",
+      "priority": 3,
+      "method": "email",
+      "optout_url": "https://www.bonniercorp.com/privacy-policy/",
+      "needs_email_confirm": null,
+      "source": "manual",
+      "email_to": "privacy@bonniercorp.com",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
+      "notes": "Its privacy policy says it may sell, trade or rent email and postal address lists. Its request forms are for California and EU residents, so everyone else has to write."
+    },
+    {
       "id": "bookyourdata",
       "name": "Bookyourdata",
       "domain": "bookyourdata.com",
@@ -5131,6 +5145,20 @@
       "category": "adtech",
       "category_source": "site_classifier 2026-08-30",
       "listing_basis": "third_party_directory"
+    },
+    {
+      "id": "conde_nast",
+      "name": "Condé Nast (WIRED, The New Yorker, Vogue, GQ, Vanity Fair, Bon Appétit, Ars Technica)",
+      "domain": "condenast.com",
+      "priority": 2,
+      "method": "email",
+      "optout_url": "https://privacy.condenastdigital.com/",
+      "needs_email_confirm": null,
+      "source": "manual",
+      "email_to": "privacy_administration@condenast.com",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
+      "notes": "Its privacy policy describes list rental, data co-ops and buying from data brokers. The online form offers only some states. Anyone else can write to the privacy coordinator or call +1 877-241-4999."
     },
     {
       "id": "confidentialphonelookup",
@@ -24715,6 +24743,20 @@
       ],
       "legal_name": "Huge Legal Technology Company, Inc",
       "listing_basis": "state_register"
+    },
+    {
+      "id": "trusted_media_brands",
+      "name": "Trusted Media Brands (Reader's Digest, Taste of Home, Family Handyman)",
+      "domain": "trustedmediabrands.com",
+      "priority": 2,
+      "method": "email",
+      "optout_url": "https://privacy.trustedmediabrands.com/privacy-request-form/",
+      "needs_email_confirm": null,
+      "source": "manual",
+      "email_to": "customercare@rd.com",
+      "email_verified": true,
+      "email_verified_by": "privacy_policy",
+      "notes": "Its privacy policy says it sells promotion lists to outside companies for postal mail and telemarketing. Opt out by email or by calling 877-342-4775. The online form works only in some states."
     },
     {
       "id": "trustoria",
