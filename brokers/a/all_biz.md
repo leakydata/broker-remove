@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-24)
-- Note: 2026-12-24: CORRECTED: a listing exists, filed surname first, which the search of 2026-12-23 missed. Sent its exact address by email. The removal tool is filled in; the declaration box is left for the person.
+- Current: `confirmed` (updated 2026-12-24)
+- Note: 2026-12-24: the listing is gone from its own address and from a surname-first search, about 15 hours after an email giving its exact address. No reply and no confirmation link came.
+- Earlier: 2026-12-24: CORRECTED: a listing exists, filed surname first, which the search of 2026-12-23 missed. Sent its exact address by email. The removal tool is filled in; the declaration box is left for the person.
 - Earlier: 2026-12-23: searched the site by name in current and former towns and across the whole country, reading every result page. No listing matched. Neither email was answered.
 
 ## Steps
@@ -31,7 +32,8 @@
 - "Do Not Sell My Personal Information" and "How do I opt-out?" both lead to the same listing removal tool. There is no form for a person with no listing.
 - A location the site does not recognise is ignored: it then shows matches from the whole country, and the distances shown are meaningless. That is a useful way to read every match.
 - A town name can resolve to the same name in another state. Check the heading above the results.
-- The published webmaster addresses did not answer letters or follow-ups.
+- **An email with the exact listing address seems to be enough.** The webmaster addresses never answer. General letters changed nothing, but after one to webmaster@allbiz.com with the listing's address in it, the AllBiz listing was gone within a day. The removal tool had been started too, but its confirmation email never came, so the letter is the likelier cause.
+- A missing page says "delisted permanently" even if there never was a listing at that address. Search by name as well before you count it as removed.
 
 ## Verification
 

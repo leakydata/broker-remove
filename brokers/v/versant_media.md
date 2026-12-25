@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-23: opt-out (67BLFM377F) and deletion both sent and verified. One deletion for all brands is split into separate requests per brand group; Golf Channel was reported processed 17 seconds after verification, the rest are open.
+- Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-24: the deletion for Fandango was reported processed, one day after verification. Golf Channel was done on 12-23. The other brand groups are still open.
+- Earlier: 2026-12-23: opt-out (67BLFM377F) and deletion both sent and verified. One deletion for all brands is split into separate requests per brand group; Golf Channel was reported processed 17 seconds after verification, the rest are open.
 - Earlier: 2026-12-23: the opt-out form and the separate deletion form are both filled in and waiting on a robot box.
 
 ## Steps

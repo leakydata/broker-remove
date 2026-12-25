@@ -28,7 +28,8 @@
 - "Do Not Sell My Personal Information" and "How do I opt-out?" both lead to the same listing removal tool. There is no form for a person with no listing.
 - A location the site does not recognise is ignored: it then shows matches from the whole country, and the distances shown are meaningless. That is a useful way to read every match.
 - A town name can resolve to the same name in another state. Check the heading above the results.
-- The published webmaster addresses did not answer letters or follow-ups.
+- **An email with the exact listing address seems to be enough.** The webmaster addresses never answer. General letters changed nothing, but after one to webmaster@allbiz.com with the listing's address in it, the AllBiz listing was gone within a day. The removal tool had been started too, but its confirmation email never came, so the letter is the likelier cause.
+- A missing page says "delisted permanently" even if there never was a listing at that address. Search by name as well before you count it as removed.
 
 ## Verification
 

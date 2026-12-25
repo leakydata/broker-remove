@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `manual_required` (updated 2026-12-24)
-- Note: 2026-12-24: a listing was found under the full name. Sent its exact address by email. The removal tool is filled in; the declaration box is left for the person.
+- Current: `confirmed` (updated 2026-12-24)
+- Note: 2026-12-24: the listing is gone from its own address and from the name search, about 15 hours after an email giving its exact address. No reply and no confirmation link came.
+- Earlier: 2026-12-24: a listing was found under the full name. Sent its exact address by email. The removal tool is filled in; the declaration box is left for the person.
 - Earlier: Statutory deletion + opt-out emailed from [EMAIL]. Full identifier set: 8 emails, 10 prior addresses, 9 phones, DOB, aliases. Asks them to search hashed email forms and prior identifiers, and pre-empts the residency deflection. Asked how many records matched and whether suppression applies to future feeds.
 
 ## Steps
@@ -26,7 +27,8 @@
 ## Gotchas
 
 - The "Remove" link on the listing itself asks you to sign in. The removal tool does not.
-- Letters to the webmaster address were not answered. Send the exact listing address if you write.
+- **An email with the exact listing address seems to be enough.** Two general letters got no answer. A third, to webmaster@allpeople.com with the listing's address in it, also got no answer, but the listing was gone within a day. The removal tool had been started too, but its confirmation email never came, so the letter is the likelier cause.
+- A missing page says "delisted permanently" even if there never was a listing at that address. Search by name as well before you count it as removed.
 - **Search surname first.** These sites file a sole trader or a professional licence under the person's own name, written "Surname, First Middle". A search for "First Surname" can miss it.
 - A person listed on AllPeople usually has a page on AllBiz too. The AllPeople page links to it under "AllBiz Business Profile".
 

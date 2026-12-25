@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `captcha_blocked` (updated 2026-12-24)
-- Note: 2026-12-24: searched the name page. One entry on it matches the subject. The opt-out form is filled in with the page address; the human check and Send are left for the person.
+- Current: `email_pending` (updated 2026-12-24)
+- Note: 2026-12-24: the opt-out form was sent and a verification code arrived by email. The page is still up. Whether the code was entered is not known.
+- Earlier: 2026-12-24: searched the name page. One entry on it matches the subject. The opt-out form is filled in with the page address; the human check and Send are left for the person.
 - Earlier: Form staged 2026-08-20 08:05 UTC, blocked on CAPTCHA. Route: ufind.name/opt-out, which takes ONLY a page URL - no name, no email, no message field - plus a CAPTCHA. The page loads BOTH an hCaptcha and a reCAPTCHA widget (two textareas, h-captcha-response and g-recaptcha-response), which is unusual and may mean either will satisfy it or that one is vestigial. NO PUBLISHED EMAIL ANYWHERE on the site, so this form is the only route. THE SUBSTANTIVE FIND IS THE PAGE ITSELF: ufind.name/[PERSONAL]+[PERSONAL] is a name-aggregate carrying 331 records across many unrelated people of the same name, and it republishes HISTORICAL WHOIS REGISTRATION DATA - 30 domains with registrant name, contact address and phone as recorded before registrar redaction became standard. That is a data source not represented anywhere else in this project: pre-GDPR WHOIS snapshots are archived and resold by domain-intelligence firms, and a removal here does nothing about the upstream archives.
 
 ## Steps
@@ -19,7 +20,8 @@
 1. **Search your first and last name** at https://ufind.name/. You get one long page for everyone with that name. Leave out the middle name, because that only shows Google results.
 2. **Look for yourself on it.** Use your browser's find command for your past streets, phone numbers and email addresses. Read to the very end: the last section lists domain names, with the owner's email address and home address as they stood years ago.
 3. **Copy the page address** and open https://ufind.name/opt-out.
-4. **Paste the address, tick "I am human" and press Send URL.** The form asks for nothing else.
+4. **Paste the address, tick "I am human" and press Send URL.** This page has no email box, but a code was emailed after sending it, so expect a second step that asks for your email address. Keep the tab open.
+5. **Watch for an email from support@ufind.name** titled "Verification code". It holds a 32-character code and no link, so it most likely has to be typed into the page you sent the form from.
 
 ## Gotchas
 
