@@ -4139,6 +4139,11 @@
     "changed": "2026-09-02",
     "via": "email"
   },
+  "lee_enterprises": {
+    "status": "submitted",
+    "changed": "2026-12-25",
+    "via": "email"
+  },
   "leidos_digital_solutions": {
     "status": "not_found",
     "changed": "2026-12-23",
@@ -7003,6 +7008,11 @@
   "smartmove": {
     "status": "not_found",
     "changed": "2026-12-22",
+    "via": "email"
+  },
+  "smithsonian": {
+    "status": "submitted",
+    "changed": "2026-12-25",
     "via": "email"
   },
   "snoopstation": {

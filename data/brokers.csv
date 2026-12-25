@@ -89,6 +89,7 @@ peoplesearchnow,PeopleSearchNow,peoplesearchnow.com,3,web_form,https://privacy.p
 publicrecordsnow,PublicRecordsNow,publicrecordsnow.com,3,web_form,https://privacy.peoplefinders.com/optout,,none,brokers/p/publicrecordsnow.md
 quantcast,Quantcast,quantcast.com,3,web_form,https://www.quantcast.com/privacy-choices/,dpo@quantcast.com,published,brokers/q/quantcast.md
 rehold,ReHold,rehold.com,3,unknown,,,none,brokers/r/rehold.md
+smithsonian,"Smithsonian (magazine, store, Journeys and membership mailing lists)",smithsonianmag.com,3,email,https://www.smithsonianmag.com/privacy/,SmithsonianPrivacyOffice@si.edu,published,brokers/s/smithsonian.md
 snov_io,Snov.io,snov.io,3,web_form,https://snov.io/do-not-sell-my-personal-information,v.budkevych@snov.io,filed,brokers/s/snov_io.md
 spydialer,SpyDialer,spydialer.com,3,web_form,https://privacy.spydialer.com/optout,info@spydialer.com,filed,brokers/s/spydialer.md
 teads,Teads,privacy-policy.teads.com,3,web_form,https://privacy-policy.teads.com,dpo@teads.com,filed,brokers/t/teads.md
@@ -688,6 +689,7 @@ leadsmarket_com,Leadsmarket Com,leadsmarket.com,2,email,,compliance@leadsmarket.
 leadspace,Leadspace,leadspace.com,2,email,,compliance_privacy@leadspace.com,published,brokers/l/leadspace.md
 leadzod,Leadzod,leadzod.com,2,web_form,https://www.leadzod.com/your-privacy-choices,Privacy@leadzod.com,published,brokers/l/leadzod.md
 learnmore,"LearnMore, LLC",learnmore.com,2,email,,compliance@learnmore.com,filed,brokers/l/learnmore.md
+lee_enterprises,Lee Enterprises (local newspapers in many states),lee.net,2,email,https://www.lee.net/privacy/,privacy@lee.net,published,brokers/l/lee_enterprises.md
 leidos_digital_solutions,"Leidos Digital Solutions, Inc.",intranetquorum.com,2,email,,iqdatarequest@leidos.com,filed,brokers/l/leidos_digital_solutions.md
 lemlist,lemlist,lemlist.com,2,email,,privacy@lempire.co,filed,brokers/l/lemlist.md
 lender_feed_lc,Lender Feed LC,ww3.monitorbase.com,2,email,,ccpa@monitorbase.com,filed,brokers/l/lender_feed_lc.md
