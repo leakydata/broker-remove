@@ -1,6 +1,6 @@
 # Background Alert Inc
 
-- **Email:** info@BackgroundAlert.com (verified)
+- **Email:** info@BackgroundAlert.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** backgroundalert.com
 - **Priority: 1.**

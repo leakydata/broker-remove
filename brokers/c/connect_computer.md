@@ -1,6 +1,6 @@
 # Connect Computer LLC
 
-- **Email:** support@calltruth.com (verified)
+- **Email:** support@calltruth.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** calltruth.com
 - **Priority: 2.**

@@ -1,6 +1,6 @@
 # Ncprofiles Com
 
-- **Email:** info@ncprofiles.com (verified)
+- **Email:** info@ncprofiles.com — **bounced, do not use**
 - **Method:** unknown — Route not yet established.
 - **Domain:** ncprofiles.com
 - **Priority: 1.**

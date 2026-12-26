@@ -1,6 +1,6 @@
 # Nymblr, Inc.
 
-- **Email:** privacy@nymblr.com (verified)
+- **Email:** privacy@nymblr.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** nymblr.com
 - **Priority: 2.**

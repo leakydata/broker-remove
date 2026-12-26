@@ -1,7 +1,7 @@
 # OurStates
 
 - **Opt-out:** https://ourstates.org
-- **Email:** privacy@ourstates.org (verified)
+- **Email:** privacy@ourstates.org — **bounced, do not use**
 - **Method:** unknown — Route not yet established.
 - **Domain:** ourstates.org
 - **Priority: 2.**

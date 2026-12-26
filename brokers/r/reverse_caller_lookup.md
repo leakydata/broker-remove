@@ -1,6 +1,6 @@
 # Reverse Caller Lookup
 
-- **Email:** support@reversecallerlookup.com (verified)
+- **Email:** support@reversecallerlookup.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Priority: 1.**
 

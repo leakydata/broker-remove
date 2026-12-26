@@ -1,6 +1,6 @@
 # Brightswipe
 
-- **Email:** admin@brightswipe.com (verified)
+- **Email:** admin@brightswipe.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** brightswipe.com
 - **Priority: 2.**

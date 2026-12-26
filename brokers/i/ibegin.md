@@ -1,6 +1,6 @@
 # Ibegin
 
-- **Email:** support@iBeginMarketing.com (verified)
+- **Email:** support@iBeginMarketing.com — **bounced, do not use**
 - **Method:** unknown — Route not yet established.
 - **Priority: 1.**
 

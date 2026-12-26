@@ -1,7 +1,7 @@
 # Native American Netroots
 
 - **Opt-out:** https://americaexplained.org/opt-out/
-- **Email:** support@nativeamericannetroots.net (verified)
+- **Email:** support@nativeamericannetroots.net — **bounced, do not use**
 - **Method:** web_form — Web form.
 - **Domain:** nativeamericannetroots.net
 - **Priority: 1.**

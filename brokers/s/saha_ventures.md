@@ -1,6 +1,6 @@
 # Saha Ventures LLC
 
-- **Email:** ops@findtrueowner.com (verified)
+- **Email:** ops@findtrueowner.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** findtrueowner.com
 - **Priority: 2.**

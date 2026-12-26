@@ -1,6 +1,6 @@
 # Phoneowner Inc
 
-- **Email:** contact@phoneowner.com (verified)
+- **Email:** contact@phoneowner.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** phoneowner.com
 - **Priority: 1.**

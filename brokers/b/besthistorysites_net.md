@@ -1,6 +1,6 @@
 # Besthistorysites Net
 
-- **Email:** support@besthistorysites.net (verified)
+- **Email:** support@besthistorysites.net — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** besthistorysites.net
 - **Priority: 1.**

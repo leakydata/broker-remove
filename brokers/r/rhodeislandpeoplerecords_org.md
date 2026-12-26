@@ -1,6 +1,6 @@
 # Rhodeislandpeoplerecords Org
 
-- **Email:** privacy@peoplerecords.org (verified)
+- **Email:** privacy@peoplerecords.org — **bounced, do not use**
 - **Method:** unknown — Route not yet established.
 - **Domain:** rhodeislandpeoplerecords.org
 - **Priority: 1.**

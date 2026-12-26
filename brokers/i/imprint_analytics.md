@@ -1,6 +1,6 @@
 # Imprint Analytics LLC
 
-- **Email:** privacy@imprintanalytics.io (verified)
+- **Email:** privacy@imprintanalytics.io — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** imprintanalytics.io
 - **Priority: 2.**

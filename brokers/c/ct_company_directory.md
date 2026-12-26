@@ -1,6 +1,6 @@
 # Ct Company Directory
 
-- **Email:** info@ctcompanydir.com (verified)
+- **Email:** info@ctcompanydir.com — **bounced, do not use**
 - **Method:** unknown — Route not yet established.
 - **Priority: 1.**
 

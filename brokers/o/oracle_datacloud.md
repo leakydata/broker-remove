@@ -1,7 +1,7 @@
 # Oracle Data Cloud
 
 - **Opt-out:** https://www.oracle.com/legal/privacy/marketing-cloud-data-cloud-privacy-policy.html
-- **Email:** oracle-datacloud-privacy_us@oracle.com (verified)
+- **Email:** oracle-datacloud-privacy_us@oracle.com — **bounced, do not use**
 - **Method:** web_form — Web form.
 - **Domain:** oracle.com
 - **Priority: 3.**

@@ -1,6 +1,6 @@
 # Logiq, Inc
 
-- **Email:** compliance@logiq.com (verified)
+- **Email:** compliance@logiq.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** logiq.com
 - **Priority: 2.**

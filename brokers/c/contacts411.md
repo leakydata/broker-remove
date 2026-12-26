@@ -1,6 +1,6 @@
 # Contacts411
 
-- **Email:** barrygold@contacts411.com (verified)
+- **Email:** barrygold@contacts411.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** contacts411.com
 - **Priority: 2.**

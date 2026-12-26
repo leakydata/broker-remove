@@ -1,6 +1,6 @@
 # BrightCheck Inc.
 
-- **Email:** admin@brightcheck.com (verified)
+- **Email:** admin@brightcheck.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** brightcheck.com
 - **Priority: 2.**

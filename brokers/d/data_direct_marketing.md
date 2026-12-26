@@ -1,6 +1,6 @@
 # Data Direct Marketing
 
-- **Email:** info@datadirectmarketing.com (verified)
+- **Email:** info@datadirectmarketing.com — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** datadirectmarketing.com
 - **Priority: 2.**

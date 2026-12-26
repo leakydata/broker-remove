@@ -11,6 +11,9 @@ changed and the page did not: on 2026-12-24, 120 pages still showed an address
 that had since been replaced, and 116 named the wrong method. People and agents
 read the page first, so they would have written to the wrong place.
 
+A page also has to say when its address is dead: on 2026-12-26, 23 pages still
+called an address "verified" after mail to it had bounced for good.
+
 This rewrites only those lines, and only from the registry. It leaves alone:
   - an Email line that says something other than an address, because somebody
     wrote it on purpose ("refused; use the form");
@@ -34,7 +37,8 @@ from scaffold_playbook import METHOD_NOTE, _publishable  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ADDR = re.compile(r"(?:\[named individual\]|[\w.+-]+)@[\w.-]+\w")
-STOCK = re.compile(r"\s*(\(verified\)|— \*\*unverified, may bounce\*\*|"
+BOUNCED = " — **bounced, do not use**"
+STOCK = re.compile(r"\s*(\(verified\)|— \*\*bounced, do not use\*\*|— \*\*unverified, may bounce\*\*|"
                    r"\(verified; full address in `data/brokers\.csv`\))?\s*")
 
 
@@ -63,12 +67,18 @@ def fix(text, b):
         if m:
             a = ADDR.match(m[1].strip("`"))
             same = a and a[0].lower() == b["email_to"].lower()
-            if a and not same and STOCK.fullmatch(m[1].strip("`")[a.end():]) and m[1] != want:
+            stock = a and STOCK.fullmatch(m[1].strip("`")[a.end():])
+            if stock and m[1] != want and (not same or m[1].endswith(BOUNCED)):
                 head = head[:m.start(1)] + want + head[m.end(1):]
         else:
             k = re.search(r"(?m)^- \*\*Method:\*\*", head)
             if k:
                 head = head[:k.start()] + f"- **Email:** {want}\n" + head[k.start():]
+
+    elif b.get("email_to") and b.get("email_verified_by") == "bounced":
+        m = re.search(r"(?m)^- \*\*Email:\*\* (\S+) \(verified\)$", head)
+        if m and m[1].strip("`").lower() == b["email_to"].lower():
+            head = head[:m.start()] + f"- **Email:** {m[1]}{BOUNCED}" + head[m.end():]
 
     url = b.get("optout_url")
     if url:

@@ -1,6 +1,6 @@
 # Old Friends Co
 
-- **Email:** info@old-friends.co (verified)
+- **Email:** info@old-friends.co — **bounced, do not use**
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** old-friends.co
 - **Priority: 1.**
