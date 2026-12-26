@@ -26,12 +26,13 @@
 
 ## Gotchas
 
-- **Its form is hosted by Superset, open to every state,** and takes name, email, phone and address. Open the emailed link within an hour. The company says most requests are fulfilled within minutes.
+- **Its form is hosted by Superset, open to every state,** and takes name, email, phone and address. Open the emailed link within an hour. The company says most requests are fulfilled within minutes; this one took three days.
 - **An emailed request is answered through Superset too.** The notices come from
   `noreply@trustsuperset.com` with "Privacy Team at brooksim.com" as the display
   name, as new messages rather than in your thread. Look there before deciding
   it never answered. Here they came four days after an emailed follow-up, with
-  separate notices for deletion and opt-out.
+  separate notices for deletion and opt-out. A second deletion notice followed an
+  hour later, which fits the form request being closed separately.
 - **The notice also suggests registering with DMAchoice.** That is a separate
   service for reducing direct mail and is not needed to finish this request.
 

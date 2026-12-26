@@ -23,6 +23,7 @@
 ## Gotchas
 
 - **Use the form, not only email.** A letter sat unanswered for four months. The form was finished the day after it was confirmed.
+  A second erasure notice arrived two days later; it needs no action.
 - **Its form is hosted by Superset.** Leave the mobile advertising ID box empty; name, email and state are enough. Open the emailed link within an hour.
 
 **Political affiliation is a sensitive attribute, and suppression does not remove
