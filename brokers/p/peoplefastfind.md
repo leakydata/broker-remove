@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: the site is back up. Two matching pages found with the state filter and sent through its removal form. It promises removal within 24 to 48 hours.
+- Current: `submitted` (updated 2026-12-26)
+- Note: 2026-12-26: both pages are still up two days after the form was sent. No email from the site. Check again on 2026-12-29, then write to support with the links.
+- Earlier: 2026-12-24: the site is back up. Two matching pages found with the state filter and sent through its removal form. It promises removal within 24 to 48 hours.
 - 2026-12-22: Cloudflare error 522, the server behind it does not answer. One reading; try again later before treating it as gone.
 
 ## Steps
@@ -23,6 +24,9 @@
 
 ## Gotchas
 
+- **Leave out `www.`** On 2026-12-26 `www.peoplefastfind.com` answered "404 Not Found" for every page,
+  even the home page, while the same links without `www.` still showed the profiles. A 404 there does
+  not mean you were removed.
 - **The ages are old.** They were right when the record was collected in 2021 or 2022, so add the years before ruling a page out.
 - **Opening a report also sends the results tab to an advertiser.** Go back to continue.
 - The site was down (error 522) on 2026-12-22 and back on 2026-12-24.
@@ -33,4 +37,5 @@
 ## Verification
 
 The form promises removal within 24 to 48 hours. Open your profile links again after
-that, and repeat the search with the state filter.
+that, without `www.`, and repeat the search with the state filter. If a link gives a 404,
+load the home page the same way: if that fails too, the check proves nothing.

@@ -42327,3 +42327,13 @@ without counting it.
 whole result, including any count of omitted messages. An agent cannot open those messages.
 Have the user run the same search in Gmail, and in the spam folder. Narrow the dates with
 `after:` and `before:` so they know where to look.
+
+## 661. The page was gone because the whole address was
+
+Two days after a removal form, both PeopleFastFind profile links opened to "404 Not Found".
+That looked like a finished removal. The links had been typed with `www.` in front, and on that
+address the home page was a 404 as well. Without `www.`, both profiles were still up.
+
+**When a removed listing gives a 404:** open the site's home page, or a listing you did not
+ask about, on exactly the same address. If that fails too, you have learned nothing yet. Use the
+link as the site itself gave it to you.

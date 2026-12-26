@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: found the profile page through the site's own search and sent support the link with the details it asks for, naming the sister sites. Check the page again after 48 hours.
+- Current: `submitted` (updated 2026-12-26)
+- Note: 2026-12-26: the profile page is still up two days after the link was sent, and support has not answered. Check again on 2026-12-29.
+- Earlier: 2026-12-24: found the profile page through the site's own search and sent support the link with the details it asks for, naming the sister sites. Check the page again after 48 hours.
 - Earlier: NO WORKING REMOVAL ROUTE. Three routes, all dead: (1) the recorded optout URL cocofinder.com/optout returns 404, and the 404 page is monetised with affiliate ads for competing background-check services; (2) the real page /remove-my-info says 'please submit your request by filling out this form' and links to a Google Form which Google has TAKEN DOWN -- 'We're sorry. You can't access this item because it is in violation of our Terms of Service'; (3) support@cocofinder.com is an autoresponder that re-sends the same 'send us a Profile Page URL' template on every inbound message, including one that already contained every field it asked for. Nothing on any page signals the form is gone. Family: Cloudflare pair coleman+paloma.
 
 ## Steps
