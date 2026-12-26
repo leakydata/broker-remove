@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: wrote to the address the policy gives for coming off the promotion lists sold for postal mail and telemarketing. The online form offered nothing for the location.
+- Current: `replied` (updated 2026-12-26)
+- Note: 2026-12-26: Customer care answered within about a day that name, address and email were removed from 'our mailing list'. The reply was signed by one title only and did not mention the lists given to outside companies, telemarketing, past addresses or the other titles, so it was asked the same night to confirm each of those.
+- Earlier: 2026-12-24: wrote to the address the policy gives for coming off the promotion lists sold for postal mail and telemarketing. The online form offered nothing for the location.
 
 ## Steps
 
@@ -22,6 +23,7 @@
 ## Gotchas
 
 - The form decides what to show from your location. In some states it says "There are no rights available in the location you are currently in". The list opt-out by email is described without a state limit, so send it anyway.
+- The first reply (from `tmbcustomercare@tmbi.com`) may only say you are off "our mailing list". That is not the same as the promotion lists they give outside companies. Ask about those lists, telemarketing and every title by name.
 - Outside offers sent by email are handled by a separate preference page, linked in the privacy policy.
 - By post: Trusted Media Brands, Inc., PO Box 3124, Harlan, IA 51593.
 

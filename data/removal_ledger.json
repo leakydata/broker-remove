@@ -1085,8 +1085,8 @@
     "via": "reply"
   },
   "brightswipe": {
-    "status": "submitted",
-    "changed": "2026-08-17",
+    "status": "unreachable",
+    "changed": "2026-12-26",
     "via": "email"
   },
   "brooksim": {
@@ -7750,9 +7750,9 @@
     "via": "email"
   },
   "trusted_media_brands": {
-    "status": "submitted",
-    "changed": "2026-12-25",
-    "via": "email"
+    "status": "replied",
+    "changed": "2026-12-26",
+    "via": "reply"
   },
   "trustoria": {
     "status": "unreachable",

@@ -7,12 +7,15 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `unreachable` (updated 2026-12-26)
+- Note: 2026-12-26: The 2026-12-22 follow-up bounced for good after three days of retries: the domain has no mail server and the site is a GoDaddy parking page. The filed address and the alternate share that domain, so no working online route is left.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
+
+**Email does not work as of 2026-12-26.** The domain is parked and accepts no mail. If you want to try anyway, write by post to the registered address below. If the site comes back, use these steps:
 
 1. **Email `admin@brightswipe.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
@@ -20,17 +23,12 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Mail to the domain does not bounce at once. The sender's mail server retries for about three days, then reports failure. A "delivery delayed" notice here means the letter is not arriving.
+- The state registration covers 2020-2023 only, so the company may have stopped trading. That is a guess: nothing found says so.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Load brightswipe.com. While it shows a parking page there is no public site to check and nobody to write to by email.
 
 > **Correction (2026-08-25):** A duplicate-detection error in that day's run sent an unnecessary second request to `admin@brightswipe.com`, on top of the already-open thread documented above. The exclusion check matched only exact addresses seen in a partial Sent-folder scan, and this broker's registry `email_to` had drifted from the address actually used historically — so it looked unsent when it wasn't. No new information was requested; treat the status above as authoritative. **Lesson: check this playbook's own `Current:` status before treating a registry email_to as evidence a broker is unsent — it is not reliable on its own.**
 
