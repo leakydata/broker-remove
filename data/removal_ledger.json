@@ -5780,9 +5780,9 @@
     "via": "email"
   },
   "persistent_id": {
-    "status": "acknowledged",
-    "changed": "2026-12-23",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-26",
+    "via": "reply"
   },
   "personsearchers": {
     "status": "suppressed",
@@ -8166,9 +8166,9 @@
     "via": "email"
   },
   "visual_visitor": {
-    "status": "submitted",
-    "changed": "2026-12-23",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-26",
+    "via": "reply"
   },
   "vizio_services": {
     "status": "replied",

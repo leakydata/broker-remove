@@ -7,9 +7,10 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
+- Current: `confirmed` (updated 2026-12-26)
 - Reference: `13593568`
-- Note: Erasure 13593568 and opt-out 13593573 submitted and email-verified 2026-12-23.
+- Note: 2026-12-26: two completion notices from its privacy team, three days after the deletion and opt-out forms. They say any personal data that existed was identified and removed, but not whether anything was found.
+- Earlier: 2026-12-23: Erasure 13593568 and opt-out 13593573 submitted and email-verified 2026-12-23.
 
 ## Steps
 
@@ -25,10 +26,13 @@
 ## Gotchas
 
 - **The opt-out page leads to a request form hosted by Superset.** One right per request (erasure, then opt-out of sale). Each needs the emailed link opened within an hour. Check the country box before submitting: typing in it can pick the wrong country.
+- **The two completion notices are identical** and do not say which right each one covers. They come from
+  `noreply@trustsuperset.com`, so search for that address, not the company's own.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+There is no public search page to check. Expect one completion notice for each
+request; here both came three days after the forms.
 
 ## If they ignore you
 

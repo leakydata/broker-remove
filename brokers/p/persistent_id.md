@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-23: erasure form sent and the emailed link confirmed; the page says the request is verified and will be processed.
+- Current: `confirmed` (updated 2026-12-26)
+- Note: 2026-12-26: its privacy team says the erasure request is completed. The separate opt-out of sales was then sent on the same form and confirmed by the emailed link (request 13965749); that part is still in progress.
+- Earlier: 2026-12-23: erasure form sent and the emailed link confirmed; the page says the request is verified and will be processed.
 - Earlier: Contact corrected before sending: their published address is privacy@persistent.id, not the info@ the registry held. Identity-resolution letter built around the company's own premise - a persistent identifier is valuable precisely because it outlives the identifiers a person can change, so a deletion scoped to the name row leaves the part that matters. Asked for the minted ID itself and every mapping to it, hashed emails, cookie/MAID/CTV IDs, IP-household links, derived segments, and THE EDGES. Four questions: which identifier types they matched on; whether an ID already distributed to customers is REVOKED downstream or merely not reissued (only the first is a removal); processor vs controller; and whether reappearing under the same email would mint a fresh ID and rebuild the profile - if so, a permanent do-not-resolve entry is what is actually needed.
 
 ## Steps
@@ -19,16 +20,19 @@
 1. **Open https://persistent.id/opt-out** and scroll to the request form.
 2. **Choose "Right to Erasure", "Individual" and your country,** then press Submit Request.
 3. **Open the email within one hour and press the confirm link.** Nothing happens until you do.
+4. **Send the form again with "Right to Opt-out of Sales"** and confirm that email too. Each request covers one right.
 
 ## Gotchas
 
 - United States is at the top of the country list, not under U.
 - The confirmation comes from supersetinbox.com and opens on trustsuperset.com, the service that runs the form.
-- Letters to the privacy address went unanswered for months. The form answered within a minute.
+- Letters to the privacy address went unanswered for months. The form answered within a minute,
+  and the erasure was reported complete three days later.
 
 ## Verification
 
 After the link, the page says "Request Verified Successfully" and shows a request number.
+A completion notice follows by email from `noreply@trustsuperset.com`.
 
 ## Who they are, and how to reach them
 
