@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-12-25)
-- Note: 2026-12-25: support answered in the thread about this site that the information was removed, and to allow 48 to 72 hours. The reply did not name the site, so check it again after 2026-12-28.
+- Current: `acknowledged` (updated 2026-12-26)
+- Note: 2026-12-26: downgraded from `confirmed`. The 2026-12-25 reply ("your information has been removed... allow 48-72 hours... clear your browser's cache") is the same boilerplate the shared helpdesk sent for the sibling sites, and it still does not name MyPropertyRecs specifically. A templated reply that never names the site is a broker-issued artifact, but not an affirmative statement this site in particular is clear — `confirmed` requires the latter. Re-check the dashboard after 2026-12-28 and only move to `confirmed` once a search actually comes back empty.
+- Earlier: 2026-12-25: support answered in the thread about this site that the information was removed, and to allow 48 to 72 hours. The reply did not name the site, so check it again after 2026-12-28.
 - Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
