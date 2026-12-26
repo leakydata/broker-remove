@@ -8,9 +8,10 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
+- Current: `confirmed` (updated 2026-12-26)
 - Reference: `13593713`
-- Note: Erasure submitted on its request form and email-verified 2026-12-23; site says most are fulfilled within minutes.
+- Note: 2026-12-26: two notices from its privacy team, sent through Superset, say the deletion request and the opt-out request are both completed. They do not say what was held or whether past addresses were searched.
+- Earlier: 2026-12-23: Erasure submitted on its request form and email-verified 2026-12-23; site says most are fulfilled within minutes.
 
 ## Steps
 
@@ -26,10 +27,18 @@
 ## Gotchas
 
 - **Its form is hosted by Superset, open to every state,** and takes name, email, phone and address. Open the emailed link within an hour. The company says most requests are fulfilled within minutes.
+- **An emailed request is answered through Superset too.** The notices come from
+  `noreply@trustsuperset.com` with "Privacy Team at brooksim.com" as the display
+  name, as new messages rather than in your thread. Look there before deciding
+  it never answered. Here they came four days after an emailed follow-up, with
+  separate notices for deletion and opt-out.
+- **The notice also suggests registering with DMAchoice.** That is a separate
+  service for reducing direct mail and is not needed to finish this request.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+There is no public search page to check. The proof is the two completion
+notices: one for deletion and one for opt-out. Keep both.
 
 ## Who they are, and how to reach them
 
