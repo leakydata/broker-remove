@@ -1,6 +1,6 @@
 # Recruitbot
 
-- **Email:** privacy@recruitbot.com — (verified: they answered a letter sent here)
+- **Email:** privacy@recruitbot.com (verified: they answered a letter sent here)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** recruitbot.com
 - **Priority: 2.**
@@ -58,8 +58,8 @@ often keyed on it, and a search by email, phone and address alone can come back
 empty while a profile exists.
 
 **Expect a slow, short answer.** The first letter went unanswered for four months;
-a follow-up in the same thread was answered in six days. The reply is signed by
-the parent company, Salesbot Labs Inc. The address
+a follow-up in the same thread was answered in six days. The reply is signed
+"Salesbot Labs Inc", not RecruitBot. The address
 `privacy@therecruitbot.com` in an older registry filing does not exist.
 
 ## Verification
