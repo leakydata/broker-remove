@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-23)
-- Note: Reply of 2026-09-03 from privacy@sterling.ai, recorded 2026-12-22: a search found no personal information for the details supplied.
+- Current: `not_found` (updated 2026-12-26)
+- Note: 2026-12-26: sent the LinkedIn profile URL in the same thread and asked for one more search, because another company found a record only by that key.
+- Earlier: Reply of 2026-09-03 from privacy@sterling.ai, recorded 2026-12-22: a search found no personal information for the details supplied.
 
 ## Steps
 
@@ -21,6 +22,8 @@
 
 ## Gotchas
 
+- **Give them your LinkedIn profile URL in the first letter,** if you have one. The first search here
+  was made without it.
 - **They answer from privacy@sterling.ai within a few days,** and say plainly whether anything was found.
 
 Registry-published contact addresses for small/shell CA-registered brokers are

@@ -42337,3 +42337,16 @@ address the home page was a 404 as well. Without `www.`, both profiles were stil
 **When a removed listing gives a 404:** open the site's home page, or a listing you did not
 ask about, on exactly the same address. If that fails too, you have learned nothing yet. Use the
 link as the site itself gave it to you.
+
+## 662. "We could not find a record" meant "not by that key"
+
+ZEIL searched by name, address and email and found nothing. It asked for a LinkedIn profile URL
+before closing the request. With the URL it found a profile, deleted it and suppressed it.
+
+Most companies do not ask. They answer "no record" and the request looks finished. A company
+that builds profiles of working people may file each one under a LinkedIn URL and hold no
+address or personal email at all.
+
+**When a recruiting, sales or business-contact company says it found nothing:** check whether
+your letter gave the profile URL. If not, reply once in the same thread with it and ask for one
+more search. Put it in the first letter to that kind of company next time.

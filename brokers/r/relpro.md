@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-23)
-- Note: 2026-12-23: a person searched all the addresses given, found no record, and added them to the suppression list.
+- Current: `not_found` (updated 2026-12-26)
+- Note: 2026-12-26: sent the LinkedIn profile URL in the same thread and asked for one more search, because another company found a record only by that key.
+- Earlier: 2026-12-23: a person searched all the addresses given, found no record, and added them to the suppression list.
 - Earlier: 2026-08-26: [named individual]@relpro.com acknowledged receipt personally and committed to completing the deletion 'within the mandated timeframe - 30 days' under GDPR/CCPA. A named human, a stated clock, no deflection and no portal - among the better first replies received. Note their optout@relpro.atlassian.net address is a broken Jira intake that returns 'your request could not be created', so info@relpro.com is the working route.
 
 ## Steps
@@ -20,6 +21,9 @@
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **Give them your LinkedIn profile URL in the first letter,** if you have one. The first search here
+  was made without it.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

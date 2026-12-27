@@ -950,7 +950,7 @@
   "biscred": {
     "status": "not_found",
     "changed": "2026-11-17",
-    "via": "reply"
+    "via": "email"
   },
   "bizapedia": {
     "status": "manual_required",
@@ -7270,7 +7270,7 @@
   "sterling_data": {
     "status": "not_found",
     "changed": "2026-12-23",
-    "via": "reply"
+    "via": "email"
   },
   "stirista": {
     "status": "not_found",
