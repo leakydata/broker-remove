@@ -7,10 +7,11 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `replied` (updated 2026-12-26)
+- Note: 2026-12-26: The company added a comment to the opt-out request and the notice says it needs attention. The email does not include the comment, and the portal asks for a picture code plus an emailed access code before showing it. Asked the privacy mailbox, in the existing thread, to send the comment by email instead.
 - 2026-12-22: U.S. residents opt-out form submitted after the person typed the picture code; confirmed by email. If the picture disappears and only the sound icon is left, no answer is accepted: open the form again in a new tab.
 - 2026-12-21: The general request form lists 22 states and not [STATE], so it cannot be used from here. The SEPARATE form "Opt-Out Requests for U.S. Residents", linked from it, lists every state. Filled up to its image CAPTCHA; nothing submitted yet.
-- Note: THEY ANSWERED THE RELATIONSHIP QUESTION, 2026-08-31 15:37, seven minutes after I asked: 'If you are not a healthcare professional and have not otherwise interacted with, or had a relationship with Veeva in the past, then the relevant field to complete in our privacy requests form is...' -- so the form DOES accommodate a person with no relationship, and SF 223's worry was unfounded for this company. Worth recording as such: I asked without accusation precisely so the answer could be 'there is an option', and it was. Queued for the form with the answer attached. The correction-vs-deletion question (1798.106 before .105, since a profile bearing this name in a prescriber database is more likely a misattribution) is still open and goes in the form's free text.
+- Earlier: THEY ANSWERED THE RELATIONSHIP QUESTION, 2026-08-31 15:37, seven minutes after I asked: 'If you are not a healthcare professional and have not otherwise interacted with, or had a relationship with Veeva in the past, then the relevant field to complete in our privacy requests form is...' -- so the form DOES accommodate a person with no relationship, and SF 223's worry was unfounded for this company. Worth recording as such: I asked without accusation precisely so the answer could be 'there is an option', and it was. Queued for the form with the answer attached. The correction-vs-deletion question (1798.106 before .105, since a profile bearing this name in a prescriber database is more likely a misattribution) is still open and goes in the form's free text.
 
 ## Steps
 
@@ -18,13 +19,15 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- Email requests are sent to a web form. The general request form lists only
+  some states. The separate opt-out form for U.S. residents, linked from it,
+  lists every state.
+- The form has a picture code just before Submit. Fill in the rest and hand
+  that step to the person.
+- **A "needs attention" email means there is a comment to read.** The email
+  does not say what it is. Opening the portal takes a second picture code and
+  an access code sent by email. Also ask privacy@veeva.com, in the old thread,
+  to send the comment by email.
 
 ## Verification
 
