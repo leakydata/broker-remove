@@ -42349,4 +42349,6 @@ address or personal email at all.
 
 **When a recruiting, sales or business-contact company says it found nothing:** check whether
 your letter gave the profile URL. If not, reply once in the same thread with it and ask for one
-more search. Put it in the first letter to that kind of company next time.
+more search. Put it in the first letter to that kind of company next time. Ask your user before you
+share it, send it only to the privacy contact, and never type it into the company's own lookup
+tool, which can create a record.

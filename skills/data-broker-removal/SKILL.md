@@ -102,8 +102,12 @@ These are not preferences. Do not negotiate them away because a broker insists.
   be *necessary and proportionate*. A driver's licence to remove a phone number
   is neither. Say so and offer something lesser.
 - **Never submit more personal data than the form requires.** Especially: do not
-  hand a prospecting database a LinkedIn URL it does not already have. If no
+  type a LinkedIn URL into a prospecting tool's own lookup or enrichment box. If no
   record exists, that search does not test for a match, it assembles one.
+  A deletion letter to the privacy team is different: some companies file people
+  under that URL and find nothing without it (`_SILENT_FAILURES.md` 662). Include
+  it there if the user agrees, and ask that it be used only to find, delete and
+  suppress.
 - **Never guess which record is the user's.** Removing a stranger's listing is a
   real harm. Ask.
 
