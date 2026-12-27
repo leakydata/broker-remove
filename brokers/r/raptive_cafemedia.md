@@ -1,29 +1,31 @@
 # Raptive (CafeMedia)
 
-- **Email:** privacy@raptive.com (verified)
+- **Email:** privacy@raptive.com (verified: they answered a letter sent here)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** raptive.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- 2026-12-22: First request sent, name and email addresses only, to be searched in plain text and hashed.
+- Current: `confirmed` (updated 2026-12-27)
+- Note: 2026-12-27: They answered on day 5 that they processed the deletion and removed the relevant information from active systems; backups may hold it for a limited time. The reply did not say what matched, and did not mention the opt-out of sale or suppression, so one short reply asked them to confirm those.
+- Earlier: 2026-12-22: First request sent, name and email addresses only, to be searched in plain text and hashed.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Email privacy@raptive.com. Ask for deletion, opt-out of sale and sharing, and suppression.
+   List every email address you have used, and ask them to search each one in plain text and
+   hashed. Name and email addresses were enough.
+2. If the reply covers only the deletion, answer in the same thread and ask about the rest.
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- The answer reads like a standard text. It confirms the deletion but does not say which
+  identifiers matched, or whether anything was found.
+- It said nothing about the opt-out of sale or a suppression list, though both were requested.
+- They asked for no form, account or ID.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+There is no public listing to check. The evidence is their email, which came five days after
+the request. It says backups may keep data for a limited period.
