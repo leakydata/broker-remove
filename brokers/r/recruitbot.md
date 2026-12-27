@@ -1,15 +1,16 @@
 # Recruitbot
 
-- **Email:** privacy@recruitbot.com — **unverified, may bounce**
+- **Email:** privacy@recruitbot.com — (verified: they answered a letter sent here)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** recruitbot.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. privacy@therecruitbot.com, named in the 2020-2023 registry filing, does not exist (550 5.1.1); privacy@recruitbot.com did not bounce.
-- Note: Recruiting/candidate database - a category where the subject has usually never heard of the company, which the letter says outright. Disclosure-before-deletion, on the reasoning that a candidate profile is an assembled biography (titles, tenure, education, inferred skills, seniority and compensation guesses), that much of it is INFERRED rather than sourced, and that an inaccurate profile circulating to recruiters does more harm than an accurate one and cannot be corrected once deleted unseen. Two automated-decision asks: are scores, match ratings, seniority estimates and likelihood-to-move predictions DELETED rather than merely detached from the name, and has data about the subject trained or evaluated a ranking model. Plus the legal question that matters in this category: where a tool ranks or screens candidates, some jurisdictions treat the output as an automated employment decision with notice and audit duties, and some treat the provider as a consumer reporting agency under FCRA - asked which, if either, applies, since both carry separate access and dispute rights. Pointed them at the .edu and old webmail addresses as the likely keys.
+- Current: `not_found` (updated 2026-12-27)
+- Note: 2026-12-27: Answered six days after a follow-up, four months after the first letter: a search with the details provided located no associated personal information, so there was nothing to delete. The letters had not included a public profile link, so one more search by that link was asked for the same day, plus a suppression entry either way.
+- Earlier: 2026-12-21: Follow-up sent in the original thread: no reply since August and past the usual 45-day period. Asked whether the request arrived, whether it was completed and what matched. privacy@therecruitbot.com, named in the 2020-2023 registry filing, does not exist (550 5.1.1); privacy@recruitbot.com did not bounce.
+- Earlier: Recruiting/candidate database - a category where the subject has usually never heard of the company, which the letter says outright. Disclosure-before-deletion, on the reasoning that a candidate profile is an assembled biography (titles, tenure, education, inferred skills, seniority and compensation guesses), that much of it is INFERRED rather than sourced, and that an inaccurate profile circulating to recruiters does more harm than an accurate one and cannot be corrected once deleted unseen. Two automated-decision asks: are scores, match ratings, seniority estimates and likelihood-to-move predictions DELETED rather than merely detached from the name, and has data about the subject trained or evaluated a ranking model. Plus the legal question that matters in this category: where a tool ranks or screens candidates, some jurisdictions treat the output as an automated employment decision with notice and audit duties, and some treat the provider as a consumer reporting agency under FCRA - asked which, if either, applies, since both carry separate access and dispute rights. Pointed them at the .edu and old webmail addresses as the likely keys.
 
 ## Steps
 
@@ -52,9 +53,20 @@ concession opens a second route.
 used at a previous employer or university — an old `.edu` address and long-dead
 webmail accounts, not the current one.
 
+**Include your public profile link in the first letter.** Candidate databases are
+often keyed on it, and a search by email, phone and address alone can come back
+empty while a profile exists.
+
+**Expect a slow, short answer.** The first letter went unanswered for four months;
+a follow-up in the same thread was answered in six days. The reply is signed by
+the parent company, Salesbot Labs Inc. The address
+`privacy@therecruitbot.com` in an older registry filing does not exist.
+
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+There is no public search page. The written reply is the only evidence: look for a
+statement that no matching records were found, or that a profile was deleted, and
+whether your details were added to a suppression list.
 
 ## Who they are, and how to reach them
 

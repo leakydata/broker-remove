@@ -6364,9 +6364,9 @@
     "via": "reply"
   },
   "recruitbot": {
-    "status": "submitted",
-    "changed": "2026-08-19",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-27",
+    "via": "reply"
   },
   "redbird_direct": {
     "status": "submitted",
