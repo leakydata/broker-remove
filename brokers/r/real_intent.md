@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-11-16)
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `suppressed` (updated 2026-12-27)
+- Note: 2026-12-27: Answered during a year-end privacy review. The email addresses and phone numbers in the request are on their suppression list, so matching records are blocked from sale and sharing. They searched the supplier records and customer delivery files they keep and found no match, so there was nothing to delete, no source to report and no recipient to notify.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: Recovered from the committed playbook brokers/r/real_intent.md, because the ledger carries no notes and this row's status had no evidence behind it: 2026-08-26: emailed [named individual]@realintent.co. Asked for any likelihood-to-sell/distress/pre-foreclosure/motivated-seller classification and which categories were applied, any skip-traced/appended contact details and the vendor, and which subscribers received a lead so they can be directed to delete it.
 
 ## Steps
@@ -22,10 +23,21 @@
 ## Gotchas
 
 - The form takes only an email address. Write to them as well if you want records under a phone number or postal address removed.
+- A letter to the filed address was answered after four months and one follow-up,
+  so silence there does not mean it was lost.
+- The answer came from a `privacy.` version of their domain that has no mail
+  server listed. Write to the filed address, or to contact@realintent.co, which
+  their privacy policy gives.
+- They suppress by email address and phone number. List every one you have used:
+  their answer covers only the ones in the request.
 
 ## Verification
 
 A thank-you page and a copy of your answers by email. That shows it was received, not that it was carried out.
+
+By letter, ask them to say in writing whether they searched and whether your
+details are on the suppression list. There is no public listing to check: they
+do not publish consumer profiles.
 
 ## Who they are, and how to reach them
 
