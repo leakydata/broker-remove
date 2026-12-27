@@ -1,7 +1,7 @@
 # REAL INTENT INC
 
 - **Opt-out:** https://realintent.fillout.com/t/mkg26nYjCdus
-- **Email:** aaron@realintent.co (state-registry / site-published address — unverified until a reply arrives)
+- **Email:** aaron@realintent.co (verified: they answered a letter sent here)
 - **Method:** web_form — Web form.
 - **Domain:** realintent.co
 - **Priority: 2.**
