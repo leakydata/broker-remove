@@ -1,15 +1,17 @@
 # Networx Systems Inc
 
 - **Opt-out:** https://www.networx.com/do-not-sell
-- **Email:** privacy@networx.com (verified)
+- **Email:** privacy@networx.com (verified: they answered a letter sent here)
 - **Method:** web_form — Web form.
 - **Domain:** networx.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `not_found` (updated 2026-12-28)
+- Note: 2026-12-28: answered the reminder in the same thread: they do not have these details in their system, and will not publish, share or sell them. They did not answer the questions about contractors or do-not-call lists.
+- Earlier: 2026-12-23: form sent twice, once for deletion and once to opt out of sale; the page said both were submitted.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 
@@ -21,10 +23,14 @@
 ## Gotchas
 
 - The form asks only for a name and an email address. If you asked for a home-repair quote under another address or phone number, write to privacy@networx.com with those.
+- The first letter went unanswered for almost four months. A short reminder in the same thread was answered in five days, so send one if you hear nothing.
+- Their privacy policy treats giving them a phone number as agreeing to marketing calls and texts. If you include a number, say it is only for finding your record.
 
 ## Verification
 
 The page says the information was submitted. No reference number is given.
+
+The email reply says whether they hold your details and that they will not publish, share or sell them. It does not cover contractors who may already have received a quote request, so ask those separately.
 
 ## Who they are, and how to reach them
 

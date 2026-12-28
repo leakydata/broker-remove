@@ -16754,13 +16754,13 @@
    "optery_slug": null,
    "email_to": "privacy@networx.com",
    "email_verified": true,
-   "email_verified_by": "privacy_policy",
+   "email_verified_by": "broker_reply",
    "registry_years": [
     "2026"
    ],
    "legal_name": "Networx Systems Inc.",
    "listing_basis": "state_register",
-   "route_evidence": "published"
+   "route_evidence": "replied"
   },
   {
    "id": "neustar",
