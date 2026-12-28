@@ -23,7 +23,9 @@ Your user's real status is in `data/removal_status.json` (gitignored), shown by
 and does not say `"shared_ledger": false`, the ledger *is* your user's progress,
 written by another of their agents. Run
 `python3 scripts/sync_status.py --merge` before choosing brokers, so
-nobody is written to twice.
+nobody is written to twice. Then read the broker's `Current:` line before a first
+letter: send one only if it says `pending`. An empty Sent folder does not mean nobody acted;
+many rows were settled by a form, a search or a sister company.
 
 **New user?** If `data/profile.json` does not exist, set one up (below). If it
 already exists, keep using it and do not change `BROKER_REMOVE_WORKSPACE`:
@@ -50,6 +52,7 @@ private directory and put `data/profile.json` there instead.
 | A broker pushed back | search `brokers/_DEFLECTIONS.md` |
 | A broker never answered | Check Gmail's Promotions tab (`category:promotions`) and have the user check their spam folder (Gmail empties it after 30 days). Search `from:<their domain>`: if the Gmail tool reports `omittedContent`, a message is there that only the user can open. Then check the address: `scripts/verify_emails.py --ids <id>`. If the privacy policy names a different one, write there. Otherwise follow up in the same thread |
 | Several people-search sites say "you have been blocked" | It is your internet connection, not the broker. Do not work around it: have the user open the page on a phone using mobile data |
+| A letter bounced | Read the `Final-Recipient` line. A bounce covers only the address named there, not others on the same letter or the company whose mail server sent it |
 | A broker is marked `unreachable` or `failed` | `scripts/recheck_unreachable.py` every month or two; sites get rebuilt and publish new addresses |
 | Tailor a letter by broker type | search `brokers/_CATEGORY_VARIANTS.md` |
 | Something "succeeded" but did not | `brokers/_SILENT_FAILURES_INDEX.md`, then open only the line it points to |

@@ -2,31 +2,31 @@
 
 - **Opt-out:** https://my.datasubject.com/FMy59nP1cQ/53694
 - **Email:** privacy@convergemarketing.com — **bounces (December 2026)**
-- **Method:** web_form — Web form.
+- **Method:** web_form — Only for states with a privacy law; otherwise phone.
 - **Domain:** convergemarketing.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `unreachable` (updated 2026-12-23)
-- Note: 2026-12-23: both published addresses now reject mail (privacy: not found; contact: access denied). A phone number and a contact form on its site remain.
+- Current: `unreachable` (updated 2026-12-28)
+- Note: 2026-12-28: opened the privacy portal linked in the site footer: it detects the visitor's state and refuses anyone whose state has no privacy law. Both email addresses bounce. The phone line remains.
+- Earlier: 2026-12-23: both published addresses now reject mail (privacy: not found; contact: access denied). A phone number and a contact form on its site remain.
 - Earlier: FOLLOW-UP BUILT ENTIRELY ON THEIR OWN REGISTER FILING, and the most serious single disclosure found so far. Converge Direct's 2025 filing says: 'Converge may collect consumer health data in connection with its provision of LEAD GENERATION SERVICES TO ITS LAW FIRM CLIENTS, INCLUDING REPRODUCTIVE HEALTH DATA. The nature of any consumer health data collection varies based on the objectives of the relevant law firms.' That is mass-tort lead generation keyed to health conditions, self-disclosed on a state filing. OPENED BY GIVING THEM CREDIT, and meant it: most registrants leave that box empty and several who plainly do collect health data answered no. They did not. Said explicitly I was not writing to punish a company for being candid on a form. ADDED 1798.121 -- limit the use and disclosure of sensitive personal information -- which my original request had not asked for because I did not know it applied. Health and reproductive health data are sensitive PI under 1798.140(ae); the limit right is distinct from deletion and opt-out and is not satisfied by either. THE QUESTION THAT MATTERS IS PROVENANCE, AND IT IS A MORAL DISTINCTION NOT JUST A LEGAL ONE: did the health attribute come from (a) a person filling in a form about their own condition, knowing they were answering a law firm advertisement, or (b) an attribute APPENDED OR INFERRED from purchased data, web behaviour, modelled segments or location signals? In (a) the person knows what they disclosed. In (b) THEY DO NOT KNOW THE RECORD EXISTS, HAVE NEVER SEEN IT, AND CANNOT CORRECT IT -- and an inference about reproductive health can be wrong about a person in ways that are not recoverable. Both are personal information (1798.140(v)(1)(K) covers inferences explicitly) but they are not the same thing. Also asked which CATEGORIES OF CONDITION are targeted -- not clients, categories, which 1798.110 entitles me to anyway -- and whether health data already disclosed to a law firm client was deleted there too under 1798.105(c), since a lead that has been sold does not come back, and this is the category where a stray copy does the most harm. Re-stated the identifiers because their auto-reply had offered direct assistance if the form could not be used, and I took that offer on 25 Aug with no answer in a week.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Email `privacy@convergemarketing.com`** with a written request. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
+1. **If your state has a consumer privacy law, open https://my.datasubject.com/FMy59nP1cQ/53694** ("Your Privacy Choices" in the site footer). Otherwise call +1 212-213-0111. Both email addresses bounce. Ask for four things explicitly — deletion, opt-out of sale and sharing, a direction to any third parties they sold to, and a **forward-looking suppression** so the record is not simply re-added at the next data import.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
 
-- **The privacy form turns away most states** once it detects where you are.
+- **The privacy form turns away most states.** It detects where you are and, for a state without a privacy law, shows only a message that your jurisdiction "does not currently support privacy rights". The state can be changed in a menu; do not give a false one.
 - **Do not use the contact form for this.** Pressing its button counts as an electronic signature that accepts the terms and marketing calls. That leaves the phone number.
 
 - **Both published addresses reject mail** (December 2026): the privacy address in its privacy policy ("not found") and the contact address in its site footer ("access denied"). That leaves its phone number, +1 212-213-0111, or the contact form on its site.
-- **A better channel than the contact form (found 2026-12-28):** the site footer links a "Your Privacy Choices" page at a DataSubject.com portal — `https://my.datasubject.com/FMy59nP1cQ/53694` — separate from the general contact form flagged above as unsafe (electronic-signature/marketing-consent risk). This looks like a dedicated privacy-rights intake rather than a lead form; worth trying before the phone line. Not yet confirmed to work since nobody has completed it. **Needs a human with a browser.**
 
 ## Verification
 

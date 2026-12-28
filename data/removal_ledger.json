@@ -1704,7 +1704,7 @@
   "converge": {
     "status": "unreachable",
     "changed": "2026-12-23",
-    "via": "email"
+    "via": "web"
   },
   "convex": {
     "status": "not_found",
@@ -5953,7 +5953,7 @@
   "ppp_loan_info": {
     "status": "not_found",
     "changed": "2026-12-22",
-    "via": "web"
+    "via": "email"
   },
   "precisely": {
     "status": "acknowledged",
@@ -7406,7 +7406,7 @@
   "td_cowen": {
     "status": "unreachable",
     "changed": "2026-12-22",
-    "via": "email"
+    "via": "web"
   },
   "teads": {
     "status": "not_found",
