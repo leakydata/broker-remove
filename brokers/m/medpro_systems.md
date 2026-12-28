@@ -1,15 +1,16 @@
 # MedPro Systems
 
-- **Email:** privacy@medprosystems.com (verified)
+- **Email:** privacy@medprosystems.com (a person answers it, despite the automatic refusal)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** medprosystems.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `failed` (updated 2026-12-23)
+- Current: `not_found` (updated 2026-12-28)
 - Reference: `gmail:1a06d9d8437fd830`
-- Note: 2026-12-22: automatic reply: no privacy requests by email. Its form is offered only to residents of places with a consumer privacy law. It sells records about healthcare practitioners, so a record is unlikely.
+- Note: 2026-12-28: A person answered, though the mailbox's automatic reply refuses email requests. They hold nothing outside the healthcare practitioner database. The name matches inside it carry no other details, and they confirmed those records belong to other people. No engagement or payment records either.
+- Earlier: 2026-12-22: automatic reply: no privacy requests by email. Its form is offered only to residents of places with a consumer privacy law. It sells records about healthcare practitioners, so a record is unlikely.
 
 ## Steps
 
@@ -21,17 +22,14 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The automatic reply says email requests are not accepted.** A person still read and answered the letter six days later.
+- **The first real answer may only cover licence data.** They said public licensing records are exempt from deletion. That does not say whether they hold anything on you.
+- **If you are not a healthcare practitioner, say so.** Their file can match a common name with no other details to check, and that sentence let them rule those records out.
+- **Ask short yes-or-no questions.** Three lettered questions got three direct answers.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Ask whether they hold a record outside the licence files, and whether any name match shares your email, phone or address. There is no public search page to check.
 
 ## Who they are, and how to reach them
 

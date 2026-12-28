@@ -8,7 +8,8 @@
 ## Status
 
 - Current: `suppressed` (updated 2026-12-28)
-- Note: 2026-12-28: The LinkedIn link in the last letter was damaged by the mail tool, so a search for it would have failed. A short correction with the profile name was sent in the same thread.
+- Note: 2026-12-28: They answered the correction with their standard receipt: the request is queued, they will say whether they hold the details, and holiday closures may slow it. The September suppression stands.
+- Earlier: 2026-12-28: The LinkedIn link in the last letter was damaged by the mail tool, so a search for it would have failed. A short correction with the profile name was sent in the same thread.
 - Earlier: AUDIT 2026-11-15, reply of 2026-09-03 never recorded: After two queue-acknowledgement boilerplates, Sterling says a thorough search found no personal information about him and that it will add his details to a suppression list so it will not process them if it meets them later.
 - Earlier: Acknowledged 2026-08-20 18:15Z: 'We have received your deletion request and will process it in accordance with applicable law. Your request has been added to our processing queue.' No answer yet to the CRA/FCRA scoping question that opened the letter.
 

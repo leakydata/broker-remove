@@ -6,8 +6,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-22: Followed up. The profile link they asked for in September got no answer.
+- Current: `replied` (updated 2026-12-28)
+- Note: 2026-12-28: They have not found a profile and asked again for a link to one. The public pages under the same name all belong to other people, so none was sent. Asked for one search of the contact database by LinkedIn profile name, email and phone, and asked them to remove nobody else.
+- Earlier: 2026-12-22: Followed up. The profile link they asked for in September got no answer.
 
 ## Steps
 
@@ -19,13 +20,16 @@
 
 ## Gotchas
 
+- **They ask for a link to your Muck Rack page and wait until they get one.** They will not guess between people who share a name.
+- **Public pages are numbered.** Try `muckrack.com/first-last`, then `muckrack.com/first-last-2`, `-3` and so on until you reach a "page not found". A browser check clears by itself after a few seconds. Send only a page that is yours.
+- **No page is yours?** Say so, and ask them to search the contact database by email, phone and LinkedIn profile name. A database record need not have a public page.
 - If they hold nothing, worth asking what triggers inclusion (a single
   byline, a quoted comment, a press mention) since that's the kind of source
   a person can't otherwise discover.
 
 ## Verification
 
-No reply yet.
+Open the numbered public pages again and check that yours is gone. Only Muck Rack can confirm that the contact database holds nothing.
 
 ## If they ignore you
 

@@ -8,7 +8,8 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
+- Current: `submitted` (updated 2026-12-28)
+- Note: 2026-12-28: The second privacy mailbox sent the same refusal, six days after the letter. The form was already submitted and confirmed on 2026-12-22, so nothing more is needed.
 - 2026-12-22: The privacy mailbox refused the letter and pointed to a web form. Form submitted and email confirmed; the page said "Your request is confirmed".
 - 2026-12-22: First request, to the address on California's register, with the Solera privacy address in copy. Solera's Privacy Center lists about two dozen group companies, each with its own form, including DMEautomotive, Explore Information Services (driver data), Enservio, Audatex and Spireon. One letter names them and asks which searched and which found a record. It also asks for a file copy where a law such as the FCRA or the DPPA prevents deletion.
 
@@ -21,7 +22,7 @@
 
 ## Gotchas
 
-- **Email is refused.** The privacy mailbox answers that it "is not a channel for consumers to exercise their privacy rights" and points to the form.
+- **Email is refused.** The privacy mailbox answers that it "is not a channel for consumers to exercise their privacy rights" and points to the form. A second mailbox can send the same refusal days later; it does not cancel a form you already confirmed.
 
 ## Verification
 
