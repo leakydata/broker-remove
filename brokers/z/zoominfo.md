@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-24)
-- Note: 2026-12-23: the privacy team answered that the record was added to the removal queue, to be completed within 24 to 72 hours. Check for the listing after 2026-12-27.
+- Current: `acknowledged` (updated 2026-12-28)
+- Note: 2026-12-28: The promised 24 to 72 hours have passed. The free people directory, searched by name and state, shows no entry that matches. It was not searched before the request, so this does not prove an entry was removed, and the company has not written to say the removal is finished.
+- Earlier: 2026-12-23: the privacy team answered that the record was added to the removal queue, to be completed within 24 to 72 hours. Check for the listing after 2026-12-27.
 - Earlier: 2026-11-15 CHASE: past the 45-day period with no reply of any kind. Asked in the original thread whether the request arrived and, if this is the wrong mailbox, where to send it.
 - Earlier: 2026-08-20: first contact, sent to the address discovered by the verify_emails sweep. Tailored per _CATEGORY_VARIANTS.md.
 
@@ -31,7 +32,14 @@
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Their team said the removal takes 24 to 72 hours. To check, open
+https://www.zoominfo.com/people-search/ (no account needed). Type your name under "Contact Name
+And Email" and press the arrow, then pick your state under "Location". Look for your own job
+title and employer, including past ones: the list also shows similar names, and most entries will
+be other people. Search before you send the request as well, so you have something to compare.
+
+The list does not show everything. Without an account it stops after a limited number of pages, and phone
+numbers and emails stay hidden, so an empty result is a good sign but not proof.
 
 ## Who they are, and how to reach them
 
