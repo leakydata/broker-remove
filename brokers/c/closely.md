@@ -8,6 +8,7 @@
 
 - Current: `confirmed` (updated 2026-12-23)
 - Note: Replies of 2026-09-17 and 09-18, recorded 2026-12-22: one record deleted by email address. Name and phone numbers matched nothing and were added to the suppression list.
+- 2026-12-28: a daily sweep run found no `support@closelyhq.com` thread in this Gmail account's Sent folder and sent a fresh request under that address, not knowing this row was already `confirmed`. The ledger above is correct; this was a duplicate caused by the two not being cross-checked. No action needed unless a second reply arrives — if so, treat it as confirming the same outcome, not a new one.
 
 ## Steps
 

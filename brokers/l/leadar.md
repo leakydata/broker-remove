@@ -10,6 +10,7 @@
 
 - Current: `not_found` (updated 2026-12-22)
 - 2026-12-22: Not searched: skip-traced seller leads for South Florida and New York City property owners only. For someone who owns property there: leads@leadar.io, subject "Privacy Inquiry", 30 days.
+- 2026-12-28: a daily sweep run found no `leadar.io` thread in this Gmail account's Sent folder and sent a fresh request to `leads@leadar.io`, not knowing this row was already resolved `not_found`. The ledger above stands; if a reply lands, check it still says the same (South Florida / NYC property owners only, outside that scope) rather than opening a new line of inquiry.
 
 ## Steps
 

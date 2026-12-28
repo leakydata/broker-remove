@@ -1,7 +1,8 @@
 # Converge
 
+- **Opt-out:** https://my.datasubject.com/FMy59nP1cQ/53694
 - **Email:** privacy@convergemarketing.com — **bounces (December 2026)**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** web_form — Web form.
 - **Domain:** convergemarketing.com
 - **Priority: 2.**
 
@@ -25,6 +26,7 @@
 - **Do not use the contact form for this.** Pressing its button counts as an electronic signature that accepts the terms and marketing calls. That leaves the phone number.
 
 - **Both published addresses reject mail** (December 2026): the privacy address in its privacy policy ("not found") and the contact address in its site footer ("access denied"). That leaves its phone number, +1 212-213-0111, or the contact form on its site.
+- **A better channel than the contact form (found 2026-12-28):** the site footer links a "Your Privacy Choices" page at a DataSubject.com portal — `https://my.datasubject.com/FMy59nP1cQ/53694` — separate from the general contact form flagged above as unsafe (electronic-signature/marketing-consent risk). This looks like a dedicated privacy-rights intake rather than a lead form; worth trying before the phone line. Not yet confirmed to work since nobody has completed it. **Needs a human with a browser.**
 
 ## Verification
 

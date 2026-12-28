@@ -82,7 +82,7 @@ locatefamily,LocateFamily,locatefamily.com,3,web_form_captcha,https://www.locate
 manta,Manta,manta.com,3,email,https://www.manta.com/privacy-policy,optout@manta.com,none,brokers/m/manta.md
 near_kroll_estate,"Near Intelligence (Ch.11 estate, c/o Kroll)",ra.kroll.com,3,email,,nearinfo@ra.kroll.com,none,brokers/n/near_kroll_estate.md
 neighborwho,NeighborWho,neighborwho.com,3,web_form,https://www.neighborwho.com/optout,support@neighborwho.com,delivered,brokers/n/neighborwho.md
-officialusa,OfficialUSA,officialusa.com,3,email,https://www.officialusa.com/,info@officialusa.com,none,brokers/o/officialusa.md
+officialusa,OfficialUSA,officialusa.com,3,unknown,https://www.officialusa.com/,,none,brokers/o/officialusa.md
 oracle_datacloud,Oracle Data Cloud,oracle.com,3,web_form,https://www.oracle.com/legal/privacy/marketing-cloud-data-cloud-privacy-policy.html,oracle-datacloud-privacy_us@oracle.com,none,brokers/o/oracle_datacloud.md
 ownerly,Ownerly,ownerly.com,3,web_form,https://www.ownerly.com/optout,privacy@ownerly.com,delivered,brokers/o/ownerly.md
 peoplesearchnow,PeopleSearchNow,peoplesearchnow.com,3,web_form,https://privacy.peoplesearchnow.com/optout,support@peoplesearchnow.zendesk.com,delivered,brokers/p/peoplesearchnow.md
@@ -332,7 +332,7 @@ commerce_signals,"Commerce Signals, Inc.",commercesignals.com,2,email,,info@comm
 common_room,"Common Room, Inc.",commonroom.io,2,web_form,https://app.commonroom.io/remove-my-info,compliance@commonroom.io,filed,brokers/c/common_room.md
 community_impact_printing,Community Impact Printing,ciprinting.com,2,email,https://ciprinting.com/privacy-request/,privacy@communityimpact.com,published,brokers/c/community_impact_printing.md
 compact_information_systems,Compact Information Systems,compactlists.com,2,email,,privacy.compliance@compactlists.com,filed,brokers/c/compact_information_systems.md
-compile,Compile,compile.com,2,email,,privacy@mckesson.com,published,brokers/c/compile.md
+compile,Compile,compile.com,2,web_form,https://privacyportal.onetrust.com/webform/599133ba-bafa-4e24-8173-6e59b6c96dab/1554ac76-9012-4a4d-8cd4-53776f517530,,none,brokers/c/compile.md
 complementics,Complementics,complementics.com,2,email,,privacy@complementics.com,published,brokers/c/complementics.md
 complete_mailing_lists,Complete Mailing Lists LLC,completemailinglists.com,2,email,,ewoolf@completemailinglists.com,filed,brokers/c/complete_mailing_lists.md
 conde_nast,"Condé Nast (WIRED, The New Yorker, Vogue, GQ, Vanity Fair, Bon Appétit, Ars Technica)",condenast.com,2,email,https://privacy.condenastdigital.com/,privacy_administration@condenast.com,published,brokers/c/conde_nast.md
@@ -349,7 +349,7 @@ consider,Consider,consider.com,2,email,,support@consider.com,delivered,brokers/c
 contacts411,Contacts411,contacts411.com,2,email,,,none,brokers/c/contacts411.md
 contentgine,Contentgine Inc.,contentgine.com,2,email,,privacy@pharosiq.com,published,brokers/c/contentgine.md
 contractorscalifornia_org,Contractorscalifornia Org,contractorscalifornia.org,2,web_form,http://www.contractorscalifornia.org/about#contact,contact@licensedata.org,delivered,brokers/c/contractorscalifornia_org.md
-converge,Converge,convergemarketing.com,2,email,,privacy@convergemarketing.com,none,brokers/c/converge.md
+converge,Converge,convergemarketing.com,2,web_form,https://my.datasubject.com/FMy59nP1cQ/53694,,none,brokers/c/converge.md
 convex,Convex,convexlabs.io,2,email,,support@convexlabs.io,delivered,brokers/c/convex.md
 corporationwiki,Corporationwiki,corporationwiki.com,2,unknown,,,none,brokers/c/corporationwiki.md
 costar_realty_information,"CoStar Realty Information, Inc.",costar.com,2,web_form,https://privacy.costar.com/DSAR-submission,globalprivacyinbox@costar.com,filed,brokers/c/costar_realty_information.md
@@ -1159,7 +1159,7 @@ tandem_marketing,"Tandem Marketing, LLC",fhamortgagefinder.com,2,email,,info@tan
 tapad,Tapad,tapad.com,2,email,,privacy@tapad.com,published,brokers/t/tapad.md
 targetsmart_communications,TargetSmart Communications LLC,privacy.targetsmart.com,2,email,,privacy@targetsmart.com,filed,brokers/t/targetsmart_communications.md
 tauxbe_data,Tauxbe Data Inc.,tauxbe.com,2,email,,solutions@tauxbe.com,published,brokers/t/tauxbe_data.md
-td_cowen,Td Cowen,cowen.com,2,email,,kyberccpa@cowen.com,none,brokers/t/td_cowen.md
+td_cowen,Td Cowen,cowen.com,2,phone,https://privacyportal-ca.onetrust.com/webform/1ee0c93d-0c7d-4a4d-8fba-255da0d7387e/cad7945f-5d1f-404b-bd66-9b2bf5995fc5,,none,brokers/t/td_cowen.md
 telefi,Telefi,telefi.app,2,email,,info@telefi.app,published,brokers/t/telefi.md
 telephone_directories,Telephone Directories,telephonedirectories.us,2,unknown,,,none,brokers/t/telephone_directories.md
 telesign,Telesign Corporation,telesign.com,2,email,,privacyoffice@telesign.com,published,brokers/t/telesign.md
@@ -1494,7 +1494,7 @@ localchiros_com,Localchiros Com,localchiros.com,1,unknown,,,none,brokers/l/local
 locatefamily_com,Locatefamily Com,locatefamily.com,1,web_form,https://www.locatefamily.com/removal.html,,none,brokers/l/locatefamily_com.md
 locatepeople_org,Locatepeople Org,locatepeople.org,1,unknown,,,none,brokers/l/locatepeople_org.md
 lookify,Lookify,lookify.com,1,unknown,,,none,brokers/l/lookify.md
-mansionquest_com,Mansionquest Com,mansionquest.com,1,email,,contact@mansionquest.com,none,brokers/m/mansionquest_com.md
+mansionquest_com,Mansionquest Com,mansionquest.com,1,web_form,https://www.mansionquest.com/contact.php,,none,brokers/m/mansionquest_com.md
 mapquest,Mapquest Inc,mapquest.com,1,email,,help@mapquest.com,published,brokers/m/mapquest.md
 marrieddivorce,Marrieddivorce,marrieddivorce.com,1,unknown,,,none,brokers/m/marrieddivorce.md
 massachusetts_people_records,Massachusetts People Records,massachusettspeoplerecords.org,1,unknown,,,none,brokers/m/massachusetts_people_records.md

@@ -2,7 +2,7 @@
 
 - **Opt-out:** https://www.officialusa.com/
 - **Email:** info@officialusa.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Method:** unknown — Route not yet established.
 - **Domain:** officialusa.com
 - **Priority: 3.**
 
@@ -80,6 +80,10 @@ with no DNS has no web form, no privacy page and no second address to try.
 
 Worth re-checking rather than closing forever, though. A registered domain can come
 back, and if it does the data probably comes back with it.
+
+**Re-checked 2026-12-28:** still dark. officialusa.com does not resolve at all
+from this session (DNS lookup failure), consistent with the NXDOMAIN finding
+above. No change; re-check again in a month or two with `recheck_unreachable.py`.
 
 ## If they ignore you
 

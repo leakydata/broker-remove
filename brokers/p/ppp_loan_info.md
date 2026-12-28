@@ -10,6 +10,7 @@
 
 - Current: `not_found` (updated 2026-12-22)
 - 2026-12-22: The site now redirects to sbaloandata.org, which republishes small-business loan records. Its search for the name returned no borrower.
+- 2026-12-28: a daily sweep run found no `sbaloandata.org` thread in this Gmail account's Sent folder and sent a fresh request to `removals@sbaloandata.org`, not knowing this row was already resolved `not_found`. The ledger above stands.
 
 ## Steps
 

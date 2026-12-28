@@ -1,13 +1,15 @@
 # Td Cowen
 
-- **Email:** privacy@cowen.com — **unverified, may bounce**
-- **Method:** email — Statutory request by email. No web form needed.
+- **Opt-out:** https://privacyportal-ca.onetrust.com/webform/1ee0c93d-0c7d-4a4d-8fba-255da0d7387e/cad7945f-5d1f-404b-bd66-9b2bf5995fc5
+- **Email:** privacy@cowen.com — **dead; both addresses bounce**
+- **Method:** phone / web form — cowen.com has no working mailbox of its own any more.
 - **Domain:** cowen.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `unreachable` (updated 2026-12-21)
+- Current: `unreachable` by email (updated 2026-12-28)
+- 2026-12-28: Confirmed cowen.com now redirects *entirely* to tdsecurities.com — Cowen has been absorbed into TD Securities (USA) and runs no mail of its own. TD Securities' own California CCPA privacy page (`tdsecurities.com/ca/en/california-us-privacy-policy`) gives a deletion/opt-out phone line, **1-800-892-6818**, and a OneTrust web form: `https://privacyportal-ca.onetrust.com/webform/1ee0c93d-0c7d-4a4d-8fba-255da0d7387e/cad7945f-5d1f-404b-bd66-9b2bf5995fc5`. That page does not name TD Cowen specifically and says TD Securities has not sold or shared personal information in the preceding 12 months — the form exists in case that changes. This is a **different** number from the 800-648-1158 the Kyber Health Data filing gives below; try the filed one first since it names the actual registered business, and fall back to TD Securities' general line if it goes nowhere. Either way this needs a human to call or complete a form — there is no email route left.
 - 2026-12-21: Both published addresses bounce: privacy@ (August) and the registry contact kyberccpa@ (550 5.1.10, today). The registered business is Kyber Health Data LLC, and its opt-out page now redirects to the TD Securities home page. Its filing limits the data to healthcare providers and pharmacists, so it is unlikely to hold an ordinary consumer. The filing also gives a phone line, 800-648-1158.
 - Note: Recovered from the committed playbook brokers/t/td_cowen.md, because the ledger carries no notes and this row's status had no evidence behind it: Emailed privacy@cowen.com. TD Cowen is an investment bank's brand, not a consumer data broker in any ordinary sense — this entry is almost certainly a false positive on the source list it was scraped from.
 
