@@ -8,9 +8,10 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-25)
+- Current: `replied` (updated 2026-12-28)
 - Reference: `1281130`
-- Note: 2026-12-25: an automatic reminder said the ticket would be closed in a few days without a reply, although the review is still running on its side. Answered to keep it open and ask for the outcome.
+- Note: 2026-12-28: support wrote that it is still waiting for its internal team and expects an update soon. No outcome yet and no answer needed.
+- Earlier: 2026-12-25: an automatic reminder said the ticket would be closed in a few days without a reply, although the review is still running on its side. Answered to keep it open and ask for the outcome.
 - Earlier: 2026-12-23: support says the review should be finished next week and that it will write again. Nothing needed until then.
 
 ## Steps
