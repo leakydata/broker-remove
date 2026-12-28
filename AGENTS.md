@@ -48,7 +48,7 @@ private directory and put `data/profile.json` there instead.
 | See the whole list | `data/brokers.csv` (one line per broker) |
 | Work on one broker | `brokers/<first character of id>/<id>.md`; ids starting with a digit are in `brokers/0-9/` |
 | Pick what to do next | `scripts/tracker.py next 10`, `scripts/queue_batch.py` |
-| Draft a request | `scripts/make_optout_email.py <id>` (writes to `outbox/`, sends nothing) |
+| Draft a request | `scripts/make_optout_email.py <id>` (writes to `outbox/`, sends nothing). Send the `.body.html` file as HTML; plain text can arrive with broken links |
 | A broker pushed back | search `brokers/_DEFLECTIONS.md` |
 | A broker never answered | Check Gmail's Promotions tab (`category:promotions`) and have the user check their spam folder (Gmail empties it after 30 days). Search `from:<their domain>`: if the Gmail tool reports `omittedContent`, a message is there that only the user can open. Then check the address: `scripts/verify_emails.py --ids <id>`. If the privacy policy names a different one, write there. Otherwise follow up in the same thread |
 | Several people-search sites say "you have been blocked" | It is your internet connection, not the broker. Do not work around it: have the user open the page on a phone using mobile data |

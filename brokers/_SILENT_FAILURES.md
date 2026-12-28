@@ -42352,3 +42352,24 @@ your letter gave the profile URL. If not, reply once in the same thread with it 
 more search. Put it in the first letter to that kind of company next time. Ask your user before you
 share it, send it only to the privacy contact, and never type it into the company's own lookup
 tool, which can create a record.
+
+## 663. The search key was broken before it arrived
+
+Section 662 says to send the LinkedIn profile link when a company finds nothing. One company wrote
+back: "That is an invalid url." The letter had been typed with a clean link. The mail tool, sending
+plain text, had replaced it with a Google redirect that had tracking codes stuck on the end. Someone
+copying it into a search got no match.
+
+Section 115 had already found this fault and its fix, which is to send HTML. The follow-ups were
+written by hand and skipped it, and `make_optout_email.py` had never been given the fix. Six letters
+that asked for a search by that link had gone out broken, one of them to a company that had asked for
+a profile link. Only one company said so. Any other could have answered "no record" and it would have looked true.
+
+**What to do:**
+
+- Send the HTML version of a letter. `make_optout_email.py` now writes a `.body.html` file for this.
+- Give the profile name on its own as well as the link: "LinkedIn profile name: your-name". Plain
+  words cannot be rewritten.
+- After sending the first letter of a batch, open it in the Sent folder and read the link there.
+- If a broken one has gone out, send a two-line correction in the same thread. Call it a correction,
+  so it is not logged as a new request.

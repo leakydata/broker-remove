@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-24)
-- Note: 2026-12-24: the address published in the privacy policy had never been written to; the request was sent there, in the same thread.
+- Current: `not_found` (updated 2026-12-28)
+- Note: 2026-12-28: They answered that they hold no names, emails (plain or hashed), phone numbers or postal addresses, so nothing exists under the details given. Everything is keyed to a phone's advertising ID, which is not sent, so data tied to a device was not checked.
+- Earlier: 2026-12-24: the address published in the privacy policy had never been written to; the request was sent there, in the same thread.
 - Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
@@ -22,7 +23,11 @@
 ## Gotchas
 
 - The request form requires a mobile advertising ID. Do not supply it. Use email.
-- The opt-out form requires a mobile advertising ID. Do not supply one. Use email.
+- **A letter without an advertising ID settles only half of it.** They will confirm they hold nothing
+  under your name, email, phone or address. They will not check data tied to your phone without its ID.
+- What you can do yourself: delete or reset the advertising ID in your phone settings and turn off
+  location for apps that do not need it. That stops new data being linked to the old ID.
+- `privacy@cuebiq.com` answered in four days. The address in its state filing, `legal@`, never did.
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?
      - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?

@@ -1851,9 +1851,9 @@
     "via": "email"
   },
   "cuebiq": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": "email"
+    "status": "not_found",
+    "changed": "2026-12-28",
+    "via": "reply"
   },
   "cuit_online": {
     "status": "not_found",
@@ -4071,7 +4071,7 @@
   "lead411": {
     "status": "replied",
     "changed": "2026-12-23",
-    "via": "reply"
+    "via": "email"
   },
   "lead_enhance": {
     "status": "not_found",
@@ -6366,7 +6366,7 @@
   "recruitbot": {
     "status": "not_found",
     "changed": "2026-12-27",
-    "via": "reply"
+    "via": "email"
   },
   "redbird_direct": {
     "status": "submitted",
@@ -6421,7 +6421,7 @@
   "relpro": {
     "status": "not_found",
     "changed": "2026-12-23",
-    "via": "email"
+    "via": "reply"
   },
   "remodeling_com": {
     "status": "submitted",
@@ -7265,7 +7265,7 @@
   "sterling": {
     "status": "suppressed",
     "changed": "2026-11-16",
-    "via": "reply"
+    "via": "email"
   },
   "sterling_data": {
     "status": "not_found",
@@ -8367,8 +8367,8 @@
     "via": "email"
   },
   "worldwide_information": {
-    "status": "acknowledged",
-    "changed": "2026-12-23",
+    "status": "not_found",
+    "changed": "2026-12-28",
     "via": "reply"
   },
   "wunderkind": {

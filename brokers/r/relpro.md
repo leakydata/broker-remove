@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-26)
-- Note: 2026-12-26: sent the LinkedIn profile URL in the same thread and asked for one more search, because another company found a record only by that key.
+- Current: `not_found` (updated 2026-12-28)
+- Note: 2026-12-28: They reported that the LinkedIn link sent on 2026-12-26 was invalid. The mail tool had damaged it. The correct profile name was sent the same day in the same thread; the search by that key is still open.
+- Earlier: 2026-12-26: sent the LinkedIn profile URL in the same thread and asked for one more search, because another company found a record only by that key.
 - Earlier: 2026-12-23: a person searched all the addresses given, found no record, and added them to the suppression list.
 - Earlier: 2026-08-26: [named individual]@relpro.com acknowledged receipt personally and committed to completing the deletion 'within the mandated timeframe - 30 days' under GDPR/CCPA. A named human, a stated clock, no deflection and no portal - among the better first replies received. Note their optout@relpro.atlassian.net address is a broken Jira intake that returns 'your request could not be created', so info@relpro.com is the working route.
 
@@ -23,7 +24,7 @@
 ## Gotchas
 
 - **Give them your LinkedIn profile URL in the first letter,** if you have one. The first search here
-  was made without it.
+  was made without it. Write the profile name on its own as well (`_SILENT_FAILURES.md` 663).
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-23: privacy team acknowledged the renewed request and will write if it needs more.
+- Current: `acknowledged` (updated 2026-12-28)
+- Note: 2026-12-28: The LinkedIn link in the last letter was damaged by the mail tool, so a search for it would have failed. A short correction with the profile name was sent in the same thread.
+- Earlier: 2026-12-23: privacy team acknowledged the renewed request and will write if it needs more.
 - Earlier: 2026-12-22: Searched every email address and found no profile, then asked for a profile link. The link was sent the same week with a request to suppress it across all five brands. No answer since.
 
 ## Steps

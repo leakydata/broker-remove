@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-12-27)
-- Note: 2026-12-27: They answered on day 5 that they processed the deletion and removed the relevant information from active systems; backups may hold it for a limited time. The reply did not say what matched, and did not mention the opt-out of sale or suppression, so one short reply asked them to confirm those.
+- Current: `confirmed` (updated 2026-12-28)
+- Note: 2026-12-28: They confirmed the deletion again and said all the email addresses given are now suppressed. They did not opt the person out of sale by email: that is only a footer link on each site they serve. They cannot say which advertising partners received data.
+- Earlier: 2026-12-27: They answered on day 5 that they processed the deletion and removed the relevant information from active systems; backups may hold it for a limited time. The reply did not say what matched, and did not mention the opt-out of sale or suppression, so one short reply asked them to confirm those.
 - Earlier: 2026-12-22: First request sent, name and email addresses only, to be searched in plain text and hashed.
 
 ## Steps
@@ -22,7 +23,10 @@
 
 - The answer reads like a standard text. It confirms the deletion but does not say which
   identifiers matched, or whether anything was found.
-- It said nothing about the opt-out of sale or a suppression list, though both were requested.
+- **Ask about suppression by name.** The first reply said nothing about it. A second letter got a
+  clear answer: all the addresses given are suppressed.
+- **The opt-out of sale is not done by email.** They point to the opt-out link in the footer of each
+  site they serve. It covers only the browser you use, so repeat it on each device.
 - They asked for no form, account or ID.
 
 ## Verification

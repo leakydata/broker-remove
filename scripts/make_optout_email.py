@@ -17,9 +17,11 @@ Usage:
 
 import argparse
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+from letter_html import to_html  # noqa: E402
 from paths import state, outbox  # noqa: E402
 OUTDIR = outbox()
 
@@ -448,6 +450,12 @@ def suggest_keys(b):
     return "email-only" if any(w in hay for w in _IDENTIFIER_KEYED) else "full"
 
 
+def linkedin_name(url):
+    """The profile name in a LinkedIn URL, or None if it is not one."""
+    m = re.search(r"linkedin\.com/in/([^/?&#\s]+)", url)
+    return m.group(1) if m else None
+
+
 def load_profile(send_public_profile=False):
     p = json.loads((state("profile.json")).read_text())
     emails = [e.lower() for e in p.get("all_emails") or [p["email"]]]
@@ -536,6 +544,11 @@ def load_profile(send_public_profile=False):
         label = "  Public profile:" if len(profiles) == 1 else "  Public profiles:"
         profile_block = ("\n" + label + " " * (19 - len(label) + 2) +
                          indent.join(profiles) + "\n")
+        # A mail tool can rewrite the link into a redirect with junk on the end,
+        # and a broker searching for that finds nothing (_SILENT_FAILURES 663).
+        # The bare profile name cannot be damaged that way.
+        for name in filter(None, map(linkedin_name, profiles)):
+            profile_block += f"  LinkedIn profile name: {name}\n"
     else:
         profile_block = ""
 
@@ -830,11 +843,19 @@ def main():
                   f"given. A partial search here can return a truthful 'no "
                   f"record found' that is simply wrong.")
         path = OUTDIR / f"{bid}.eml.txt"
-        path.write_text(render(b, prof, args.to, args.contact, keys))
+        letter = render(b, prof, args.to, args.contact, keys)
+        path.write_text(letter)
+        # Same letter as HTML, body only. A plain-text body lets Gmail replace
+        # links and bare domains with redirects (see letter_html.py).
+        html_path = OUTDIR / f"{bid}.body.html"
+        html_path.write_text(to_html(letter.split("\n\n", 1)[1]))
         print(f"  wrote {path}  [keys={keys}]")
         written += 1
 
     print(f"\n{written} email(s) in {OUTDIR}/ — review the To: address before sending.")
+    if written:
+        print("Sending through a mail API or tool? Use the .body.html file as the HTML "
+              "body. A plain-text body can come out with broken links.")
 
 
 if __name__ == "__main__":
