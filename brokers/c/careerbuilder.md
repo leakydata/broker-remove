@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-24)
-- Note: 2026-12-24: deletion and do-not-sell requests sent on the form shared with Monster; both emailed links opened. Both are active, answer due by 2027-01-23.
+- Current: `confirmed` (updated 2026-12-28)
+- Note: 2026-12-28: They wrote that both form requests, the deletion and the do-not-sell, are completed, four days after they were sent. The notices come from the shared CareerBuilder and Monster privacy team and do not say what was found.
+- Earlier: 2026-12-24: deletion and do-not-sell requests sent on the form shared with Monster; both emailed links opened. Both are active, answer due by 2027-01-23.
 - Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
@@ -26,12 +27,13 @@
 
 - The form covers both CareerBuilder and Monster. The emails come from `customerservice@tx.monster.com`.
 - There is no visible human check. Letters to the filed compliance address were not answered.
-
-- **The old opt-out page now redirects to the home page.** Write by email.
+- **An older opt-out page (`edge.careerbuilder.com/optout`) no longer has a form.** Use the privacy
+  page linked at the top, not email.
 
 ## Verification
 
 The page the link opens says the request is active and gives a date for the answer, 30 days on.
+A "completed" email follows for each request, with its own request number. Both came after four days.
 
 ## Who they are, and how to reach them
 

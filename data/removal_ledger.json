@@ -1272,9 +1272,9 @@
     "via": "email"
   },
   "careerbuilder": {
-    "status": "acknowledged",
-    "changed": "2026-12-24",
-    "via": "web"
+    "status": "confirmed",
+    "changed": "2026-12-28",
+    "via": "reply"
   },
   "carney_direct_marketing": {
     "status": "suppressed",
