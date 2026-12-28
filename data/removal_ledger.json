@@ -1438,9 +1438,9 @@
     "via": "reply"
   },
   "clarivate": {
-    "status": "submitted",
-    "changed": "2026-08-25",
-    "via": "email"
+    "status": "acknowledged",
+    "changed": "2026-12-28",
+    "via": "reply"
   },
   "classmates_com": {
     "status": "manual_required",

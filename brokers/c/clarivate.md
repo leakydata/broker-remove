@@ -1,25 +1,30 @@
 # Clarivate
 
 - **Opt-out:** https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/b3bd01ea-3d43-4c9a-9df2-835147557d8b
-- **Method:** web_form_captcha — Web form with a human check.
+- **Email:** data.privacy@clarivate.com (verified)
+- **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** clarivate.com
 - **Priority: 2.**
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: the filed address no longer exists. Clarivate replied that the data-broker business was sold to Insira on 2026-10-06 and named the contact for requests; the full request went to that contact the same evening. (Separately, the drgdsr@clarivate.com mailbox was also confirmed hard-bouncing on a 45-day follow-up, 550 5.1.10 RecipientNotFound — consistent with the business having moved; data.privacy@clarivate.com is published on Clarivate's own site as a general contact if the web form below ever needs a human escalation.)
+- Current: `acknowledged` (updated 2026-12-28)
+- Note: 2026-12-28: Insira, which bought the data-broker business, says it is searching all its records and will confirm either deletion or that nothing was found. It cannot reach records Clarivate kept; the same letter also went to Clarivate's general privacy address on 2026-12-22, which has not answered.
+- Earlier: 2026-12-22: the filed address no longer exists. Clarivate replied that the data-broker business was sold to Insira on 2026-10-06 and named the contact for requests; the full request went to that contact the same evening. (Separately, the drgdsr@clarivate.com mailbox was also confirmed hard-bouncing on a 45-day follow-up, 550 5.1.10 RecipientNotFound — consistent with the business having moved; data.privacy@clarivate.com is published on Clarivate's own site as a general contact if the web form below ever needs a human escalation.)
 - Earlier: 2026-08-25: emailed [named individual]@clarivate.com (the DRG / life-sciences DSR desk - asked them to forward if the academic products are handled elsewhere, since answering for only half the group is the obvious failure mode here). Two categories named explicitly because a general search will not reach them: (a) RESEARCHER/AUTHOR PROFILES assembled from publications, affiliations, co-authorship and citations, INCLUDING auto-generated profiles the subject never created and may never have seen; (b) HEALTHCARE-PROFESSIONAL / PRESCRIBER / KOL datasets, which are compiled ABOUT individuals rather than collected FROM them. Leaned hard on the closed [EMAIL] institutional address as a search key - an academic record is keyed to whatever affiliation was current when it was created, so searching current details misses it entirely. Asked for influence/impact/tier/ranking scores as inferences. Pre-empted B2B, professional-information and publicly-available exemptions.
 
 ## Steps
 
 *Written for anyone, not just the person who filed the original request.*
 
-1. **Open the form and use the contact address printed at the top of it** for the data-broker business, now owned by Insira: https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/b3bd01ea-3d43-4c9a-9df2-835147557d8b . Ask for deletion, no sale or sharing, and suppression.
+1. **Send one letter to two addresses.** Use `data.privacy@clarivate.com`, which the privacy policy accepts for requests, and the contact printed at the top of the opt-out form for the data-broker business now owned by Insira. Ask for deletion, no sale or sharing, and suppression.
 2. **List every address, email and phone number you have ever had**, not just current ones. Records are filed under whatever was current when they were created — a search on today's details misses them.
 3. **Ask them to state which identifiers matched.** "We deleted your record" and "we searched and found nothing" are different outcomes, and a reply that does not distinguish them tells you nothing about whether you were ever in the file.
 
 ## Gotchas
+
+- **You need two answers.** Insira holds the healthcare and life-sciences records and cannot see or change what Clarivate kept. A reply from one does not cover the other.
+- Insira's own privacy pages link to a Clarivate form that sends data-broker requests back to the Insira contact. Email is simpler.
 
 - **2026-12-22:** The filed address drgdsr@clarivate.com no longer exists. Clarivate says the registered data-broker business was sold to Insira on 2026-10-06. The contact address for requests about that business is printed at the top of this form; the form itself covers Clarivate only.
 
