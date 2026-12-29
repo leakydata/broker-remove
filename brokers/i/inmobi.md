@@ -18,7 +18,7 @@
 
 ## Gotchas
 
-- The policy also gives dsr@inmobi.com. It opens a ticket and then bounces, because the mailbox is full (2026-12-24). Write to the privacy address.
+- The policy also gives dsr@inmobi.com. It opens a ticket and then bounces, because the mailbox is full (2026-12-24). Their dpo@inmobi.com also bounces full on the same day. Write to the privacy address — it is the one mailbox of the three that actually works.
 - They ask for an affidavit before deleting. Ask for an emailed link or code instead, and ask for the opt-out to go ahead without proof of identity.
 
 - Sizeable, mature ad-tech company with a dedicated `privacy@` address — a good candidate for actually getting a substantive written response rather than a form letter; worth reading the reply closely for which identifier types they matched on.

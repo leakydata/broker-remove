@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `not_found` (updated 2026-12-29)
+- Note: 2026-12-29: `optout@crosswalknyc.com` (a different address than the one written to) replied that the request through December 28 is processed, and volunteered a company-policy position: it says it does not collect, store or process PII, is not a data broker and is not registered with any data broker agency, and that all data in its environment is "fully anonymized" and from opted-in users only, so it says no removal/access requests are needed going forward. Pre-accept this rather than arguing with it — but note it does appear in at least one state data broker filing (see "Who they are" below), which is in tension with "not a data broker." Worth a one-line note back only if a future request from this project needs the registration fact on record; otherwise treat as closed.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 
@@ -20,17 +21,12 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **The reply came from `optout@crosswalknyc.com`, not `privacy@crosswalknyc.com`** (the address written to). Both appear to reach the same desk; if privacy@ ever bounces, try optout@ before assuming the company is unreachable.
+- **They deny being a data broker at all** and say their data is "fully anonymized" and opt-in only, so no removal is needed. This is their standing position, not specific to one request — pre-accept it rather than pushing back, but it sits oddly next to their own state data-broker registration (see below), so don't repeat the "not a data broker" framing as fact in a letter to them.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Their own statement that the request "through December 28, 2026" is processed is the only artifact; there is no search page to re-check.
 
 ## Who they are, and how to reach them
 

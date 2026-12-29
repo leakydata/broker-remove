@@ -8,7 +8,8 @@
 ## Status
 
 - Current: `not_found` (updated 2026-12-28)
-- Note: 2026-12-28: The LinkedIn link in the last letter was damaged by the mail tool, so a search for it would have failed. A short correction with the profile name was sent in the same thread.
+- Note: 2026-12-28: after the corrected LinkedIn profile name was re-sent, Biscred replied that it reviewed its systems against the identifiers supplied, found no matching personal information, and closed the request. That is a final answer, not a status check — no further action here.
+- Earlier: 2026-12-28: The LinkedIn link in the last letter was damaged by the mail tool, so a search for it would have failed. A short correction with the profile name was sent in the same thread.
 - Earlier: 2026-12-26: sent the LinkedIn profile URL in the same thread and asked for one more search, because another company found a record only by that key.
 - Earlier: 2026-11-17: after the chase, Biscred reviewed its systems for the identifiers supplied, found no matching personal information, and closed the request.
 - Earlier: 2026-11-16 CCPA-period chase (about 83 days, no reply or acknowledgement; no bounce found): one-line 'did the request arrive, and if this is the wrong mailbox, which is right?' sent in the original thread.

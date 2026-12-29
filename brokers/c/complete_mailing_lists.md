@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-23: It said on 2026-08-26 the request would be processed, then nothing; followed up in the same thread; past the 45-day period.
+- Current: `not_found` (updated 2026-12-28)
+- Note: 2026-12-28: answered the chase below: "We have no record of your name appearing on our database. An anonymized version of your information has been created and will be applied against future database updates to ensure your name is not added." That is a real not-found plus a forward-looking suppression mechanism, worth asking any mailing-list broker about by name.
+- Earlier: 2026-12-23: It said on 2026-08-26 the request would be processed, then nothing; followed up in the same thread; past the 45-day period.
 - Earlier: 2026-08-26: replied 'YOUR REQUEST HAS BEEN RECEIVED AND WILL BE PROCESSED ACCORDINGLY' - received, not processed, and nothing checkable. Left as submitted; worth one follow-up asking deletion-vs-suppression and whether anything was found, but not worth a chase before the statutory window elapses.
 
 ## Steps

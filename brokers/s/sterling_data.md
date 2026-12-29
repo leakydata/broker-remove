@@ -1,5 +1,11 @@
 # Sterling Data Company LLC
 
+*Note: this registry carries two entries for the same company — `sterling_data`
+(this file) and `sterling` (`brokers/s/sterling.md`). Both point at sterling.ai
+with the same contact address. Treat them as one broker; a fix to one does not
+need repeating in the other, but check both files before writing to avoid a
+duplicate letter.*
+
 - **Email:** privacy@sterling.ai (found via their current CPPA registry filing)
 - **Email fallback (dead):** info@sterlingstrategies.co — hard-bounced, and the domain itself now serves an expired Squarespace page
 - **Method:** email — Statutory request by email. No web form needed.

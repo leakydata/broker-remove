@@ -7,8 +7,8 @@
 
 ## Status
 
-- Current: `not_found` (updated 2026-12-28)
-- Note: 2026-12-28: They searched again with the corrected LinkedIn profile name and found no matching profile. Earlier searches by the other details had found nothing either, so this is finished.
+- Current: `replied` (updated 2026-12-28)
+- Note: 2026-12-28: They reported a second time that the LinkedIn link was still invalid — the "corrected" version sent earlier the same day still carried the broken tracking wrapper, because it was only the visible text that was fixed, not the underlying link target. A third message sent plain text with the profile handle de-linked (see Gotchas), specifically to stop any mail client from auto-linking it, and asked them to treat a continued no-match as final. Awaiting that search.
 - Earlier: 2026-12-28: They reported that the LinkedIn link sent on 2026-12-26 was invalid. The mail tool had damaged it. The correct profile name was sent the same day in the same thread; the search by that key is still open.
 - Earlier: 2026-12-26: sent the LinkedIn profile URL in the same thread and asked for one more search, because another company found a record only by that key.
 - Earlier: 2026-12-23: a person searched all the addresses given, found no record, and added them to the suppression list.
@@ -26,6 +26,7 @@
 
 - **Give them your LinkedIn profile URL in the first letter,** if you have one. The first search here
   was made without it. Write the profile name on its own as well (`_SILENT_FAILURES.md` 663).
+- **A "corrected" link can still be broken if it looks fine.** Gmail (and other mail clients) auto-link any URL-shaped text in a sent message, wrapping it in its own tracking redirect even when the visible text reads cleanly as `linkedin.com/in/...`. If a recipient says a link is invalid after you've already "fixed" it, the fix probably didn't take — check what the underlying href actually is, not what the text shows. The reliable workaround is to write the domain so nothing recognizes it as a link, e.g. `linkedin[dot]com/in/[handle]`, with no `http://` and no markdown brackets.
 
 <!-- Fill in from their reply. Recurring things worth capturing:
      - Do they refuse email and point at a form? Which form?

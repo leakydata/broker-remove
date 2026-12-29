@@ -1,5 +1,11 @@
 # Sterling
 
+*Note: this registry carries two entries for the same company — `sterling` (this
+file) and `sterling_data` (`brokers/s/sterling_data.md`). Both point at
+sterling.ai with the same contact address. Treat them as one broker; a fix to
+one does not need repeating in the other, but check both files before writing
+to avoid a duplicate letter.*
+
 - **Email:** privacy@sterling.ai — verified against their own published page
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** sterling.ai
