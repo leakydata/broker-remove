@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-28)
-- Note: 2026-12-28: They reported a second time that the LinkedIn link was still invalid — the "corrected" version sent earlier the same day still carried the broken tracking wrapper, because it was only the visible text that was fixed, not the underlying link target. A third message sent plain text with the profile handle de-linked (see Gotchas), specifically to stop any mail client from auto-linking it, and asked them to treat a continued no-match as final. Awaiting that search.
+- Current: `not_found` (updated 2026-12-30)
+- Note: 2026-12-30: with the LinkedIn handle finally sent in a form no mail client could auto-link, RelPro searched again and still found no matching profile. As asked in the prior message, treating a continued no-match on the de-linked identifier as final. Closed: no record under any email address, phone number, or the LinkedIn profile, and all were added to the suppression list.
+- Earlier: 2026-12-28: They reported a second time that the LinkedIn link was still invalid — the "corrected" version sent earlier the same day still carried the broken tracking wrapper, because it was only the visible text that was fixed, not the underlying link target. A third message sent plain text with the profile handle de-linked (see Gotchas), specifically to stop any mail client from auto-linking it, and asked them to treat a continued no-match as final. Awaiting that search.
 - Earlier: 2026-12-28: They reported that the LinkedIn link sent on 2026-12-26 was invalid. The mail tool had damaged it. The correct profile name was sent the same day in the same thread; the search by that key is still open.
 - Earlier: 2026-12-26: sent the LinkedIn profile URL in the same thread and asked for one more search, because another company found a record only by that key.
 - Earlier: 2026-12-23: a person searched all the addresses given, found no record, and added them to the suppression list.

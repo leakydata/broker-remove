@@ -8,9 +8,10 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
+- Current: `submitted` (updated 2026-12-30)
 - Reference: `gmail:1a2a5337183c3911`
-- Note: 2026-12-23: no answer to the September opt-out. Used the opt-out form for four more email addresses; each showed 'Request Submitted' with 'Complete opt-out pending'. That form only stops sale and sharing. The privacy policy publishes dsars@ziprecruiter.com for deletion, so sent a deletion request there.
+- Note: 2026-12-30: the DSAR team searched and found nothing — but only against leakydata@gmail.com, one of five identifiers in the original letter. A search limited to the sender's own address is the recurring gap worth watching for here and elsewhere: it looks like a real search and tells you nothing about the other four. Asked them to run the rest (other emails, phone, address) before this is treated as closed.
+- Earlier: 2026-12-23: no answer to the September opt-out. Used the opt-out form for four more email addresses; each showed 'Request Submitted' with 'Complete opt-out pending'. That form only stops sale and sharing. The privacy policy publishes dsars@ziprecruiter.com for deletion, so sent a deletion request there.
 
 ## Steps
 

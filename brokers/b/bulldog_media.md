@@ -9,6 +9,7 @@
 ## Status
 
 - Current: `acknowledged` (updated 2026-12-24)
+- Note: 2026-12-29: the same Osano/datasubject.com portal sent a contradictory message — "your request has been rejected because your email address was not found in our database" — for what looks like the same request already acknowledged and passed to the privacy team on 2026-12-23/24. Not treating this as the final word: the portal may be tracking the verification step separately from the acknowledgement. Watching for a clearer resolution before changing status; do not resubmit yet.
 - Note: 2026-12-23: deletion form submitted and the email address verified. They wrote that it was passed to the privacy team.
 - Earlier: Sent statutory deletion/opt-out letter to [named individual]@bulldogmedia.com (state-registry-verified contact), 2026-12-18. No reply yet.
 

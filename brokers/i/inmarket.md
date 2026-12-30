@@ -9,7 +9,8 @@
 ## Status
 
 - Current: `confirmed` (updated 2026-12-24)
-- Note: 2026-12-24: InMarket emailed that it has taken action on the deletion request. The opt-out was reported complete on 2026-12-23.
+- Note: 2026-12-29: a generic customer-support reply landed in the same thread, pointing to the preferences.inmarket.com form and a DataGrail verification flow, as if answering the original 08-27 letter. It crossed with the 12-24 confirmation already recorded below — no new action needed, this is a stale/delayed auto-response, not a new development.
+- Earlier: 2026-12-24: InMarket emailed that it has taken action on the deletion request. The opt-out was reported complete on 2026-12-23.
 - Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-22)
-- 2026-12-22: First request sent: delete, stop selling or sharing, and say whether a record was found. The address its privacy policy gives for removals, unsubscribe@chamberofcommerce.com, rejected the message (550 access denied), so it was sent again to support@chamberofcommerce.com, also named in the policy.
+- Current: `submitted` (updated 2026-12-30)
+- Note: 2026-12-30: support asked for the specific listing URL before it would search — they gave an example of another company's profile page to show the format. We don't have a listing (that's the point of a search, not a known page), so replied asking them to run their own search against the identifiers already given instead of requiring us to find the page first. Watching for whether they'll search without a URL.
+- Earlier: 2026-12-22: First request sent: delete, stop selling or sharing, and say whether a record was found. The address its privacy policy gives for removals, unsubscribe@chamberofcommerce.com, rejected the message (550 access denied), so it was sent again to support@chamberofcommerce.com, also named in the policy.
 
 ## Steps
 

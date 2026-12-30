@@ -10,6 +10,7 @@
 
 - Current: `submitted` (updated 2026-12-24)
 - Note: 2026-12-24: wrote to the privacy office asking to opt out of list rental, exchange and cooperative databases. Limited to marketing lists.
+- Note: 2026-12-29: a separate OneTrust webform request (Request ID 58V2YCMEFF, for "Smithsonian Enterprises" — the magazine/store/catalog operator, same privacy@onetrust pipeline as the email route above) is stuck one step short: it requires clicking a "Confirm Email" button before the request is even queued. No CAPTCHA is involved, but this needs a person with a browser to click it — `manual_required`. The link in the notification email expires; if it has lapsed by the time this is picked up, the request will need resubmitting at the webform instead.
 
 ## Steps
 

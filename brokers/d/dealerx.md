@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: submitted the removal form and clicked the emailed link; the site said the address was verified and the submission received.
+- Current: `not_found` (updated 2026-12-30)
+- Note: 2026-12-30: "no records were found matching the information you provided." The confirmation email invites resubmission with more email addresses/phone numbers if this is believed wrong — worth revisiting with all four email addresses listed together if DealerX turns up through another route later.
+- Earlier: 2026-12-22: submitted the removal form and clicked the emailed link; the site said the address was verified and the submission received.
 
 ## Steps
 

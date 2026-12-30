@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-23)
-- Note: 2026-12-22: Followed up on ticket 377389 with a narrower question: any profile or review under four email addresses.
+- Current: `replied` (updated 2026-12-30)
+- Note: 2026-12-30: third round of the same boilerplate — a canned pointer to the privacy-request form and the California notice-at-collection page, ignoring the specific binary question (does a record exist under any of four addresses) and the CCPA point that a sale opt-out needs no identity verification at all. Replied once more making both points explicitly, offered all three pre-accepted answers (no record / a namesake's record, leave it / a matching record), and asked plainly whether RealSatisfied will ever answer by email without the form. If the next reply is the same template again, this is `manual_required` — a person will need to go through the verification portal themselves.
+- Earlier: 2026-12-22: Followed up on ticket 377389 with a narrower question: any profile or review under four email addresses.
 
 ## Steps
 

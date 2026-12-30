@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `confirmed` (updated 2026-12-25)
-- Note: 2026-12-25: its privacy team says any data matching the details sent was deleted and will not be sold or shared. It keeps emails and phone on a suppression list and told the parties it had sold or shared data with.
+- Current: `confirmed` (updated 2026-12-30)
+- Note: 2026-12-30: completed the outstanding access-request answer — searched its systems and "found no personal information," so no categories, sources or recipients to report. Reads in slight tension with the 12-25 message below (which said matching data "was deleted"), but both agree on the bottom line: nothing of ours is held or disclosed now, aside from the suppression-list entries kept to honor the opt-out. Closed.
+- Earlier: 2026-12-25: its privacy team says any data matching the details sent was deleted and will not be sold or shared. It keeps emails and phone on a suppression list and told the parties it had sold or shared data with.
 - Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
 
 ## Steps

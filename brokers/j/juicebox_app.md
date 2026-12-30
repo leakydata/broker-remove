@@ -8,6 +8,7 @@
 ## Status
 
 - Current: `confirmed` (updated 2026-10-21)
+- Note: 2026-12-29: a second "Your Delete request is complete" notification arrived from the same Osano/datasubject.com portal. No new request was filed in that window; treating this as a duplicate of the already-confirmed 8 September deletion rather than a new event. No reply needed.
 - 2026-10-21: Juicebox Privacy Team answered all four questions from the
   10-10 follow-up. (1) The delete request was processed (public profile
   data), completed as of 8 September, "fully purged" from the main index,

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-24)
-- Note: 2026-12-24: the earlier search went by email address only. Asked in the same thread for a second search by profile link, with deletion if it finds anything.
+- Current: `not_found` (updated 2026-12-30)
+- Note: 2026-12-30: the second search, by LinkedIn profile URL this time, also came back with nothing — "your LinkedIn profile was not found in any of our datasets." Both identifier types (email and public profile) have now been searched with a negative result; closing.
+- Earlier: 2026-12-24: the earlier search went by email address only. Asked in the same thread for a second search by profile link, with deletion if it finds anything.
 - Earlier: Found 2026-11-15: a reply from 2026-08-26 (Zendesk #724702) had never been recorded. It said: 'we found no record of an account nor collected data associated with' the request. Not found.
 - Earlier: Recovered from the committed playbook brokers/b/bright_data.md, because the ledger carries no notes and this row's status had no evidence behind it: Statutory opt-out/deletion email sent 2026-08-23, category-tailored.
 
