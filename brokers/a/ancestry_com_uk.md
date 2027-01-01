@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `replied` (updated 2026-12-24)
-- Note: 2026-12-24: it found 11 possible records and asked which are right. Checked each by record number: five are, one is probable and was left for it to check on birth date and address, five belong to other people with other middle names. Its search only returns records that carry a birth year, so the others sent on 12-23 were listed again.
+- Current: `confirmed` (updated 2026-12-31) — scoped: Ancestry.com's own site only
+- Note: 2026-12-31: confirmed removal of the record numbers flagged on 12-24 "as a courtesy," effective within 30 days of the reply. Explicitly disclaimed any legal basis for doing so, and said the underlying public record may still be available through other sources once removed from Ancestry — contact whoever controls the original record separately. Account was not touched, as asked.
+- Earlier: 2026-12-24: it found 11 possible records and asked which are right. Checked each by record number: five are, one is probable and was left for it to check on birth date and address, five belong to other people with other middle names. Its search only returns records that carry a birth year, so the others sent on 12-23 were listed again.
 - Earlier: 2026-12-23: Find a Grave restricted its one match the same day. Restricting is not deletion, so deletion has to be asked for in words. Ancestry's own index entries are still open.
 
 ## Steps
@@ -46,6 +47,13 @@
 - Their reply can arrive under another person's subject line. Ask them to check that your
   request is in the right case.
 - They will not alter the original records. Those stay with the archive that owns them.
+- **"As a courtesy" means no statute was conceded.** Their confirmation explicitly
+  disclaims any legal basis for removing the records — treat a removal granted this
+  way as still worth having, but do not cite it as proof the statute applies here.
+- **Removing it from Ancestry does not remove the source.** They said so plainly:
+  the original record may stay available through whoever published it first
+  (a library, a government office, a newspaper). If the goal is to stop the record
+  existing anywhere, that is a second, separate request to that source.
 
 ## Verification
 

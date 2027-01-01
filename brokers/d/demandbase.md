@@ -7,8 +7,9 @@
 
 ## Status
 
-- Current: `acknowledged` (updated 2026-12-23)
-- Note: 2026-12-23: It promised a confirmation email on 2026-08-31 that never came; followed up in the same thread; past the 45-day period.
+- Current: `not_found` (updated 2026-12-31) — on the work-email identifier only; two follow-up questions still open
+- Note: 2026-12-31: confirmed a clean "not found" against the work address [EMAIL] (claimed originally sent 2026-09-08, never received — resent on request). Did not answer either open question: whether "personal emails do not form part of Business Profiles" means (a) never held or (b) held but not matched on, and whether a permanent do-not-add suppression entry would be added despite the nil result. Replied same day pressing both, narrowly, as answers rather than new searches.
+- Earlier: 2026-12-23: It promised a confirmation email on 2026-08-31 that never came; followed up in the same thread; past the 45-day period.
 - Earlier: ACTED 2026-08-31 10:01: 'As requested, we have entered your details in our system to check for the email address [EMAIL]. You will receive an email confirmation at [EMAIL].' They are searching the WORK address -- the identifier they asked for and the one their Business Profiles are keyed to. Outcome pending. Still open from my reply: whether 'do not process personal email addresses' means they never hold one or only that they do not match on one, and whether they searched any DERIVED first.last@employer address I could not supply.
 
 ## Steps
@@ -21,13 +22,21 @@
 
 ## Gotchas
 
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **They ask for a work email, not a personal one.** Business Profiles are keyed
+  to institutional identity; a personal Gmail-style address is not a search key
+  here (see "B2B letter" in `CONTRIBUTING.md`). Give the work address explicitly
+  as a closed mailbox, search-key-only — do not expect a reply there.
+- **A promised confirmation email can simply never arrive.** Theirs, sent
+  2026-08-31, was never received; only a 2026-12-23 follow-up in-thread produced
+  the actual result, and even that took another week after asking.
+- **Their search target was a closed university mailbox ([EMAIL]), given as a
+  search key only.** A "not found" against a key like this is more informative
+  than one against a live address — see the B2B-letter guidance in
+  `CONTRIBUTING.md` for why.
+- **A resent template can look like a new answer and not be one.** The 2026-12-31
+  reply restated their original September message verbatim and left two direct
+  questions unanswered. Worth re-asking narrowly rather than re-sending the whole
+  request.
 
 ## Verification
 

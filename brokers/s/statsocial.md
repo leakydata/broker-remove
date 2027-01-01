@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-23)
-- Note: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
+- Current: `confirmed` (updated 2026-12-31)
+- Note: 2026-12-31: replied "Privacy Request Processed" — confirmed deletion, and recorded a preference against future storage, sale or sharing. Boilerplate, gave no list of which identifiers matched or what categories were held; taken at face value since it is an affirmative deletion statement, not a receipt.
+- Earlier: 2026-12-22: mailbox checked, no answer to the original letter; asked in the same thread whether it was received and for the outcome.
 
 ## Steps
 

@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted`
-- Note: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
+- Current: `confirmed` (updated 2026-12-31)
+- Note: 2026-12-31: the self-service portal flow finally completed — confirm-link email on 12-24 ("Log into the Transcend Privacy Center"), a same-day "Your recent data request" notice, then "Your Erase request has been completed" on 12-31: "We've successfully honored your request to delete your account and we have removed all of your data from our records." Addressed the controller-held-data request from the chased August thread; resolves that open item.
+- Earlier: 2026-11-16 CHASED in-thread: over 80 days with no reply to the August request; asked one line, did it arrive, and if this mailbox is wrong, which address or form handles privacy requests.
 - Earlier: SECOND CORRECTION SENT 2026-08-31 (SF 214a). My scope note said 'Transcend both operates as a REGISTERED DATA BROKER and processes privacy requests on behalf of other companies.' The row carries no registry_years for any state; source is a third-party commercial directory. Same error as the OneTrust letter, same hour. Correction says I have no evidence they are a registered data broker, should not have described them as one, and that if they are not, the controller-vs-processor framing built on it is beside the point and saying so answers the letter completely. Surviving asks restated: controller-held data, and whether they hold anything about me only because a customer's pipeline passed through their systems -- explicitly NOT a request to delete that.
 
 ## Steps
@@ -24,6 +25,14 @@
 ## Gotchas
 
 - Gmail filed the login email under Promotions. Look there if it seems not to arrive.
+- **The confirm-link and completion emails come from a per-request address**
+  (`transcend+<uuid>@mail.transcend.io`), a different uuid each time. Match them
+  to this broker by subject line ("Log into the Transcend Privacy Center", "Your
+  Erase request has been completed"), not by sender address.
+- It took from 2026-08 (first submission) to 2026-12-31 (completion) including
+  an 80-day silent stretch that needed a manual chase. The confirm-click step is
+  not itself slow; whatever sits between submission and the confirm email being
+  sent was.
 
 ## Verification
 

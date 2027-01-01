@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-21)
-- Note: 2026-12-21: sent statutory delete/opt-out/suppress request.
+- Current: `acknowledged` (updated 2026-12-31)
+- Note: 2026-12-31: REQeV Privacy Team (signing as "an Evolve Commercial Development Group Co.") acknowledged the Dec 21 request, said they compare details against their records to confirm the right person, will ask for only what is necessary if anything more is needed, and explicitly said not to send ID documents. Will respond within the time the law requires. No outcome yet.
+- Earlier: 2026-12-21: sent statutory delete/opt-out/suppress request.
 
 ## Steps
 

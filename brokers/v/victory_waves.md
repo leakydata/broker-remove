@@ -8,8 +8,9 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-20)
-- Note: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
+- Current: `acknowledged` (updated 2026-12-31)
+- Note: 2026-12-31: acknowledged receipt of the Dec 20 request, reference PR-2026-12-20-57. Will respond in writing within 45 days, by 2027-02-03. No outcome yet.
+- Earlier: 2026-12-20: Sent statutory deletion/opt-out letter (tx_data_broker_registry-verified contact), category-tailored per _CATEGORY_VARIANTS.md. No reply yet.
 
 ## Steps
 
@@ -27,3 +28,5 @@
 ## Verification
 
 They promise a receipt within 10 business days and an answer within 45 days.
+The Dec 20 request was receipted Dec 31 (reference PR-2026-12-20-57); follow up
+after 2027-02-03 if nothing more arrives.
