@@ -8,24 +8,20 @@
 
 ## Status
 
-- Current: `submitted` (updated 2026-12-18)
-- Note: Sent statutory deletion/opt-out letter to legal@deimos-signals.com (state-registry-verified contact), 2026-12-18. No reply yet.
+- Current: `replied` (updated 2027-01-01)
+- Note: 2027-01-01: replied with a boilerplate hedge — "where applicable, we have taken the relevant deletion, opt-out, suppression, or do-not-sell actions" — that is true whether they held a full record or nothing at all and does not say which. Wrote back the same day asking the binary question directly: was anything found, yes or no, and if so what category and what action. Awaiting a specific answer before recording an outcome.
+- Earlier: Sent statutory deletion/opt-out letter to legal@deimos-signals.com (state-registry-verified contact), 2026-12-18.
 
 ## Steps
 
-<!-- Replace once the route is confirmed. What actually worked, in order. -->
+1. Email legal@deimos-signals.com with the statutory deletion/opt-out letter.
+2. If the reply is a generic "processed" confirmation that does not say whether a record existed, ask directly: was anything found, what category, and was it deleted or suppressed. Offer "no record found" as a complete and acceptable answer — it gets a straighter reply than pressing for "deleted."
 
 ## Gotchas
 
 - The opt-out form requires a mobile advertising ID. Do not supply one. Use email.
-<!-- Fill in from their reply. Recurring things worth capturing:
-     - Do they refuse email and point at a form? Which form?
-     - Is a CAPTCHA on page load (blocks automation) or at submit (can hand off)?
-     - Does the form silently drop values not committed with an Add/+ button?
-     - Do they gate on state of residence? Does their own form contradict that?
-     - What does the removal NOT cover — name search only? FCRA-exempt products?
-     - Any upsell to a paid removal service? -->
+- **Their first reply is a hedged template, not a finding.** "Where applicable, we have taken the relevant... actions" reads like a completed search but commits to nothing — it is the same sentence whether a record existed or not. Treat it as unanswered and ask the binary question rather than recording it as `confirmed`.
 
 ## Verification
 
-<!-- How to check it worked: the search URL to re-run, and their stated timeframe. -->
+Re-run the search this playbook used once a specific answer names what (if anything) was found.

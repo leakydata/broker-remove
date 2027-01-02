@@ -1,14 +1,16 @@
 # Rev
 
-- **Email:** privacy@getrev.ai — **unverified, may bounce**
+- **Email:** privacy@getrev.ai (verified)
 - **Method:** email — Statutory request by email. No web form needed.
 - **Domain:** getrev.ai
 - **Priority: 2.**
 
 ## Status
 
-- Current: `replied` (updated 2026-12-24)
-- Note: 2026-12-24: the request to search by profile link drew an automatic reply pointing to the web form. A person answered in November after the same automatic reply, so wait for one.
+- Current: `not_found` (updated 2026-12-31)
+- Note: 2026-12-31: a person answered both open searches. Confirming reply for the profile-link search: "the additional information (profile link) provided does not exist in any of our systems." Combined with the 2026-12-30 email-address search (also no record, global suppression entry added for the address), both identifiers given are now checked and both came back negative. Closing as a genuine not_found rather than leaving it open — no LinkedIn/work-email record either, which is the gap this category usually hides.
+- Earlier: 2026-12-30: Privacy @ GetRev confirmed by email that a search for the email address found no personal information in its control, and added the address to its global suppression list.
+- Earlier: 2026-12-24: the request to search by profile link drew an automatic reply pointing to the web form. A person answered in November after the same automatic reply, so wait for one.
 - Earlier: 2026-12-24: the earlier search went by email address only. Asked in the same thread for a second search by profile link, with deletion if it finds anything.
 - Earlier: 2026-11-18 Privacy @ GetRev: searched its systems for the email address, found no personal information in its control, and added the address to its global suppression list (opt-out of sale/sharing, marketing and processing recorded).
 - Earlier: 2026-11-15 23:15: the CONFIRM reply to privacy@sg.getrev.ai bounced (that domain has no mail server). The copy sent to privacy@getrev.ai got a generic auto-reply. Wrote again to privacy@getrev.ai explaining the bounce and giving CONFIRM in the body, asking them to treat that as the verification. Their 45-day verification window started 11-15.
